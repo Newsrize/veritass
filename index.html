@@ -2,988 +2,293 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Veritass — Vérité · Rigueur · Clarté</title>
-<meta name="description" content="Actualité et marchés, droit français et international, histoire — vérifiés, résumés, analysés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#0C0C0E;--bg2:#111115;--bg3:#18181F;--txt:#EDEAE4;--muted:#7A7880;--faint:#222228;--actu:#1B4F8A;--jur:#7D1C2E;--hist:#1A5C2E;--actu-c:#6FA8DC;--jur-c:#C47A8A;--hist-c:#6AB07A}
-body{background:var(--bg);color:var(--txt);font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;min-height:100vh}
-nav{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 1.5rem;border-bottom:1px solid var(--faint);background:rgba(12,12,14,0.97);position:sticky;top:0;z-index:100;backdrop-filter:blur(10px);gap:0.5rem;flex-wrap:wrap}
-.logo{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;letter-spacing:3px;color:var(--txt);cursor:pointer;flex-shrink:0}
-.logo-dot{color:var(--muted)}
-.nav-links{display:flex;gap:2px;flex-wrap:wrap}
-.nav-btn{background:none;border:none;padding:0.35rem 0.7rem;border-radius:6px;font-size:13px;color:var(--muted);cursor:pointer;font-family:inherit;transition:all 0.15s;white-space:nowrap}
-.nav-btn:hover,.nav-btn.on{color:var(--txt);background:var(--faint)}
-.nav-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
-.live-badge{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--hist-c)}
-.live-dot{width:6px;height:6px;border-radius:50%;background:var(--hist-c);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
-.lang-sw{display:flex;gap:2px;background:var(--bg3);border:1px solid var(--faint);border-radius:6px;padding:2px}
-.lang-btn{background:none;border:none;padding:0.2rem 0.5rem;border-radius:4px;font-size:11px;color:var(--muted);cursor:pointer;font-family:inherit;font-weight:500;transition:all 0.15s}
-.lang-btn.on{background:var(--faint);color:var(--txt)}
-.search-zone{padding:0.7rem 1.5rem;background:var(--bg);border-bottom:1px solid var(--faint);position:sticky;top:56px;z-index:90;backdrop-filter:blur(8px)}
-.search-row{display:flex;gap:8px;max-width:600px}
-.search-row input{flex:1;padding:0.4rem 0.9rem;background:var(--bg3);border:1px solid var(--faint);border-radius:7px;font-size:13px;color:var(--txt);font-family:inherit;outline:none;transition:border-color 0.2s}
-.search-row input:focus{border-color:#3A3A50}
-.search-row input::placeholder{color:var(--muted)}
-.search-row button{padding:0.4rem 0.9rem;background:var(--bg3);border:1px solid var(--faint);border-radius:7px;font-size:12px;color:var(--muted);cursor:pointer;font-family:inherit}
-.search-row button:hover{color:var(--txt)}
-.sr-drop{display:none;max-width:600px;border:1px solid var(--faint);border-top:none;border-radius:0 0 7px 7px;overflow:hidden;background:var(--bg2)}
-.sr-item{padding:0.65rem 0.9rem;cursor:pointer;border-bottom:1px solid var(--faint);transition:background 0.15s}
-.sr-item:last-child{border-bottom:none}
-.sr-item:hover{background:var(--bg3)}
-.sr-title{font-size:13px;color:var(--txt);margin-bottom:2px}
-.sr-cat{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
-.wrap{max-width:1100px;margin:0 auto;padding:1.5rem 1.5rem 5rem}
-.hero{text-align:center;padding:3rem 1.5rem 2rem;max-width:680px;margin:0 auto}
-.hero-eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-bottom:1.2rem}
-.hero-title{font-family:Georgia,serif;font-size:2.6rem;font-weight:700;line-height:1.05;color:var(--txt);margin-bottom:1rem}
-.hero-title em{font-style:italic;color:#8A9BB5}
-.hero-sub{font-size:14px;color:var(--muted);max-width:440px;margin:0 auto 2rem;line-height:1.7}
-.home-wrap{max-width:900px;margin:0 auto;padding:0 1.5rem}
-.home-sec-title{font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:1rem;display:flex;align-items:center;gap:8px}
-.home-sec-line{width:20px;height:1px;background:var(--faint)}
-.latest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem}
-.lcard{background:var(--bg2);border:1px solid var(--faint);border-radius:8px;overflow:hidden;cursor:pointer;transition:border-color 0.15s}
-.lcard:hover{border-color:#3A3A44}
-.lcard-img{width:100%;height:100px;object-fit:cover;display:block}
-.lcard-ph{width:100%;height:100px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:28px}
-.lcard-body{padding:0.8rem}
-.lc-cat{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:0.3rem}
-.lc-title{font-size:13px;line-height:1.4;color:var(--txt);margin-bottom:0.35rem}
-.lc-foot{display:flex;justify-content:space-between;align-items:center}
-.lc-time{font-size:11px;color:var(--muted)}
-.lc-cta{font-size:11px;color:var(--muted);border:1px solid var(--faint);padding:0.1rem 0.4rem;border-radius:4px}
-.divider{border:none;border-top:1px solid var(--faint);margin:2rem 0}
-.hero-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin-bottom:2rem}
-.hcard{background:var(--bg2);border:1px solid var(--faint);border-radius:8px;padding:1rem;cursor:pointer;transition:border-color 0.15s;position:relative;overflow:hidden}
-.hcard:hover{border-color:#3A3A44}
-.hcard-accent{width:100%;height:2px;position:absolute;top:0;left:0}
-.hcard-title{font-size:13px;font-weight:500;color:var(--txt);margin-bottom:0.3rem;margin-top:0.5rem}
-.hcard-desc{font-size:11px;color:var(--muted);line-height:1.5}
-.home-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;max-width:500px;margin:0 auto}
-.stat-card{background:var(--bg3);border-radius:8px;padding:0.9rem;text-align:center}
-.stat-num{font-size:20px;font-weight:500;color:var(--txt);margin-bottom:0.2rem}
-.stat-label{font-size:11px;color:var(--muted)}
-.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;flex-wrap:wrap;gap:0.5rem}
-.sec-head-left{display:flex;align-items:center;gap:10px}
-.sec-bar{width:22px;height:2px}
-.sec-head h2{font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase}
-.upd-label{font-size:11px;color:var(--muted);opacity:0.6}
-.disclaimer{display:flex;align-items:flex-start;gap:8px;background:var(--bg3);border:1px solid var(--faint);border-radius:6px;padding:0.65rem 1rem;margin-bottom:1rem;font-size:11px;color:var(--muted);line-height:1.5}
-.tabs{display:flex;gap:4px;margin-bottom:1rem;flex-wrap:wrap}
-.tab{background:none;border:1px solid var(--faint);border-radius:5px;padding:0.28rem 0.75rem;font-size:12px;font-family:inherit;color:var(--muted);cursor:pointer;transition:all 0.15s}
-.tab:hover{color:var(--txt)}
-.tab.on{background:var(--bg3);color:var(--txt);border-color:#3A3A44}
-.actu-wrap{display:grid;grid-template-columns:1.5fr 1fr;border:1px solid var(--faint);border-radius:10px;overflow:hidden;margin-bottom:2rem}
-.feat{background:var(--bg2);cursor:pointer;border-right:1px solid var(--faint);border-left:3px solid var(--actu);transition:background 0.15s}
-.feat:hover{background:var(--bg3)}
-.feat-img{width:100%;height:160px;object-fit:cover;display:block}
-.feat-ph{width:100%;height:160px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:40px}
-.feat-content{padding:1.3rem}
-.minis{display:flex;flex-direction:column;background:var(--bg2)}
-.mini{flex:1;cursor:pointer;border-left:3px solid var(--actu);border-top:1px solid var(--faint);transition:background 0.15s;overflow:hidden}
+:root{--bg:#0B0B0E;--bg2:#141419;--bg3:#1C1C24;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.13);--txt:#F4F1EA;--muted:#9B97A0;--faint:#5C5962;--gold:#C8A15C;--gold2:#E4C078;--gold-dim:rgba(200,161,92,.14);--actu:#5B8FC7;--jur:#C25B70;--hist:#5FA96F;--actu-c:#8FB6DE;--jur-c:#D68C9C;--hist-c:#83C493;--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);font-size:15px;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+::selection{background:rgba(200,161,92,.35);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;padding:.85rem 1.6rem;background:rgba(11,11,14,.78);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:100;backdrop-filter:blur(14px)}
+.logo{font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:4px;cursor:pointer}
+.logo-dot{color:var(--gold)}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap}
+.nav-btn{background:none;border:none;padding:.42rem .85rem;border-radius:8px;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;font-family:inherit;transition:.2s}
+.nav-btn:hover{color:var(--txt);background:rgba(255,255,255,.05)}
+.nav-btn.on{color:var(--txt);background:rgba(255,255,255,.05);box-shadow:inset 0 -2px 0 var(--gold)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.live-badge{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:1px;color:var(--gold)}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.lang-sw{display:flex;gap:2px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:8px;padding:2px}
+.lang-btn{background:none;border:none;padding:.22rem .5rem;border-radius:6px;font-size:11px;font-weight:500;color:var(--muted);cursor:pointer;font-family:inherit}
+.lang-btn.on{background:var(--gold-dim);color:var(--gold2)}
+.ticker{display:flex;border-bottom:1px solid var(--line);background:rgba(200,161,92,.035)}
+.ticker-live{display:flex;align-items:center;gap:6px;padding:.45rem 1rem;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--gold);border-right:1px solid var(--line)}
+.ticker-live i{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+.ticker-view{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.ticker-track{display:inline-flex;gap:2.4rem;padding:.45rem 0;white-space:nowrap;animation:tick 50s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.tk-item{font-size:12.5px;color:var(--muted)}.tk-item b{color:var(--gold);margin-right:.55rem}
+.search-zone{padding:.8rem 1.6rem;border-bottom:1px solid var(--line)}
+.search-row{position:relative;display:flex;gap:8px;max-width:640px}
+.s-ico{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--faint);font-size:13px}
+.search-row input{flex:1;padding:.6rem .9rem .6rem 2.3rem;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:var(--txt);font-family:inherit;outline:none}
+.search-row input:focus{border-color:rgba(200,161,92,.5);box-shadow:0 0 0 3px rgba(200,161,92,.1)}
+.search-row button{padding:.6rem .95rem;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;color:var(--muted);cursor:pointer}
+.sr-drop{display:none;max-width:640px;border:1px solid var(--line);border-radius:0 0 12px 12px;background:#121218}
+.sr-item{padding:.7rem 1rem;cursor:pointer;border-bottom:1px solid var(--line);border-left:2px solid transparent}
+.sr-item:hover{background:rgba(200,161,92,.06);border-left-color:var(--gold)}
+.sr-title{font-size:13px}.sr-cat{font-size:10px;color:var(--gold);text-transform:uppercase;letter-spacing:1.2px}
+.hero{position:relative;text-align:center;padding:4.5rem 1.5rem 3.2rem;max-width:840px;margin:0 auto}
+.hero-glow{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:640px;max-width:100%;height:340px;background:radial-gradient(ellipse,rgba(200,161,92,.11),transparent 65%);pointer-events:none}
+.hero-eyebrow{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem}
+.rule{width:38px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.rule:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+.hero-title{position:relative;font-family:var(--serif);font-size:clamp(2.2rem,5.4vw,3.7rem);font-weight:550;line-height:1.08;text-wrap:balance;margin-bottom:1.2rem}
+.hero-title em{font-style:italic;background:linear-gradient(115deg,#EFCE8E,var(--gold) 55%,#96702F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{position:relative;color:var(--muted);max-width:520px;margin:0 auto 2.1rem;line-height:1.8}
+.hero-cta{position:relative;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:.72rem 1.6rem;border-radius:999px;font:600 13.5px var(--sans);cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn-gold{background:linear-gradient(135deg,#DCB56E,#B8893F);color:#16110A;box-shadow:0 6px 24px rgba(200,161,92,.22)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.03);color:var(--txt);border-color:var(--line2)}
+.btn-ghost:hover{border-color:rgba(200,161,92,.55);color:var(--gold2)}
+.wrap{max-width:1120px;margin:0 auto;padding:1.8rem 1.6rem 5rem}
+.home-wrap{max-width:920px;margin:0 auto;padding:0 1.6rem 1rem}
+.home-sec-title{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.home-sec-line{width:24px;height:1px;background:var(--gold)}
+.divider{border:none;border-top:1px solid var(--line);margin:2.2rem 0}
+.latest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.lcard{background:linear-gradient(180deg,var(--bg2),#101016);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:.3s}
+.lcard:hover{transform:translateY(-5px);border-color:rgba(200,161,92,.4);box-shadow:0 16px 42px rgba(0,0,0,.5)}
+.lcard-ph{height:132px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:30px}
+.lcard-body{padding:.9rem 1rem 1rem}
+.lc-cat{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem}
+.lc-cat::before{content:'◆';font-size:6px}
+.lc-title{font-size:13.5px;font-weight:500;line-height:1.45;margin-bottom:.5rem}
+.lc-foot,.mini-foot,.bc-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.lc-time,.mini-time,.bc-date{font-size:11px;color:var(--faint)}
+.lc-cta,.mini-cta,.bc-cta{font-size:11px;font-weight:600;color:var(--gold2);border:1px solid rgba(200,161,92,.35);padding:.14rem .6rem;border-radius:999px}
+.hero-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem}
+.hcard{position:relative;background:linear-gradient(160deg,var(--bg2),#0E0E13);border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.4rem 1.6rem;cursor:pointer;transition:.3s}
+.hcard::after{content:'→';position:absolute;right:1.3rem;bottom:1.1rem;color:var(--faint);transition:.25s}
+.hcard:hover{transform:translateY(-4px);border-color:var(--line2)}.hcard:hover::after{color:var(--gold);transform:translateX(5px)}
+.hcard-accent{width:44px;height:3px;border-radius:2px;margin-bottom:1.1rem}
+.hcard-title{font-weight:600;margin-bottom:.4rem}.hcard-desc{font-size:12.5px;color:var(--muted);max-width:88%}
+.home-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:580px;margin:0 auto}
+.stat-card{background:linear-gradient(180deg,rgba(200,161,92,.07),rgba(200,161,92,.015));border:1px solid var(--line);border-radius:12px;padding:1.25rem 1rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--gold2)}
+.stat-label{font-size:10.5px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.sec-head-left{display:flex;align-items:center;gap:12px}.sec-bar{width:26px;height:2px}
+.sec-head h2{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase}
+.upd-label{font-size:11px;color:var(--faint)}
+.disclaimer{display:flex;gap:9px;background:rgba(200,161,92,.05);border:1px solid rgba(200,161,92,.16);border-radius:10px;padding:.75rem 1rem;margin-bottom:1.1rem;font-size:11.5px;color:var(--muted)}
+.disclaimer span:first-child{color:var(--gold)}
+.tabs{display:flex;gap:6px;margin-bottom:1.2rem;flex-wrap:wrap}
+.tab{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font:500 12.5px var(--sans);color:var(--muted);cursor:pointer}
+.tab:hover{color:var(--txt)}.tab.on{background:rgba(200,161,92,.1);border-color:rgba(200,161,92,.45);color:var(--gold2)}
+.actu-wrap{display:grid;grid-template-columns:1.5fr 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.feat{position:relative;cursor:pointer;border-right:1px solid var(--line)}
+.feat::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--actu)}
+.feat:hover,.mini:hover,.bcard:hover{background:#191920}
+.feat-ph{height:210px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:44px}
+.feat-content{padding:1.4rem}
+.minis{display:flex;flex-direction:column}
+.mini{position:relative;flex:1;cursor:pointer;border-top:1px solid var(--line)}
+.mini::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--actu);opacity:.55}
 .mini:first-child{border-top:none}
-.mini:hover{background:var(--bg3)}
-.mini-img{width:100%;height:75px;object-fit:cover;display:block}
-.mini-ph{width:100%;height:75px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:22px}
-.mini-content{padding:0.75rem 1rem}
-.clabel{font-size:10px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem}
-.feat-title{font-family:Georgia,serif;font-size:1.1rem;font-weight:700;line-height:1.25;color:var(--txt);margin-bottom:0.55rem}
-.feat-body{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:0.75rem}
-.badges{display:flex;gap:5px;flex-wrap:wrap}
-.badge{font-size:11px;padding:0.15rem 0.5rem;border-radius:4px}
-.bu{background:rgba(26,92,46,0.2);color:var(--hist-c)}
-.bd{background:rgba(125,28,46,0.2);color:var(--jur-c)}
-.hint{font-size:11px;color:var(--muted);margin-top:0.7rem;opacity:0.55}
-.mini-title{font-size:12.5px;line-height:1.4;color:var(--txt);margin-bottom:0.35rem}
-.mini-foot{display:flex;justify-content:space-between;align-items:center}
-.mini-time{font-size:11px;color:var(--muted)}
-.mini-cta{font-size:11px;color:var(--muted);border:1px solid var(--faint);padding:0.1rem 0.4rem;border-radius:4px}
-.loading{text-align:center;padding:3rem;color:var(--muted);font-size:13px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-.block{border:1px solid var(--faint);border-radius:10px;overflow:hidden}
-.bhead{padding:0.85rem 1.1rem;border-bottom:1px solid var(--faint);background:var(--bg2);display:flex;align-items:center;gap:8px}
-.bacc{width:3px;height:16px}
-.btitle{font-size:10px;font-weight:500;letter-spacing:2px;text-transform:uppercase}
-.bcard{border-bottom:1px solid var(--faint);cursor:pointer;background:var(--bg2);transition:background 0.15s;overflow:hidden}
-.bcard:last-child{border-bottom:none}
-.bcard:hover{background:var(--bg3)}
-.bcard-ph{width:100%;height:60px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:20px}
-.bcard-img{width:100%;height:120px;object-fit:cover;display:block}
-.bcard-inner{padding:0.8rem 1rem;display:flex;gap:10px;align-items:flex-start}
-.bacc2{width:2px;min-height:30px;flex-shrink:0;margin-top:3px}
-.bc-body{flex:1}
-.bc-title{font-size:13px;line-height:1.4;color:var(--txt);margin-bottom:0.3rem}
-.bc-foot{display:flex;justify-content:space-between}
-.bc-date{font-size:11px;color:var(--muted)}
-.bc-cta{font-size:11px;color:var(--muted);border:1px solid var(--faint);padding:0.1rem 0.4rem;border-radius:4px}
-.htabs{display:flex;gap:4px;margin-bottom:1rem}
-.htab{background:none;border:1px solid var(--faint);border-radius:5px;padding:0.28rem 0.75rem;font-size:12px;font-family:inherit;color:var(--muted);cursor:pointer;transition:all 0.15s}
-.htab.on{background:var(--bg3);color:var(--hist-c);border-color:rgba(26,92,46,0.35)}
-.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.82);z-index:200;overflow-y:auto;padding:2rem 1rem}
+.mini-ph{height:82px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:24px}
+.mini-content{padding:.85rem 1.1rem}
+.clabel{font-size:10px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem}
+.feat-title{font-family:var(--serif);font-size:1.25rem;font-weight:600;line-height:1.28;margin-bottom:.55rem}
+.feat-body{font-size:13px;color:var(--muted);margin-bottom:.85rem}
+.badge{font-size:11px;padding:.18rem .6rem;border-radius:999px;margin-right:6px}
+.bu{background:rgba(95,169,111,.14);color:var(--hist-c)}.bd{background:rgba(194,91,112,.14);color:var(--jur-c)}
+.hint{font-size:11px;font-weight:600;color:var(--gold);margin-top:.85rem}
+.mini-title,.bc-title{font-size:13px;font-weight:500;line-height:1.45;margin-bottom:.4rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.block{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.bhead{padding:.95rem 1.2rem;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02);display:flex;align-items:center;gap:9px}
+.bacc{width:3px;height:16px;border-radius:2px}.btitle{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.bcard{border-bottom:1px solid var(--line);cursor:pointer}.bcard:last-child{border-bottom:none}
+.bcard-inner{padding:.9rem 1.1rem;display:flex;gap:12px}
+.bacc2{width:2px;min-height:32px;margin-top:4px;border-radius:2px}.bc-body{flex:1;min-width:0}
+.loading{text-align:center;padding:3rem;color:var(--faint);font-size:13px}
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(4,4,8,.74);backdrop-filter:blur(8px);z-index:200;overflow-y:auto;padding:2.5rem 1rem}
 .modal-bg.open{display:block}
-.modal{background:var(--bg2);border:1px solid var(--faint);border-radius:10px;max-width:680px;margin:0 auto;overflow:hidden;position:relative}
-.modal-hero-img{width:100%;height:200px;object-fit:cover;display:block}
-.modal-hero-ph{width:100%;height:130px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:50px}
-.modal-body{padding:1.8rem}
-.modal-x{position:absolute;top:0.8rem;right:0.8rem;background:rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.15);color:var(--txt);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:inherit;z-index:10}
-.modal-x:hover{background:rgba(0,0,0,0.8)}
-.mtag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:0.6rem}
-.mtitle{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;line-height:1.2;color:var(--txt);margin-bottom:0.5rem}
-.mdate{font-size:12px;color:var(--muted);padding-bottom:1rem;border-bottom:1px solid var(--faint);margin-bottom:1rem}
-.mbody{font-size:14px;color:#A5A2A0;line-height:1.85}
-.mbody p{margin-bottom:0.9rem}
-.mbody h4{font-size:11px;font-weight:600;color:var(--txt);margin:1.3rem 0 0.5rem;text-transform:uppercase;letter-spacing:1px}
-.mmkt{margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid var(--faint)}
-.mmkt-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:0.9rem;gap:1rem}
-.mmkt-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);flex-shrink:0}
-.mmkt-disc{font-size:10px;color:var(--muted);opacity:0.6;font-style:italic;text-align:right;line-height:1.4}
-.mrow{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:0.5rem 0;border-bottom:1px solid var(--faint);font-size:13px}
-.mrow:last-child{border-bottom:none}
-.mup{color:var(--hist-c);font-weight:500}
-.mdn{color:var(--jur-c);font-weight:500}
-.mkt-note{margin-top:1rem;padding:0.65rem 0.9rem;background:var(--bg3);border-radius:6px;font-size:11px;color:var(--muted);line-height:1.5;font-style:italic}
-.msource{margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--faint);font-size:12px;color:var(--muted)}
-.msource a{color:var(--actu-c);text-decoration:none}
-.msource a:hover{text-decoration:underline}
-.trans-note{background:var(--bg3);border:1px solid var(--faint);border-radius:6px;padding:0.6rem 0.9rem;font-size:12px;color:var(--muted);margin-bottom:1rem;font-style:italic}
-footer{border-top:1px solid var(--faint);padding:1.5rem;text-align:center;background:var(--bg)}
-.flogo{font-family:Georgia,serif;font-size:1.1rem;font-weight:700;color:var(--muted);margin-bottom:0.3rem;letter-spacing:3px}
-.fsub{font-size:11px;color:var(--muted);opacity:0.35;letter-spacing:2px;text-transform:uppercase}
-.fupdated{font-size:11px;color:var(--muted);opacity:0.35;margin-top:0.3rem}
-@media(max-width:768px){
-  nav{padding:0.6rem 1rem}
-  .logo{font-size:1.2rem}
-  .nav-links .nav-btn{font-size:11px;padding:0.28rem 0.5rem}
-  .search-zone{padding:0.6rem 1rem;top:48px}
-  .wrap{padding:1rem 1rem 4rem}
-  .hero{padding:2rem 1rem 1.5rem}
-  .hero-title{font-size:1.9rem}
-  .latest-grid{grid-template-columns:1fr 1fr}
-  .hero-cards{grid-template-columns:1fr}
-  .home-stats{grid-template-columns:repeat(3,1fr)}
-  .actu-wrap{grid-template-columns:1fr}
-  .two{grid-template-columns:1fr}
-  .modal-bg{padding:0.5rem}
-  .modal-body{padding:1.2rem}
-  .modal-hero-img{height:150px}
-  .mmkt-head{flex-direction:column}
-  .mmkt-disc{text-align:left}
-}
-@media(max-width:480px){
-  .latest-grid{grid-template-columns:1fr}
-  .nav-links .nav-btn{font-size:10px;padding:0.22rem 0.4rem}
-}
+.modal{position:relative;background:var(--bg2);border:1px solid var(--line2);border-radius:16px;max-width:700px;margin:0 auto;overflow:hidden;box-shadow:0 40px 110px rgba(0,0,0,.65);animation:mIn .35s}
+@keyframes mIn{from{opacity:0;transform:translateY(24px)}}
+.modal-accent{height:3px;background:linear-gradient(90deg,var(--gold),rgba(200,161,92,.15))}
+.modal-body{padding:2rem}
+.modal-x{position:absolute;top:.9rem;right:.9rem;background:rgba(8,8,10,.6);border:1px solid rgba(255,255,255,.16);color:var(--txt);width:30px;height:30px;border-radius:50%;cursor:pointer;z-index:10}
+.mtag{font-size:10px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem}
+.mtitle{font-family:var(--serif);font-size:1.55rem;font-weight:600;line-height:1.22;margin-bottom:.55rem}
+.mdate{font-size:12px;color:var(--faint);padding-bottom:1.1rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.mbody{font-size:14.5px;color:#C9C6C0;line-height:1.9}.mbody p{margin-bottom:1rem}
+.mbody h4{font-size:11px;font-weight:700;color:var(--gold2);margin:1.5rem 0 .7rem;text-transform:uppercase;letter-spacing:1.6px}
+.mrow{display:flex;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:13px}
+.mup{color:var(--hist-c);font-weight:600}.mdn{color:var(--jur-c);font-weight:600}
+.reveal{opacity:0;transform:translateY(20px)}.reveal.in{opacity:1;transform:none;transition:.7s}
+footer{border-top:1px solid var(--line);padding:2.6rem 1.6rem 2.2rem;text-align:center;background:linear-gradient(180deg,var(--bg),#070709)}
+.flogo{font-family:var(--serif);font-size:1.35rem;font-weight:600;letter-spacing:4px}.flogo span{color:var(--gold)}
+.fsub{font-size:10.5px;font-weight:600;color:var(--gold);opacity:.75;letter-spacing:3px;text-transform:uppercase}
+.fnav{display:flex;justify-content:center;gap:.4rem;flex-wrap:wrap;margin:1.1rem 0}
+.fnav button{background:none;border:1px solid var(--line);border-radius:999px;padding:.32rem .95rem;font:12px var(--sans);color:var(--muted);cursor:pointer}
+.fnav button:hover{color:var(--gold2)}
+.prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:300}
+.totop{position:fixed;right:1.2rem;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));width:42px;height:42px;border-radius:50%;background:var(--bg3);border:1px solid var(--line2);color:var(--gold2);cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:90}.totop.show{opacity:1;pointer-events:auto}.totop:hover{border-color:var(--gold)}
+.trust{margin:.9rem 0}.trust-top{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}.trust-top b{color:var(--hist-c)}.trust-bar{height:5px;border-radius:3px;background:rgba(255,255,255,.06);overflow:hidden}.trust-bar i{display:block;height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--hist-c));transition:width 1s cubic-bezier(.22,1,.36,1)}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:.6rem}.src span{font-size:11px;padding:.2rem .65rem;border:1px solid var(--line2);border-radius:999px;color:var(--muted)}
+.mact{display:flex;gap:8px;margin-top:1.3rem}.mact button{padding:.45rem 1rem;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--txt);font:600 12px var(--sans);cursor:pointer}.mact button:hover{border-color:var(--gold);color:var(--gold2)}
+.mmeta{display:flex;gap:10px;align-items:center;font-size:11px;color:var(--faint);margin-bottom:.6rem}.vbadge{color:var(--hist-c);background:rgba(95,169,111,.14);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.hero-kbd{margin-top:1.4rem;font-size:11px;color:var(--faint)}.hero-kbd kbd{border:1px solid var(--line2);border-radius:5px;padding:.05rem .4rem;font-family:inherit;color:var(--muted)}
+body{overflow-x:hidden}
+#cv{position:absolute;top:0;left:50%;width:100vw;height:100%;transform:translateX(-50%);pointer-events:none}
+.rot{display:inline-block;transition:opacity .35s,transform .35s}.rot.out{opacity:0;transform:translateY(8px)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}}
+.lcard,.hcard,.stat-card{position:relative}
+.lcard::before,.hcard::before,.stat-card::before{content:'';position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(200,161,92,.15),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:1}
+.lcard:hover::before,.hcard:hover::before,.stat-card:hover::before{opacity:1}
+.lcard.reveal.in{transition:transform .15s,border-color .3s,box-shadow .3s,opacity .7s}
+.fav{position:absolute;top:.6rem;right:.6rem;z-index:3;width:30px;height:30px;border-radius:50%;background:rgba(8,8,10,.6);border:1px solid var(--line2);color:var(--muted);cursor:pointer;transition:.2s}.fav:hover{color:var(--gold2);border-color:var(--gold)}.fav.on{color:var(--gold2);background:var(--gold-dim);border-color:var(--gold)}
+.favbtn{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:8px;padding:.3rem .65rem;color:var(--gold2);font:600 12px var(--sans);cursor:pointer}.favbtn:hover{border-color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--bg3);border:1px solid var(--gold);color:var(--gold2);padding:.55rem 1.2rem;border-radius:999px;font-size:12.5px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:400}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:768px){.nav-links{order:3;width:100%;justify-content:center}.hero{padding:3rem 1.2rem 2rem}.latest-grid{grid-template-columns:1fr 1fr}.hero-cards,.two,.actu-wrap{grid-template-columns:1fr}.feat{border-right:none;border-bottom:1px solid var(--line)}.wrap{padding:1.2rem 1rem 4rem}.modal-body{padding:1.4rem}}
+@media(max-width:480px){.latest-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
+<div class="prog" id="prog"></div><div class="toast" id="toast"></div><button class="totop" id="totop" aria-label="Haut de page" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
 <nav>
   <div class="logo" onclick="showSec('home')">VERITASS<span class="logo-dot">.</span></div>
   <div class="nav-links">
-    <button class="nav-btn on" id="nb-home" onclick="showSec('home')" data-i18n="nav-home">Accueil</button>
-    <button class="nav-btn" id="nb-actu" onclick="showSec('actu')" data-i18n="nav-actu">Actualité</button>
-    <button class="nav-btn" id="nb-pol" onclick="showSec('pol')" data-i18n="nav-pol">Politique</button>
-    <button class="nav-btn" id="nb-arch" onclick="showSec('arch')" data-i18n="nav-arch">Archives</button>
+    <button class="nav-btn on" id="nb-home" onclick="showSec('home')">Accueil</button>
+    <button class="nav-btn" id="nb-actu" onclick="showSec('actu')">Actualité</button>
+    <button class="nav-btn" id="nb-pol" onclick="showSec('pol')">Politique</button>
+    <button class="nav-btn" id="nb-arch" onclick="showSec('arch')">Archives</button>
   </div>
   <div class="nav-right">
     <div class="lang-sw">
-      <button class="lang-btn on" onclick="setLang('fr')">FR</button>
-      <button class="lang-btn" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" onclick="setLang('zh')">中文</button>
-      <button class="lang-btn" onclick="setLang('ru')">РУС</button>
-      <button class="lang-btn" onclick="setLang('fa')">فا</button>
-      <button class="lang-btn" onclick="setLang('ar')">عر</button>
+      <button class="lang-btn on" onclick="setLang(this,'ltr')">FR</button><button class="lang-btn" onclick="setLang(this,'ltr')">EN</button><button class="lang-btn" onclick="setLang(this,'ltr')">中文</button><button class="lang-btn" onclick="setLang(this,'ltr')">РУС</button><button class="lang-btn" onclick="setLang(this,'rtl')">فا</button><button class="lang-btn" onclick="setLang(this,'rtl')">عر</button>
     </div>
-    <div class="live-badge"><span class="live-dot"></span><span id="nav-date">—</span></div>
+    <button class="favbtn" onclick="openFavs()" aria-label="Favoris">★ <span id="favn">0</span></button><div class="live-badge"><span class="live-dot"></span><span id="nav-date">—</span></div>
   </div>
 </nav>
-
+<div class="ticker"><span class="ticker-live"><i></i>LIVE</span><div class="ticker-view"><div class="ticker-track" id="ticker-track"></div></div></div>
 <div class="search-zone">
-  <div class="search-row">
-    <input type="text" id="si" placeholder="Rechercher…" oninput="doSearch(this.value)" onkeydown="if(event.key==='Escape')clearS()">
-    <button onclick="clearS()">✕</button>
-  </div>
+  <div class="search-row"><span class="s-ico">⌕</span><input type="text" id="si" placeholder="Rechercher…" oninput="doSearch(this.value)" onkeydown="if(event.key==='Escape')clearS()"><button onclick="clearS()">✕</button></div>
   <div class="sr-drop" id="srdrop"></div>
 </div>
 
-<!-- ACCUEIL -->
 <div id="s-home">
   <div class="hero">
-    <div class="hero-eyebrow" data-i18n="eyebrow">Anti-désinformation · Éducation · Analyse</div>
-    <div class="hero-title" data-i18n="hero-title">L'information <em>vérifiée</em>,<br>analysée pour vous.</div>
-    <div class="hero-sub" data-i18n="hero-sub">Actualité et marchés, droit français et international, histoire — résumés, sourcés, mis à jour toutes les heures.</div>
+    <div class="hero-glow"></div><canvas id="cv"></canvas>
+    <div class="hero-eyebrow"><span class="rule"></span><span>Anti-désinformation · Éducation · Analyse</span><span class="rule"></span></div>
+    <div class="hero-title">L’information <em>vérifiée</em>,<br>analysée pour vous.</div>
+    <div class="hero-sub">Actualité et marchés, droit français et international, histoire — résumés, sourcés, mis à jour toutes les heures.</div>
+    <div class="hero-cta"><button class="btn btn-gold" onclick="showSec('actu')">Explorer l’actualité</button><button class="btn btn-ghost" onclick="showSec('pol')">Politique</button></div>
+    <div class="hero-kbd" id="hkbd">Raccourci : <kbd>/</kbd> pour rechercher · <kbd>Échap</kbd> pour fermer</div>
   </div>
   <div class="home-wrap">
-    <div class="home-sec-title"><div class="home-sec-line"></div><span data-i18n="alaune">À la une</span></div>
-    <div class="latest-grid" id="home-grid"><div class="loading" style="grid-column:1/-1">Chargement…</div></div>
+    <div class="home-sec-title"><div class="home-sec-line"></div><span>À la une</span></div>
+    <div class="latest-grid" id="home-grid"></div>
     <div class="divider"></div>
     <div class="hero-cards">
-      <div class="hcard" onclick="showSec('actu')">
-        <div class="hcard-accent" style="background:var(--actu)"></div>
-        <div class="hcard-title" data-i18n="nav-actu">Actualité & marchés</div>
-        <div class="hcard-desc" data-i18n="desc-actu">Monde, France, USA, Chine, Russie, Iran — avec l'impact potentiel sur les marchés.</div>
-      </div>
-      <div class="hcard" onclick="showSec('pol')">
-        <div class="hcard-accent" style="background:var(--jur)"></div>
-        <div class="hcard-title" data-i18n="nav-pol">Politique</div>
-        <div class="hcard-desc" data-i18n="desc-pol">France — protection des femmes, des enfants et de l'environnement : ce dont on ne parle pas assez.</div>
-      </div>
+      <div class="hcard reveal" onclick="showSec('actu')"><div class="hcard-accent" style="background:var(--actu)"></div><div class="hcard-title">Actualité &amp; marchés</div><div class="hcard-desc">Monde, France, USA, Chine, Russie, Iran — avec l’impact potentiel sur les marchés.</div></div>
+      <div class="hcard reveal" onclick="showSec('pol')"><div class="hcard-accent" style="background:var(--jur)"></div><div class="hcard-title">Politique</div><div class="hcard-desc">France — protection des femmes, des enfants et de l’environnement : ce dont on ne parle pas assez.</div></div>
     </div>
     <div class="divider"></div>
     <div class="home-stats">
-      <div class="stat-card"><div class="stat-num" id="stat-total">—</div><div class="stat-label" data-i18n="stat-art">Articles d'actu</div></div>
-      <div class="stat-card"><div class="stat-num">6</div><div class="stat-label" data-i18n="stat-pays">Pays couverts</div></div>
-      <div class="stat-card"><div class="stat-num">1h</div><div class="stat-label" data-i18n="stat-freq">Mise à jour</div></div>
+      <div class="stat-card reveal"><div class="stat-num" id="stat-total">—</div><div class="stat-label">Articles d’actu</div></div>
+      <div class="stat-card reveal"><div class="stat-num">6</div><div class="stat-label">Pays couverts</div></div>
+      <div class="stat-card reveal"><div class="stat-num">1h</div><div class="stat-label">Mise à jour</div></div>
     </div>
   </div>
 </div>
 
-<!-- ACTUALITÉ -->
-<div id="s-actu" style="display:none">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="sec-head-left"><div class="sec-bar" style="background:var(--actu)"></div><h2 style="color:var(--actu-c)" data-i18n="nav-actu">Actualité & marchés</h2></div>
-      <span class="upd-label" id="upd-label"></span>
-    </div>
-    <div class="disclaimer"><span>ⓘ</span><span data-i18n="disclaimer">Les informations sur l'impact des marchés sont fournies à titre informatif uniquement. Elles indiquent des tendances susceptibles d'impacter les marchés — ce n'est pas un conseil en investissement.</span></div>
-    <div class="tabs">
-      <button class="tab on" onclick="switchC(this,'monde')" data-i18n="t-monde">Monde</button>
-      <button class="tab" onclick="switchC(this,'france')" data-i18n="t-france">France</button>
-      <button class="tab" onclick="switchC(this,'usa')">États-Unis</button>
-      <button class="tab" onclick="switchC(this,'chine')" data-i18n="t-chine">Chine</button>
-      <button class="tab" onclick="switchC(this,'russie')" data-i18n="t-russie">Russie</button>
-      <button class="tab" onclick="switchC(this,'iran')">Iran</button>
-    </div>
-    <div id="agrid"><div class="loading">Chargement…</div></div>
-  </div>
-</div>
+<div id="s-actu" style="display:none"><div class="wrap">
+  <div class="sec-head"><div class="sec-head-left"><div class="sec-bar" style="background:var(--actu)"></div><h2 style="color:var(--actu-c)">Actualité &amp; marchés</h2></div><span class="upd-label" id="upd-label"></span></div>
+  <div class="disclaimer"><span>ⓘ</span><span>Les informations sur l’impact des marchés sont fournies à titre informatif uniquement. Elles indiquent des tendances susceptibles d’impacter les marchés — ce n’est pas un conseil en investissement.</span></div>
+  <div class="tabs" id="ctabs"></div>
+  <div id="agrid"></div>
+</div></div>
 
-<!-- POLITIQUE -->
-<div id="s-pol" style="display:none">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-head-left"><div class="sec-bar" style="background:var(--jur)"></div><h2 style="color:var(--jur-c)" data-i18n="nav-pol">Politique</h2></div></div>
-    <div class="disclaimer"><span>ⓘ</span><span data-i18n="pol-intro">Ce que les responsables politiques abordent peu : la protection des femmes, des enfants, et l'environnement en France.</span></div>
-    <div class="two">
-      <div class="block">
-        <div class="bhead"><div class="bacc" style="background:var(--jur)"></div><span class="btitle" style="color:var(--jur-c)" data-i18n="pol-cat-femmes">Protection des femmes</span></div>
-        <div id="pol-femmes"><div class="loading">Chargement…</div></div>
-      </div>
-      <div class="block">
-        <div class="bhead"><div class="bacc" style="background:var(--jur)"></div><span class="btitle" style="color:var(--jur-c)" data-i18n="pol-cat-enfants">Protection des enfants</span></div>
-        <div id="pol-enfants"><div class="loading">Chargement…</div></div>
-      </div>
-    </div>
-    <div class="divider"></div>
-    <div class="two">
-      <div class="block">
-        <div class="bhead"><div class="bacc" style="background:var(--hist)"></div><span class="btitle" style="color:var(--hist-c)" data-i18n="pol-cat-env">Environnement</span></div>
-        <div id="pol-env"><div class="loading">Chargement…</div></div>
-      </div>
-    </div>
+<div id="s-pol" style="display:none"><div class="wrap">
+  <div class="sec-head"><div class="sec-head-left"><div class="sec-bar" style="background:var(--jur)"></div><h2 style="color:var(--jur-c)">Politique</h2></div></div>
+  <div class="disclaimer"><span>ⓘ</span><span>Ce que les responsables politiques abordent peu : la protection des femmes, des enfants, et l’environnement en France.</span></div>
+  <div class="two">
+    <div class="block"><div class="bhead"><div class="bacc" style="background:var(--jur)"></div><span class="btitle" style="color:var(--jur-c)">Protection des femmes</span></div><div id="pol-femmes"></div></div>
+    <div class="block"><div class="bhead"><div class="bacc" style="background:var(--jur)"></div><span class="btitle" style="color:var(--jur-c)">Protection des enfants</span></div><div id="pol-enfants"></div></div>
   </div>
-</div>
+  <div class="divider"></div>
+  <div class="two"><div class="block"><div class="bhead"><div class="bacc" style="background:var(--hist)"></div><span class="btitle" style="color:var(--hist-c)">Environnement</span></div><div id="pol-env"></div></div></div>
+</div></div>
 
-<!-- ARCHIVES -->
-<div id="s-arch" style="display:none">
-  <div class="wrap">
-    <div class="sec-head"><div class="sec-head-left"><div class="sec-bar" style="background:var(--muted)"></div><h2 style="color:var(--muted)" data-i18n="nav-arch">Archives</h2></div></div>
-    <div class="disclaimer"><span>⏳</span><span data-i18n="arch-warning">Les articles sont conservés 6 mois puis supprimés automatiquement. Consultez-les avant leur suppression.</span></div>
-    <div class="tabs">
-      <button class="tab on" onclick="switchArch(this,'actu')" data-i18n="nav-actu">Actualité & marchés</button>
-      <button class="tab" onclick="switchArch(this,'pol')" data-i18n="nav-pol">Politique</button>
-    </div>
-    <div id="arch-list"><div class="loading">Chargement…</div></div>
-  </div>
-</div>
+<div id="s-arch" style="display:none"><div class="wrap">
+  <div class="sec-head"><div class="sec-head-left"><div class="sec-bar" style="background:var(--muted)"></div><h2 style="color:var(--muted)">Archives</h2></div></div>
+  <div class="disclaimer"><span>⏳</span><span>Les articles sont conservés 6 mois puis supprimés automatiquement. Consultez-les avant leur suppression.</span></div>
+  <div class="tabs"><button class="tab on" onclick="switchArch(this,'actu')">Actualité &amp; marchés</button><button class="tab" onclick="switchArch(this,'pol')">Politique</button></div>
+  <div class="block" id="arch-list"></div>
+</div></div>
 
-<div class="modal-bg" id="modal" onclick="if(event.target===this)closeM()">
-  <div class="modal"><button class="modal-x" onclick="closeM()">✕</button><div id="mbody"></div></div>
-</div>
+<div class="modal-bg" id="modal" onclick="if(event.target===this)closeM()"><div class="modal"><div class="modal-accent"></div><button class="modal-x" onclick="closeM()">✕</button><div id="mbody"></div></div></div>
 
 <footer>
-  <div class="flogo">VERITASS.</div>
-  <div class="fsub">Vérité · Rigueur · Clarté</div>
-  <div class="fupdated" id="f-upd"></div>
+  <div class="flogo">VERITASS<span>.</span></div><div class="fsub">Vérité · Rigueur · Clarté</div>
+  <div class="fnav"><button onclick="showSec('home')">Accueil</button><button onclick="showSec('actu')">Actualité &amp; marchés</button><button onclick="showSec('pol')">Politique</button><button onclick="showSec('arch')">Archives</button></div>
 </footer>
 
 <script>
-// ===== TRADUCTIONS COMPLÈTES =====
-const T = {
-fr:{
-  "nav-home":"Accueil","nav-actu":"Actualité & marchés","nav-pol":"Politique","nav-arch":"Archives","arch-warning":"Les articles sont conservés 6 mois puis supprimés automatiquement. Consultez-les avant leur suppression.","arch-empty":"Aucun article archivé.",
-  "eyebrow":"Anti-désinformation · Éducation · Analyse",
-  "hero-title":"L'information <em>vérifiée</em>,<br>analysée pour vous.",
-  "hero-sub":"Actualité et marchés, droit français et international, histoire — résumés, sourcés, mis à jour toutes les heures.",
-  "alaune":"À la une","stat-art":"Articles d'actu","stat-pays":"Pays couverts","stat-freq":"Mise à jour",
-  "desc-actu":"Monde, France, USA, Chine, Russie, Iran — avec l'impact potentiel sur les marchés.",
-  "desc-pol":"France — protection des femmes, des enfants et de l'environnement : ce dont on ne parle pas assez.",
-  "pol-intro":"Ce que les responsables politiques abordent peu : la protection des femmes, des enfants, et l'environnement en France.",
-  "pol-cat-femmes":"Protection des femmes","pol-cat-enfants":"Protection des enfants","pol-cat-env":"Environnement","pol-cat-env2":"Environnement · suite",
-  "pf1-title":"Violences conjugales : les failles persistantes du dispositif de protection","pf1-date":"Société · France",
-  "pf2-title":"Déserts médicaux gynécologiques : l'accès aux soins des femmes en péril","pf2-date":"Santé · France",
-  "pe1-title":"Aide sociale à l'enfance : un système à bout de souffle","pe1-date":"Société · France",
-  "pe2-title":"Écrans et santé mentale des mineurs : le retard des pouvoirs publics","pe2-date":"Santé publique · France",
-  "pv1-title":"Pollution de l'eau aux pesticides : des millions de Français exposés","pv1-date":"Environnement · France",
-  "pv2-title":"Artificialisation des sols : l'objectif ZAN loin d'être respecté","pv2-date":"Environnement · France",
-  "pv3-title":"Polluants éternels (PFAS) : des sites industriels sous surveillance insuffisante","pv3-date":"Environnement · France",
-  "disclaimer":"Les informations sur l'impact des marchés sont fournies à titre informatif uniquement. Elles indiquent des tendances susceptibles d'impacter les marchés — ce n'est pas un conseil en investissement.",
-  "t-monde":"Monde","t-france":"France","t-chine":"Chine","t-russie":"Russie","t-intl":"International",
-  "htab-fr":"France & Europe · 1789–1914","htab-us":"États-Unis · 1776–1917",
-  "lire":"Lire","mkt-title":"Impact potentiel sur les marchés",
-  "mkt-disc":"Indicatif uniquement — pas un conseil en investissement",
-  "mkt-note":"ⓘ Ces informations ne constituent pas un conseil en investissement. Elles indiquent des tendances susceptibles d'impacter les marchés financiers.",
-  "no-mkt":"Aucun impact direct identifié sur les marchés financiers pour cet article.",
-  "analyse":"Analyse détaillée","source":"Source","search-ph":"Rechercher un article, une loi, un événement…",
-  "jf1-title":"Réforme des retraites : le Conseil d'État rejette le recours des syndicats","jf1-date":"Droit du travail · 23 mai 2026",
-  "jf2-title":"Féminicide : peine plancher de 25 ans adoptée en commission des lois","jf2-date":"Droit pénal · 19 mai 2026",
-  "jf3-title":"Loi immigration 2024 : bilan un an après l'entrée en vigueur","jf3-date":"Droit des étrangers · Mai 2026",
-  "jf4-title":"Droit à l'avortement inscrit dans la Constitution : un an après","jf4-date":"Droits fondamentaux · Avril 2026",
-  "ji1-title":"DSA européen : en vigueur pour toutes les plateformes — ce qui change","ji1-date":"Droit numérique · UE · 21 mai 2026",
-  "ji2-title":"CPI : mandat d'arrêt contre Poutine — où en est l'exécution internationale ?","ji2-date":"Droit international · Mai 2026",
-  "ji3-title":"Mer de Chine méridionale : que dit le droit international ?","ji3-date":"DIH · Asie · Avril 2026",
-  "ji4-title":"AI Act européen : obligations concrètes pour les entreprises","ji4-date":"Droit technologique · UE",
-  "hf1-title":"La Révolution française (1789–1799) — causes, phases et héritage","hf1-date":"France · 1789",
-  "hf2-title":"Napoléon Bonaparte : de consul à empereur — l'Europe recomposée","hf2-date":"France · Europe · 1799–1815",
-  "hf3-title":"La Commune de Paris (1871) — 72 jours qui ont changé l'histoire","hf3-date":"France · 1871",
-  "hf4-title":"L'Affaire Dreyfus (1894–1906) — la vérité contre la raison d'État","hf4-date":"France · 1894–1906",
-  "hu1-title":"La Déclaration d'Indépendance (1776) — naissance d'une nation","hu1-date":"États-Unis · 1776",
-  "hu2-title":"La Guerre de Sécession (1861–1865) — esclavage, union et reconstruction","hu2-date":"États-Unis · 1861–1865",
-  "hu3-title":"L'expansion vers l'Ouest (1803–1890) — conquête, génocide et mythe","hu3-date":"États-Unis · XIXe siècle",
-  "hu4-title":"L'entrée des États-Unis dans la Première Guerre mondiale (1917)","hu4-date":"États-Unis · 1917"
-},
-en:{
-  "nav-home":"Home","nav-actu":"News & markets","nav-pol":"Politics","nav-arch":"Archive","arch-warning":"Articles are kept for 6 months then automatically deleted. Read them before removal.","arch-empty":"No archived articles.",
-  "eyebrow":"Anti-disinformation · Education · Analysis",
-  "hero-title":"<em>Verified</em> information,<br>analyzed for you.",
-  "hero-sub":"News & markets, French and international law, history — summarized, sourced, updated every hour.",
-  "alaune":"Top stories","stat-art":"News articles","stat-pays":"Countries covered","stat-freq":"Update freq.",
-  "desc-actu":"World, France, USA, China, Russia, Iran — with potential market impact.",
-  "desc-pol":"France — protection of women, children and the environment: what doesn't get enough attention.",
-  "pol-intro":"What politicians rarely discuss: protecting women, children, and the environment in France.",
-  "pol-cat-femmes":"Protection of women","pol-cat-enfants":"Protection of children","pol-cat-env":"Environment","pol-cat-env2":"Environment · continued",
-  "pf1-title":"Domestic violence: persistent gaps in the protection system","pf1-date":"Society · France",
-  "pf2-title":"Gynecological medical deserts: women's access to care at risk","pf2-date":"Health · France",
-  "pe1-title":"Child welfare services: a system at breaking point","pe1-date":"Society · France",
-  "pe2-title":"Screens and minors' mental health: public authorities lagging behind","pe2-date":"Public health · France",
-  "pv1-title":"Pesticide water pollution: millions of French people exposed","pv1-date":"Environment · France",
-  "pv2-title":"Land artificialization: the ZAN target far from being met","pv2-date":"Environment · France",
-  "pv3-title":"Forever chemicals (PFAS): industrial sites under insufficient monitoring","pv3-date":"Environment · France",
-  "disclaimer":"Market impact information is for informational purposes only. It indicates trends that may affect markets — this is not investment advice.",
-  "t-monde":"World","t-france":"France","t-chine":"China","t-russie":"Russia","t-intl":"International",
-  "htab-fr":"France & Europe · 1789–1914","htab-us":"United States · 1776–1917",
-  "lire":"Read","mkt-title":"Potential market impact",
-  "mkt-disc":"Indicative only — not investment advice",
-  "mkt-note":"ⓘ This information does not constitute investment advice. It indicates trends that may impact financial markets.",
-  "no-mkt":"No direct market impact identified for this article.",
-  "analyse":"Detailed analysis","source":"Source","search-ph":"Search for an article, a law, a historical event…",
-  "jf1-title":"Pension reform: the Council of State rejects the unions' appeal","jf1-date":"Labour law · 23 May 2026",
-  "jf2-title":"Femicide: minimum 25-year sentence adopted in the laws committee","jf2-date":"Criminal law · 19 May 2026",
-  "jf3-title":"2024 Immigration Law: one year after coming into force","jf3-date":"Immigration law · May 2026",
-  "jf4-title":"Abortion right enshrined in the French Constitution: one year on","jf4-date":"Fundamental rights · April 2026",
-  "ji1-title":"European DSA: now in force for all platforms — what changes","ji1-date":"Digital law · EU · 21 May 2026",
-  "ji2-title":"ICC: arrest warrant against Putin — where does international enforcement stand?","ji2-date":"International law · May 2026",
-  "ji3-title":"South China Sea: what does international law say?","ji3-date":"IHL · Asia · April 2026",
-  "ji4-title":"European AI Act: concrete obligations for businesses","ji4-date":"Tech law · EU",
-  "hf1-title":"The French Revolution (1789–1799) — causes, phases and legacy","hf1-date":"France · 1789",
-  "hf2-title":"Napoleon Bonaparte: from consul to emperor — Europe recomposed","hf2-date":"France · Europe · 1799–1815",
-  "hf3-title":"The Paris Commune (1871) — 72 days that changed history","hf3-date":"France · 1871",
-  "hf4-title":"The Dreyfus Affair (1894–1906) — truth against reasons of state","hf4-date":"France · 1894–1906",
-  "hu1-title":"The Declaration of Independence (1776) — birth of a nation","hu1-date":"United States · 1776",
-  "hu2-title":"The Civil War (1861–1865) — slavery, union and reconstruction","hu2-date":"United States · 1861–1865",
-  "hu3-title":"Westward expansion (1803–1890) — conquest, genocide and myth","hu3-date":"United States · 19th century",
-  "hu4-title":"The United States enters World War I (1917)","hu4-date":"United States · 1917"
-},
-ru:{
-  "nav-home":"Главная","nav-actu":"Новости и рынки","nav-pol":"Политика","nav-arch":"Архив","arch-warning":"Статьи хранятся 6 месяцев, затем автоматически удаляются. Прочитайте их до удаления.","arch-empty":"Нет архивных статей.",
-  "desc-pol":"Франция — защита женщин, детей и окружающей среды: то, о чём говорят недостаточно.",
-  "pol-intro":"О чём редко говорят политики: защита женщин, детей и окружающей среды во Франции.",
-  "pol-cat-femmes":"Защита женщин","pol-cat-enfants":"Защита детей","pol-cat-env":"Окружающая среда","pol-cat-env2":"Окружающая среда · продолжение",
-  "pf1-title":"Домашнее насилие: устойчивые пробелы в системе защиты","pf1-date":"Общество · Франция",
-  "pf2-title":"Гинекологические медицинские пустыни: доступ женщин к медицинской помощи под угрозой","pf2-date":"Здоровье · Франция",
-  "pe1-title":"Служба защиты детей: система на грани срыва","pe1-date":"Общество · Франция",
-  "pe2-title":"Экраны и психическое здоровье несовершеннолетних: отставание государственных органов","pe2-date":"Общественное здоровье · Франция",
-  "pv1-title":"Загрязнение воды пестицидами: миллионы французов подвержены риску","pv1-date":"Окружающая среда · Франция",
-  "pv2-title":"Урбанизация земель: цель ZAN далека от достижения","pv2-date":"Окружающая среда · Франция",
-  "pv3-title":"Вечные загрязнители (ПФАС): промышленные объекты под недостаточным контролем","pv3-date":"Окружающая среда · Франция",
-  "eyebrow":"Борьба с дезинформацией · Образование · Анализ",
-  "hero-title":"<em>Проверенная</em> информация,<br>проанализированная для вас.",
-  "hero-sub":"Новости и рынки, французское и международное право, история — резюмировано, с источниками, обновляется каждый час.",
-  "alaune":"Главные новости","stat-art":"Статьи новостей","stat-pays":"Охваченные страны","stat-freq":"Частота обновлений",
-  "desc-actu":"Мир, Франция, США, Китай, Россия, Иран — с потенциальным влиянием на рынки.",
-  "desc-jur":"Французское и международное право — законы, судебные решения, нормативные акты.",
-  "desc-hist":"Франция и Европа 1789–1914, США 1776–1917 — углублённые статьи.",
-  "disclaimer":"Информация о влиянии на рынки предоставляется только в информационных целях. Это не является инвестиционным советом.",
-  "t-monde":"Мир","t-france":"Франция","t-chine":"Китай","t-russie":"Россия","t-intl":"Международные",
-  "htab-fr":"Франция и Европа · 1789–1914","htab-us":"США · 1776–1917",
-  "lire":"Читать","mkt-title":"Потенциальное влияние на рынки",
-  "mkt-disc":"Только ориентировочно — не инвестиционный совет",
-  "mkt-note":"ⓘ Эта информация не является инвестиционным советом.",
-  "no-mkt":"Прямого влияния на финансовые рынки не выявлено.",
-  "analyse":"Подробный анализ","source":"Источник",
-  "jf1-title":"Пенсионная реформа: Государственный совет отклоняет апелляцию профсоюзов","jf1-date":"Трудовое право · 23 мая 2026",
-  "jf2-title":"Феминицид: минимальный срок 25 лет принят в комиссии","jf2-date":"Уголовное право · 19 мая 2026",
-  "jf3-title":"Закон об иммиграции 2024: итоги год спустя","jf3-date":"Иммиграционное право · Май 2026",
-  "jf4-title":"Право на аборт в Конституции Франции: год спустя","jf4-date":"Основные права · Апрель 2026",
-  "ji1-title":"Европейский DSA: действует для всех платформ","ji1-date":"Цифровое право · ЕС · 21 мая 2026",
-  "ji2-title":"МУС: ордер на арест Путина — где стоит международное исполнение?","ji2-date":"Международное право · Май 2026",
-  "ji3-title":"Южно-Китайское море: что говорит международное право?","ji3-date":"МГП · Азия · Апрель 2026",
-  "ji4-title":"Европейский закон об ИИ: конкретные обязательства для компаний","ji4-date":"Технологическое право · ЕС",
-  "hf1-title":"Французская революция (1789–1799) — причины, этапы и наследие","hf1-date":"Франция · 1789",
-  "hf2-title":"Наполеон Бонапарт: от консула к императору","hf2-date":"Франция · Европа · 1799–1815",
-  "hf3-title":"Парижская коммуна (1871) — 72 дня, изменившие историю","hf3-date":"Франция · 1871",
-  "hf4-title":"Дело Дрейфуса (1894–1906) — правда против государственных интересов","hf4-date":"Франция · 1894–1906",
-  "hu1-title":"Декларация независимости (1776) — рождение нации","hu1-date":"США · 1776",
-  "hu2-title":"Гражданская война (1861–1865) — рабство, союз и реконструкция","hu2-date":"США · 1861–1865",
-  "hu3-title":"Освоение Запада (1803–1890) — завоевание и геноцид","hu3-date":"США · XIX век",
-  "hu4-title":"Вступление США в Первую мировую войну (1917)","hu4-date":"США · 1917"
-},
-fa:{
-  "nav-home":"خانه","nav-actu":"اخبار و بازارها","nav-pol":"سیاست","nav-arch":"بایگانی","arch-warning":"مقالات به مدت 6 ماه نگهداری و سپس به طور خودکار حذف می‌شوند. قبل از حذف آنها را بخوانید.","arch-empty":"هیچ مقاله بایگانی شده‌ای وجود ندارد.",
-  "desc-pol":"فرانسه — حمایت از زنان، کودکان و محیط زیست: آنچه توجه کافی دریافت نمی‌کند.",
-  "pol-intro":"آنچه سیاستمداران به ندرت درباره آن صحبت می‌کنند: حمایت از زنان، کودکان و محیط زیست در فرانسه.",
-  "pol-cat-femmes":"حمایت از زنان","pol-cat-enfants":"حمایت از کودکان","pol-cat-env":"محیط زیست","pol-cat-env2":"محیط زیست · ادامه",
-  "pf1-title":"خشونت خانگی: شکاف‌های مداوم در سیستم حمایتی","pf1-date":"جامعه · فرانسه",
-  "pf2-title":"کویرهای پزشکی زنان: دسترسی زنان به مراقبت در خطر","pf2-date":"سلامت · فرانسه",
-  "pe1-title":"خدمات رفاه کودک: سیستمی در آستانه فروپاشی","pe1-date":"جامعه · فرانسه",
-  "pe2-title":"صفحه‌نمایش‌ها و سلامت روان نوجوانان: عقب‌ماندگی مقامات دولتی","pe2-date":"بهداشت عمومی · فرانسه",
-  "pv1-title":"آلودگی آب با آفت‌کش‌ها: میلیون‌ها فرانسوی در معرض خطر","pv1-date":"محیط زیست · فرانسه",
-  "pv2-title":"مصنوعی‌سازی زمین: هدف ZAN دور از دسترس","pv2-date":"محیط زیست · فرانسه",
-  "pv3-title":"آلاینده‌های ابدی (PFAS): سایت‌های صنعتی با نظارت ناکافی","pv3-date":"محیط زیست · فرانسه",
-  "eyebrow":"مبارزه با اطلاعات غلط · آموزش · تحلیل",
-  "hero-title":"اطلاعات <em>تأیید شده</em>،<br>تحلیل شده برای شما.",
-  "hero-sub":"اخبار و بازارها، حقوق فرانسه و بین‌الملل، تاریخ — خلاصه شده، منبع‌دار، به‌روز هر ساعت.",
-  "alaune":"اخبار برگزیده","stat-art":"مقالات خبری","stat-pays":"کشورهای تحت پوشش","stat-freq":"تناوب به‌روزرسانی",
-  "desc-actu":"جهان، فرانسه، آمریکا، چین، روسیه، ایران — با تأثیر احتمالی بر بازارها.",
-  "desc-jur":"حقوق فرانسه و بین‌الملل — قوانین، رویه قضایی، مقررات توضیح داده شده.",
-  "desc-hist":"فرانسه و اروپا ۱۷۸۹–۱۹۱۴، ایالات متحده ۱۷۷۶–۱۹۱۷ — مقالات عمیق.",
-  "disclaimer":"اطلاعات تأثیر بازار فقط برای اطلاع‌رسانی ارائه می‌شود. این مشاوره سرمایه‌گذاری نیست.",
-  "t-monde":"جهان","t-france":"فرانسه","t-chine":"چین","t-russie":"روسیه","t-intl":"بین‌الملل",
-  "htab-fr":"فرانسه و اروپا · ۱۷۸۹–۱۹۱۴","htab-us":"ایالات متحده · ۱۷۷۶–۱۹۱۷",
-  "lire":"خواندن","mkt-title":"تأثیر احتمالی بر بازارها",
-  "mkt-disc":"فقط راهنمایی — مشاوره سرمایه‌گذاری نیست",
-  "mkt-note":"ⓘ این اطلاعات مشاوره سرمایه‌گذاری نیست.",
-  "no-mkt":"هیچ تأثیر مستقیمی بر بازارهای مالی شناسایی نشد.",
-  "analyse":"تحلیل دقیق","source":"منبع",
-  "jf1-title":"اصلاح بازنشستگی: شورای دولتی درخواست اتحادیه‌ها را رد کرد","jf1-date":"حقوق کار · 23 مه 2026",
-  "jf2-title":"قتل همسر: حداقل 25 سال حبس در کمیسیون قوانین تصویب شد","jf2-date":"حقوق جزا · 19 مه 2026",
-  "jf3-title":"قانون مهاجرت 2024: یک سال پس از اجرا","jf3-date":"حقوق مهاجرت · مه 2026",
-  "jf4-title":"حق سقط جنین در قانون اساسی فرانسه: یک سال بعد","jf4-date":"حقوق اساسی · آوریل 2026",
-  "ji1-title":"DSA اروپایی: برای همه پلتفرم‌ها اجرایی شد","ji1-date":"حقوق دیجیتال · اتحادیه اروپا · 21 مه 2026",
-  "ji2-title":"دیوان بین‌المللی کیفری: حکم بازداشت پوتین — اجرا کجاست؟","ji2-date":"حقوق بین‌الملل · مه 2026",
-  "ji3-title":"دریای جنوبی چین: حقوق بین‌الملل چه می‌گوید؟","ji3-date":"حقوق بین‌الملل · آسیا · آوریل 2026",
-  "ji4-title":"قانون هوش مصنوعی اروپا: تعهدات عملی برای شرکت‌ها","ji4-date":"حقوق فناوری · اتحادیه اروپا",
-  "hf1-title":"انقلاب فرانسه (1789–1799) — علل، مراحل و میراث","hf1-date":"فرانسه · 1789",
-  "hf2-title":"ناپلئون بناپارت: از کنسول تا امپراتور","hf2-date":"فرانسه · اروپا · 1799–1815",
-  "hf3-title":"کمون پاریس (1871) — 72 روزی که تاریخ را تغییر داد","hf3-date":"فرانسه · 1871",
-  "hf4-title":"ماجرای دریفوس (1894–1906) — حقیقت در برابر دلایل دولتی","hf4-date":"فرانسه · 1894–1906",
-  "hu1-title":"اعلامیه استقلال (1776) — تولد یک ملت","hu1-date":"ایالات متحده · 1776",
-  "hu2-title":"جنگ داخلی (1861–1865) — بردگی، اتحاد و بازسازی","hu2-date":"ایالات متحده · 1861–1865",
-  "hu3-title":"توسعه به سمت غرب (1803–1890) — فتح و نسل‌کشی","hu3-date":"ایالات متحده · قرن 19",
-  "hu4-title":"ورود ایالات متحده به جنگ جهانی اول (1917)","hu4-date":"ایالات متحده · 1917"
-},
-ar:{
-  "nav-home":"الرئيسية","nav-actu":"الأخبار والأسواق","nav-pol":"السياسة","nav-arch":"الأرشيف","arch-warning":"يتم الاحتفاظ بالمقالات لمدة 6 أشهر ثم حذفها تلقائيًا. اطلع عليها قبل حذفها.","arch-empty":"لا توجد مقالات مؤرشفة.",
-  "desc-pol":"فرنسا — حماية النساء والأطفال والبيئة: ما لا يحظى باهتمام كافٍ.",
-  "pol-intro":"ما يناقشه السياسيون نادرًا: حماية النساء والأطفال والبيئة في فرنسا.",
-  "pol-cat-femmes":"حماية النساء","pol-cat-enfants":"حماية الأطفال","pol-cat-env":"البيئة","pol-cat-env2":"البيئة · تابع",
-  "pf1-title":"العنف المنزلي: ثغرات مستمرة في نظام الحماية","pf1-date":"المجتمع · فرنسا",
-  "pf2-title":"صحارى طب النساء: وصول النساء للرعاية في خطر","pf2-date":"الصحة · فرنسا",
-  "pe1-title":"خدمات رعاية الطفولة: نظام على وشك الانهيار","pe1-date":"المجتمع · فرنسا",
-  "pe2-title":"الشاشات والصحة النفسية للقصّر: تأخر السلطات العامة","pe2-date":"الصحة العامة · فرنسا",
-  "pv1-title":"تلوث المياه بالمبيدات: ملايين الفرنسيين معرضون للخطر","pv1-date":"البيئة · فرنسا",
-  "pv2-title":"تحضر الأراضي: هدف ZAN بعيد عن التحقيق","pv2-date":"البيئة · فرنسا",
-  "pv3-title":"الملوثات الأبدية (PFAS): مواقع صناعية تحت مراقبة غير كافية","pv3-date":"البيئة · فرنسا",
-  "eyebrow":"مكافحة التضليل · التعليم · التحليل",
-  "hero-title":"معلومات <em>موثقة</em>،<br>محللة لك.",
-  "hero-sub":"الأخبار والأسواق، القانون الفرنسي والدولي، التاريخ — ملخصة، مصدرها موثق، تُحدَّث كل ساعة.",
-  "alaune":"أبرز الأخبار","stat-art":"مقالات إخبارية","stat-pays":"الدول المشمولة","stat-freq":"تكرار التحديث",
-  "desc-actu":"العالم، فرنسا، الولايات المتحدة، الصين، روسيا، إيران — مع التأثير المحتمل على الأسواق.",
-  "desc-jur":"القانون الفرنسي والدولي — القوانين والسوابق القضائية والأنظمة موضحة.",
-  "desc-hist":"فرنسا وأوروبا 1789–1914، الولايات المتحدة 1776–1917 — مقالات متعمقة.",
-  "disclaimer":"المعلومات المتعلقة بتأثير السوق مقدمة لأغراض إعلامية فحسب. هذه ليست نصيحة استثمارية.",
-  "t-monde":"العالم","t-france":"فرنسا","t-chine":"الصين","t-russie":"روسيا","t-intl":"دولي",
-  "htab-fr":"فرنسا وأوروبا · 1789–1914","htab-us":"الولايات المتحدة · 1776–1917",
-  "lire":"قراءة","mkt-title":"التأثير المحتمل على الأسواق",
-  "mkt-disc":"استرشادي فقط — ليس نصيحة استثمارية",
-  "mkt-note":"ⓘ هذه المعلومات لا تشكل نصيحة استثمارية.",
-  "no-mkt":"لم يُحدد أي تأثير مباشر على الأسواق المالية لهذا المقال.",
-  "analyse":"تحليل مفصل","source":"المصدر",
-  "jf1-title":"إصلاح التقاعد: مجلس الدولة يرفض طعن النقابات","jf1-date":"قانون العمل · 23 مايو 2026",
-  "jf2-title":"جريمة قتل الزوجة: عقوبة دنيا 25 عاماً تُعتمد في اللجنة","jf2-date":"القانون الجنائي · 19 مايو 2026",
-  "jf3-title":"قانون الهجرة 2024: تقييم بعد عام من التطبيق","jf3-date":"قانون الهجرة · مايو 2026",
-  "jf4-title":"حق الإجهاض في الدستور الفرنسي: عام بعد التعديل","jf4-date":"الحقوق الأساسية · أبريل 2026",
-  "ji1-title":"قانون DSA الأوروبي: يسري على جميع المنصات","ji1-date":"القانون الرقمي · الاتحاد الأوروبي · 21 مايو 2026",
-  "ji2-title":"المحكمة الجنائية الدولية: مذكرة اعتقال بوتين — أين التنفيذ؟","ji2-date":"القانون الدولي · مايو 2026",
-  "ji3-title":"بحر الصين الجنوبي: ماذا يقول القانون الدولي؟","ji3-date":"القانون الإنساني · آسيا · أبريل 2026",
-  "ji4-title":"قانون الذكاء الاصطناعي الأوروبي: التزامات عملية للشركات","ji4-date":"قانون التكنولوجيا · الاتحاد الأوروبي",
-  "hf1-title":"الثورة الفرنسية (1789–1799) — الأسباب والمراحل والإرث","hf1-date":"فرنسا · 1789",
-  "hf2-title":"نابليون بونابرت: من قنصل إلى إمبراطور","hf2-date":"فرنسا · أوروبا · 1799–1815",
-  "hf3-title":"كومونة باريس (1871) — 72 يوماً غيّرت التاريخ","hf3-date":"فرنسا · 1871",
-  "hf4-title":"قضية دريفوس (1894–1906) — الحقيقة في مواجهة دواعي الدولة","hf4-date":"فرنسا · 1894–1906",
-  "hu1-title":"إعلان الاستقلال (1776) — ميلاد أمة","hu1-date":"الولايات المتحدة · 1776",
-  "hu2-title":"الحرب الأهلية (1861–1865) — العبودية والاتحاد وإعادة البناء","hu2-date":"الولايات المتحدة · 1861–1865",
-  "hu3-title":"التوسع غرباً (1803–1890) — الفتح والإبادة والأسطورة","hu3-date":"الولايات المتحدة · القرن 19",
-  "hu4-title":"دخول الولايات المتحدة الحرب العالمية الأولى (1917)","hu4-date":"الولايات المتحدة · 1917"
-},
-zh:{
-  "nav-home":"主页","nav-actu":"新闻与市场","nav-pol":"政治","nav-arch":"存档","arch-warning":"文章保留6个月后自动删除。请在删除前查阅。","arch-empty":"没有存档文章。",
-  "desc-pol":"法国——妇女、儿童和环境保护：未被充分关注的议题。",
-  "pol-intro":"政界很少谈及的话题：法国的妇女保护、儿童保护和环境保护。",
-  "pol-cat-femmes":"妇女保护","pol-cat-enfants":"儿童保护","pol-cat-env":"环境","pol-cat-env2":"环境（续）",
-  "pf1-title":"家庭暴力：保护机制持续存在的漏洞","pf1-date":"社会 · 法国",
-  "pf2-title":"妇科医疗荒漠：妇女获得医疗服务的机会受到威胁","pf2-date":"健康 · 法国",
-  "pe1-title":"儿童福利服务：一个不堪重负的系统","pe1-date":"社会 · 法国",
-  "pe2-title":"屏幕与未成年人心理健康：公共部门的滞后","pe2-date":"公共卫生 · 法国",
-  "pv1-title":"农药水污染：数百万法国人受到影响","pv1-date":"环境 · 法国",
-  "pv2-title":"土地人工化：ZAN目标远未达成","pv2-date":"环境 · 法国",
-  "pv3-title":"永久污染物（PFAS）：工业场址监管不足","pv3-date":"环境 · 法国",
-  "eyebrow":"反虚假信息 · 教育 · 分析",
-  "hero-title":"<em>经过核实</em>的资讯，<br>为您深度解析。",
-  "hero-sub":"新闻与市场、法国及国际法律、历史——摘要、溯源、每小时更新。",
-  "alaune":"头条新闻","stat-art":"新闻文章","stat-pays":"覆盖国家","stat-freq":"更新频率",
-  "desc-actu":"世界、法国、美国、中国、俄罗斯、伊朗——附带潜在市场影响。",
-  "desc-jur":"法国及国际法律——法规、判例、法规解释。",
-  "desc-hist":"法国与欧洲1789–1914年，美国1776–1917年——深度文章。",
-  "disclaimer":"市场影响信息仅供参考。它表明可能影响市场的趋势——这不是投资建议。",
-  "t-monde":"世界","t-france":"法国","t-chine":"中国","t-russie":"俄罗斯","t-intl":"国际",
-  "htab-fr":"法国与欧洲 · 1789–1914","htab-us":"美国 · 1776–1917",
-  "lire":"阅读","mkt-title":"潜在市场影响",
-  "mkt-disc":"仅供参考——非投资建议",
-  "mkt-note":"ⓘ 本信息不构成投资建议。它表明可能影响金融市场的趋势。",
-  "no-mkt":"未发现该文章对金融市场的直接影响。",
-  "analyse":"详细分析","source":"来源","search-ph":"搜索文章、法律、历史事件……",
-  "jf1-title":"退休制度改革：最高行政法院驳回工会上诉","jf1-date":"劳动法 · 2026年5月23日",
-  "jf2-title":"杀妻罪：法律委员会通过最低25年刑期","jf2-date":"刑法 · 2026年5月19日",
-  "jf3-title":"2024年移民法：实施一年后的评估","jf3-date":"移民法 · 2026年5月",
-  "jf4-title":"堕胎权写入法国宪法：一年回顾","jf4-date":"基本权利 · 2026年4月",
-  "ji1-title":"欧洲DSA法规：适用于所有平台——变化解读","ji1-date":"数字法律 · 欧盟 · 2026年5月21日",
-  "ji2-title":"国际刑事法院：对普京的逮捕令——国际执行进展如何？","ji2-date":"国际法 · 2026年5月",
-  "ji3-title":"南海争端：国际法怎么说？","ji3-date":"国际人道法 · 亚洲 · 2026年4月",
-  "ji4-title":"欧洲人工智能法案：企业的具体义务","ji4-date":"科技法律 · 欧盟",
-  "hf1-title":"法国大革命（1789–1799）——原因、阶段与遗产","hf1-date":"法国 · 1789年",
-  "hf2-title":"拿破仑·波拿巴：从执政官到皇帝——重塑欧洲","hf2-date":"法国 · 欧洲 · 1799–1815年",
-  "hf3-title":"巴黎公社（1871年）——改变历史的72天","hf3-date":"法国 · 1871年",
-  "hf4-title":"德雷福斯事件（1894–1906）——真相对抗国家理由","hf4-date":"法国 · 1894–1906年",
-  "hu1-title":"《独立宣言》（1776年）——一个国家的诞生","hu1-date":"美国 · 1776年",
-  "hu2-title":"美国内战（1861–1865年）——奴隶制、联邦与重建","hu2-date":"美国 · 1861–1865年",
-  "hu3-title":"西进运动（1803–1890年）——征服、种族灭绝与神话","hu3-date":"美国 · 19世纪",
-  "hu4-title":"美国参加第一次世界大战（1917年）","hu4-date":"美国 · 1917年"
-}
-};
-
-// ===== CONTENU STATIQUE MULTILINGUE =====
-let LANG = 'fr';
-let NEWS = {};
-let POLITIQUE = [];
-let currentCountry = 'monde';
-
-// ===== TRADUCTION =====
-function setLang(l) {
-  LANG = l;
-  document.querySelectorAll('.lang-btn').forEach(b => {
-    b.classList.toggle('on',
-      (l==='fr'&&b.textContent==='FR')||(l==='en'&&b.textContent==='EN')||
-      (l==='zh'&&b.textContent==='中文')||(l==='ru'&&b.textContent==='РУС')||
-      (l==='fa'&&b.textContent==='فا')||(l==='ar'&&b.textContent==='عر')
-    );
-  });
-  // RTL pour arabe et persan
-  document.body.setAttribute('dir', (l==='ar'||l==='fa') ? 'rtl' : 'ltr');
-  const t = T[l] || {};
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const k = el.getAttribute('data-i18n');
-    const val = t[k] !== undefined ? t[k] : (T['en'][k] !== undefined ? T['en'][k] : T['fr'][k]);
-    if(val !== undefined) el.innerHTML = val;
-  });
-  document.getElementById('si').placeholder = t['search-ph'];
-  renderGrid(currentCountry);
-  renderHomeGrid();
-  closeM();
-}
-
-// ===== CHARGEMENT NEWS =====
-async function loadNews() {
-  try {
-    const r = await fetch('news_data.json?t='+Date.now());
-    if(!r.ok) throw new Error('no data');
-    const data = await r.json();
-    NEWS = data.articles || {};
-    POLITIQUE = data.politique || [];
-    const d = new Date();
-    document.getElementById('nav-date').textContent = d.toLocaleDateString('fr-FR',{day:'2-digit',month:'short'}).toUpperCase();
-    if(data.last_updated) {
-      document.getElementById('f-upd').textContent = 'Dernière mise à jour : '+data.last_updated;
-      document.getElementById('upd-label').textContent = data.last_updated;
-    }
-    let tot = 0; Object.values(NEWS).forEach(a=>tot+=a.length);
-    document.getElementById('stat-total').textContent = tot;
-    renderGrid(currentCountry);
-    renderHomeGrid();
-    renderPolitique();
-  } catch(e) {
-    document.getElementById('nav-date').textContent = new Date().toLocaleDateString('fr-FR',{day:'2-digit',month:'short'}).toUpperCase();
-    document.getElementById('agrid').innerHTML = '<div class="loading">Actualités disponibles après la première mise à jour automatique.</div>';
-    document.getElementById('home-grid').innerHTML = '<div class="loading" style="grid-column:1/-1">Chargement des actualités…</div>';
-  }
-}
-
-// ===== GRILLE ACCUEIL =====
-// Cache de traduction pour éviter de re-traduire
-const TRANS_CACHE = {};
-
-function getLang(a, field_fr, field_en, field_zh) {
-  // Cherche le bon champ selon la langue
-  if(LANG==='en') {
-    const v = a[field_en];
-    if(v && v.length > 2) return v;
-  }
-  if(LANG==='zh') {
-    const v = a[field_zh];
-    if(v && v.length > 2) return v;
-  }
-  return a[field_fr] || a['titre'] || a['resume'] || '';
-}
-
-function getTitre(a) {
-  if(LANG==='en' && a.titre_en) return a.titre_en;
-  if(LANG==='zh' && a.titre_zh) return a.titre_zh;
-  if(LANG==='ru' && a.titre_ru) return a.titre_ru;
-  if(LANG==='fa' && a.titre_fa) return a.titre_fa;
-  if(LANG==='ar' && a.titre_ar) return a.titre_ar;
-  return a.titre || a.titre_fr || '';
-}
-function getResume(a) {
-  if(LANG==='en' && a.resume_en) return a.resume_en;
-  if(LANG==='zh' && a.resume_zh) return a.resume_zh;
-  if(LANG==='ru' && a.resume_ru) return a.resume_ru;
-  if(LANG==='fa' && a.resume_fa) return a.resume_fa;
-  if(LANG==='ar' && a.resume_ar) return a.resume_ar;
-  return a.resume || a.resume_fr || '';
-}
-function getAnalyse(a) {
-  if(LANG==='en' && a.analyse_en) return a.analyse_en;
-  if(LANG==='zh' && a.analyse_zh) return a.analyse_zh;
-  if(LANG==='ru' && a.analyse_ru) return a.analyse_ru;
-  if(LANG==='fa' && a.analyse_fa) return a.analyse_fa;
-  if(LANG==='ar' && a.analyse_ar) return a.analyse_ar;
-  return a.analyse_detaillee || a.analyse_fr || '';
-}
-function getMktSecteur(m) {
-  if(LANG==='en' && m.secteur_en) return m.secteur_en;
-  if(LANG==='zh' && m.secteur_zh) return m.secteur_zh;
-  if(LANG==='ru' && m.secteur_ru) return m.secteur_ru;
-  if(LANG==='fa' && m.secteur_fa) return m.secteur_fa;
-  if(LANG==='ar' && m.secteur_ar) return m.secteur_ar;
-  return m.secteur_fr || m.secteur || '';
-}
-function getMktEffet(m) {
-  if(LANG==='en' && m.effet_en) return m.effet_en;
-  if(LANG==='zh' && m.effet_zh) return m.effet_zh;
-  if(LANG==='ru' && m.effet_ru) return m.effet_ru;
-  if(LANG==='fa' && m.effet_fa) return m.effet_fa;
-  if(LANG==='ar' && m.effet_ar) return m.effet_ar;
-  return m.effet_fr || m.effet || '';
-}
-
-async function translateArticle(a) {
-  if(LANG === 'fr') return; // pas besoin
-  const cacheKey = a.id + '_' + LANG;
-  if(TRANS_CACHE[cacheKey]) return; // déjà traduit
-
-  const srcTitre = a.titre || a.titre_fr || '';
-  const srcResume = a.resume || a.resume_fr || '';
-  const srcAnalyse = a.analyse_detaillee || a.analyse_fr || '';
-  const srcMkt = (a.impact_marches||[]).map(m=>({s:m.secteur_fr||m.secteur||'',e:m.effet_fr||m.effet||'',h:m.hausse}));
-
-  const langName = LANG==='en' ? 'English' : 'Mandarin Chinese (simplified)';
-  const prompt = `Translate this news content to ${langName}. Return ONLY valid JSON, no markdown, no explanation:
-{"titre":"...","resume":"...","analyse":"...","marches":[{"s":"sector name","e":"effect description","h":true/false}]}
-
-Content to translate:
-TITRE: ${srcTitre}
-RESUME: ${srcResume}
-ANALYSE: ${srcAnalyse.slice(0,500)}
-MARCHES: ${JSON.stringify(srcMkt.slice(0,2))}`;
-
-  try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({
-        model:'claude-haiku-4-5-20251001',
-        max_tokens:1000,
-        messages:[{role:'user',content:prompt}]
-      })
-    });
-    if(!r.ok) return;
-    const data = await r.json();
-    let text = data.content[0].text.trim();
-    if(text.includes('```')) { text = text.split('```')[1].replace(/^json/,'').trim(); }
-    const t = JSON.parse(text);
-
-    // Stocker dans l'article ET dans le cache
-    if(LANG==='en') {
-      a.titre_en = t.titre; a.resume_en = t.resume; a.analyse_en = t.analyse;
-      if(t.marches) t.marches.forEach((m,i)=>{ if(a.impact_marches[i]){a.impact_marches[i].secteur_en=m.s;a.impact_marches[i].effet_en=m.e;} });
-    } else {
-      a.titre_zh = t.titre; a.resume_zh = t.resume; a.analyse_zh = t.analyse;
-      if(t.marches) t.marches.forEach((m,i)=>{ if(a.impact_marches[i]){a.impact_marches[i].secteur_zh=m.s;a.impact_marches[i].effet_zh=m.e;} });
-    }
-    TRANS_CACHE[cacheKey] = true;
-  } catch(e) {
-    console.log('Translation error:', e);
-  }
-}
-
-function renderHomeGrid() {
-  const grid = document.getElementById('home-grid');
-  const arts = [];
-  ['monde','france','usa','russie','iran','chine'].forEach(p => {
-    if(NEWS[p]&&NEWS[p][0]) arts.push({...NEWS[p][0],pays:p});
-  });
-  if(!arts.length) return;
-  const t = T[LANG];
-  const flags = {monde:'🌍',france:'🇫🇷',usa:'🇺🇸',chine:'🇨🇳',russie:'🇷🇺',iran:'🇮🇷'};
-  grid.innerHTML = arts.slice(0,6).map(a=>`
-    <div class="lcard" onclick="openDyn('${a.pays}','${a.id}')">
-      ${a.image?`<img class="lcard-img" src="${a.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=lcard-ph>${flags[a.pays]||'📰'}</div>'">`:`<div class="lcard-ph">${flags[a.pays]||'📰'}</div>`}
-      <div class="lcard-body">
-        <div class="lc-cat">${a.categorie||a.pays}</div>
-        <div class="lc-title">${getTitre(a)}</div>
-        <div class="lc-foot"><span class="lc-time">${a.date}</span><span class="lc-cta">${t['lire']}</span></div>
-      </div>
-    </div>`).join('');
-}
-
-// ===== GRILLE ACTUALITÉ =====
-function renderGrid(pays) {
-  currentCountry = pays;
-  const grid = document.getElementById('agrid');
-  const arts = NEWS[pays];
-  if(!arts||!arts.length){grid.innerHTML='<div class="loading">Aucun article disponible.</div>';return;}
-  const feat = arts[0];
-  const minis = arts.slice(1,4);
-  const t = T[LANG];
-  const flags = {monde:'🌍',france:'🇫🇷',usa:'🇺🇸',chine:'🇨🇳',russie:'🇷🇺',iran:'🇮🇷'};
-  grid.innerHTML = `
-  <div class="actu-wrap">
-    <div class="feat" onclick="openDyn('${pays}','${feat.id}')">
-      ${feat.image?`<img class="feat-img" src="${feat.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=feat-ph>${flags[pays]||'📰'}</div>'">`:`<div class="feat-ph">${flags[pays]||'📰'}</div>`}
-      <div class="feat-content">
-        <div class="clabel">${feat.categorie||pays}</div>
-        <div class="feat-title">${getTitre(feat)}</div>
-        <div class="feat-body">${getResume(feat)}</div>
-        <div class="badges">${(feat.badges||[]).map(b=>`<span class="badge ${b.hausse?'bu':'bd'}">${b.label}</span>`).join('')}</div>
-        <div class="hint">↗ ${t['lire']}</div>
-      </div>
-    </div>
-    <div class="minis">
-      ${minis.map(m=>`
-        <div class="mini" onclick="openDyn('${pays}','${m.id}')">
-          ${m.image?`<img class="mini-img" src="${m.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=mini-ph>${flags[pays]||'📰'}</div>'">`:`<div class="mini-ph">${flags[pays]||'📰'}</div>`}
-          <div class="mini-content">
-            <div class="clabel">${m.categorie||pays}</div>
-            <div class="mini-title">${getTitre(m)}</div>
-            <div class="mini-foot"><span class="mini-time">${m.date}</span><span class="mini-cta">${t['lire']}</span></div>
-          </div>
-        </div>`).join('')}
-    </div>
-  </div>`;
-}
-
-// ===== MODAL ACTUALITÉ DYNAMIQUE =====
-async function openDyn(pays, id) {
-  const arts = NEWS[pays]||[];
-  const a = arts.find(x=>x.id===id);
-  if(!a) return;
-  const t = T[LANG];
-  // Traduire si nécessaire avant d'afficher
-  if(LANG !== 'fr') {
-    await translateArticle(a);
-  }
-  const flags = {monde:'🌍',france:'🇫🇷',usa:'🇺🇸',chine:'🇨🇳',russie:'🇷🇺',iran:'🇮🇷'};
-
-  // Contenu dans la bonne langue
-  const titre = getTitre(a);
-  const resume = getResume(a);
-  const analyse = getAnalyse(a);
-
-  // Impact marchés dans la bonne langue
-  let mkt = '';
-  if(a.impact_marches && a.impact_marches.length) {
-    mkt = `<div class="mmkt">
-      <div class="mmkt-head">
-        <div class="mmkt-title">${t['mkt-title']}</div>
-        <div class="mmkt-disc">${t['mkt-disc']}</div>
-      </div>
-      ${a.impact_marches.map(m=>`
-        <div class="mrow">
-          <span style="font-weight:500">${getMktSecteur(m)}</span>
-          <span class="${m.hausse?'mup':'mdn'}" style="max-width:55%;text-align:right;font-size:12px">${getMktEffet(m)}</span>
-        </div>`).join('')}
-      <div class="mkt-note">${t['mkt-note']}</div>
-    </div>`;
-  } else {
-    mkt = `<div class="mkt-note" style="margin-top:1rem">${t['no-mkt']}</div>`;
-  }
-
-  const src = (a.url&&a.url!=='#')
-    ? `<div class="msource">${t['source']} : <a href="${a.url}" target="_blank" rel="noopener">${a.source} ↗</a></div>`
-    : '';
-
-  document.getElementById('mbody').innerHTML = `
-    ${a.image?`<img class="modal-hero-img" src="${a.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=modal-hero-ph>${flags[pays]||'📰'}</div>'">`:`<div class="modal-hero-ph">${flags[pays]||'📰'}</div>`}
-    <div class="modal-body">
-      <div class="mtag">${a.categorie||pays}</div>
-      <div class="mtitle">${titre}</div>
-      <div class="mdate">${a.date}</div>
-      <div class="mbody">
-        <p>${resume}</p>
-        ${analyse?`<h4>${t['analyse']}</h4><p>${analyse}</p>`:''}
-      </div>
-      ${mkt}
-      ${src}
-    </div>`;
-  document.getElementById('modal').classList.add('open');
-  document.getElementById('modal').scrollTop=0;
-}
-
-// ===== POLITIQUE (dynamique, comme Actualité) =====
-function renderPolitique() {
-  const cats = {femmes:'pol-femmes', enfants:'pol-enfants', environnement:'pol-env'};
-  Object.entries(cats).forEach(([sc, elId]) => {
-    const el = document.getElementById(elId);
-    if(!el) return;
-    const arts = POLITIQUE.filter(a => a.sous_categorie === sc);
-    if(!arts.length) { el.innerHTML = '<div class="loading">Aucun article disponible.</div>'; return; }
-    const accent = sc === 'environnement' ? 'var(--hist)' : 'var(--jur)';
-    el.innerHTML = arts.map(a => `
-      <div class="bcard" onclick="openPol('${a.id}')">
-        ${a.image?`<img class="bcard-img" src="${a.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=bcard-ph>📰</div>'">`:`<div class="bcard-ph">📰</div>`}
-        <div class="bcard-inner">
-          <div class="bacc2" style="background:${accent}"></div>
-          <div class="bc-body">
-            <div class="bc-title">${getTitre(a)}</div>
-            <div class="bc-foot"><span class="bc-date">${a.categorie||''} · ${a.date||''}</span><span class="bc-cta">${T[LANG]['lire']}</span></div>
-          </div>
-        </div>
-      </div>`).join('');
-  });
-}
-
-async function openPol(id) {
-  const a = POLITIQUE.find(x=>x.id===id);
-  if(!a) return;
-  const t = T[LANG];
-  if(LANG !== 'fr') await translateArticle(a);
-  const titre = getTitre(a);
-  const resume = getResume(a);
-  const analyse = getAnalyse(a);
-  const src = (a.url && a.url!=='#')
-    ? `<div class="msource">${t['source']} : <a href="${a.url}" target="_blank" rel="noopener">${a.source} ↗</a></div>`
-    : '';
-  document.getElementById('mbody').innerHTML = `
-    ${a.image?`<img class="modal-hero-img" src="${a.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=modal-hero-ph>📰</div>'">`:`<div class="modal-hero-ph">📰</div>`}
-    <div class="modal-body">
-      <div class="mtag">${a.categorie||''}</div>
-      <div class="mtitle">${titre}</div>
-      <div class="mdate">${a.date||''}</div>
-      <div class="mbody">
-        <p>${resume}</p>
-        ${analyse?`<h4>${t['analyse']}</h4><p>${analyse}</p>`:''}
-      </div>
-      ${src}
-    </div>`;
-  document.getElementById('modal').classList.add('open');
-  document.getElementById('modal').scrollTop=0;
-}
-
-function openS(id){ openPol(id); } // rétro-compatibilité recherche
-
-// ===== RECHERCHE =====
-function doSearch(q) {
-  const d = document.getElementById('srdrop');
-  if(!q||q.length<2){d.style.display='none';return;}
-  const t = T[LANG];
-  // Recherche dans politique (dynamique)
-  const sR = POLITIQUE.filter(a=>{
-    const title = getTitre(a)||'';
-    return title.toLowerCase().includes(q.toLowerCase()) || (a.categorie||'').toLowerCase().includes(q.toLowerCase());
-  }).map(a=>({id:a.id,title:getTitre(a),tag:a.categorie||'',type:'s'}));
-  // Recherche dans news
-  const dR = [];
-  Object.entries(NEWS).forEach(([pays,arts])=>{
-    arts.forEach(a=>{
-      if(a.titre.toLowerCase().includes(q.toLowerCase())||(a.categorie||'').toLowerCase().includes(q.toLowerCase()))
-        dR.push({id:a.id,title:a.titre,tag:a.categorie||pays,pays,type:'d'});
-    });
-  });
-  const all = [...dR,...sR].slice(0,7);
-  if(!all.length){d.style.display='none';return;}
-  d.innerHTML = all.map(r=>r.type==='s'
-    ?`<div class="sr-item" onclick="openPol('${r.id}');clearS()"><div class="sr-title">${r.title}</div><div class="sr-cat">${r.tag}</div></div>`
-    :`<div class="sr-item" onclick="openDyn('${r.pays}','${r.id}');clearS()"><div class="sr-title">${r.title}</div><div class="sr-cat">${r.tag}</div></div>`
-  ).join('');
-  d.style.display='block';
-}
-function clearS(){document.getElementById('si').value='';document.getElementById('srdrop').style.display='none';}
-
-// ===== NAVIGATION =====
-function showSec(s) {
-  ['home','actu','pol','arch'].forEach(x=>{
-    const el=document.getElementById('s-'+x);
-    if(el) el.style.display=x===s?'block':'none';
-    const nb=document.getElementById('nb-'+x);
-    if(nb) nb.classList.toggle('on',x===s);
-  });
-  if(s==='actu') renderGrid(currentCountry);
-  if(s==='arch') renderArchive('actu');
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-function switchC(btn,pays){
-  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
-  btn.classList.add('on');
-  renderGrid(pays);
-}
-let currentArchType = 'actu';
-function switchArch(btn,type){
-  document.querySelectorAll('#s-arch .tab').forEach(t=>t.classList.remove('on'));
-  btn.classList.add('on');
-  renderArchive(type);
-}
-function renderArchive(type){
-  currentArchType = type;
-  const el = document.getElementById('arch-list');
-  const t = T[LANG];
-  let all = [];
-  if(type === 'actu') {
-    Object.entries(NEWS).forEach(([pays,arts])=>{
-      arts.forEach(a=>all.push({...a, _pays:pays}));
-    });
-  } else {
-    all = POLITIQUE.map(a=>({...a}));
-  }
-  all.sort((a,b)=> (b.date||'').localeCompare(a.date||''));
-  if(!all.length){ el.innerHTML = '<div class="loading">'+(t['arch-empty']||'Aucun article archivé.')+'</div>'; return; }
-  el.innerHTML = `<div class="block">` + all.map(a=>`
-    <div class="bcard" onclick="${type==='actu'?`openDyn('${a._pays}','${a.id}')`:`openPol('${a.id}')`}">
-      <div class="bcard-inner">
-        <div class="bacc2" style="background:var(--muted)"></div>
-        <div class="bc-body">
-          <div class="bc-title">${getTitre(a)}</div>
-          <div class="bc-foot"><span class="bc-date">${a.categorie||''} · ${a.source||''} · ${a.date||''}</span><span class="bc-cta">${t['lire']}</span></div>
-        </div>
-      </div>
-    </div>`).join('') + `</div>`;
-}
-function closeM(){document.getElementById('modal').classList.remove('open');}
-
-// ===== INIT =====
-loadNews();
-setInterval(loadNews, 60*1000);
+/* JS de démonstration (le fichier fourni ne contenait aucun script) : données fictives */
+var LG='FR',S={};try{S=JSON.parse(localStorage.getItem('vs')||'{}')}catch(e){}
+var C={monde:'Monde',france:'France',usa:'États-Unis',chine:'Chine',russie:'Russie',iran:'Iran'};
+var A=[];var n=0;
+Object.keys(C).forEach(function(k,i){for(var j=0;j<4;j++){A.push({id:n++,c:k,cat:C[k],t:'Exemple d’article '+(j+1)+' — '+C[k],t2:(j+1)+' h',em:['🌍','🏛️','📈','⚖️'][j],up:j%2?'Énergie ▲':'Défense ▲',dn:j%2?'Tourisme ▼':'Transport ▼'})}});
+var P={femmes:['Violences conjugales : où en est la loi ?','Égalité salariale : les chiffres'],enfants:['Protection de l’enfance : un système sous tension','Harcèlement scolaire : les dispositifs'],env:['Pollution de l’eau : ce que dit le droit','Artificialisation des sols']};
+function $(i){return document.getElementById(i)}
+function showSec(s){['home','actu','pol','arch'].forEach(function(x){$('s-'+x).style.display=x===s?'block':'none';$('nb-'+x).classList.toggle('on',x===s)});scrollTo(0,0);var e=$('s-'+s);e.style.animation='none';void e.offsetHeight;e.style.animation='fadeUp .5s cubic-bezier(.22,1,.36,1) both';reveal();counters()}
+function lc(a){return '<div class="lcard reveal" onclick="openM('+a.id+')"><button class="fav'+(S[a.id]?' on':'')+'" aria-label="Favori" onclick="event.stopPropagation();tog('+a.id+',this)">★</button><div class="lcard-ph">'+a.em+'</div><div class="lcard-body"><div class="lc-cat">'+a.cat+'</div><div class="lc-title">'+a.t+'</div><div class="lc-foot"><span class="lc-time">il y a '+a.t2+'</span><span class="lc-cta">Lire →</span></div></div></div>'}
+function switchC(el,c){document.querySelectorAll('#ctabs .tab').forEach(function(t){t.classList.toggle('on',t===el)});var l=A.filter(function(a){return a.c===c});var f=l[0];
+$('agrid').innerHTML='<div class="actu-wrap"><div class="feat" onclick="openM('+f.id+')"><div class="feat-ph">'+f.em+'</div><div class="feat-content"><div class="clabel">'+f.cat+'</div><div class="feat-title">'+f.t+'</div><div class="feat-body">Résumé vérifié et sourcé de l’événement, avec le contexte nécessaire pour comprendre.</div><div class="badges"><span class="badge bu">'+f.up+'</span><span class="badge bd">'+f.dn+'</span></div><div class="trust"><div class="trust-top"><span>Fiabilité vérifiée</span><b>'+(82+f.id*7%17)+'%</b></div><div class="trust-bar"><i style="width:'+(82+f.id*7%17)+'%"></i></div></div><div class="hint">LIRE L’ANALYSE →</div></div></div><div class="minis">'+l.slice(1).map(function(a){return '<div class="mini" onclick="openM('+a.id+')"><div class="mini-content"><div class="mini-title">'+a.t+'</div><div class="mini-foot"><span class="mini-time">il y a '+a.t2+'</span><span class="mini-cta">Lire</span></div></div></div>'}).join('')+'</div></div>'}
+function bl(arr){return arr.map(function(t){return '<div class="bcard"><div class="bcard-inner"><div class="bacc2" style="background:var(--jur)"></div><div class="bc-body"><div class="bc-title">'+t+'</div><div class="bc-foot"><span class="bc-date">nov. 2026</span><span class="bc-cta">Lire</span></div></div></div></div>'}).join('')}
+function switchArch(el,k){el.parentNode.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t===el)});$('arch-list').innerHTML=k==='actu'?bl(A.slice(0,6).map(function(a){return a.t})):bl([].concat(P.femmes,P.enfants,P.env))}
+function cp(btn){try{navigator.clipboard.writeText(location.href).then(function(){btn.textContent='✓ Copié'})}catch(e){btn.textContent='Copie indisponible'}}
+function openM(i){var a=A[i];var sc=82+i*7%17;setTimeout(function(){var b=document.querySelector('#mbody .trust-bar i');if(b)b.style.width=sc+'%'},80);$('mbody').innerHTML='<div class="modal-body"><div class="mmeta"><span class="vbadge">✓ Vérifié</span><span>Lecture 3 min</span></div><div class="mtag">'+a.cat+'</div><div class="mtitle">'+a.t+'</div><div class="mdate">1 décembre 2026</div><div class="mbody"><p>Contenu de démonstration : l’article complet apparaîtrait ici.</p><h4>Fiabilité des sources</h4><div class="trust"><div class="trust-top"><span>Score de vérification</span><b>'+sc+'%</b></div><div class="trust-bar"><i></i></div></div><div class="src"><span>Agence de presse</span><span>Source officielle</span><span>Recoupé ×3</span></div><h4>Impact potentiel sur les marchés</h4><div class="mrow"><span>'+a.up.split(' ')[0]+'</span><span class="mup">▲ hausse</span></div><div class="mrow"><span>'+a.dn.split(' ')[0]+'</span><span class="mdn">▼ baisse</span></div></div><div class="mact"><button onclick="tog('+i+',this,1)">'+(S[i]?'★ Sauvegardé':'☆ Sauvegarder')+'</button><button onclick="cp(this)">Copier le lien</button><button onclick="closeM()">Fermer</button></div></div>';$('modal').classList.add('open')}
+function closeM(){$('modal').classList.remove('open')}
+function doSearch(q){var d=$('srdrop');q=q.trim().toLowerCase();if(!q){d.style.display='none';return}var r=A.filter(function(a){return a.t.toLowerCase().indexOf(q)>-1}).slice(0,5);d.innerHTML=r.map(function(a){return '<div class="sr-item" onclick="clearS();openM('+a.id+')"><div class="sr-title">'+a.t+'</div><div class="sr-cat">'+a.cat+'</div></div>'}).join('')||'<div class="sr-item"><div class="sr-title">Aucun résultat</div></div>';d.style.display='block'}
+function clearS(){$('si').value='';$('srdrop').style.display='none'}
+var L={FR:['Accueil','Actualité','Politique','Archives','Rechercher…','L’information <em>vérifiée</em>,<br>analysée pour vous.','Raccourci : <kbd>/</kbd> pour rechercher · <kbd>Échap</kbd> pour fermer'],EN:['Home','News','Politics','Archive','Search…','Verified <em>information</em>,<br>analysed for you.','Shortcut: <kbd>/</kbd> to search · <kbd>Esc</kbd> to close']};
+function setLang(b,dir){document.querySelectorAll('.lang-btn').forEach(function(x){x.classList.toggle('on',x===b)});document.documentElement.dir=dir;LG=b.textContent;var t=L[b.textContent];if(!t)return;['home','actu','pol','arch'].forEach(function(k,i){$('nb-'+k).textContent=t[i]});$('si').placeholder=t[4];document.querySelector('.hero-title').innerHTML=t[5];$('hkbd').innerHTML=t[6]}
+function reveal(){setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})},60)}
+$('nav-date').textContent=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}).toUpperCase();
+$('upd-label').textContent='Mis à jour il y a 1 h';$('stat-total').textContent=A.length;
+$('home-grid').innerHTML=A.filter(function(a,i){return i%4===0}).concat(A.filter(function(a,i){return i%4===1}).slice(0,0)).concat(A.slice(1,4)).slice(0,6).map(lc).join('');
+$('ticker-track').innerHTML=(function(){var s=A.slice(0,8).map(function(a){return '<span class="tk-item"><b>'+a.cat+'</b>'+a.t+' <span class="'+(a.id%2?'mdn':'mup')+'">'+(a.id%2?'▼':'▲')+(0.2+a.id%5*.3).toFixed(1)+'%</span></span>'}).join('');return s+s})();
+$('ctabs').innerHTML=Object.keys(C).map(function(k,i){return '<button class="tab'+(i?'':' on')+'" onclick="switchC(this,\''+k+'\')">'+C[k]+'</button>'}).join('');
+switchC($('ctabs').firstChild,'monde');
+Object.keys(P).forEach(function(k){$('pol-'+k).innerHTML=bl(P[k])});
+switchArch(document.querySelector('#s-arch .tab'),'actu');reveal();
+addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;$('prog').style.width=(h>0?scrollY/h*100:0)+'%';$('totop').classList.toggle('show',scrollY>500)},{passive:true});
+addEventListener('keydown',function(e){if(e.key==='Escape')closeM();if(e.key==='/'&&document.activeElement!==$('si')){e.preventDefault();$('si').focus()}});
+function sv(){try{localStorage.setItem('vs',JSON.stringify(S))}catch(e){}$('favn').textContent=Object.keys(S).length}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('show')},1800)}
+function tog(id,b,m){if(S[id])delete S[id];else S[id]=1;sv();b.classList.toggle('on',!!S[id]);if(m)b.textContent=S[id]?'★ Sauvegardé':'☆ Sauvegarder';toast(S[id]?'Ajouté aux favoris':'Retiré des favoris')}
+function openFavs(){var k=Object.keys(S);$('mbody').innerHTML='<div class="modal-body"><div class="mtag">Mes favoris</div><div class="mtitle">'+k.length+' article(s) sauvegardé(s)</div><div class="mbody">'+(k.map(function(i){return '<div class="mrow" style="cursor:pointer" onclick="openM('+i+')"><span>'+A[i].t+'</span><span class="mup">Lire →</span></div>'}).join('')||'<p>Touchez ★ sur une carte pour en ajouter.</p>')+'</div></div>';$('modal').classList.add('open')}
+function counters(){var e=document.querySelectorAll('.stat-num');[A.length,6].forEach(function(n,i){var t0=performance.now();(function f(t){var p=Math.min((t-t0)/900,1);e[i].textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)})}
+document.addEventListener('mousemove',function(e){var c=e.target.closest&&e.target.closest('.lcard,.hcard,.stat-card');if(!c)return;var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--mx',x+'px');c.style.setProperty('--my',y+'px');if(c.classList.contains('lcard')&&!matchMedia('(prefers-reduced-motion:reduce)').matches)c.style.transform='perspective(700px) rotateX('+((.5-y/r.height)*8)+'deg) rotateY('+((x/r.width-.5)*8)+'deg) translateY(-5px)'});
+document.addEventListener('mouseout',function(e){var c=e.target.closest&&e.target.closest('.lcard');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
+var W={FR:['vérifiée','sourcée','recoupée','décryptée'],EN:['information','news','facts']},wi=0;
+setInterval(function(){var el=document.querySelector('.hero-title em');if(!el||document.hidden)return;var w=W[LG]||W.FR;el.classList.add('rot','out');setTimeout(function(){wi=(wi+1)%w.length;el.textContent=w[wi];el.classList.remove('out')},350)},2600);
+(function(){var cv=$('cv'),x=cv.getContext('2d'),P=[],m={x:-999,y:-999},W2,H,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;function rs(){var r=cv.parentNode.getBoundingClientRect();if(!r.height)return;W2=cv.width=innerWidth;H=cv.height=r.height;P=[];for(var i=0;i<Math.min(70,W2/18);i++)P.push({x:Math.random()*W2,y:Math.random()*H,vx:Math.random()-.5,vy:Math.random()-.5})}
+rs();addEventListener('resize',rs);addEventListener('mousemove',function(e){var r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+(function d(){requestAnimationFrame(d);if(cv.offsetParent===null)return;if(!P.length)rs();x.clearRect(0,0,W2,H);P.forEach(function(p,i){if(!rm){p.x+=p.vx*.35;p.y+=p.vy*.35;if(p.x<0||p.x>W2)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}x.fillStyle='rgba(200,161,92,.55)';x.beginPath();x.arc(p.x,p.y,1.3,0,7);x.fill();for(var j=i+1;j<P.length;j++){var q=P[j],dd=Math.hypot(p.x-q.x,p.y-q.y);if(dd<110){x.strokeStyle='rgba(200,161,92,'+(.16*(1-dd/110))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}var dm=Math.hypot(p.x-m.x,p.y-m.y);if(dm<150){x.strokeStyle='rgba(228,192,120,'+(.4*(1-dm/150))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}})})()})();
+sv();counters();
 </script>
 </body>
 </html>
