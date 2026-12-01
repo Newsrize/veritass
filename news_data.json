@@ -1,7 +1,66 @@
 {
-  "last_updated": "01/12/2026 à 01h07",
+  "last_updated": "01/12/2026 à 18h42",
   "articles": {
     "monde": [
+      {
+        "id": "monde_229833",
+        "titre": "Meilleurs concerts hip-hop/R&B en décembre au Texas",
+        "titre_en": "Top hip-hop/R&B concerts in December, North Texas",
+        "titre_zh": "12月北德克萨斯最佳嘻哈与R&B演唱会",
+        "titre_ru": "The best hip-hop and R&B concerts coming to North Texas in December",
+        "titre_fa": "The best hip-hop and R&B concerts coming to North Texas in December",
+        "titre_ar": "The best hip-hop and R&B concerts coming to North Texas in December",
+        "titre_original": "The best hip-hop and R&B concerts coming to North Texas in December",
+        "resume": "Décembre marque la fin de la saison des concerts avant les fêtes, avec des artistes comme Tyla et Trippie Redd programmés au Texas. Ces événements attirent un public varié, mêlant fans de musique urbaine et amateurs de spectacles live. Une opportunité pour les amateurs de culture hip-hop avant les vacances de fin d'année.",
+        "resume_en": "December marks the end of concert season before the holidays, featuring artists like Tyla and Trippie Redd in North Texas. These events draw diverse crowds, blending hip-hop fans and live music enthusiasts. A chance for urban music lovers to enjoy performances before the year-end break.",
+        "resume_zh": "12月是年度音乐会季的尾声，北德克萨斯将迎来Tyla和Trippie Redd等艺人的演出。这些活动吸引了多元化的观众，包括嘻哈粉丝和现场音乐爱好者。这是年终假期前享受城市音乐盛事的好机会。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce phénomène reflète une tradition culturelle américaine où les concerts urbains deviennent des événements clés en fin d’année. Les enjeux incluent la revitalisation économique locale via le tourisme et l’événementiel, mais aussi la pression sur les infrastructures et les prix des billets. Les causes profondes résident dans la popularité croissante du hip-hop/R&B et la demande saisonnière en divertissement. À court terme, on observe une hausse des réservations hôtelières et des ventes de billets. À moyen terme, cela pourrait renforcer l’attractivité du Texas comme destination culturelle. Long terme, cela dépendra de la capacité des villes à gérer la demande et à diversifier leur offre. Les acteurs clés sont les promoteurs, les artistes et les collectivités locales, souvent en partenariat avec des plateformes de billetterie.",
+        "analyse_en": "This trend reflects an American cultural tradition where urban concerts become key year-end events. The stakes include local economic revitalization through tourism and event-driven spending, alongside pressure on infrastructure and ticket prices. Root causes lie in the growing popularity of hip-hop/R&B and seasonal demand for entertainment. Short-term, there’s an increase in hotel bookings and ticket sales. Medium-term, this could solidify Texas’s appeal as a cultural hub. Long-term prospects depend on cities’ ability to manage demand and diversify offerings. Key actors include promoters, artists, and local governments, often collaborating with ticketing platforms.",
+        "analyse_zh": "这一现象反映了美国年末城市音乐会成为重要文化活动的传统。主要影响包括通过旅游和活动带动当地经济复苏，以及对基础设施和票价的压力。深层原因在于嘻哈/R&B音乐的日益流行和季节性娱乐需求。短期内，酒店预订和票务销售增加。中期内，这可能巩固德克萨斯作为文化中心的地位。长期前景取决于城市管理需求和多样化供给的能力。关键参与方包括活动策划者、艺人和地方政府，通常与票务平台合作。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Culture/Médias",
+        "source": "Dallas Observer",
+        "url": "https://www.dallasobserver.com/music/the-best-hip-hop-and-rb-concerts-coming-to-north-texas-in-december-40738792/",
+        "image": "https://www.dallasobserver.com/wp-content/uploads/sites/3/ww-media/mediaserver/dal/2019-08/1902200294trippie-redd-lifes-a-trip-tour-live.webp",
+        "date": "2026-11-30",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Tourisme événementiel",
+            "hausse": true
+          },
+          {
+            "label": "▲ Billetterie en ligne",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Tourisme événementiel",
+            "secteur_en": "Event-driven tourism",
+            "secteur_zh": "活动驱动型旅游",
+            "effet_fr": "Les concerts stimulent les dépenses touristiques locales, notamment dans l’hôtellerie et la restauration, avec un pic en décembre.",
+            "effet_en": "Concerts boost local tourism spending, particularly in hospitality and dining, peaking in December.",
+            "effet_zh": "音乐会刺激了当地旅游消费，特别是酒店和餐饮行业，12月达到高峰。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Billetterie en ligne",
+            "secteur_en": "Online ticketing platforms",
+            "secteur_zh": "在线票务平台",
+            "effet_fr": "La demande accrue en billets génère des revenus supplémentaires pour les plateformes, mais aussi des risques de surcoûts et de fraudes.",
+            "effet_en": "Increased ticket demand drives extra revenue for platforms but also raises risks of price surges and fraud.",
+            "effet_zh": "票务需求增加为平台带来额外收入，但也带来票价飙升和欺诈风险。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-01T18:40:50.641872"
+      },
       {
         "id": "monde_5456",
         "titre": "Cignetti critique les Hoosiers après qualification",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-11-14T22:53:48.169153"
-      },
-      {
-        "id": "monde_691646",
-        "titre": "Décennie de préparatifs évite crise énergétique pendant guerre",
-        "titre_en": "Decade-long prep avoids energy crisis during war",
-        "titre_zh": "十年准备避免战争期间能源危机",
-        "titre_ru": "Моджи: десятилетние усилия предотвратили энергетический кризис во время войны",
-        "titre_fa": "مودی: اقدامات ده ساله مانع بحران انرژی در طول جنگ شد",
-        "titre_ar": "مودي: جهود عشر سنوات prevented أزمة الطاقة خلال الحرب",
-        "titre_original": "Decade-long efforts averted energy crisis during war: PM Narendra Modi",
-        "resume": "Le Premier ministre indien Narendra Modi attribue à des mesures prises sur dix ans la capacité de l’Inde à traverser la crise énergétique liée à la guerre au Moyen-Orient. Ces initiatives incluent des investissements massifs dans les énergies alternatives et la diversification des approvisionnements. L’inauguration de projets sociaux renforce aussi la résilience nationale face aux chocs externes.",
-        "resume_en": "Indian Prime Minister Narendra Modi credits decade-long measures for India’s ability to navigate the Middle East war-driven energy crisis. These include massive investments in alternative energies and supply chain diversification. The inauguration of social projects also strengthens national resilience against external shocks.",
-        "resume_zh": "印度总理莫迪将印度在中东战争引发的能源危机中顺利度过归功于十年内采取的措施。这些措施包括大规模投资可替代能源和多元化供应链。启动社会项目也增强了国家应对外部冲击的韧性。",
-        "resume_ru": "Премьер-министр Нарендра Моди заявил, что принятые за последние десять лет меры помогли Индии пережить энергетический кризис, вызванный войной на Ближнем Востоке. Он открыл несколько социальных программ в рамках своей инициативы по развитию инфраструктуры. Эти шаги, по его словам, повысили устойчивость страны к внешним шокам.",
-        "resume_fa": "پیشدهنده نارندرا مودی گفت اقدامات انجام شده در ده سال گذشته مانع بحران انرژی ناشی از جنگ در خاورمیانه شد. او برنامه‌های اجتماعی مختلفی را در چارچوب برنامه توسعه زیرساخت‌های خود افتتاح کرد. بر اساس گفته‌های او، این اقدامات مقاومت کشور در برابر شوک‌های خارجی را افزایش داده است.",
-        "resume_ar": "قال رئيس الوزراء ناريندرا مودي إن الخطوات التي اتخذت خلال العقد الماضي prevented أزمة الطاقة التي نشأت عن الحرب في الشرق الأوسط. افتتح عدة برامج اجتماعية ضمن مبادراته لتطوير البنية التحتية. حسب قوله، هذه الخطوات زادت من قدرة البلاد على مقاومة الصدمات الخارجية.",
-        "analyse_detaillee": "Cette réussite s’inscrit dans un contexte géopolitique marqué par la dépendance énergétique mondiale et les tensions entre grandes puissances. Les enjeux principaux concernent la souveraineté énergétique et la réduction des risques liés aux conflits régionaux. Les causes profondes incluent une planification stratégique à long terme et une politique industrielle volontariste. À court terme, cette stabilité renforce la position de l’Inde comme acteur clé en Asie du Sud. À moyen terme, elle pourrait inspirer d’autres pays à adopter des modèles similaires. Long-termement, cela pourrait redéfinir les équilibres énergétiques mondiaux. Les acteurs comme les pays du Golfe ou la Chine y voient une menace pour leurs intérêts, tandis que l’Inde affiche une détermination à réduire sa vulnérabilité.",
-        "analyse_en": "This success occurs in a geopolitical context marked by global energy dependence and tensions between major powers. The main stakes involve energy sovereignty and reducing risks tied to regional conflicts. Root causes include long-term strategic planning and a proactive industrial policy. Short-term, this stability strengthens India’s position as a key player in South Asia. Medium-term, it may inspire other nations to adopt similar models. Long-term, it could redefine global energy balances. Actors like Gulf countries or China see this as a threat to their interests, while India demonstrates resolve to reduce vulnerability.",
-        "analyse_zh": "这一成功发生在全球能源依赖和大国间紧张关系的地缘政治背景下。主要影响涉及能源主权和减少区域冲突带来的风险。深层原因包括长期战略规划和积极的产业政策。短期内，这一稳定增强了印度在南亚的关键地位。中期内，它可能激励其他国家采用类似模式。长期来看，这可能重新定义全球能源格局。如海湾国家或中国等利益相关者视之为对其利益的威胁，而印度则展示出减少脆弱性的决心。",
-        "analyse_ru": "Контекст: Война в регионе привела к резкому росту цен на нефть и газ, что создало угрозу для экономики Индии. Причины: десятилетние инвестиции в альтернативные источники энергии и модернизацию инфраструктуры позволили смягчить удар. Последствия: снижение зависимости от импорта топлива укрепило позиции страны на мировом рынке. Перспективы: если тренд сохраняется, Индия сможет стать энергетическим лидером в Азии. Позиции сторон: эксперты отмечают, что успех Моди обусловлен балансом между экономией и инновациями.",
-        "analyse_fa": "زمینه: جنگ در منطقه باعث افزایش شدید قیمت نفت و گاز و تهدید اقتصادی برای هند شد. علل: سرمایه‌گذاری ده ساله در منابع انرژی جایگزین و مدرنیزه کردن زیرساخت‌ها ضربه را کاهش داد. پیامدها: کاهش وابستگی به واردات سوخت موقعیت هند در بازار جهانی را تقویت کرد. چشم‌انداز: اگر این روند ادامه یابد، هند می‌تواند رهبر انرژی در آسیا شود. موضع بازیگران: متخصصان می‌گویند موفقیت مودی نتیجه تعادل بین صرفه‌جویی و نوآوری است.",
-        "analyse_ar": "السياق: أدى الحرب في المنطقة إلى ارتفاع حاد في أسعار النفط والغاز، ما وضع اقتصاد الهند في خطر. الأسباب: استثمارات عشر سنوات في مصادر الطاقة البديلة وتحديث البنية التحتية خففت الضربة. العواقب: انخفاض الاعتماد على استيراد الوقود عزز مكانة الهند في السوق العالمية. الآفاق: إذا استمر هذا الاتجاه، قد تصبح الهند قائدًا للطاقة في آسيا. مواقف الأطراف: يشير الخبراء إلى أن نجاح مودي يعود إلى التوازن بين الاقتصاد والتنمية.",
-        "categorie": "Géopolitique",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/india-news/decade-long-efforts-averted-energy-crisis-during-war-pm-narendra-modi-126111300821_1.html",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/13/thumb/fitandfill/1200X628/1794573035-8513.jpg",
-        "date": "2026-11-13",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▼ Marché des matières premières énergétiques",
-            "hausse": false
-          },
-          {
-            "label": "▲ Investissements verts et énergies renouvelables",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché des matières premières énergétiques",
-            "secteur_en": "Energy commodities market",
-            "secteur_zh": "能源大宗商品市场",
-            "effet_fr": "La diversification des approvisionnements réduit la volatilité des prix et renforce la position négociatrice de l’Inde face aux producteurs traditionnels.",
-            "effet_en": "Supply chain diversification reduces price volatility and strengthens India’s bargaining position against traditional producers.",
-            "effet_zh": "供应链多元化减少了价格波动，并增强了印度与传统生产国的谈判地位。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Investissements verts et énergies renouvelables",
-            "secteur_en": "Green investments and renewables",
-            "secteur_zh": "绿色投资和可再生能源",
-            "effet_fr": "Les fonds alloués à ces secteurs stimulent l’innovation et positionnent l’Inde comme leader dans la transition énergétique mondiale.",
-            "effet_en": "Funds allocated to these sectors drive innovation and position India as a leader in global energy transition.",
-            "effet_zh": "投入这些领域的资金推动创新，并将印度定位为全球能源转型的领导者。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-11-14T18:40:11.366393"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_423484",
+        "titre": "Guerre aux frontières après Trump : même les Républicains en alerte",
+        "titre_en": "Border war after Trump: Republicans brace for conflict even if they win",
+        "titre_zh": "特朗普后边境战事：共和党人即使获胜也戒备",
+        "titre_ru": "After Trump, The Border Will Be Under Siege: ‘Even If It’s A Republican’",
+        "titre_fa": "After Trump, The Border Will Be Under Siege: ‘Even If It’s A Republican’",
+        "titre_ar": "After Trump, The Border Will Be Under Siege: ‘Even If It’s A Republican’",
+        "titre_original": "After Trump, The Border Will Be Under Siege: ‘Even If It’s A Republican’",
+        "resume": "Les résultats des midterms ont laissé les Républicains et une partie des indépendants dans un état de déprime, malgré leur victoire partielle. L’article souligne que les tensions migratoires et sécuritaires aux frontières resteront un enjeu majeur, indépendamment du parti au pouvoir. Les prochaines élections présidentielles sont déjà anticipées comme un nouveau front de confrontation politique.",
+        "resume_en": "Midterm results left Republicans and some independents in a state of depression, despite partial victories. The piece highlights that border security and migration tensions will remain key issues, regardless of which party holds power. The next presidential election is already framed as the next battleground for political conflict.",
+        "resume_zh": "中期选举结果让共和党人和部分独立派处于沮丧状态，尽管他们取得了部分胜利。文章强调，无论哪个政党执政，边境安全和移民问题将是主要议题。下届总统选举已经被视为下一轮政治对抗的战场。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Les États-Unis traversent une période de polarisation politique chronique, exacerbée par les discours migratoires de Trump et sa rhétorique sécuritaire. Les enjeux actuels portent sur la gestion des flux migratoires illégaux et la légitimité des politiques frontalières, souvent perçues comme coercitives. Les causes profondes incluent la crise économique post-pandémie et les inégalités sociales, amplifiées par les discours populistes. À court terme, on observe une radicalisation des positions, avec des propositions de lois restrictives ou des mobilisations citoyennes. À moyen terme, cela pourrait renforcer les divisions partisanes et affaiblir les institutions. Long terme, une normalisation semble improbable sans réforme structurelle des politiques migratoires. Les acteurs clés sont les élites républicaines, les lobbies conservateurs et les mouvements sociaux progressistes.",
+        "analyse_en": "The U.S. is in a chronic phase of political polarization, worsened by Trump’s migration rhetoric and security-driven policies. Current stakes revolve around illegal migration management and the legitimacy of border policies, often seen as coercive. Root causes include post-pandemic economic crises and social inequalities, amplified by populist discourse. Short-term, there’s a hardening of stances, with restrictive legislation proposals or citizen mobilizations. Medium-term, this could deepen partisan divisions and weaken institutions. Long-term normalization seems unlikely without structural migration policy reforms. Key actors include Republican elites, conservative lobbies, and progressive social movements.",
+        "analyse_zh": "美国正处于长期的政治极化时期，特朗普的移民言论和安全政策进一步加剧了这种局面。当前的主要影响集中在非法移民管理和边境政策的合法性上，后者常被视为强制性措施。深层原因包括疫后经济危机和社会不平等，被民粹主义言论放大。短期内，观察到立场的激进化，包括提出限制性法律或公民动员。中期内，这可能加剧党派分裂并削弱机构。长期来看，没有移民政策的结构性改革，正常化似乎不太可能。关键参与方包括共和党精英、保守派利益集团和进步社会运动。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "The Federalist",
+        "url": "https://thefederalist.com/2026/11/30/after-trump-the-border-will-be-under-siege-even-if-its-a-republican/",
+        "image": "https://thefederalist.com/wp-content/uploads/2026/11/ICE.jpg",
+        "date": "2026-11-30",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▼ Marchés financiers des matières premières",
+            "hausse": false
+          },
+          {
+            "label": "▲ Assurance et réassurance politiques",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marchés financiers des matières premières",
+            "secteur_en": "Commodities financial markets",
+            "secteur_zh": "大宗商品金融市场",
+            "effet_fr": "Les tensions migratoires pourraient influencer les coûts logistiques et sécuritaires, impactant indirectement les prix des denrées importées.",
+            "effet_en": "Migration tensions may affect logistics and security costs, indirectly influencing prices of imported goods.",
+            "effet_zh": "移民紧张局势可能影响物流和安全成本，间接影响进口商品价格。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Assurance et réassurance politiques",
+            "secteur_en": "Political risk insurance",
+            "secteur_zh": "政治风险保险",
+            "effet_fr": "L’incertitude politique accroît les primes d’assurance pour les entreprises opérant près des frontières, augmentant les coûts opérationnels.",
+            "effet_en": "Political uncertainty raises insurance premiums for businesses near borders, increasing operational costs.",
+            "effet_zh": "政治不确定性提高了边境附近企业的保险费率，增加了运营成本。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-01T18:40:50.641895"
+      },
       {
         "id": "usa_875094",
         "titre": "Reaves élu joueur de la semaine NFL",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-11-14T22:53:48.169177"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_315788",
-        "titre": "Blanche modère ses menaces contre les élus",
-        "titre_en": "Blanche softens threats against lawmakers",
-        "titre_zh": "布兰奇减缓对议员的威胁",
-        "titre_ru": "Рубин о ситуации Бланш: «Президент любит угрожать, но ненавидит проигрывать»",
-        "titre_fa": "رابین در مورد وضعیت بلانچ گفت: «رئیس‌جمهور به تهدید علاقه دارد اما از شکست می‌ترسد»",
-        "titre_ar": "رابين عن وضع بلانش: «الرئيس يحب التهديد لكنه يكره الخسارة»",
-        "titre_original": "Rubin on Blanche’s predicament: “The President likes to threaten, but he hates to lose”",
-        "resume": "L’avocat général Todd Blanche réduit ses menaces d’enquête contre les élus américains promettant un contrôle accru sur Donald Trump. Ses propos soulignent une stratégie de pression politique, typique des tensions internes au gouvernement. Cette évolution pourrait refléter une tentative de désamorcer les conflits avant des élections clés.",
-        "resume_en": "Attorney General Todd Blanche is scaling back threats to investigate lawmakers vowing oversight of Donald Trump. His remarks highlight a political pressure tactic amid internal U.S. government tensions. This shift may signal an attempt to defuse conflicts ahead of critical elections.",
-        "resume_zh": "美国司法部长托德·布兰奇减少了对监督特朗普的议员进行调查的威胁。他的言论反映了政府内部政治压力的策略。这一变化可能是为了在关键选举前缓解内部冲突的尝试。",
-        "resume_ru": "Генеральный прокурор Тодд Бланш смягчил свои угрозы расследовать депутатов, обещающих ужесточить контроль над Трампом. По словам Рубина, президент склонен пугать, но не хочет терять влияние. Это свидетельствует о растущем давлении на администрацию со стороны законодателей.",
-        "resume_fa": "مدیر دادگستری تود بلانچ تهدیدهای خود را برای بررسی نمایندگان که به نظارت بیشتر بر ترامپ تعهد داده‌اند، کاهش داد. رابین گفت رئیس‌جمهور به تهدید علاقه دارد اما از شکست می‌ترسد. این نشان‌دهنده افزایش فشار بر دولت از سوی قانونگذاران است.",
-        "resume_ar": "قلّب المدعي العام تود بلانش تهديداته بخصوصًا بعد مناقشة النواب الذين وعدوا بزيادة الرقابة على ترامب. حسب ما قاله روبين، الرئيس يحب التهديد لكنه يكره الخسارة. هذا يعكس زيادة الضغط على الإدارة من قبل التشريعين.",
-        "analyse_detaillee": "Ce revirement intervient dans un contexte de polarisation politique aux États-Unis, où les divisions entre démocrates et républicains s’intensifient. Les enjeux principaux concernent la légitimité de l’exécutif et la capacité des institutions à encadrer un président controversé. Les causes profondes incluent la défiance envers les institutions judiciaires et le mépris affiché par Trump pour les règles démocratiques. À court terme, cette mesure pourrait apaiser les tensions, mais à moyen terme, elle risque de fragiliser davantage la crédibilité du gouvernement. À long terme, cela pourrait accélérer une crise institutionnelle si les conflits persistent. Les acteurs clés, comme les démocrates au Congrès, y voient une opportunité de limiter les excès de Trump, tandis que les républicains y perçoivent une ingérence.",
-        "analyse_en": "This shift occurs amid heightened U.S. political polarization, with deep divisions between Democrats and Republicans. The main stakes involve the legitimacy of the executive branch and the ability of institutions to constrain a controversial president. Root causes include distrust of judicial institutions and Trump’s open disdain for democratic norms. Short-term, this move may ease tensions, but medium-term, it risks further undermining government credibility. Long-term, it could accelerate institutional crisis if conflicts persist. Key actors, like Democratic lawmakers, see this as a chance to curb Trump’s excesses, while Republicans view it as interference.",
-        "analyse_zh": "此举发生在美国政治极化加剧背景下，民主党和共和党之间的分歧日益加深。主要影响涉及行政部门的合法性以及制度能否约束一位争议颇多的总统。深层原因包括对司法机构的不信任以及特朗普对民主规范的公开蔑视。短期内，这一措施可能缓解紧张局势，但中期内可能进一步削弱政府的信誉。长期来看，如果冲突持续，可能加速制度危机。关键利益相关者如民主党议员认为这是限制特朗普过激行为的机会，而共和党则视之为干预。",
-        "analyse_ru": "Контекст: Бланш ранее публично обвинял конгрессменов в попытках вмешательства в работу правоохранительных органов. Причины: администрация боится скандалов, связанных с расследованиями против Трампа, особенно перед выборами. Последствия: ослабление позиции Бланша может привести к снижению дисциплины в правоохранительных органах. Перспективы: если конгресс продолжит давление, это может вылиться в открытый конфликт с Белым домом. Позиции сторон: республиканцы поддерживают Бланша, демократы требуют ужесточения контроля.",
-        "analyse_fa": "زمینه: بلانچ پیشتر به صورت عمومی نمایندگان را متهم به مداخله در کار دستگاه قضایی کرد. علل: دولت از اسکاندال‌های مرتبط با تحقیقات علیه ترامپ، به ویژه قبل از انتخابات، می‌ترسد. پیامدها: کاهش قدرت بلانچ ممکن است به کاهش انضباط در دستگاه قضایی منجر شود. چشم‌انداز: اگر مجلس نمایندگان فشار خود را ادامه دهد، ممکن است به درگیری باز با کاخ سفید منجر شود. موضع بازیگران: جمهوری‌خواهان بلانچ را حمایت می‌کنند، در حالی که دموکرات‌ها تقویت نظارت را می‌خواهند.",
-        "analyse_ar": "السياق: كان المدعي العام بلانش قد اتهم النواب سابقًا بالتدخل في عمل أجهزة الأمن. الأسباب: تخوف الإدارة من الفضيحة المرتبطة بالتحقيقات ضد ترامب، خاصة قبل الانتخابات. العواقب: ضعف وضع بلانش قد يؤدي إلى انخفاض الانضباط في أجهزة الأمن. الآفاق: إذا استمر الكونغرس في الضغط، قد يؤدي ذلك إلى صراع مفتوح مع البيت الأبيض. مواقف الأطراف: يدعم الجمهوريون بلانش بينما تطالب الديمقراطيون بتشديد الرقابة.",
-        "categorie": "Géopolitique",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/aa169bb115224164",
-        "image": "https://biztoc.com/cdn/aa169bb115224164_s.webp",
-        "date": "2026-11-13",
-        "pays": "usa",
+        "id": "chine_128040",
+        "titre": "Vol Londres-Beijing à partir de 327£ : Royal Jordanian propose",
+        "titre_en": "London-Beijing flights from £327: Royal Jordanian offers",
+        "titre_zh": "伦敦至北京航班327英镑起：皇家约旦航空提供",
+        "titre_ru": "Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
+        "titre_fa": "Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
+        "titre_ar": "Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
+        "titre_original": "Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
+        "resume": "Royal Jordanian Airlines propose des vols aller-retour entre Londres et Pékin à partir de 327£, incluant les bagages enregistrés. Cette offre s’inscrit dans une stratégie de diversification des destinations asiatiques pour les touristes européens. Les vols complets de service sont une alternative intéressante pour ceux cherchant des tarifs abordables sans sacrifier le confort.",
+        "resume_en": "Royal Jordanian Airlines offers return flights from London to Beijing starting at £327, including checked baggage. This deal targets European tourists looking to diversify Asian travel destinations. Full-service flights provide a comfortable alternative for budget-conscious travelers.",
+        "resume_zh": "皇家约旦航空提供从伦敦至北京往返机票，起价327英镑，并包括行李托运。此优惠旨在吸引欧洲游客多元化亚洲旅游目的地。全套服务航班为追求性价比的旅客提供舒适的选择。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette offre s’inscrit dans une dynamique de relance du tourisme international post-pandémie, où les compagnies aériennes cherchent à attirer les voyageurs vers des destinations émergentes comme la Chine. Les enjeux incluent la compétitivité des compagnies low-cost et full-service face à des géants comme Emirates ou Qatar Airways. Les causes profondes sont liées à la reprise économique chinoise et à la demande croissante de voyages longue distance. À court terme, on observe une hausse des réservations pour Pékin, avec un impact sur les hôtels et la restauration locale. À moyen terme, cela pourrait renforcer les liens économiques entre l’Europe et la Chine. Long terme, cela dépendra de la stabilité géopolitique et des politiques migratoires chinoises. Les acteurs clés sont les compagnies aériennes, les plateformes de réservation et les autorités chinoises, qui encouragent l’afflux touristique.",
+        "analyse_en": "This deal fits into a post-pandemic tourism revival, where airlines aim to attract travelers to emerging destinations like China. The stakes include competition between low-cost and full-service carriers against giants like Emirates or Qatar Airways. Root causes stem from China’s economic recovery and rising demand for long-haul travel. Short-term, there’s an uptick in Beijing bookings, impacting local hotels and dining. Medium-term, this could strengthen Euro-Chinese economic ties. Long-term prospects hinge on geopolitical stability and China’s migration policies. Key actors include airlines, booking platforms, and Chinese authorities promoting tourism inflows.",
+        "analyse_zh": "此优惠属于疫后国际旅游复苏的动态，航空公司试图吸引游客前往中国等新兴目的地。主要影响包括低成本航空和全套服务航空公司与埃米莱特或卡塔尔航空等巨头的竞争。深层原因在于中国经济复苏和对长途旅行需求的增长。短期内，北京的预订量增加，影响当地酒店和餐饮业。中期内，这可能加强欧中经济联系。长期前景取决于地缘政治稳定性和中国的移民政策。关键参与方包括航空公司、预订平台和鼓励入境旅游的中国当局。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Économie/Transport",
+        "source": "Fly4free.com",
+        "url": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
+        "image": "https://assets.fly4free.com/wp-content/uploads/2026/11/christian-lue-qQT7l54ERZM-unsplash-800x533.jpg",
+        "date": "2026-11-30",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Marché des obligations souveraines américaines",
+            "label": "▲ Transport aérien long-courrier",
             "hausse": true
           },
           {
-            "label": "▼ Bourse technologique (NASDAQ)",
-            "hausse": false
+            "label": "▲ Tourisme international",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des obligations souveraines américaines",
-            "secteur_en": "U.S. sovereign bond market",
-            "secteur_zh": "美国主权债券市场",
-            "effet_fr": "Les incertitudes politiques pourraient entraîner une hausse des rendements, reflétant une méfiance accrue envers la stabilité économique américaine.",
-            "effet_en": "Political uncertainties may drive up yields, signaling increased skepticism about U.S. economic stability.",
-            "effet_zh": "政治不确定性可能推高收益率，反映对美国经济稳定性的更大质疑。",
+            "secteur_fr": "Transport aérien long-courrier",
+            "secteur_en": "Long-haul air transport",
+            "secteur_zh": "长途航空运输",
+            "effet_fr": "Cette offre pourrait stimuler la demande pour les vols transcontinentaux, augmentant la fréquentation des aéroports européens et asiatiques.",
+            "effet_en": "This deal may boost demand for transcontinental flights, increasing traffic at European and Asian airports.",
+            "effet_zh": "此优惠可能刺激跨大陆航班需求，增加欧洲和亚洲机场的客流量。",
             "hausse": true
           },
           {
-            "secteur_fr": "Bourse technologique (NASDAQ)",
-            "secteur_en": "Tech stock index (NASDAQ)",
-            "secteur_zh": "科技股指数（纳斯达克）",
-            "effet_fr": "Les tensions institutionnelles pourraient peser sur les valeurs liées à la régulation et à la conformité, comme les géants du numérique.",
-            "effet_en": "Institutional tensions may weigh on stocks tied to regulation and compliance, such as major tech firms.",
-            "effet_zh": "制度紧张可能影响与监管和合规相关的股票，如大型科技公司。",
-            "hausse": false
+            "secteur_fr": "Tourisme international",
+            "secteur_en": "International tourism",
+            "secteur_zh": "国际旅游",
+            "effet_fr": "Les tarifs attractifs pourraient attirer davantage de visiteurs en Chine, dynamisant les secteurs hôtelier et culturel, mais aussi augmentant la pression sur les ressources locales.",
+            "effet_en": "Affordable fares may lure more visitors to China, boosting hospitality and cultural sectors but also straining local resources.",
+            "effet_zh": "吸引力强的票价可能吸引更多游客前往中国，带动酒店和文化行业发展，但也增加了对当地资源的压力。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-11-14T18:40:11.366370"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-01T18:40:50.641917"
+      },
       {
         "id": "chine_786746",
         "titre": "Graines de melon anciennes révèlent secrets",
@@ -3706,68 +3765,68 @@
           }
         ],
         "created_at": "2026-11-12T12:12:40.742753"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_313568",
-        "titre": "NVIDIA : 1,2T$ de puces vendues via réseau Huang",
-        "titre_en": "NVIDIA: $7B chips sold via Huang network",
-        "titre_zh": "NVIDIA：1.2万亿日元芯片疑似经黄网络出口",
-        "titre_ru": "Нелегальные поставки чипов NVIDIA в Китай из-за скандала с нелояльностью CEO",
-        "titre_fa": "شایعه انتقال غیرقانونی چیپ‌های انویدیا به چین به دلیل رابطه غیرقانونی مدیرعامل",
-        "titre_ar": "تسليم غير شرعي لشاشات نفيديا للصين بسبب علاقة غير شرعية لرئيس التنفيذي",
-        "titre_original": "ジェンスン・フアンCEOの不倫関係を利用して1兆円分以上のNVIDIA製半導体が中国に出荷されていた疑い",
-        "resume": "L’ex-CEO de NVIDIA, Jensen Huang, accusé d’espionnage par les États-Unis, aurait permis via son réseau personnel l’exportation illégale de 75 milliards de dollars de puces vers la Chine. Cette affaire révèle des failles dans la surveillance des exportations technologiques sensibles et des tensions géopolitiques croissantes. Les autorités américaines enquêtent sur d’éventuels conflits d’intérêts et violations des lois sur les exportations.",
-        "resume_en": "NVIDIA’s ex-CEO Jensen Huang, accused of espionage by the U.S., allegedly enabled the illegal export of $75 billion worth of chips to China through his personal network. The case exposes flaws in monitoring sensitive tech exports and escalating geopolitical tensions. U.S. authorities investigate potential conflicts of interest and export law violations.",
-        "resume_zh": "NVIDIA前CEO黄仁勋因被美国指控为间谍，疑似通过个人关系网络非法将价值750亿美元的芯片出口到中国。此案揭露了对敏感技术出口监管的漏洞，以及中美之间日益升级的地缘政治紧张局势。美国当局正调查可能的利益冲突和出口法违规问题。",
-        "resume_ru": "Женщина, обвиняемая в шпионаже в пользу Китая, якобы использовала отношения с CEO NVIDIA Дженсеном Хуаном для незаконной поставки чипов на сумму более 75 млрд долларов (около 1,2 трлн рублей) с 2023 года. Скандал связан с нелояльностью Хуана к американским властям. Информация о масштабах сделок стала известна после раскрытия связи между ними. Это может повлиять на отношения США и Китая в сфере технологий.",
-        "resume_fa": "زن متهم به جاسوسی برای چین، به احتمال زیاد از رابطه با مدیرعامل انویدیا، جنسن هوانگ، برای انتقال غیرقانونی چیپ‌ها به ارزش بیش از ۷۵ میلیارد دلار (تقریباً ۱٫۲ تریلیون یوان) از سال ۲۰۲۳ استفاده کرده‌است. این اسکاندال با عدم وفاداری هوانگ به مقامات آمریکایی مرتبط است. اطلاعات مربوط به حجم این معامله پس از افشای رابطه بین آن‌ها آشکار شد. این ممکن است بر روابط آمریکا و چین در زمینه فناوری تأثیر بگذارد.",
-        "resume_ar": "امرأة متهمة بالجساسة لصالح الصين، قد استغلت علاقتها برئيس تنفيذي نفيديا جينسن هوانغ لتسليم غير شرعي لشاشات بقيمة أكثر من 75 مليار دولار (حوالي 1.2 تريليون يوان) منذ عام 2023. هذا الفضيحة مرتبطة بعدم الولاء لهوانغ تجاه السلطات الأمريكية. تم الكشف عن تفاصيل هذه المعاملات بعد الكشف عن علاقتهما. قد يؤثر هذا على العلاقات بين الولايات المتحدة والصين في مجال التكنولوجيا.",
-        "analyse_detaillee": "Cette affaire s’inscrit dans un contexte de guerre technologique sino-américaine, où les puces avancées sont devenues un enjeu stratégique majeur. Les causes profondes incluent la corruption potentielle au sein des entreprises technologiques et l’absence de contrôles stricts sur les réseaux personnels des dirigeants. À court terme, cela pourrait accélérer les restrictions américaines sur les exportations vers la Chine, tandis que Pékin pourrait renforcer ses propres capacités de production locale. Les perspectives à long terme dépendent de la capacité des États-Unis à réformer leurs lois sur les exportations et à surveiller les conflits d’intérêts au sein des entreprises. Les acteurs clés—Washington, Pékin et les géants tech comme NVIDIA—seront sous pression pour éviter des sanctions supplémentaires.",
-        "analyse_en": "This case falls within the context of a U.S.-China tech war, where advanced chips are a critical strategic asset. Root causes include potential corporate corruption and lax oversight of executives’ personal networks. Short-term, this may accelerate U.S. export restrictions to China, while Beijing could boost its domestic production capabilities. Long-term prospects hinge on Washington’s ability to reform export laws and monitor corporate conflicts of interest. Key actors—Washington, Beijing, and tech giants like NVIDIA—will face pressure to avoid further sanctions.",
-        "analyse_zh": "此案发生在中美科技战背景下，高级芯片已成为关键战略资产。深层原因包括企业内部潜在腐败和对高管个人网络监管不足。短期内，美国可能加速对华芯片出口限制，而北京则可能加快本土生产能力建设。长期前景取决于华盛顿改革出口法规和监管企业利益冲突的能力。关键利益相关者—华盛顿、北京和NVIDIA等科技巨头—将面临避免进一步制裁的压力。",
-        "analyse_ru": "Скандал подрывает доверие к NVIDIA и её руководству, особенно после обвинений в нелояльности. Это может усилить давление США на китайские компании, обвиняя их в нечестной конкуренции. Для Китая это повод для ужесточения контроля над технологическими импортами. С другой стороны, это может стать поводом для пересмотра американских санкций против китайских технологических гигантов. Перспективы: возможное ужесточение экспортных ограничений и поиск альтернативных поставщиков чипов.",
-        "analyse_fa": "این اسکاندال اعتماد به شرکت انویدیا و مدیریت آن را زیر سؤال می‌برد، به ویژه پس از اتهامات عدم وفاداری. این می‌تواند فشار ایالات متحده بر شرکت‌های چینی را افزایش دهد و آن‌ها را متهم به رقابت نامنصفانه کند. برای چین این یک فرصت برای تشدید کنترل بر واردات فناوری است. از سوی دیگر، این می‌تواند باعث بازبینی مجدد تحریم‌های آمریکایی علیه جایانت‌های فناوری چین شود. چشم‌انداز: احتمالاً تشدید محدودیت‌های صادراتی و جستجوی تأمین‌کنندگان جایگزین چیپ‌ها.",
-        "analyse_ar": "يعد هذا الفضيحة تهديدًا للثقة في شركة نفيديا وإدارتها، خاصة بعد من التهم بعدم الولاء. قد يزيد هذا من الضغط الأمريكي على الشركات الصينية ويتهمها بالتنافس غير العادل. بالنسبة للصين، هذا فرصة لتشديد السيطرة على واردات التكنولوجيا. من ناحية أخرى، قد يؤدي هذا إلى إعادة النظر في العقوبات الأمريكية ضد عملاء التكنولوجيا الصينيين. الآفاق: من المحتمل زيادة القيود على الصادرات والبحث عن موردين بدائل لشاشات.",
+        "id": "russie_676290",
+        "titre": "Pologne prête à aider militairement les pays baltes sans l’OTAN",
+        "titre_en": "Poland ready to aid Baltics militarily even without NATO",
+        "titre_zh": "波兰准备不依赖北约援助波罗的海国家",
+        "titre_ru": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
+        "titre_fa": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
+        "titre_ar": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
+        "titre_original": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
+        "resume": "Deux hauts responsables polonais ont confirmé à un média local que leur pays interviendrait militairement si l’un des États baltes était menacé, même en l’absence d’une demande formelle de l’OTAN. Cette déclaration reflète une volonté croissante de la Pologne de jouer un rôle de leader régional en matière de sécurité. Les tensions géopolitiques avec la Russie restent le contexte sous-jacent de cette posture défensive.",
+        "resume_en": "Two senior Polish officials confirmed to a local outlet that Poland would intervene militarily if any Baltic state were threatened, even without a formal NATO request. This shows Poland’s growing willingness to take a regional security leadership role. Underlying this stance is the ongoing geopolitical tension with Russia.",
+        "resume_zh": "两名波兰高级官员向当地媒体确认，波兰将在没有北约正式请求的情况下，如果波罗的海国家之一受到威胁，将出兵干预。这反映了波兰在安全领域加强区域领导力的意愿。背后的背景是波兰与俄罗斯之间持续的地缘政治紧张局势。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La Pologne adopte une posture de sécurité proactive dans un contexte de montée des tensions avec la Russie, notamment depuis l’invasion de l’Ukraine. Les enjeux incluent la stabilité régionale des pays baltes, dépendants de l’OTAN mais aussi de l’engagement polonais. Les causes profondes sont liées à l’expansionnisme russe et à la volonté de l’UE de renforcer ses alliances orientales. À court terme, cette annonce renforce la dissuasion face à Moscou et pourrait inciter d’autres pays à suivre cet exemple. À moyen terme, cela pourrait redéfinir les dynamiques de sécurité en Europe de l’Est. Long terme, cela dépendra de l’évolution de la guerre en Ukraine et de la cohésion transatlantique. Les acteurs clés sont la Pologne, les pays baltes, l’OTAN et la Russie, dont les manœuvres militaires restent une variable majeure.",
+        "analyse_en": "Poland is adopting a proactive security stance amid rising tensions with Russia, particularly since the Ukraine invasion. The stakes include the stability of the Baltic states, which rely on NATO but also on Polish engagement. Root causes stem from Russian expansionism and the EU’s push to strengthen Eastern alliances. Short-term, this announcement strengthens deterrence against Moscow and may prompt other countries to follow suit. Medium-term, it could redefine security dynamics in Eastern Europe. Long-term prospects depend on the evolution of the Ukraine war and transatlantic cohesion. Key actors include Poland, the Baltic states, NATO, and Russia, whose military maneuvers remain a major variable.",
+        "analyse_zh": "波兰在俄罗斯入侵乌克兰后采取了积极的安全立场，特别是在东欧地区。主要影响包括波罗的海国家的稳定性，这些国家依赖北约但也依赖波兰的参与。深层原因在于俄罗斯的扩张主义和欧盟加强东部盟友的意愿。短期内，这一宣布增强了对莫斯科的遏制力，可能鼓励其他国家效仿。中期内，这可能重新定义东欧的安全动态。长期前景取决于乌克兰战争的发展和跨大西洋合作的凝聚力。关键参与方包括波兰、波罗的海国家、北约和俄罗斯，后者的军事演习仍然是一个主要变量。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
         "categorie": "Géopolitique",
-        "source": "Livedoor.com",
-        "url": "https://news.livedoor.com/article/detail/32788808/",
-        "image": "https://image.news.livedoor.com/newsimage/stf/d/2/d21ca_88_08010a32c5b8b5c9b3933d9a7ccd501b.jpg",
-        "date": "2026-11-11",
-        "pays": "chine",
+        "source": "POLITICO.eu",
+        "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/",
+        "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=675,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/30/GettyImages-2290054511-scaled.jpg",
+        "date": "2026-11-30",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▼ Marché des semi-conducteurs chinois",
-            "hausse": false
+            "label": "▲ Défense et sécurité nationale",
+            "hausse": true
           },
           {
-            "label": "▼ Bourse des entreprises technologiques américaines",
-            "hausse": false
+            "label": "▲ Assurance contre les risques géopolitiques",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des semi-conducteurs chinois",
-            "secteur_en": "Chinese semiconductor market",
-            "secteur_zh": "",
-            "effet_fr": "La confiance des investisseurs pourrait s’effriter en raison des risques géopolitiques accrus et des possibles sanctions américaines ciblant les acteurs locaux.",
-            "effet_en": "Investor confidence may erode due to heightened geopolitical risks and potential U.S. sanctions targeting local players.",
-            "effet_zh": "投资者信心可能因地缘政治风险上升和美国可能对本土企业实施制裁而受损。",
-            "hausse": false
+            "secteur_fr": "Défense et sécurité nationale",
+            "secteur_en": "National defense and security",
+            "secteur_zh": "国家防御和安全",
+            "effet_fr": "L’annonce polonaise pourrait stimuler les budgets militaires des pays baltes et renforcer les contrats d’armement avec des entreprises européennes.",
+            "effet_en": "Poland’s announcement may spur military budgets in the Baltics and strengthen arms contracts with European firms.",
+            "effet_zh": "波兰的宣布可能刺激波罗的海国家的军事预算，并加强与欧洲军工企业的武器合同。",
+            "hausse": true
           },
           {
-            "secteur_fr": "Bourse des entreprises technologiques américaines",
-            "secteur_en": "U.S. tech company stock market",
-            "secteur_zh": "",
-            "effet_fr": "Les actions de sociétés comme NVIDIA ou AMD pourraient subir des corrections en Bourse en raison des risques juridiques et réglementaires accrus liés aux exportations.",
-            "effet_en": "Stocks of companies like NVIDIA or AMD may face corrections due to heightened legal and regulatory risks tied to exports.",
-            "effet_zh": "NVIDIA或AMD等公司股票可能因出口相关的法律和监管风险上升而下跌。",
-            "hausse": false
+            "secteur_fr": "Assurance contre les risques géopolitiques",
+            "secteur_en": "Geopolitical risk insurance",
+            "secteur_zh": "地缘政治风险保险",
+            "effet_fr": "Les entreprises opérant dans la région pourraient voir leurs primes d’assurance augmenter en raison de l’escalade des tensions, limitant les investissements directs.",
+            "effet_en": "Companies operating in the region may face higher insurance premiums due to escalating tensions, curbing direct investments.",
+            "effet_zh": "地区内的企业可能因紧张局势升级而面临更高的保险费率，限制直接投资。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-11-12T03:37:44.421919"
-      }
-    ],
-    "russie": [
+        "created_at": "2026-12-01T18:40:50.641907"
+      },
       {
         "id": "russie_671829",
         "titre": "38 000 enfants ukrainiens déplacés vers Russie",
@@ -4888,65 +4947,6 @@
           }
         ],
         "created_at": "2026-11-14T12:03:11.641027"
-      },
-      {
-        "id": "russie_590370",
-        "titre": "Malaisie enquête sur détournement de puces AI",
-        "titre_en": "Malaysia probes AI chip diversion",
-        "titre_zh": "马来西亚调查AI芯片转移案",
-        "titre_ru": "Малайзия расследует дочернюю компанию Megaspeed на предмет возможного хищения чипов AI",
-        "titre_fa": "مالزی بررسی زیرمجموعه مگاسپید را برای احتمال سرقت چیپ‌های هوش مصنوعی آغاز کرده‌است",
-        "titre_ar": "تستقصي ماليزيا لشركة سبيد ماتريكس التابعة لمجموعة ميجاسبيد حول احتمال سرقة شips الذكاء الاصطناعي",
-        "titre_original": "Malaysia says probing Megaspeed subsidiary over possible AI chip diversion",
-        "resume": "La Malaisie enquête sur une filiale de Megaspeed, basée à Singapour, pour suspicion de détournement de puces à intelligence artificielle dans ses data centers. Cette affaire pourrait avoir des implications régionales et technologiques.",
-        "resume_en": "Malaysia is investigating a Megaspeed subsidiary for suspected AI chip diversion in its data centers. This case may have regional and technological implications.",
-        "resume_zh": "马来西亚正调查新加坡云计算公司Megaspeed的子公司，涉嫌在数据中心转移AI芯片。此案可能具有地区和技术影响。",
-        "resume_ru": "SpeedMatrix, дочерняя компания сингапурской компании Megaspeed, арендует центры данных в Малайзии. Власти страны начали расследование возможного хищения чипов для технологий искусственного интеллекта. Это вызвало обеспокоенность в технологическом сообществе.",
-        "resume_fa": "سبید ماتریکس، زیرمجموعه‌ای از شرکت مگاسپید سنگاپور، در مراکز داده مالزی مستقر است. مقامات این کشور بررسی احتمالی سرقت چیپ‌های مربوط به فناوری هوش مصنوعی را آغاز کرده‌اند. این موضوع نگرانی در جامعه فناوری ایجاد کرده‌است.",
-        "resume_ar": "سبيد ماتريكس، شركة تابعة لمجموعة ميجاسبيد في سنغافورة، تستأجر مراكز بيانات في ماليزيا. بدأت السلطات في البلاد تحقيقًا حول احتمال سرقة شيبات الذكاء الاصطناعي. هذا الأمر أثار قلق المجتمع التكنولوجي.",
-        "analyse_detaillee": "Cette affaire survient dans un contexte de rivalité technologique croissante entre la Chine, les États-Unis et la Russie, avec des tensions sur les semi-conducteurs. Les enjeux incluent la sécurité des infrastructures critiques et la protection des technologies sensibles. Les causes profondes sont liées à la guerre commerciale en Asie du Sud-Est et à la recherche de puces alternatives aux États-Unis. À court terme, cela pourrait entraîner des contrôles accrus sur les exportations de technologies vers la Russie. À moyen terme, cela pourrait accélérer les investissements dans les puces locales en Malaisie et en Asie du Sud-Est. Long terme, cela pourrait redéfinir les chaînes d’approvisionnement régionales et renforcer les alliances technologiques entre pays non-alignés. Les acteurs clés sont le gouvernement malaisien, les fournisseurs de semi-conducteurs et les entreprises de cloud computing comme Megaspeed.",
-        "analyse_en": "This case occurs amid growing tech rivalry between China, the U.S., and Russia, with semiconductor tensions. Key stakes involve the security of critical infrastructure and protection of sensitive tech. Root causes stem from Southeast Asia’s trade war and the search for non-U.S. chip alternatives. Short-term, this may lead to stricter export controls on tech to Russia. Medium-term, it could accelerate local chip investments in Malaysia and Southeast Asia. Long-term, it may redefine regional supply chains and strengthen tech alliances among non-aligned countries. Key actors include the Malaysian government, semiconductor suppliers, and cloud computing firms like Megaspeed.",
-        "analyse_zh": "此案发生在中美俄技术竞争加剧背景下，半导体领域紧张局势严重。主要影响在于关键基础设施安全和敏感技术保护。深层原因在于东南亚贸易战和寻找非美半导体替代品。短期内，这可能导致对俄罗斯技术出口的更严格控制。中期内，可能加速马来西亚和东南亚本地芯片投资。长期前景可能重塑地区供应链，加强非对齐国家之间的技术同盟。关键角色包括马来西亚政府、半导体供应商和云计算企业如Megaspeed。",
-        "analyse_ru": "Расследование связано с растущими опасениями по поводу кибербезопасности и возможных утечек технологий, особенно в области искусственного интеллекта, которые могут иметь стратегическое значение для многих стран. Малайзия, как страна с развивающейся инфраструктурой данных, становится мишенью для подобных инцидентов, что может подорвать доверие инвесторов. Это также может повлиять на репутацию Megaspeed и других международных компаний, работающих в регионе. В то же время, эксперты отмечают, что подобные случаи требуют усиления международного сотрудничества в области кибербезопасности. Перспективы развития ситуации зависят от результатов расследования и мер, которые будут приняты для предотвращения подобных инцидентов в будущем.",
-        "analyse_fa": "این بررسی مربوط به نگرانی‌های افزایش‌یافته در مورد امنیت سایبری و احتمال نشت فناوری‌ها، به ویژه در زمینه هوش مصنوعی است که می‌تواند برای بسیاری از کشورها دارای اهمیت استراتژیک باشد. مالزی، به عنوان یک کشور با زیرساخت داده‌های در حال توسعه، به هدف این گونه حوادث تبدیل شده‌است، که می‌تواند اعتماد سرمایه‌گذاران را زیر سؤال ببرد. این همچنین می‌تواند بر شهرت مگاسپید و سایر شرکت‌های بین‌المللی فعال در منطقه تأثیر بگذارد. از سوی دیگر، تحلیلگران معتقدند که چنین مواردی نیاز به تقویت همکاری بین‌المللی در زمینه امنیت سایبری دارند. آینده این وضعیت به نتایج بررسی و اقدامات پیشگیرانه‌ای که برای جلوگیری از این گونه حوادث در آینده انجام می‌شود، بستگی دارد.",
-        "analyse_ar": "يستقصي هذا مرتبط بقلق متزايد بشأن أمن المعلومات والاحتمال الهروب من تقنيات الذكاء الاصطناعي، والتي قد تكون ذات أهمية استراتيجية للعديد من البلدان. ماليزيا، كبلد مع بنية تحتية بيانات في طور التطوير، تصبح هدفًا لهذه الحوادث، ما قد يضعف ثقة المستثمرين. هذا أيضًا قد يؤثر على سمعة ميجاسبيد وشركات دولية أخرى تعمل في المنطقة. من ناحية أخرى، يشير المحللون إلى أن مثل هذه الحالات تتطلب تعزيز التعاون الدولي في مجال أمن المعلومات. مستقبل هذه الحالة يعتمد على نتائج التحقيق وأجراءات الوقاية التي ستتخذ لمنع مثل هذه الحوادث في المستقبل.",
-        "categorie": "Technologie et sécurité",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/asia/malaysia-probe-megaspeed-speedmatrix-ai-alice-huang-nvidia-6548491",
-        "image": "https://dam.mediacorp.sg/image/upload/s--PlzCjscJ--/c_crop,h_576,w_1024,x_0,y_53/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/10/000_d6zd2ke.jpg?itok=MAkHQOvv",
-        "date": "2026-11-13",
-        "pays": "russie",
-        "badges": [
-          {
-            "label": "▲ Marché des semi-conducteurs en Asie du Sud-Est",
-            "hausse": true
-          },
-          {
-            "label": "▲ Cybersécurité des data centers asiatiques",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché des semi-conducteurs en Asie du Sud-Est",
-            "secteur_en": "Southeast Asia semiconductor market",
-            "secteur_zh": "东南亚半导体市场",
-            "effet_fr": "Cette affaire pourrait déclencher une hausse des investissements dans les usines de fabrication locales pour réduire la dépendance aux puces étrangères.",
-            "effet_en": "This case may trigger increased investments in local fabrication plants to reduce reliance on foreign chips.",
-            "effet_zh": "此案可能刺激对本地制造厂的投资，减少对外国芯片的依赖。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Cybersécurité des data centers asiatiques",
-            "secteur_en": "Asian data center cybersecurity",
-            "secteur_zh": "亚洲数据中心网络安全",
-            "effet_fr": "Les soupçons de détournement pourraient inciter les opérateurs à renforcer leurs protocoles de sécurité et auditer leurs partenaires technologiques.",
-            "effet_en": "Suspicions of diversion may prompt operators to strengthen security protocols and audit tech partners.",
-            "effet_zh": "转移嫌疑可能促使运营商加强安全协议并审计技术合作伙伴。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-11-14T05:00:06.689367"
       }
     ],
     "iran": [
@@ -6134,63 +6134,123 @@
   },
   "politique": [
     {
-      "id": "pol_env_520538",
-      "titre": "Polluants éternels : Rhône contaminé près glacier",
-      "titre_en": "Forever chemicals found in Rhône near glacier",
-      "titre_zh": "永久性污染物在罗讷河冰川脚下湖中发现",
-      "titre_ru": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
-      "titre_fa": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
-      "titre_ar": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
-      "titre_original": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
-      "resume": "L’aventurier Rémi Camus a exploré le Rhône de la source à l’embouchure en 2023 pour échantillonner les PFAS, des polluants persistants surnommés ‘substances éternelles’. Son documentaire révèle des concentrations inquiétantes dans un lac alpin, soulignant l’ampleur de la contamination industrielle. Ces résultats interrogent sur l’absence de régulation efficace malgré les alertes scientifiques.",
-      "resume_en": "Adventurer Rémi Camus sampled PFAS along the Rhône River from its glacier source to the sea in 2023, uncovering alarming concentrations in an alpine lake. His documentary highlights industrial pollution’s persistence despite scientific warnings. The findings raise questions about regulatory failures and long-term ecological risks.",
-      "resume_zh": "探险家雷米·卡穆斯2023年沿罗讷河从冰川源头至入海口采样，发现湖泊中含有高浓度的永久性污染物PFAS。纪录片揭示工业污染的严重性，尽管科学警告已久，但监管缺失依然严重。结果引发对生态长期风险和监管不力的质疑。",
+      "id": "pol_femmes_306454",
+      "titre": "Féminicide aux États-Unis : choc à Seyssel",
+      "titre_en": "US Feminicide Shock in Seyssel Village",
+      "titre_zh": "美国杀妻案震惊萨塞勒村",
+      "titre_ru": "Haute-Savoie. Accusé de féminicide aux États-Unis : « C’est terrible ce qu’il a fait », le village natal de Seyssel de Terry choqué",
+      "titre_fa": "Haute-Savoie. Accusé de féminicide aux États-Unis : « C’est terrible ce qu’il a fait », le village natal de Seyssel de Terry choqué",
+      "titre_ar": "Haute-Savoie. Accusé de féminicide aux États-Unis : « C’est terrible ce qu’il a fait », le village natal de Seyssel de Terry choqué",
+      "titre_original": "Haute-Savoie. Accusé de féminicide aux États-Unis : « C’est terrible ce qu’il a fait », le village natal de Seyssel de Terry choqué",
+      "resume": "Terry K., 21 ans, originaire de Seyssel (Haute-Savoie), a poignardé son ex-petite amie aux États-Unis le 24 novembre. Son village natal, où ses parents résident, est sous le choc face à cette violence conjugale. L’affaire révèle des tensions persistantes liées aux violences faites aux femmes, même dans des milieux apparentés discrets.",
+      "resume_en": "Terry K., 21, from Seyssel (Haute-Savoie), stabbed his ex-girlfriend in the US on November 24. His hometown, where his parents live, is shocked by this domestic violence case. The incident highlights ongoing tensions around gender-based violence, even in seemingly quiet communities.",
+      "resume_zh": "21岁的特里·K来自萨塞勒村（上萨瓦省），在11月24日于美国刺杀前女友。其家乡和父母居住地因这一家庭暴力案件而震惊。此事件凸显了即使在看似安静的社区，针对女性的暴力问题依然严峻。",
       "resume_ru": "",
       "resume_fa": "",
       "resume_ar": "",
-      "analyse_detaillee": "Les PFAS, utilisés depuis les années 1950 dans les industries chimiques et textiles, sont aujourd’hui détectés dans 97% des échantillons d’eau douce mondiaux, selon l’OMS. Leur persistance dans l’environnement (demi-vie de 1 000 ans) et leur bioaccumulation dans la chaîne alimentaire en font un enjeu sanitaire majeur, notamment pour les populations riveraines du Rhône. Les causes profondes incluent le manque de traçabilité des filières industrielles et l’absence de normes européennes contraignantes avant 2023. À court terme, ces polluants menacent la biodiversité alpine et la qualité de l’eau potable pour 10 millions de personnes. À moyen terme, les coûts de dépollution pourraient dépasser 10 milliards d’euros en Europe, selon l’ADEME. Long terme, sans action, ces substances pourraient contaminer durablement les sols et les nappes phréatiques. Les acteurs industriels, comme les fabricants de textiles ou de mousses anti-incendie, minimisent leur responsabilité, tandis que les ONG réclament un moratoire immédiat. L’État français, bien que conscient du problème, peine à coordonner les acteurs locaux et nationaux.",
-      "analyse_en": "PFAS, used since the 1950s in chemical and textile industries, are now found in 97% of global freshwater samples, per WHO. Their persistence (1,000-year half-life) and bioaccumulation pose major health risks, particularly for Rhône River communities. Root causes include industrial supply chain opacity and lack of binding EU regulations until 2023. Short-term, these pollutants threaten alpine biodiversity and drinking water for 10 million people. Medium-term, cleanup costs could exceed €10 billion in Europe, per ADEME. Long-term, without action, PFAS may permanently contaminate soils and groundwater. Industrial actors, including textile and fire-fighting foam manufacturers, downplay their liability, while NGOs demand an immediate moratorium. The French government, though aware, struggles to coordinate local and national stakeholders.",
-      "analyse_zh": "PFAS自上世纪50年代开始在化工和纺织行业广泛使用，目前已在全球97%的淡水样本中被检出，世界卫生组织警告其半衰期长达1000年，且在食物链中富集。罗讷河流域居民面临严重健康风险，根本原因在于工业供应链缺乏透明度和欧盟缺乏强制性法规（直到2023年）。短期内，这些污染物威胁到阿尔卑斯生物多样性和1000万人的饮用水安全。中期内，欧洲的去污成本可能超过100亿美元，根据法国环境署估计。长期来看，若不采取措施，PFAS将持续污染土壤和地下水。工业企业如纺织品和消防泡沫生产商回避责任，而环保组织要求立即禁令。法国政府虽然意识到问题，但协调地方和国家利益主体存在困难。",
+      "analyse_detaillee": "Ce féminicide s’inscrit dans une série de violences conjugales aux États-Unis, où les armes blanches sont souvent utilisées dans des crimes passionnels. Les causes profondes incluent la banalisation de la violence masculine, l’isolement des victimes et un manque de suivi psychologique pour les jeunes hommes en crise. À court terme, le village de Seyssel pourrait voir une mobilisation locale contre les violences faites aux femmes, tandis que les associations françaises pourraient intensifier leurs campagnes de sensibilisation. À moyen terme, cette affaire pourrait relancer les débats sur la prévention des violences conjugales et la coopération transfrontalière entre la France et les États-Unis. Long terme, une prise de conscience collective est nécessaire pour briser le silence autour de ces actes. Les acteurs locaux (mairie, associations) et nationaux (État, ONG) devront coordonner leurs efforts pour protéger les victimes et éduquer les jeunes générations.",
+      "analyse_en": "This femicide fits into a series of domestic violence cases in the US, where bladed weapons are often used in crimes of passion. Root causes include the normalization of male violence, victim isolation, and lack of psychological support for troubled young men. Short-term, Seyssel’s village may see local mobilization against gender-based violence, while French associations could intensify awareness campaigns. Medium-term, this case could reignite debates on domestic violence prevention and cross-border cooperation between France and the US. Long-term, societal awareness is needed to break the silence around such acts. Local (municipality, NGOs) and national (government, NGOs) actors must coordinate to protect victims and educate future generations.",
+      "analyse_zh": "此案属于美国家庭暴力系列事件之一，其中白刃武器常见于激情犯罪中。深层原因包括男性暴力的常态化、受害者的孤立以及对情绪失控青年缺乏心理支持。短期内，萨塞勒村可能会发起针对女性暴力的当地动员，法国非政府组织可能加强宣传活动。中期内，此案可能重新引发法国和美国关于预防家庭暴力和跨境合作的讨论。长期来看，社会需要提高对这些暴力行为的认知，打破沉默。当地（市政府、NGO）和国家（政府、NGO）的各方必须协同努力，保护受害者并教育下一代。",
       "analyse_ru": "",
       "analyse_fa": "",
       "analyse_ar": "",
-      "categorie": "Environnement et Santé Publique",
-      "source": "20 Minutes",
-      "url": "https://www.20minutes.fr/planete/4266085-20261129-plus-impressionnant-retrouver-pfas-lac-pied-glacier-rhone-lache-aventurier-remi-camus",
-      "image": "https://img.20mn.fr/V8I26okES0mrZxFV1Gtbjik/1444x920_l-aventurier-remi-camus-a-realise-des-prelevements-de-pfas-a-partir-du-glacier-du-rhone-jusqu-a-la-mediterrannee",
-      "date": "2026-11-29",
-      "pays": "pol_env",
+      "categorie": "Société",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/accuse-de-feminicide-aux-etats-unis-c-est-terrible-ce-qu-il-a-fait-le-village-natal-de-seyssel-de-terry-choque",
+      "image": "https://cdn-s-www.ledauphine.com/images/1DCF98B8-104D-419D-99FD-F60D6354B582/MF_contenu/accuse-de-feminicide-aux-etats-unis-c-est-terrible-ce-qu-il-a-fait-le-village-natal-de-terry-choque-1796062631.jpg",
+      "date": "2026-11-30",
+      "pays": "pol_femmes",
       "badges": [
         {
-          "label": "▼ Industrie chimique (fabricants de PFAS)",
-          "hausse": false
+          "label": "▲ Assurances responsabilité civile (RC)",
+          "hausse": true
         },
         {
-          "label": "▲ Assurance environnementale (polices pollution)",
+          "label": "▲ Fonds de prévention des violences conjugales",
           "hausse": true
         }
       ],
       "impact_marches": [
         {
-          "secteur_fr": "Industrie chimique (fabricants de PFAS)",
-          "secteur_en": "Chemical industry (PFAS manufacturers)",
-          "secteur_zh": "化学工业（PFAS生产商）",
-          "effet_fr": "Les fabricants de PFAS voient leur réputation et leur valeur boursière érodées face aux pressions réglementaires croissantes et aux boycotts citoyens.",
-          "effet_en": "PFAS manufacturers face declining stock values and reputational damage due to rising regulations and public boycotts.",
-          "effet_zh": "PFAS生产商因监管压力和公众抵制而面临股价下跌和声誉损害。",
-          "hausse": false
+          "secteur_fr": "Assurances responsabilité civile (RC)",
+          "secteur_en": "Civil liability insurance (CLI)",
+          "secteur_zh": "民事责任保险（RC）",
+          "effet_fr": "Les assureurs pourraient voir une hausse des réclamations liées aux violences conjugales et aux négligences parentales, impactant les primes et les couvertures.",
+          "effet_en": "Insurers may face increased claims related to domestic violence and parental neglect, affecting premiums and coverage.",
+          "effet_zh": "保险公司可能面临因家庭暴力和家长疏忽导致的理赔增加，影响保费和保障范围。",
+          "hausse": true
         },
         {
-          "secteur_fr": "Assurance environnementale (polices pollution)",
-          "secteur_en": "Environmental insurance (pollution policies)",
-          "secteur_zh": "环境保险（污染险）",
-          "effet_fr": "Les assureurs environnementaux augmentent les primes pour couvrir les risques liés aux PFAS, rendant les coûts de conformité prohibitifs pour les PME.",
-          "effet_en": "Environmental insurers hike premiums to cover PFAS-related risks, making compliance costs prohibitive for SMEs.",
-          "effet_zh": "环境保险公司提高PFAS相关风险保费，使中小企业的合规成本难以承受。",
+          "secteur_fr": "Fonds de prévention des violences conjugales",
+          "secteur_en": "Domestic violence prevention funds",
+          "secteur_zh": "家庭暴力预防基金",
+          "effet_fr": "Les budgets alloués à la prévention pourraient être réévalués à la hausse pour répondre à l’urgence des cas similaires et renforcer les dispositifs d’accompagnement.",
+          "effet_en": "Funds allocated to prevention may be reassessed upward to address the urgency of similar cases and strengthen support mechanisms.",
+          "effet_zh": "用于预防的预算可能会被重新评估上调，以应对类似案件的紧急情况并加强支持措施。",
           "hausse": true
         }
       ],
-      "created_at": "2026-12-01T01:07:30.575616",
+      "created_at": "2026-12-01T18:42:11.434648",
+      "sous_categorie": "femmes"
+    },
+    {
+      "id": "pol_env_473326",
+      "titre": "Agriculture : pesticides et enjeux écologiques",
+      "titre_en": "Agriculture: Pesticides and Ecological Stakes",
+      "titre_zh": "农业：农药与生态挑战",
+      "titre_ru": "Bulletin de veille - Novembre 2026",
+      "titre_fa": "Bulletin de veille - Novembre 2026",
+      "titre_ar": "Bulletin de veille - Novembre 2026",
+      "titre_original": "Bulletin de veille - Novembre 2026",
+      "resume": "Le bulletin de novembre 2026 aborde les multinationales de l’agriculture intensive et leurs impacts environnementaux, notamment via l’usage des pesticides. Il souligne les limites maximales de résidus et les zones de non-traitement pour protéger les écosystèmes. Une agence fédérale est présentée comme acteur clé dans la régulation de ce secteur controversé.",
+      "resume_en": "The November 2026 bulletin covers agribusiness multinationals and their environmental impacts, particularly through pesticide use. It highlights maximum residue limits and no-spray zones to protect ecosystems. A federal agency is presented as a key player in regulating this controversial sector.",
+      "resume_zh": "2026年11月的公告讨论了集约农业多国企业及其环境影响，特别是农药的使用。它强调了农药残留的最大限量和无喷洒区域以保护生态系统。一个联邦机构被介绍为该争议行业的关键监管者。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les multinationales de l’amont agricole dominent un secteur en tension entre productivité et durabilité, avec des pratiques souvent critiquées pour leur dépendance aux pesticides. Les enjeux principaux incluent la santé publique (exposition aux résidus) et la biodiversité (pollution des sols et de l’eau). Les causes profondes sont économiques : la pression sur les rendements et les subventions aux agriculteurs favorisent l’usage intensif de produits chimiques. À court terme, les restrictions réglementaires (comme les zones de non-traitement) pourraient réduire les marges des producteurs, tandis que les consommateurs verront une hausse des prix. À moyen terme, l’innovation (agriculture biologique, alternatives biotech) pourrait émerger, mais les lobbies agricoles résistent souvent aux changements. Long terme, une transition écologique est nécessaire, mais elle dépendra des politiques publiques et de la demande des marchés. Les acteurs clés sont les États (via les agences fédérales), les ONG environnementales et les coopératives agricoles, souvent tiraillées entre rentabilité et éthique.",
+      "analyse_en": "Agribusiness multinationals dominate a sector caught between productivity and sustainability, with practices often criticized for their reliance on pesticides. Key stakes include public health (exposure to residues) and biodiversity (soil and water pollution). Economic pressures—yield demands and farmer subsidies—drive intensive chemical use. Short-term, regulatory restrictions (like no-spray zones) may shrink producer margins while raising consumer prices. Medium-term, innovation (organic farming, biotech alternatives) could emerge, but agricultural lobbies often resist change. Long-term, an ecological transition is needed but depends on public policies and market demand. Key actors include governments (via federal agencies), environmental NGOs, and agricultural cooperatives, often torn between profitability and ethics.",
+      "analyse_zh": "农业多国企业主导着一个在产量与可持续性之间的行业，其依赖农药的做法常受批评。主要挑战包括公共卫生（农药残留暴露）和生物多样性（土壤和水体污染）。深层原因是经济压力：对产量的需求和对农民的补贴促进了化学品的过度使用。短期内，监管限制（如无喷洒区域）可能缩减生产者的利润边际，同时提高消费者价格。中期内，创新（有机农业、生物科技替代品）可能涌现，但农业利益集团通常抵制变革。长期来看，生态转型是必要的，但取决于公共政策和市场需求。关键利益相关者包括政府（通过联邦机构）、环保NGO和农业合作社，后者常在盈利与伦理之间犹豫不决。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "Gouv.fr",
+      "url": "https://agriculture.gouv.fr/bulletin-de-veille-novembre-2026",
+      "image": "https://loremflickr.com/800/450/pollution,environment",
+      "date": "2026-11-30",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▼ Marché des intrants agricoles (engrais, pesticides)",
+          "hausse": false
+        },
+        {
+          "label": "▲ Assurances agricoles (couverture risques climatiques)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Marché des intrants agricoles (engrais, pesticides)",
+          "secteur_en": "Agricultural inputs market (fertilizers, pesticides)",
+          "secteur_zh": "农业投入品市场（肥料、农药）",
+          "effet_fr": "Les restrictions sur les pesticides pourraient réduire la demande pour ces produits, entraînant une baisse des prix et une pression sur les fabricants.",
+          "effet_en": "Pesticide restrictions may reduce demand, leading to lower prices and pressure on manufacturers.",
+          "effet_zh": "农药限制可能减少市场需求，导致价格下降并对生产商造成压力。",
+          "hausse": false
+        },
+        {
+          "secteur_fr": "Assurances agricoles (couverture risques climatiques)",
+          "secteur_en": "Agricultural insurance (climate risk coverage)",
+          "secteur_zh": "农业保险（气候风险保障）",
+          "effet_fr": "Les aléas climatiques aggravés par les pratiques polluantes pourraient augmenter les sinistres, poussant les assureurs à réévaluer leurs tarifs et exclusions.",
+          "effet_en": "Climate disruptions worsened by polluting practices may spike claims, forcing insurers to reassess premiums and exclusions.",
+          "effet_zh": "由污染性农业实践加剧的气候灾害可能增加理赔，迫使保险公司重新评估保费和排除条款。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-01T18:42:11.434671",
       "sous_categorie": "environnement"
     },
     {
@@ -6491,66 +6551,6 @@
         }
       ],
       "created_at": "2026-11-23T00:01:47.336816",
-      "sous_categorie": "femmes"
-    },
-    {
-      "id": "pol_femmes_359250",
-      "titre": "Charleroi commémore 220 féminicides depuis 2017",
-      "titre_en": "Charleroi honors 220 femicides since 2017",
-      "titre_zh": "比利时夏洛莱纪念2017年以来220起杀妻案",
-      "titre_ru": "Гражданское собрание и выставка в Шарлеруа в память о 220 жертвах феминицида в Бельгии с 2017 года",
-      "titre_fa": "جمع عمومی و نمایشگاه در شارلروآ به یاد ۲۲۰ قربانی قتل زنان در بلژیک از سال ۲۰۱۷",
-      "titre_ar": "التجمع المدني والتعرض في شارلروا تكريما لـ220 ضحية قتل النساء في بلجيكا منذ 2017",
-      "titre_original": "Rassemblement citoyen et exposition à Charleroi en mémoire des 220 victimes de féminicide en Belgique depuis 2017",
-      "resume": "Un rassemblement citoyen et une exposition sous le signe du « Ruban Blanc » s’installent à Charleroi pour deux semaines, à partir de lundi. L’événement vise à sensibiliser à l’ampleur des féminicides en Belgique, avec 220 victimes recensées depuis 2017. Cette initiative, portée par des associations locales, s’inscrit dans une dynamique de mobilisation contre les violences faites aux femmes.",
-      "resume_en": "A citizen gathering and exhibition under the ‘White Ribbon’ banner will occupy Charleroi’s city center for two weeks, starting Monday. The event aims to raise awareness about the scale of femicides in Belgium, with 220 victims recorded since 2017. Led by local associations, this initiative is part of a broader movement against gender-based violence.",
-      "resume_zh": "夏洛莱市中心将于周一起举办为期两周的公民集会和白丝带展览，纪念2017年以来220起杀妻案。此活动旨在提高公众对比利时女性暴力犯罪的认识，由当地组织发起，属于反对性别暴力的运动之一。",
-      "resume_ru": "Платформа «Белый ленточный» организует в течение двух недель мероприятия в центре Шарлеруа, начиная с понедельника. Мероприятие посвящено памяти жертв насилия над женщинами. В рамках акции планируются выставки, лекции и дискуссии о проблеме феминицида.",
-      "resume_fa": "پلتفرم «نوار سفید» در طول دو هفته مرکز شهر شارلروآ را با شروع از یکشنبه فعال خواهد کرد. این رویداد به یاد ۲۲۰ قربانی قتل زنان در بلژیک از سال ۲۰۱۷ برگزار می‌شود. در این رویداد نمایشگاه‌ها، سخنرانی‌ها و بحث‌هایی در مورد این موضوع برگزار خواهد شد.",
-      "resume_ar": "سترت «الشريط الأبيض» ستنظم خلال أسبوعين في وسط شارلروا، ابتداء من الاثنين. هذا الحدث مخصص لتكريم 220 ضحية قتل النساء في بلجيكا منذ عام 2017. ستشمل فعاليات المعارضات والندوات والمحاضرات حول هذه المشكلة.",
-      "analyse_detaillee": "La Belgique, comme d’autres pays européens, affronte une crise persistante des féminicides, souvent sous-médiatisée malgré son caractère systémique. Les causes profondes incluent des inégalités structurelles, une culture du silence autour des violences conjugales et un manque de moyens pour les victimes. À court terme, l’exposition de Charleroi pourrait renforcer la pression politique pour des lois plus strictes, mais les résultats dépendront de l’engagement des institutions. À moyen terme, une prise de conscience accrue pourrait réduire les cas, mais les racines culturelles et économiques resteront un défi. À long terme, une approche globale (prévention, éducation, soutien aux victimes) serait nécessaire pour inverser la tendance. Les associations féministes jouent un rôle clé, tandis que l’État doit assumer sa responsabilité en renforçant les services publics.",
-      "analyse_en": "Belgium, like other European countries, faces an ongoing crisis of femicides, often underreported despite its systemic nature. Deep-rooted causes include structural inequalities, a culture of silence around domestic violence, and insufficient resources for victims. In the short term, Charleroi’s exhibition may increase political pressure for stricter laws, but outcomes will depend on institutional commitment. In the medium term, heightened awareness could reduce cases, but cultural and economic roots will remain challenges. Long-term, a comprehensive approach (prevention, education, victim support) would be needed to reverse the trend. Feminist associations play a key role, while the state must take responsibility by strengthening public services.",
-      "analyse_zh": "比利时与其他欧洲国家一样，面临持续的杀妻案危机，尽管其系统性问题严重，但往往被低估。深层原因包括结构性不平等、家庭暴力沉默文化以及对受害者支持不足。短期内，夏洛莱展览可能推动政府加强法律，但成效取决于机构承诺。中期内，公众意识提升可能减少案件，但文化和经济根源仍是障碍。长期来看，综合性解决方案（预防、教育、受害者援助）才能扭转局面。女性主义组织发挥关键作用，而政府必须通过加强公共服务承担责任。",
-      "analyse_ru": "Феминицид остаётся одной из самых острых социальных проблем в Бельгии, несмотря на усилия властей и общественных организаций. Акция в Шарлеруа призвана привлечь внимание к масштабу насилия и необходимости системных изменений. Организаторы надеются, что выставка и дискуссии станут платформой для обсуждения законопроектов и мер поддержки пострадавших. Однако критики отмечают, что подобные инициативы часто остаются разовыми, не влияя на долгосрочные реформы. Позиция властей остаётся противоречивой: с одной стороны, они поддерживают акции, с другой — затягивают с принятием жёстких законов против насилия.",
-      "analyse_fa": "قتل زنان همچنان یکی از مهم‌ترین مشکلات اجتماعی بلژیک است، در حالی که دولت و سازمان‌های اجتماعی تلاش می‌کنند این مشکل را حل کنند. این تجمع در شارلروآ سعی دارد توجه عمومی را به گستردگی خشونت و نیاز به تغییرات سیستماتیک جلب کند. سازمان‌دهندگان امیدوارند که نمایشگاه و بحث‌ها به عنوان پلتفرمی برای بحث در مورد طرح‌های قانونی و حمایت از قربانیان عمل کنند. اما منتقدان این اقدامات را یکباره و بی‌تاثیر بر اصلاحات بلندمدت می‌دانند. موضع دولت دوگانه است: از یک سو، این اقدامات را حمایت می‌کند، اما از سوی دیگر، در تصویب قوانین سختگیرانه علیه خشونت تأخیر می‌کند.",
-      "analyse_ar": "قتل النساء لا يزال من أكثر المشاكل الاجتماعية حدة في بلجيكا، رغم جهود الحكومة والمنظمات الاجتماعية. هذا التجمع في شارلروا يهدف إلى جذب الانتباه إلى نطاق العنف وتطلب التغييرات النظامية. ينوي المنظمة أن تكون المعارضات والندوات منصة للبحث في مشاريع القوانين والدعم للمتضررات. ومع ذلك، يلاحظ النقاد أن مثل هذه المبادرات غالبًا ما تكون مؤقتة ولا تؤثر على الإصلاحات طويلة الأمد. موقف الحكومة متضارب: من ناحية، يدعم هذه المبادرات، ومن ناحية أخرى، يتأخر في اعتماد قوانين صارمة ضد العنف.",
-      "categorie": "Société",
-      "source": "Lavenir.net",
-      "url": "https://www.lavenir.net/regions/charleroi/charleroi/2026/11/21/rassemblement-citoyen-et-exposition-a-charleroi-en-memoire-des-220-victimes-de-feminicide-en-belgique-depuis-2017-74N6NHXUAZGYJL4DE4ZUSW436U/",
-      "image": "https://www.lavenir.net/resizer/v2/WENJVLEGFREDHKD655VM5LDCJY.jpg?auth=e22d1fbae8371049d79b7de81a8940796e70fb414b1a58de1b19f6ac8098e3e8&width=1620&height=1620&quality=85&focal=2016%2C1512",
-      "date": "2026-11-21",
-      "pays": "pol_femmes",
-      "badges": [
-        {
-          "label": "▲ Assurances responsabilité civile (dommages corporels)",
-          "hausse": true
-        },
-        {
-          "label": "▼ Fonds de prévention des violences conjugales (subventions publiques)",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurances responsabilité civile (dommages corporels)",
-          "secteur_en": "Civil liability insurance (bodily harm)",
-          "secteur_zh": "人身损害责任保险",
-          "effet_fr": "Les rassemblements contre les féminicides pourraient entraîner une hausse des réclamations pour violences domestiques, augmentant les coûts pour les assureurs.",
-          "effet_en": "Gatherings against femicides may lead to increased claims for domestic violence, raising costs for insurers.",
-          "effet_zh": "反杀妻案集会可能导致家庭暴力索赔增加，提高保险公司成本。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds de prévention des violences conjugales (subventions publiques)",
-          "secteur_en": "Conjugal violence prevention funds (public grants)",
-          "secteur_zh": "家庭暴力预防基金（公共补贴）",
-          "effet_fr": "L’exposition pourrait inciter les pouvoirs publics à reconsidérer les budgets alloués à la prévention, avec un risque de réallocation des fonds existants.",
-          "effet_en": "The exhibition may prompt public authorities to re-evaluate prevention budgets, risking reallocation of existing funds.",
-          "effet_zh": "展览可能促使政府重新审视预防预算，但可能导致现有资金重新分配。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-11-22T18:15:51.666253",
       "sous_categorie": "femmes"
     },
     {
@@ -6914,6 +6914,66 @@
       "sous_categorie": "enfants"
     },
     {
+      "id": "pol_env_520538",
+      "titre": "Polluants éternels : Rhône contaminé près glacier",
+      "titre_en": "Forever chemicals found in Rhône near glacier",
+      "titre_zh": "永久性污染物在罗讷河冰川脚下湖中发现",
+      "titre_ru": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
+      "titre_fa": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
+      "titre_ar": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
+      "titre_original": "« Le plus impressionnant ? Retrouver des PFAS dans un lac au pied du glacier du Rhône », lâche l’aventurier Rémi Camus",
+      "resume": "L’aventurier Rémi Camus a exploré le Rhône de la source à l’embouchure en 2023 pour échantillonner les PFAS, des polluants persistants surnommés ‘substances éternelles’. Son documentaire révèle des concentrations inquiétantes dans un lac alpin, soulignant l’ampleur de la contamination industrielle. Ces résultats interrogent sur l’absence de régulation efficace malgré les alertes scientifiques.",
+      "resume_en": "Adventurer Rémi Camus sampled PFAS along the Rhône River from its glacier source to the sea in 2023, uncovering alarming concentrations in an alpine lake. His documentary highlights industrial pollution’s persistence despite scientific warnings. The findings raise questions about regulatory failures and long-term ecological risks.",
+      "resume_zh": "探险家雷米·卡穆斯2023年沿罗讷河从冰川源头至入海口采样，发现湖泊中含有高浓度的永久性污染物PFAS。纪录片揭示工业污染的严重性，尽管科学警告已久，但监管缺失依然严重。结果引发对生态长期风险和监管不力的质疑。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les PFAS, utilisés depuis les années 1950 dans les industries chimiques et textiles, sont aujourd’hui détectés dans 97% des échantillons d’eau douce mondiaux, selon l’OMS. Leur persistance dans l’environnement (demi-vie de 1 000 ans) et leur bioaccumulation dans la chaîne alimentaire en font un enjeu sanitaire majeur, notamment pour les populations riveraines du Rhône. Les causes profondes incluent le manque de traçabilité des filières industrielles et l’absence de normes européennes contraignantes avant 2023. À court terme, ces polluants menacent la biodiversité alpine et la qualité de l’eau potable pour 10 millions de personnes. À moyen terme, les coûts de dépollution pourraient dépasser 10 milliards d’euros en Europe, selon l’ADEME. Long terme, sans action, ces substances pourraient contaminer durablement les sols et les nappes phréatiques. Les acteurs industriels, comme les fabricants de textiles ou de mousses anti-incendie, minimisent leur responsabilité, tandis que les ONG réclament un moratoire immédiat. L’État français, bien que conscient du problème, peine à coordonner les acteurs locaux et nationaux.",
+      "analyse_en": "PFAS, used since the 1950s in chemical and textile industries, are now found in 97% of global freshwater samples, per WHO. Their persistence (1,000-year half-life) and bioaccumulation pose major health risks, particularly for Rhône River communities. Root causes include industrial supply chain opacity and lack of binding EU regulations until 2023. Short-term, these pollutants threaten alpine biodiversity and drinking water for 10 million people. Medium-term, cleanup costs could exceed €10 billion in Europe, per ADEME. Long-term, without action, PFAS may permanently contaminate soils and groundwater. Industrial actors, including textile and fire-fighting foam manufacturers, downplay their liability, while NGOs demand an immediate moratorium. The French government, though aware, struggles to coordinate local and national stakeholders.",
+      "analyse_zh": "PFAS自上世纪50年代开始在化工和纺织行业广泛使用，目前已在全球97%的淡水样本中被检出，世界卫生组织警告其半衰期长达1000年，且在食物链中富集。罗讷河流域居民面临严重健康风险，根本原因在于工业供应链缺乏透明度和欧盟缺乏强制性法规（直到2023年）。短期内，这些污染物威胁到阿尔卑斯生物多样性和1000万人的饮用水安全。中期内，欧洲的去污成本可能超过100亿美元，根据法国环境署估计。长期来看，若不采取措施，PFAS将持续污染土壤和地下水。工业企业如纺织品和消防泡沫生产商回避责任，而环保组织要求立即禁令。法国政府虽然意识到问题，但协调地方和国家利益主体存在困难。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement et Santé Publique",
+      "source": "20 Minutes",
+      "url": "https://www.20minutes.fr/planete/4266085-20261129-plus-impressionnant-retrouver-pfas-lac-pied-glacier-rhone-lache-aventurier-remi-camus",
+      "image": "https://img.20mn.fr/V8I26okES0mrZxFV1Gtbjik/1444x920_l-aventurier-remi-camus-a-realise-des-prelevements-de-pfas-a-partir-du-glacier-du-rhone-jusqu-a-la-mediterrannee",
+      "date": "2026-11-29",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▼ Industrie chimique (fabricants de PFAS)",
+          "hausse": false
+        },
+        {
+          "label": "▲ Assurance environnementale (polices pollution)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Industrie chimique (fabricants de PFAS)",
+          "secteur_en": "Chemical industry (PFAS manufacturers)",
+          "secteur_zh": "化学工业（PFAS生产商）",
+          "effet_fr": "Les fabricants de PFAS voient leur réputation et leur valeur boursière érodées face aux pressions réglementaires croissantes et aux boycotts citoyens.",
+          "effet_en": "PFAS manufacturers face declining stock values and reputational damage due to rising regulations and public boycotts.",
+          "effet_zh": "PFAS生产商因监管压力和公众抵制而面临股价下跌和声誉损害。",
+          "hausse": false
+        },
+        {
+          "secteur_fr": "Assurance environnementale (polices pollution)",
+          "secteur_en": "Environmental insurance (pollution policies)",
+          "secteur_zh": "环境保险（污染险）",
+          "effet_fr": "Les assureurs environnementaux augmentent les primes pour couvrir les risques liés aux PFAS, rendant les coûts de conformité prohibitifs pour les PME.",
+          "effet_en": "Environmental insurers hike premiums to cover PFAS-related risks, making compliance costs prohibitive for SMEs.",
+          "effet_zh": "环境保险公司提高PFAS相关风险保费，使中小企业的合规成本难以承受。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-01T01:07:30.575616",
+      "sous_categorie": "environnement"
+    },
+    {
       "id": "pol_env_157557",
       "titre": "Manifestation européenne contre pesticides simplifiés à Strasbourg",
       "titre_en": "European protest against simplified pesticides in Strasbourg",
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-11-24T04:38:32.438977",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_439160",
-      "titre": "PFAS dans vêtements enfants : alerte sanitaire",
-      "titre_en": "PFAS in children’s clothing: health alert",
-      "titre_zh": "儿童服饰PFAS污染引警示",
-      "titre_ru": "В Бельгии обнаружены опасные вещества в детской одежде и обуви",
-      "titre_fa": "پوشاک و کفش کودکان در بلژیک آلوده به مواد PFAS: کنترل‌های نگران‌کننده",
-      "titre_ar": "الملابس والأحذية للأطفال ملوثة بمواد PFAS في بلجيكا: نتائج التحقق المخيفة",
-      "titre_original": "Des vêtements et chaussures pour enfants contaminés aux PFAS vendus en Belgique : un contrôle révèle des résultats inquiétants",
-      "resume": "Un tiers des vêtements et chaussures pour enfants testés en Belgique contiennent des niveaux excessifs de PFAS, des substances toxiques surnommées « polluants éternels ». L’Inspection fédérale de l’environnement a révélé ces résultats inquiétants, soulignant un risque sanitaire pour les plus jeunes. Les autorités appellent à un retrait immédiat des produits concernés et à des contrôles renforcés.",
-      "resume_en": "One-third of tested children’s clothing and shoes in Belgium contain excessive levels of PFAS, toxic substances nicknamed ‘forever chemicals’. The Federal Environment Inspection revealed alarming results, highlighting health risks for young children. Authorities urge immediate withdrawal of affected products and stricter controls.",
-      "resume_zh": "比利时检测发现三分之一儿童服饰和鞋类含有过量的PFAS「永久性污染物」，这些有毒物质对儿童健康构成风险。联邦环境检查机构公布的结果引发警觉，当局要求立即召回污染产品并加强监管。",
-      "resume_ru": "Контрольные проверки в Бельгии выявили высокий уровень опасных веществ PFAS в 30% детских товаров — одежде и обуви. Эти химические соединения, известные как «вечные загрязнители», накапливаются в организме и могут вызывать серьезные заболевания. Власти призывают производителей усилить контроль за качеством продукции и избегать использования токсичных материалов.",
-      "resume_fa": "کنترل‌های انجام شده در بلژیک نشان داد که ۳۰ درصد از محصولات کودکان شامل پوشاک و کفش، دارای میزان بالای مواد شیمیایی خطرناک PFAS هستند. این مواد شیمیایی که به عنوان «ملوثات دائمی» شناخته می‌شوند، در بدن تجمع می‌یابند و می‌توانند بیماری‌های جدی ایجاد کنند. مقامات از تولیدکنندگان می‌خواهند کنترل کیفیت محصولات را تقویت کنند و از استفاده از مواد سمی خودداری نمایند.",
-      "resume_ar": "أظهر التحقق في بلجيكا أن 30% من المنتجات الأطفالية، بما في ذلك الملابس والأحذية، تحتوي على مستويات عالية من المواد الكيميائية الخطيرة PFAS. هذه المركبات الكيميائية، المعروفة باسم «الملوثات الدائمة»، تتراكم في الجسم وتسبب أمراضًا خطيرة. يدعو المسؤولون المنتجين إلى تعزيز مراقبة جودة المنتجات وتجنب استخدام مواد سامة.",
-      "analyse_detaillee": "Les PFAS, utilisés dans les textiles pour leurs propriétés imperméables, posent un problème environnemental et sanitaire depuis les années 2000, avec des retards dans leur réglementation européenne. Les enjeux actuels concernent la protection des enfants, particulièrement vulnérables aux toxines, et la responsabilité des fabricants. Les conséquences immédiates incluent des rappels coûteux et une perte de confiance des consommateurs envers les marques. À moyen terme, les normes européennes pourraient se durcir, poussant les entreprises à innover dans des alternatives moins toxiques. Long terme, une transition vers des matériaux durables est nécessaire pour éviter des crises similaires. Les associations écologistes (Greenpeace, Zero Waste) exigent des sanctions contre les industriels, tandis que les lobbies textiles résistent aux restrictions jugées trop strictes.",
-      "analyse_en": "PFAS, used in textiles for their waterproof properties, have posed environmental and health risks since the 2000s, with delays in EU regulation. Current stakes involve protecting children, highly vulnerable to toxins, and holding manufacturers accountable. Immediate consequences include costly recalls and loss of consumer trust in brands. In the medium term, EU standards may tighten, pushing companies to innovate with less toxic alternatives. Long-term, a shift to sustainable materials is needed to prevent similar crises. Environmental groups (Greenpeace, Zero Waste) demand sanctions against industries, while textile lobbies resist regulations deemed too strict.",
-      "analyse_zh": "PFAS自20世纪20年代以来因其防水性能被广泛应用于纺织品，但其环境和健康风险长期存在，欧洲立法进程缓慢。当前主要影响是儿童健康保护，他们对毒素尤为敏感，以及生产商的责任问题。短期内，召回成本高昂且消费者信任度下降。中期内，欧洲标准可能加严，迫使企业研发更环保的替代材料。长期来看，必须过渡到可持续材料以避免类似危机。环保组织（绿色和平、零废物）要求对工业企业施以处罚，而纺织业行业协会则抵制他们认为过于严格的限制。",
-      "analyse_ru": "Наличие PFAS в детских товарах — серьезная проблема экологической безопасности, так как эти вещества проникают в организм через кожу и могут вызвать рак, нарушения гормонального фона и другие хронические заболевания. Бельгия присоединяется к ряду стран, где подобные случаи уже фиксировались, что указывает на глобальный характер проблемы. Регуляторы должны ужесточить нормы по содержанию PFAS в продукции, а производители — искать альтернативные материалы. Общественное давление может ускорить изменения в законодательстве. В долгосрочной перспективе необходимо разработать международные стандарты для контроля этих веществ.",
-      "analyse_fa": "وجود PFAS در محصولات کودکان یک مشکل جدی در زمینه ایمنی محیطی است، زیرا این مواد شیمیایی از طریق پوست به بدن نفوذ می‌کنند و می‌توانند سرطان، اختلال در هورمون‌ها و بیماری‌های مزمن دیگر ایجاد کنند. بلژیک به فهرست کشورهای دیگری که چنین مواردی را ثبت کرده‌اند، اضافه شده که نشان‌دهنده طبیعت جهانی این مشکل است. تنظیم‌کنندگان باید استانداردهای سخت‌گیرانه‌تری برای میزان PFAS در محصولات تعیین کنند و تولیدکنندگان باید به جستجوی مواد جایگزین بپردازند. فشار عمومی می‌تواند تغییرات قانونی را تسریع کند. در بلندمدت، لازم است استانداردهای بین‌المللی برای کنترل این مواد طراحی شود.",
-      "analyse_ar": "وجود المواد PFAS في المنتجات الأطفالية هو مشكلة خطيرة في مجال السلامة البيئية، حيث أن هذه المواد الكيميائية تدخل الجسم عبر الجلد وتسبب السرطان، اضطرابات الهرمونية والأمراض المزمنة الأخرى. انضم بلجيكا إلى قائمة البلدان التي سجلت مثل هذه الحالات، مما يشير إلى طبيعة عالمية للمشكلة. يجب على التنظيميين تشديد المعايير بشأن محتوى PFAS في المنتجات، بينما يجب على المنتجين البحث عن مواد بديلة. يمكن أن تسارع الضغوط العامة التغييرات في التشريعات. على المدى الطويل، يجب تطوير معايير دولية للتحكم في هذه المواد.",
-      "categorie": "Environnement et santé publique",
-      "source": "dh.be",
-      "url": "https://www.dhnet.be/actu/belgique/2026/11/20/des-vetements-et-chaussures-pour-enfants-contamines-aux-pfas-vendus-en-belgique-un-controle-revele-des-resultats-inquietants-XFQJG725N5BMTGMSTTT56PZO74/",
-      "image": "https://www.dhnet.be/resizer/v2/5VTQ7G77WBAKTCFXBW2RGSNZ2Q.jpeg?auth=3c31421ba89b2d6c441d18c6f0e1a16eebc2caecff1469a8f170f063495e0b0a&width=1620&height=1620&quality=85&focal=3008%2C2008",
-      "date": "2026-11-20",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Marché des textiles bio et éco-responsables",
-          "hausse": true
-        },
-        {
-          "label": "▼ Assurances responsabilité civile des fabricants",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Marché des textiles bio et éco-responsables",
-          "secteur_en": "Bio-textile and eco-responsible market",
-          "secteur_zh": "生态纺织品和可持续市场",
-          "effet_fr": "La crise des PFAS pourrait booster la demande en textiles sans produits chimiques toxiques, dynamisant ce secteur en croissance, notamment pour les vêtements enfants.",
-          "effet_en": "The PFAS crisis may drive demand for textiles free of toxic chemicals, boosting this growing market, especially for children’s clothing.",
-          "effet_zh": "PFAS危机可能刺激无毒化学品纺织品的需求，推动这一快速增长的市场，特别是儿童服装领域。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Assurances responsabilité civile des fabricants",
-          "secteur_en": "Manufacturers’ liability insurance sector",
-          "secteur_zh": "制造商责任保险行业",
-          "effet_fr": "Les rappels massifs pourraient entraîner une hausse des sinistres pour les assureurs spécialisés, augmentant leurs primes et réduisant leur appétence pour les risques industriels.",
-          "effet_en": "Mass recalls may lead to higher claims for liability insurers, increasing premiums and reducing their appetite for industrial risks.",
-          "effet_zh": "大规模召回可能导致责任保险公司理赔增加，提高保费并降低其对工业风险的承保意愿。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-11-23T19:53:35.678273",
       "sous_categorie": "environnement"
     }
   ]
