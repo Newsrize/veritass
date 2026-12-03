@@ -1,5 +1,5 @@
 {
-  "last_updated": "03/12/2026 à 10h22",
+  "last_updated": "03/12/2026 à 17h52",
   "articles": {
     "monde": [
       {
@@ -6194,66 +6194,6 @@
       "sous_categorie": "femmes"
     },
     {
-      "id": "pol_env_755714",
-      "titre": "Cimetière de Versailles abandonne pesticides",
-      "titre_en": "Versailles Cemetery Abandons Pesticides",
-      "titre_zh": "凡尔赛公墓放弃农药",
-      "titre_ru": "На кладбище Версаля: уроки от пионера в отказе от пестицидов",
-      "titre_fa": "دروس از قبرستان پیشرو ورسای در ترک استفاده از آفت‌کش‌ها",
-      "titre_ar": "دروس من مقبرة ورساي الرائدة في ترك استخدام المبيدات",
-      "titre_original": "A Versailles, les leçons d’un cimetière précurseur dans l'abandon des pesticides",
-      "resume": "Depuis 2022, les cimetières français, dont celui de Versailles, ont interdit les pesticides chimiques, suivant une tendance écologique mondiale. Ce changement s’inspire de pratiques précurseurs comme le cimetière des Gonards, montrant une transition vers des méthodes durables. Les collectivités locales adaptent leurs méthodes pour préserver l’environnement et la santé publique.",
-      "resume_en": "Since 2022, French cemeteries, including Versailles, have banned chemical pesticides, following a global ecological trend. This shift draws inspiration from pioneering practices like the Gonards Cemetery, demonstrating a transition to sustainable methods. Local authorities adapt their approaches to protect the environment and public health.",
-      "resume_zh": "自2022年起，法国凡尔赛公墓等禁止使用化学农药，跟随全球生态趋势。这一变革借鉴先驱公墓（如戈纳尔公墓）的做法，转向可持续管理方式。地方政府调整措施以保护环境和公众健康。",
-      "resume_ru": "С 2022 года химические пестициды запрещены на кладбищах Франции. Многие муниципалитеты обратились за опытом к пионерам, например, кладбищу Гонар в Версале. Этот проект показал, что альтернативные методы ухода за зелеными насаждениями вполне эффективны.",
-      "resume_fa": "از سال ۲۰۲۲، استفاده از آفت‌کش‌های شیمیایی در قبرستان‌های فرانسه ممنوع شده است. بسیاری از شهرداری‌ها به تجربیات پیشروان مانند قبرستان گونار در ورسای مراجعه کردند. این پروژه نشان داد که روش‌های جایگزین مراقبت از گیاهان سبز نیز بسیار مؤثر هستند.",
-      "resume_ar": "منذ عام 2022، حظرت المبيدات الكيميائية في مقابر فرنسا. لجأت العديد من البلديات إلى تجارب الرائدين مثل مقبرة غونار في ورساي. أظهرت هذه المشاريع أن الطرق البديلة لرعاية النباتات الخضراء فعالة للغاية.",
-      "analyse_detaillee": "L’interdiction des pesticides dans les cimetières s’inscrit dans une prise de conscience écologique post-Covid, où les villes cherchent à réduire leur empreinte chimique. Versailles, symbole du patrimoine français, incarne cette transition en combinant préservation historique et innovation verte. Les défis incluent le coût des alternatives (bio-pesticides, paillage) et la formation des agents. À court terme, cette mesure améliore la qualité de l’air et réduit la pollution des sols, mais son impact écologique global dépendra de son adoption généralisée. Les associations environnementales y voient une avancée majeure, tandis que les communes craignent des surcoûts initiaux. À long terme, cette politique pourrait inspirer d’autres secteurs (agriculture, urbanisme) vers une économie circulaire.",
-      "analyse_en": "The ban on pesticides in cemeteries reflects post-COVID ecological awareness, as cities seek to reduce their chemical footprint. Versailles, a symbol of French heritage, embodies this transition by blending historical preservation with green innovation. Challenges include the cost of alternatives (bio-pesticides, mulching) and staff training. Short-term, this measure improves air quality and reduces soil pollution, but its overall ecological impact depends on widespread adoption. Environmental groups see it as a major advance, while municipalities fear initial cost overruns. Long-term, this policy could inspire other sectors (agriculture, urban planning) toward a circular economy.",
-      "analyse_zh": "公墓禁用农药体现了疫后生态意识提升，城市努力减少化学污染。凡尔赛公墓作为法国历史象征，结合遗产保护与绿色创新，展现转型典范。挑战包括替代品（生物农药、覆盖物）成本高和员工培训需求。短期内，该措施改善空气质量，减少土壤污染，但全面生态效果取决于推广范围。环保组织视为重大进步，而地方政府担忧初期成本增加。长期来看，此政策可能推动农业和城市规划向循环经济转型。",
-      "analyse_ru": "Запрет пестицидов на кладбищах стал важным шагом в защите окружающей среды и здоровья людей. Версальский опыт показывает, что переход на экологичные методы требует времени и обучения персонала. Однако такие изменения способствуют снижению загрязнения почвы и воды, что положительно сказывается на местной экологии. Критики отмечают, что без государственной поддержки и информированности граждан переход может быть затруднён. Перспективы включают распространение подобных практик на другие территории и разработку стандартов устойчивого управления кладбищами.",
-      "analyse_fa": "ممنوعیت آفت‌کش‌ها در قبرستان‌ها گام مهمی در حفاظت از محیط زیست و سلامت مردم بود. تجربه ورسای نشان می‌دهد که انتقال به روش‌های زیست‌محیطی نیاز به زمان و آموزش کارکنان دارد. اما چنین تغییراتی به کاهش آلودگی خاک و آب کمک می‌کند که تأثیر مثبتی بر اکوسیستم محلی دارد. منتقدان تأکید می‌کنند که بدون حمایت دولتی و آگاهی عمومی، این انتقال دشوار خواهد بود. چشم‌اندازها شامل گسترش چنین اقداماتی به مناطق دیگر و توسعه استانداردهای مدیریت پایدار قبرستان‌ها است.",
-      "analyse_ar": "حظر المبيدات في المقابر كان خطوة مهمة في حماية البيئة والصحة العامة. تجربة ورساي تظهر أن الانتقال إلى طرق بيئية مستدامة يتطلب وقتًا وتدريبًا للموظفين. ومع ذلك، يؤدي هذا التغيير إلى تقليل تلوث التربة والمياه، مما يؤثر إيجابيًا على البيئة المحلية. ينتقد البعض أن بدون دعم حكومي وتعليم الجمهور، قد يكون الانتقال صعبًا. الآفاق تشمل نشر مثل هذه الممارسات في مناطق أخرى وتطوير معايير إدارة مقابر مستدامة.",
-      "categorie": "Environnement",
-      "source": "Alternatives-economiques.fr",
-      "url": "https://www.alternatives-economiques.fr/a-versailles-les-lecons-d-un-cimetiere-precurseur-dans-l-abandon-des-pesticides_30-11-2026",
-      "image": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/cimetiere%20WEB.jpg.webp?itok=WBMLP6FG",
-      "date": "2026-11-30",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Marché des produits biocides",
-          "hausse": true
-        },
-        {
-          "label": "▲ Assurances responsabilité environnementale",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Marché des produits biocides",
-          "secteur_en": "Biocides market",
-          "secteur_zh": "生物杀虫剂市场",
-          "effet_fr": "La demande en alternatives naturelles pourrait dynamiser ce secteur, avec une hausse des ventes de produits à base de plantes ou de micro-organismes.",
-          "effet_en": "Demand for natural alternatives may boost this sector, increasing sales of plant-based or microorganism-derived products.",
-          "effet_zh": "对天然替代品的需求可能推动该市场增长，促进植物或微生物基产品销售。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Assurances responsabilité environnementale",
-          "secteur_en": "Environmental liability insurance",
-          "secteur_zh": "环境责任保险",
-          "effet_fr": "Les risques liés à l’usage de méthodes alternatives (ex. : erreurs d’application) pourraient entraîner une hausse des sinistres et des primes pour les assureurs.",
-          "effet_en": "Risks associated with alternative methods (e.g., application errors) may lead to increased claims and premiums for insurers.",
-          "effet_zh": "替代方法（如应用错误）可能带来新的风险，导致保险公司理赔和保费上涨。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-03T10:22:10.026258",
-      "sous_categorie": "environnement"
-    },
-    {
       "id": "pol_femmes_198744",
       "titre": "Féminicide de Karen Baldi : LR demande renforcement protection",
       "titre_en": "Karen Baldi murder sparks call for women’s protection laws",
@@ -6912,6 +6852,66 @@
       ],
       "created_at": "2026-10-31T00:24:54.662022",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_755714",
+      "titre": "Cimetière de Versailles abandonne pesticides",
+      "titre_en": "Versailles Cemetery Abandons Pesticides",
+      "titre_zh": "凡尔赛公墓放弃农药",
+      "titre_ru": "На кладбище Версаля: уроки от пионера в отказе от пестицидов",
+      "titre_fa": "دروس از قبرستان پیشرو ورسای در ترک استفاده از آفت‌کش‌ها",
+      "titre_ar": "دروس من مقبرة ورساي الرائدة في ترك استخدام المبيدات",
+      "titre_original": "A Versailles, les leçons d’un cimetière précurseur dans l'abandon des pesticides",
+      "resume": "Depuis 2022, les cimetières français, dont celui de Versailles, ont interdit les pesticides chimiques, suivant une tendance écologique mondiale. Ce changement s’inspire de pratiques précurseurs comme le cimetière des Gonards, montrant une transition vers des méthodes durables. Les collectivités locales adaptent leurs méthodes pour préserver l’environnement et la santé publique.",
+      "resume_en": "Since 2022, French cemeteries, including Versailles, have banned chemical pesticides, following a global ecological trend. This shift draws inspiration from pioneering practices like the Gonards Cemetery, demonstrating a transition to sustainable methods. Local authorities adapt their approaches to protect the environment and public health.",
+      "resume_zh": "自2022年起，法国凡尔赛公墓等禁止使用化学农药，跟随全球生态趋势。这一变革借鉴先驱公墓（如戈纳尔公墓）的做法，转向可持续管理方式。地方政府调整措施以保护环境和公众健康。",
+      "resume_ru": "С 2022 года химические пестициды запрещены на кладбищах Франции. Многие муниципалитеты обратились за опытом к пионерам, например, кладбищу Гонар в Версале. Этот проект показал, что альтернативные методы ухода за зелеными насаждениями вполне эффективны.",
+      "resume_fa": "از سال ۲۰۲۲، استفاده از آفت‌کش‌های شیمیایی در قبرستان‌های فرانسه ممنوع شده است. بسیاری از شهرداری‌ها به تجربیات پیشروان مانند قبرستان گونار در ورسای مراجعه کردند. این پروژه نشان داد که روش‌های جایگزین مراقبت از گیاهان سبز نیز بسیار مؤثر هستند.",
+      "resume_ar": "منذ عام 2022، حظرت المبيدات الكيميائية في مقابر فرنسا. لجأت العديد من البلديات إلى تجارب الرائدين مثل مقبرة غونار في ورساي. أظهرت هذه المشاريع أن الطرق البديلة لرعاية النباتات الخضراء فعالة للغاية.",
+      "analyse_detaillee": "L’interdiction des pesticides dans les cimetières s’inscrit dans une prise de conscience écologique post-Covid, où les villes cherchent à réduire leur empreinte chimique. Versailles, symbole du patrimoine français, incarne cette transition en combinant préservation historique et innovation verte. Les défis incluent le coût des alternatives (bio-pesticides, paillage) et la formation des agents. À court terme, cette mesure améliore la qualité de l’air et réduit la pollution des sols, mais son impact écologique global dépendra de son adoption généralisée. Les associations environnementales y voient une avancée majeure, tandis que les communes craignent des surcoûts initiaux. À long terme, cette politique pourrait inspirer d’autres secteurs (agriculture, urbanisme) vers une économie circulaire.",
+      "analyse_en": "The ban on pesticides in cemeteries reflects post-COVID ecological awareness, as cities seek to reduce their chemical footprint. Versailles, a symbol of French heritage, embodies this transition by blending historical preservation with green innovation. Challenges include the cost of alternatives (bio-pesticides, mulching) and staff training. Short-term, this measure improves air quality and reduces soil pollution, but its overall ecological impact depends on widespread adoption. Environmental groups see it as a major advance, while municipalities fear initial cost overruns. Long-term, this policy could inspire other sectors (agriculture, urban planning) toward a circular economy.",
+      "analyse_zh": "公墓禁用农药体现了疫后生态意识提升，城市努力减少化学污染。凡尔赛公墓作为法国历史象征，结合遗产保护与绿色创新，展现转型典范。挑战包括替代品（生物农药、覆盖物）成本高和员工培训需求。短期内，该措施改善空气质量，减少土壤污染，但全面生态效果取决于推广范围。环保组织视为重大进步，而地方政府担忧初期成本增加。长期来看，此政策可能推动农业和城市规划向循环经济转型。",
+      "analyse_ru": "Запрет пестицидов на кладбищах стал важным шагом в защите окружающей среды и здоровья людей. Версальский опыт показывает, что переход на экологичные методы требует времени и обучения персонала. Однако такие изменения способствуют снижению загрязнения почвы и воды, что положительно сказывается на местной экологии. Критики отмечают, что без государственной поддержки и информированности граждан переход может быть затруднён. Перспективы включают распространение подобных практик на другие территории и разработку стандартов устойчивого управления кладбищами.",
+      "analyse_fa": "ممنوعیت آفت‌کش‌ها در قبرستان‌ها گام مهمی در حفاظت از محیط زیست و سلامت مردم بود. تجربه ورسای نشان می‌دهد که انتقال به روش‌های زیست‌محیطی نیاز به زمان و آموزش کارکنان دارد. اما چنین تغییراتی به کاهش آلودگی خاک و آب کمک می‌کند که تأثیر مثبتی بر اکوسیستم محلی دارد. منتقدان تأکید می‌کنند که بدون حمایت دولتی و آگاهی عمومی، این انتقال دشوار خواهد بود. چشم‌اندازها شامل گسترش چنین اقداماتی به مناطق دیگر و توسعه استانداردهای مدیریت پایدار قبرستان‌ها است.",
+      "analyse_ar": "حظر المبيدات في المقابر كان خطوة مهمة في حماية البيئة والصحة العامة. تجربة ورساي تظهر أن الانتقال إلى طرق بيئية مستدامة يتطلب وقتًا وتدريبًا للموظفين. ومع ذلك، يؤدي هذا التغيير إلى تقليل تلوث التربة والمياه، مما يؤثر إيجابيًا على البيئة المحلية. ينتقد البعض أن بدون دعم حكومي وتعليم الجمهور، قد يكون الانتقال صعبًا. الآفاق تشمل نشر مثل هذه الممارسات في مناطق أخرى وتطوير معايير إدارة مقابر مستدامة.",
+      "categorie": "Environnement",
+      "source": "Alternatives-economiques.fr",
+      "url": "https://www.alternatives-economiques.fr/a-versailles-les-lecons-d-un-cimetiere-precurseur-dans-l-abandon-des-pesticides_30-11-2026",
+      "image": "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/cimetiere%20WEB.jpg.webp?itok=WBMLP6FG",
+      "date": "2026-11-30",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Marché des produits biocides",
+          "hausse": true
+        },
+        {
+          "label": "▲ Assurances responsabilité environnementale",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Marché des produits biocides",
+          "secteur_en": "Biocides market",
+          "secteur_zh": "生物杀虫剂市场",
+          "effet_fr": "La demande en alternatives naturelles pourrait dynamiser ce secteur, avec une hausse des ventes de produits à base de plantes ou de micro-organismes.",
+          "effet_en": "Demand for natural alternatives may boost this sector, increasing sales of plant-based or microorganism-derived products.",
+          "effet_zh": "对天然替代品的需求可能推动该市场增长，促进植物或微生物基产品销售。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Assurances responsabilité environnementale",
+          "secteur_en": "Environmental liability insurance",
+          "secteur_zh": "环境责任保险",
+          "effet_fr": "Les risques liés à l’usage de méthodes alternatives (ex. : erreurs d’application) pourraient entraîner une hausse des sinistres et des primes pour les assureurs.",
+          "effet_en": "Risks associated with alternative methods (e.g., application errors) may lead to increased claims and premiums for insurers.",
+          "effet_zh": "替代方法（如应用错误）可能带来新的风险，导致保险公司理赔和保费上涨。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-03T10:22:10.026258",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_918130",
