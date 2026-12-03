@@ -148,7 +148,8 @@ footer{border-top:1px solid var(--line);padding:2.6rem 1.6rem 2.2rem;text-align:
 .mmeta{display:flex;gap:10px;align-items:center;font-size:11px;color:var(--faint);margin-bottom:.6rem}.vbadge{color:var(--hist-c);background:rgba(95,169,111,.14);padding:.15rem .6rem;border-radius:999px;font-weight:600}
 .hero-kbd{margin-top:1.4rem;font-size:11px;color:var(--faint)}.hero-kbd kbd{border:1px solid var(--line2);border-radius:5px;padding:.05rem .4rem;font-family:inherit;color:var(--muted)}
 body{overflow-x:hidden}
-#cv{position:absolute;top:0;left:50%;width:100vw;height:100%;transform:translateX(-50%);pointer-events:none}
+#cv{position:absolute;top:0;left:50%;width:100vw;height:calc(100% + 300px);transform:translateX(-50%);pointer-events:none;z-index:-1;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hero-title,.hero-sub{text-shadow:0 2px 26px #0B0B0E,0 0 8px #0B0B0E}
 .rot{display:inline-block;transition:opacity .35s,transform .35s}.rot.out{opacity:0;transform:translateY(8px)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}}
 .lcard,.hcard,.stat-card{position:relative}
@@ -161,6 +162,16 @@ body{overflow-x:hidden}
 @media(max-width:768px){.nav-links{order:3;width:100%;justify-content:center}.hero{padding:3rem 1.2rem 2rem}.latest-grid{grid-template-columns:1fr 1fr}.hero-cards,.two,.actu-wrap{grid-template-columns:1fr}.feat{border-right:none;border-bottom:1px solid var(--line)}.wrap{padding:1.2rem 1rem 4rem}.modal-body{padding:1.4rem}}
 @media(max-width:480px){.latest-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* --- Ajouts intégration : vraies images d'articles --- */
+.lcard-img{height:132px;width:100%;object-fit:cover;display:block}
+.feat-img{height:210px;width:100%;object-fit:cover;display:block}
+.mini-img{height:82px;width:100%;object-fit:cover;display:block}
+.bcard-img{height:120px;width:100%;object-fit:cover;display:block}
+.bcard-ph{height:80px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:24px}
+.modal-hero-img{width:100%;height:210px;object-fit:cover;display:block}
+.modal-hero-ph{height:120px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:44px}
+.loading{text-align:center;padding:2rem;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -188,7 +199,7 @@ body{overflow-x:hidden}
 
 <div id="s-home">
   <div class="hero">
-    <div class="hero-glow"></div><canvas id="cv"></canvas>
+    <div class="hero-glow"></div><canvas id="cv" aria-hidden="true"></canvas>
     <div class="hero-eyebrow"><span class="rule"></span><span>Anti-désinformation · Éducation · Analyse</span><span class="rule"></span></div>
     <div class="hero-title">L’information <em>vérifiée</em>,<br>analysée pour vous.</div>
     <div class="hero-sub">Actualité et marchés, droit français et international, histoire — résumés, sourcés, mis à jour toutes les heures.</div>
@@ -245,49 +256,218 @@ body{overflow-x:hidden}
 </footer>
 
 <script>
-/* JS de démonstration (le fichier fourni ne contenait aucun script) : données fictives */
-var LG='FR',S={};try{S=JSON.parse(localStorage.getItem('vs')||'{}')}catch(e){}
-var C={monde:'Monde',france:'France',usa:'États-Unis',chine:'Chine',russie:'Russie',iran:'Iran'};
-var A=[];var n=0;
-Object.keys(C).forEach(function(k,i){for(var j=0;j<4;j++){A.push({id:n++,c:k,cat:C[k],t:'Exemple d’article '+(j+1)+' — '+C[k],t2:(j+1)+' h',em:['🌍','🏛️','📈','⚖️'][j],up:j%2?'Énergie ▲':'Défense ▲',dn:j%2?'Tourisme ▼':'Transport ▼'})}});
-var P={femmes:['Violences conjugales : où en est la loi ?','Égalité salariale : les chiffres'],enfants:['Protection de l’enfance : un système sous tension','Harcèlement scolaire : les dispositifs'],env:['Pollution de l’eau : ce que dit le droit','Artificialisation des sols']};
+/* Veritass — logique réelle : lit news_data.json, 6 langues, Politique, Archives */
+var LG='fr',S={},NEWS={},POL=[],IDX={},CUR='monde',ARCH='actu',TOTAL=0,LAST='',LOADED=false;
+try{S=JSON.parse(localStorage.getItem('vs')||'{}')}catch(e){}
+var PK=['monde','france','usa','chine','russie','iran'];
+var CODE={'FR':'fr','EN':'en','中文':'zh','РУС':'ru','فا':'fa','عر':'ar'};
+var LOC={fr:'fr-FR',en:'en-GB',zh:'zh-CN',ru:'ru-RU',fa:'fa-IR-u-ca-gregory',ar:'ar-u-ca-gregory'};
+var EMO={monde:'🌍',france:'🇫🇷',usa:'🇺🇸',chine:'🇨🇳',russie:'🇷🇺',iran:'🇮🇷',femmes:'🛡️',enfants:'👶',environnement:'🌿'};
+
+var I={
+fr:{home:'Accueil',actu:'Actualité',pol:'Politique',arch:'Archives',search:'Rechercher…',eyebrow:'Anti-désinformation · Éducation · Analyse',hero:'L’information <em>vérifiée</em>,<br>analysée pour vous.',sub:'Actualité et marchés, politique française — résumés, sourcés, mis à jour toutes les heures.',cta1:'Explorer l’actualité',kbd:'Raccourci : <kbd>/</kbd> pour rechercher · <kbd>Échap</kbd> pour fermer',alaune:'À la une',actu_title:'Actualité & marchés',hc1d:'Monde, France, USA, Chine, Russie, Iran — avec l’impact potentiel sur les marchés.',hc2d:'France — protection des femmes, des enfants et de l’environnement : ce dont on ne parle pas assez.',st1:'Articles d’actu',st2:'Pays couverts',st3:'Mise à jour',disc:'Les informations sur l’impact des marchés sont fournies à titre informatif uniquement. Elles indiquent des tendances susceptibles d’impacter les marchés — ce n’est pas un conseil en investissement.',pol_intro:'Ce que les responsables politiques abordent peu : la protection des femmes, des enfants, et l’environnement en France.',pf:'Protection des femmes',pe:'Protection des enfants',pv:'Environnement',arch_warn:'Les articles sont conservés 6 mois puis supprimés automatiquement. Consultez-les avant leur suppression.',read:'Lire →',readsm:'Lire',hint:'LIRE L’ANALYSE →',source:'Source',analysis:'Analyse détaillée',mkt:'Impact potentiel sur les marchés',mkt_disc:'Indicatif uniquement — pas un conseil en investissement',nomkt:'Aucun impact direct identifié sur les marchés financiers pour cet article.',save:'☆ Sauvegarder',saved:'★ Sauvegardé',copy:'Copier le lien',copied:'✓ Copié',close:'Fermer',favs:'Mes favoris',favn:'{n} article(s) sauvegardé(s)',favempty:'Touchez ★ sur une carte pour en ajouter.',fav_add:'Ajouté aux favoris',fav_rm:'Retiré des favoris',noresult:'Aucun résultat',empty:'Aucun article disponible.',readmin:'Lecture {n} min',upd:'Mis à jour : {d}',open_src:'Lire l’article original',c:{monde:'Monde',france:'France',usa:'États-Unis',chine:'Chine',russie:'Russie',iran:'Iran'}},
+en:{home:'Home',actu:'News',pol:'Politics',arch:'Archive',search:'Search…',eyebrow:'Anti-disinformation · Education · Analysis',hero:'Verified <em>information</em>,<br>analysed for you.',sub:'News & markets, French politics — summarised, sourced, updated every hour.',cta1:'Explore the news',kbd:'Shortcut: <kbd>/</kbd> to search · <kbd>Esc</kbd> to close',alaune:'Top stories',actu_title:'News & markets',hc1d:'World, France, USA, China, Russia, Iran — with potential market impact.',hc2d:'France — protecting women, children and the environment: what doesn’t get enough attention.',st1:'News articles',st2:'Countries covered',st3:'Update',disc:'Market impact information is for informational purposes only. It indicates trends that may affect markets — this is not investment advice.',pol_intro:'What politicians rarely discuss: protecting women, children, and the environment in France.',pf:'Protection of women',pe:'Protection of children',pv:'Environment',arch_warn:'Articles are kept for 6 months then automatically deleted. Read them before removal.',read:'Read →',readsm:'Read',hint:'READ THE ANALYSIS →',source:'Source',analysis:'Detailed analysis',mkt:'Potential market impact',mkt_disc:'Indicative only — not investment advice',nomkt:'No direct market impact identified for this article.',save:'☆ Save',saved:'★ Saved',copy:'Copy link',copied:'✓ Copied',close:'Close',favs:'My favourites',favn:'{n} saved article(s)',favempty:'Tap ★ on a card to add one.',fav_add:'Added to favourites',fav_rm:'Removed from favourites',noresult:'No results',empty:'No articles available.',readmin:'{n} min read',upd:'Updated: {d}',open_src:'Read the original article',c:{monde:'World',france:'France',usa:'USA',chine:'China',russie:'Russia',iran:'Iran'}},
+zh:{home:'主页',actu:'新闻',pol:'政治',arch:'存档',search:'搜索…',eyebrow:'反虚假信息 · 教育 · 分析',hero:'<em>经过核实</em>的资讯，<br>为您深度解析。',sub:'新闻与市场、法国政治——摘要、溯源、每小时更新。',cta1:'浏览新闻',kbd:'快捷键：<kbd>/</kbd> 搜索 · <kbd>Esc</kbd> 关闭',alaune:'头条新闻',actu_title:'新闻与市场',hc1d:'世界、法国、美国、中国、俄罗斯、伊朗——附带潜在市场影响。',hc2d:'法国——妇女、儿童和环境保护：未被充分关注的议题。',st1:'新闻文章',st2:'覆盖国家',st3:'更新频率',disc:'市场影响信息仅供参考。它表明可能影响市场的趋势——这不是投资建议。',pol_intro:'政界很少谈及的话题：法国的妇女保护、儿童保护和环境保护。',pf:'妇女保护',pe:'儿童保护',pv:'环境',arch_warn:'文章保留6个月后自动删除。请在删除前查阅。',read:'阅读 →',readsm:'阅读',hint:'阅读分析 →',source:'来源',analysis:'详细分析',mkt:'潜在市场影响',mkt_disc:'仅供参考——非投资建议',nomkt:'未发现该文章对金融市场的直接影响。',save:'☆ 收藏',saved:'★ 已收藏',copy:'复制链接',copied:'✓ 已复制',close:'关闭',favs:'我的收藏',favn:'已收藏 {n} 篇文章',favempty:'点击卡片上的 ★ 添加收藏。',fav_add:'已加入收藏',fav_rm:'已取消收藏',noresult:'无结果',empty:'暂无文章。',readmin:'阅读 {n} 分钟',upd:'更新于：{d}',open_src:'阅读原文',c:{monde:'世界',france:'法国',usa:'美国',chine:'中国',russie:'俄罗斯',iran:'伊朗'}},
+ru:{home:'Главная',actu:'Новости',pol:'Политика',arch:'Архив',search:'Поиск…',eyebrow:'Борьба с дезинформацией · Образование · Анализ',hero:'<em>Проверенная</em> информация,<br>проанализированная для вас.',sub:'Новости и рынки, политика Франции — резюмировано, с источниками, обновляется каждый час.',cta1:'Читать новости',kbd:'Быстрая клавиша: <kbd>/</kbd> поиск · <kbd>Esc</kbd> закрыть',alaune:'Главные новости',actu_title:'Новости и рынки',hc1d:'Мир, Франция, США, Китай, Россия, Иран — с потенциальным влиянием на рынки.',hc2d:'Франция — защита женщин, детей и окружающей среды: то, о чём говорят недостаточно.',st1:'Статьи новостей',st2:'Охваченные страны',st3:'Обновление',disc:'Информация о влиянии на рынки предоставляется только в информационных целях. Она указывает на тенденции, способные повлиять на рынки, и не является инвестиционным советом.',pol_intro:'О чём редко говорят политики: защита женщин, детей и окружающей среды во Франции.',pf:'Защита женщин',pe:'Защита детей',pv:'Окружающая среда',arch_warn:'Статьи хранятся 6 месяцев, затем автоматически удаляются. Прочитайте их до удаления.',read:'Читать →',readsm:'Читать',hint:'ЧИТАТЬ АНАЛИЗ →',source:'Источник',analysis:'Подробный анализ',mkt:'Потенциальное влияние на рынки',mkt_disc:'Только ориентировочно — не инвестиционный совет',nomkt:'Прямого влияния на финансовые рынки не выявлено.',save:'☆ Сохранить',saved:'★ Сохранено',copy:'Скопировать ссылку',copied:'✓ Скопировано',close:'Закрыть',favs:'Избранное',favn:'Сохранено статей: {n}',favempty:'Нажмите ★ на карточке, чтобы добавить.',fav_add:'Добавлено в избранное',fav_rm:'Удалено из избранного',noresult:'Ничего не найдено',empty:'Статей пока нет.',readmin:'Чтение {n} мин',upd:'Обновлено: {d}',open_src:'Читать оригинал',c:{monde:'Мир',france:'Франция',usa:'США',chine:'Китай',russie:'Россия',iran:'Иран'}},
+fa:{home:'خانه',actu:'اخبار',pol:'سیاست',arch:'بایگانی',search:'جستجو…',eyebrow:'مبارزه با اطلاعات نادرست · آموزش · تحلیل',hero:'اطلاعات <em>تأیید شده</em>،<br>تحلیل شده برای شما.',sub:'اخبار و بازارها، سیاست فرانسه — خلاصه شده، منبع‌دار، به‌روز هر ساعت.',cta1:'مرور اخبار',kbd:'میانبر: <kbd>/</kbd> جستجو · <kbd>Esc</kbd> بستن',alaune:'اخبار برگزیده',actu_title:'اخبار و بازارها',hc1d:'جهان، فرانسه، آمریکا، چین، روسیه، ایران — با تأثیر احتمالی بر بازارها.',hc2d:'فرانسه — حمایت از زنان، کودکان و محیط زیست: آنچه توجه کافی دریافت نمی‌کند.',st1:'مقالات خبری',st2:'کشورهای تحت پوشش',st3:'به‌روزرسانی',disc:'اطلاعات تأثیر بازار فقط برای اطلاع‌رسانی است. این اطلاعات روندهایی را نشان می‌دهد که ممکن است بر بازارها اثر بگذارند و مشاوره سرمایه‌گذاری نیست.',pol_intro:'آنچه سیاستمداران به ندرت درباره آن صحبت می‌کنند: حمایت از زنان، کودکان و محیط زیست در فرانسه.',pf:'حمایت از زنان',pe:'حمایت از کودکان',pv:'محیط زیست',arch_warn:'مقالات به مدت ۶ ماه نگهداری و سپس به طور خودکار حذف می‌شوند. قبل از حذف آنها را بخوانید.',read:'خواندن ←',readsm:'خواندن',hint:'خواندن تحلیل ←',source:'منبع',analysis:'تحلیل دقیق',mkt:'تأثیر احتمالی بر بازارها',mkt_disc:'فقط راهنمایی — مشاوره سرمایه‌گذاری نیست',nomkt:'هیچ تأثیر مستقیمی بر بازارهای مالی شناسایی نشد.',save:'☆ ذخیره',saved:'★ ذخیره شد',copy:'کپی پیوند',copied:'✓ کپی شد',close:'بستن',favs:'علاقه‌مندی‌ها',favn:'{n} مقاله ذخیره شده',favempty:'برای افزودن، روی ★ کارت بزنید.',fav_add:'به علاقه‌مندی‌ها افزوده شد',fav_rm:'از علاقه‌مندی‌ها حذف شد',noresult:'نتیجه‌ای یافت نشد',empty:'مقاله‌ای موجود نیست.',readmin:'{n} دقیقه مطالعه',upd:'به‌روزرسانی: {d}',open_src:'خواندن مقاله اصلی',c:{monde:'جهان',france:'فرانسه',usa:'آمریکا',chine:'چین',russie:'روسیه',iran:'ایران'}},
+ar:{home:'الرئيسية',actu:'الأخبار',pol:'السياسة',arch:'الأرشيف',search:'بحث…',eyebrow:'مكافحة التضليل · التعليم · التحليل',hero:'معلومات <em>موثقة</em>،<br>محللة لك.',sub:'الأخبار والأسواق، السياسة الفرنسية — ملخصة، موثقة المصادر، تُحدَّث كل ساعة.',cta1:'تصفح الأخبار',kbd:'اختصار: <kbd>/</kbd> للبحث · <kbd>Esc</kbd> للإغلاق',alaune:'أبرز الأخبار',actu_title:'الأخبار والأسواق',hc1d:'العالم، فرنسا، الولايات المتحدة، الصين، روسيا، إيران — مع التأثير المحتمل على الأسواق.',hc2d:'فرنسا — حماية النساء والأطفال والبيئة: ما لا يحظى باهتمام كافٍ.',st1:'مقالات إخبارية',st2:'الدول المشمولة',st3:'التحديث',disc:'المعلومات المتعلقة بتأثير الأسواق مقدمة لأغراض إعلامية فقط. وهي تشير إلى اتجاهات قد تؤثر في الأسواق وليست نصيحة استثمارية.',pol_intro:'ما يناقشه السياسيون نادرًا: حماية النساء والأطفال والبيئة في فرنسا.',pf:'حماية النساء',pe:'حماية الأطفال',pv:'البيئة',arch_warn:'يتم الاحتفاظ بالمقالات لمدة 6 أشهر ثم حذفها تلقائيًا. اطلع عليها قبل حذفها.',read:'قراءة ←',readsm:'قراءة',hint:'قراءة التحليل ←',source:'المصدر',analysis:'تحليل مفصل',mkt:'التأثير المحتمل على الأسواق',mkt_disc:'استرشادي فقط — ليس نصيحة استثمارية',nomkt:'لم يُحدد أي تأثير مباشر على الأسواق المالية لهذا المقال.',save:'☆ حفظ',saved:'★ تم الحفظ',copy:'نسخ الرابط',copied:'✓ تم النسخ',close:'إغلاق',favs:'المفضلة',favn:'{n} مقال محفوظ',favempty:'اضغط ★ على البطاقة للإضافة.',fav_add:'أضيف إلى المفضلة',fav_rm:'أزيل من المفضلة',noresult:'لا نتائج',empty:'لا توجد مقالات.',readmin:'قراءة {n} د',upd:'آخر تحديث: {d}',open_src:'قراءة المقال الأصلي',c:{monde:'العالم',france:'فرنسا',usa:'الولايات المتحدة',chine:'الصين',russie:'روسيا',iran:'إيران'}}
+};
+
 function $(i){return document.getElementById(i)}
-function showSec(s){['home','actu','pol','arch'].forEach(function(x){$('s-'+x).style.display=x===s?'block':'none';$('nb-'+x).classList.toggle('on',x===s)});scrollTo(0,0);var e=$('s-'+s);e.style.animation='none';void e.offsetHeight;e.style.animation='fadeUp .5s cubic-bezier(.22,1,.36,1) both';reveal();counters()}
-function lc(a){return '<div class="lcard reveal" onclick="openM('+a.id+')"><button class="fav'+(S[a.id]?' on':'')+'" aria-label="Favori" onclick="event.stopPropagation();tog('+a.id+',this)">★</button><div class="lcard-ph">'+a.em+'</div><div class="lcard-body"><div class="lc-cat">'+a.cat+'</div><div class="lc-title">'+a.t+'</div><div class="lc-foot"><span class="lc-time">il y a '+a.t2+'</span><span class="lc-cta">Lire →</span></div></div></div>'}
-function switchC(el,c){document.querySelectorAll('#ctabs .tab').forEach(function(t){t.classList.toggle('on',t===el)});var l=A.filter(function(a){return a.c===c});var f=l[0];
-$('agrid').innerHTML='<div class="actu-wrap"><div class="feat" onclick="openM('+f.id+')"><div class="feat-ph">'+f.em+'</div><div class="feat-content"><div class="clabel">'+f.cat+'</div><div class="feat-title">'+f.t+'</div><div class="feat-body">Résumé vérifié et sourcé de l’événement, avec le contexte nécessaire pour comprendre.</div><div class="badges"><span class="badge bu">'+f.up+'</span><span class="badge bd">'+f.dn+'</span></div><div class="trust"><div class="trust-top"><span>Fiabilité vérifiée</span><b>'+(82+f.id*7%17)+'%</b></div><div class="trust-bar"><i style="width:'+(82+f.id*7%17)+'%"></i></div></div><div class="hint">LIRE L’ANALYSE →</div></div></div><div class="minis">'+l.slice(1).map(function(a){return '<div class="mini" onclick="openM('+a.id+')"><div class="mini-content"><div class="mini-title">'+a.t+'</div><div class="mini-foot"><span class="mini-time">il y a '+a.t2+'</span><span class="mini-cta">Lire</span></div></div></div>'}).join('')+'</div></div>'}
-function bl(arr){return arr.map(function(t){return '<div class="bcard"><div class="bcard-inner"><div class="bacc2" style="background:var(--jur)"></div><div class="bc-body"><div class="bc-title">'+t+'</div><div class="bc-foot"><span class="bc-date">nov. 2026</span><span class="bc-cta">Lire</span></div></div></div></div>'}).join('')}
-function switchArch(el,k){el.parentNode.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t===el)});$('arch-list').innerHTML=k==='actu'?bl(A.slice(0,6).map(function(a){return a.t})):bl([].concat(P.femmes,P.enfants,P.env))}
-function cp(btn){try{navigator.clipboard.writeText(location.href).then(function(){btn.textContent='✓ Copié'})}catch(e){btn.textContent='Copie indisponible'}}
-function openM(i){var a=A[i];var sc=82+i*7%17;setTimeout(function(){var b=document.querySelector('#mbody .trust-bar i');if(b)b.style.width=sc+'%'},80);$('mbody').innerHTML='<div class="modal-body"><div class="mmeta"><span class="vbadge">✓ Vérifié</span><span>Lecture 3 min</span></div><div class="mtag">'+a.cat+'</div><div class="mtitle">'+a.t+'</div><div class="mdate">1 décembre 2026</div><div class="mbody"><p>Contenu de démonstration : l’article complet apparaîtrait ici.</p><h4>Fiabilité des sources</h4><div class="trust"><div class="trust-top"><span>Score de vérification</span><b>'+sc+'%</b></div><div class="trust-bar"><i></i></div></div><div class="src"><span>Agence de presse</span><span>Source officielle</span><span>Recoupé ×3</span></div><h4>Impact potentiel sur les marchés</h4><div class="mrow"><span>'+a.up.split(' ')[0]+'</span><span class="mup">▲ hausse</span></div><div class="mrow"><span>'+a.dn.split(' ')[0]+'</span><span class="mdn">▼ baisse</span></div></div><div class="mact"><button onclick="tog('+i+',this,1)">'+(S[i]?'★ Sauvegardé':'☆ Sauvegarder')+'</button><button onclick="cp(this)">Copier le lien</button><button onclick="closeM()">Fermer</button></div></div>';$('modal').classList.add('open')}
+function T(){return I[LG]}
+function emp(){return LOADED?T().empty:'…'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function url(u){return /^https?:\/\//i.test(u||'')?esc(u):''}
+
+/* Lecture multilingue : langue choisie -> anglais -> français */
+function g(o,fr,base){var v=(LG==='fr')?o[fr]:o[base+'_'+LG];return v||o[base+'_en']||o[fr]||''}
+function ti(a){return g(a,'titre','titre')}
+function re(a){return g(a,'resume','resume')}
+function an(a){return g(a,'analyse_detaillee','analyse')}
+function gs(m){return g(m,'secteur_fr','secteur')||m.secteur||''}
+function ge(m){return g(m,'effet_fr','effet')||m.effet||''}
+
+function fd(s){if(!s)return '';var d=new Date(s+'T12:00:00');if(isNaN(d))return s;try{return d.toLocaleDateString(LOC[LG],{day:'numeric',month:'short',year:'numeric'})}catch(e){return s}}
+function bydate(a,b){return (b.date||'').localeCompare(a.date||'')||(b.created_at||'').localeCompare(a.created_at||'')}
+
+function build(){
+  IDX={};TOTAL=0;
+  PK.forEach(function(k){(NEWS[k]||[]).forEach(function(a){a._k='n';a._p=k;IDX[a.id]=a});TOTAL+=(NEWS[k]||[]).length});
+  POL.forEach(function(a){a._k='p';a._p=a.sous_categorie;IDX[a.id]=a});
+}
+
+/* Image réelle de l'article, sinon placeholder emoji */
+function im(a,cls,ph,phcls){var u=url(a.image);return u?'<img class="'+cls+'" src="'+u+'" alt="" loading="lazy" onerror="this.outerHTML=\'<div class='+phcls+'>'+ph+'</div>\'">':'<div class="'+phcls+'">'+ph+'</div>'}
+function badges(a){var m=a.impact_marches||[];if(m.length)return m.filter(function(x){return gs(x)}).map(function(x){return '<span class="badge '+(x.hausse?'bu':'bd')+'">'+(x.hausse?'▲ ':'▼ ')+esc(gs(x))+'</span>'}).join('');return (a.badges||[]).map(function(b){return '<span class="badge '+(b.hausse?'bu':'bd')+'">'+esc(b.label)+'</span>'}).join('')}
+
+function lc(a){return '<div class="lcard reveal" onclick="openM(\''+esc(a.id)+'\')"><button class="fav'+(S[a.id]?' on':'')+'" aria-label="Favori" onclick="event.stopPropagation();tog(\''+esc(a.id)+'\',this)">★</button>'+im(a,'lcard-img',EMO[a._p]||'📰','lcard-ph')+'<div class="lcard-body"><div class="lc-cat">'+esc(a.categorie||'')+'</div><div class="lc-title">'+esc(ti(a))+'</div><div class="lc-foot"><span class="lc-time">'+fd(a.date)+'</span><span class="lc-cta">'+T().read+'</span></div></div></div>'}
+function mini(a){return '<div class="mini" onclick="openM(\''+esc(a.id)+'\')">'+im(a,'mini-img',EMO[a._p]||'📰','mini-ph')+'<div class="mini-content"><div class="mini-title">'+esc(ti(a))+'</div><div class="mini-foot"><span class="mini-time">'+fd(a.date)+'</span><span class="mini-cta">'+T().readsm+'</span></div></div></div>'}
+function bc(a,col,noimg){return '<div class="bcard" onclick="openM(\''+esc(a.id)+'\')">'+(noimg?'':im(a,'bcard-img',EMO[a._p]||'📰','bcard-ph'))+'<div class="bcard-inner"><div class="bacc2" style="background:'+col+'"></div><div class="bc-body"><div class="bc-title">'+esc(ti(a))+'</div><div class="bc-foot"><span class="bc-date">'+esc(a.categorie||'')+' · '+esc(a.source||'')+' · '+fd(a.date)+'</span><span class="bc-cta">'+T().readsm+'</span></div></div></div></div>'}
+
+function firsts(){var l=[];PK.forEach(function(k){if(NEWS[k]&&NEWS[k][0])l.push(NEWS[k][0])});return l}
+
+function renderHome(){
+  var l=firsts().sort(function(a,b){return (b.created_at||'').localeCompare(a.created_at||'')});
+  $('home-grid').innerHTML=l.length?l.slice(0,6).map(lc).join(''):'<div class="loading" style="grid-column:1/-1">'+emp()+'</div>';
+  reveal();
+}
+function setC(k){CUR=k;renderActu()}
+function renderActu(){
+  $('ctabs').innerHTML=PK.map(function(k){return '<button class="tab'+(k===CUR?' on':'')+'" onclick="setC(\''+k+'\')">'+esc(T().c[k])+'</button>'}).join('');
+  var l=NEWS[CUR]||[];
+  if(!l.length){$('agrid').innerHTML='<div class="loading">'+emp()+'</div>';return}
+  var f=l[0];
+  $('agrid').innerHTML='<div class="actu-wrap"><div class="feat" onclick="openM(\''+esc(f.id)+'\')">'+im(f,'feat-img',EMO[CUR],'feat-ph')+'<div class="feat-content"><div class="clabel">'+esc(f.categorie||'')+'</div><div class="feat-title">'+esc(ti(f))+'</div><div class="feat-body">'+esc(re(f))+'</div><div class="badges">'+badges(f)+'</div><div class="trust"><div class="trust-top"><span>'+T().source+'</span><b>'+esc(f.source||'')+' · '+fd(f.date)+'</b></div></div><div class="hint">'+T().hint+'</div></div></div><div class="minis">'+l.slice(1,4).map(mini).join('')+'</div></div>';
+  reveal();
+}
+function renderPol(){
+  var m={femmes:'pol-femmes',enfants:'pol-enfants',environnement:'pol-env'};
+  Object.keys(m).forEach(function(sc){
+    var l=POL.filter(function(a){return a.sous_categorie===sc}).sort(bydate);
+    $(m[sc]).innerHTML=l.length?l.map(function(a){return bc(a,sc==='environnement'?'var(--hist)':'var(--jur)')}).join(''):'<div class="loading">'+emp()+'</div>';
+  });
+  reveal();
+}
+function renderArch(){
+  var l=(ARCH==='actu'?[].concat.apply([],PK.map(function(k){return NEWS[k]||[]})):POL.slice()).sort(bydate);
+  $('arch-list').innerHTML=l.length?l.map(function(a){return bc(a,'var(--muted)',true)}).join(''):'<div class="loading">'+emp()+'</div>';
+  document.querySelectorAll('#s-arch .tabs .tab').forEach(function(b,i){b.classList.toggle('on',(i===0)===(ARCH==='actu'))});
+  reveal();
+}
+function switchArch(el,k){ARCH=k;renderArch()}
+function renderTicker(){
+  var s=firsts().map(function(a){var m=(a.impact_marches||[])[0];return '<span class="tk-item"><b>'+esc(T().c[a._p])+'</b>'+esc(ti(a))+(m&&gs(m)?' <span class="'+(m.hausse?'mup':'mdn')+'">'+(m.hausse?'▲ ':'▼ ')+esc(gs(m))+'</span>':'')+'</span>'}).join('');
+  $('ticker-track').innerHTML=s+s;
+}
+function renderAll(){renderHome();renderActu();renderPol();renderArch();renderTicker()}
+
+/* Textes statiques du design */
+function applyStatic(){
+  var t=T(),q=function(s){return document.querySelector(s)},qa=function(s){return document.querySelectorAll(s)},set=function(el,v,h){if(el){if(h)el.innerHTML=v;else el.textContent=v}};
+  ['home','actu','pol','arch'].forEach(function(k){set($('nb-'+k),t[k])});
+  $('si').placeholder=t.search;
+  set(q('.hero-eyebrow span:nth-child(2)'),t.eyebrow);
+  set(q('.hero-title'),t.hero,1);
+  set(q('.hero-sub'),t.sub);
+  var cb=qa('.hero-cta .btn');if(cb.length>1){cb[0].textContent=t.cta1;cb[1].textContent=t.pol}
+  set($('hkbd'),t.kbd,1);
+  set(q('.home-sec-title span'),t.alaune);
+  var hc=qa('.hcard');
+  if(hc.length>1){set(hc[0].querySelector('.hcard-title'),t.actu_title);set(hc[0].querySelector('.hcard-desc'),t.hc1d);set(hc[1].querySelector('.hcard-title'),t.pol);set(hc[1].querySelector('.hcard-desc'),t.hc2d)}
+  var sl=qa('.stat-label');if(sl.length>2){sl[0].textContent=t.st1;sl[1].textContent=t.st2;sl[2].textContent=t.st3}
+  set(q('#s-actu h2'),t.actu_title);
+  set(q('#s-actu .disclaimer span:last-child'),t.disc);
+  set($('upd-label'),LAST?t.upd.replace('{d}',LAST):'');
+  set(q('#s-pol h2'),t.pol);
+  set(q('#s-pol .disclaimer span:last-child'),t.pol_intro);
+  var bt=qa('#s-pol .btitle');if(bt.length>2){bt[0].textContent=t.pf;bt[1].textContent=t.pe;bt[2].textContent=t.pv}
+  set(q('#s-arch h2'),t.arch);
+  set(q('#s-arch .disclaimer span:last-child'),t.arch_warn);
+  var at=qa('#s-arch .tabs .tab');if(at.length>1){at[0].textContent=t.actu_title;at[1].textContent=t.pol}
+  var fn=qa('.fnav button');if(fn.length>3){fn[0].textContent=t.home;fn[1].textContent=t.actu_title;fn[2].textContent=t.pol;fn[3].textContent=t.arch}
+  var nd=$('nav-date');if(nd)nd.textContent=new Date().toLocaleDateString(LOC[LG],{day:'numeric',month:'short',year:'numeric'}).toUpperCase();
+}
+
+function setLang(b,dir){
+  var c=CODE[b.textContent.trim()];if(!c)return;
+  LG=c;
+  document.querySelectorAll('.lang-btn').forEach(function(x){x.classList.toggle('on',x===b)});
+  document.documentElement.dir=dir||'ltr';document.documentElement.lang=c;
+  try{localStorage.setItem('vl',c)}catch(e){}
+  applyStatic();renderAll();closeM();
+}
+
+function showSec(s){['home','actu','pol','arch'].forEach(function(x){$('s-'+x).style.display=x===s?'block':'none';$('nb-'+x).classList.toggle('on',x===s)});scrollTo(0,0);var e=$('s-'+s);e.style.animation='none';void e.offsetHeight;e.style.animation='fadeUp .5s cubic-bezier(.22,1,.36,1) both';if(s==='arch')renderArch();reveal();counters()}
+
+/* Fenêtre article */
+function openM(id){
+  var a=IDX[id];if(!a)return;
+  var t=T(),r=re(a),n=an(a),mn=Math.max(1,Math.round((r+' '+n).split(/\s+/).length/200));
+  var mk=(a.impact_marches||[]).filter(function(m){return gs(m)});
+  var mh='';
+  if(a._k==='n'){mh=mk.length?'<h4>'+t.mkt+'</h4>'+mk.map(function(m){return '<div class="mrow"><span>'+esc(gs(m))+'</span><span class="'+(m.hausse?'mup':'mdn')+'">'+(m.hausse?'▲ ':'▼ ')+esc(ge(m))+'</span></div>'}).join('')+'<p style="font-size:11px;opacity:.7;font-style:italic">'+t.mkt_disc+'</p>':'<p>'+t.nomkt+'</p>'}
+  var link=url(a.url)?'<p><a href="'+url(a.url)+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">'+t.open_src+' ↗</a></p>':'';
+  $('mbody').innerHTML=im(a,'modal-hero-img',EMO[a._p]||'📰','modal-hero-ph')+'<div class="modal-body"><div class="mmeta"><span class="vbadge">'+esc(a.source||t.source)+'</span><span>'+t.readmin.replace('{n}',mn)+'</span></div><div class="mtag">'+esc(a.categorie||'')+'</div><div class="mtitle">'+esc(ti(a))+'</div><div class="mdate">'+fd(a.date)+'</div><div class="mbody"><p>'+esc(r)+'</p>'+(n?'<h4>'+t.analysis+'</h4><p>'+esc(n)+'</p>':'')+mh+link+'</div><div class="mact"><button onclick="tog(\''+esc(a.id)+'\',this,1)">'+(S[a.id]?t.saved:t.save)+'</button><button onclick="cp(\''+esc(a.id)+'\',this)">'+t.copy+'</button><button onclick="closeM()">'+t.close+'</button></div></div>';
+  $('modal').classList.add('open');
+}
 function closeM(){$('modal').classList.remove('open')}
-function doSearch(q){var d=$('srdrop');q=q.trim().toLowerCase();if(!q){d.style.display='none';return}var r=A.filter(function(a){return a.t.toLowerCase().indexOf(q)>-1}).slice(0,5);d.innerHTML=r.map(function(a){return '<div class="sr-item" onclick="clearS();openM('+a.id+')"><div class="sr-title">'+a.t+'</div><div class="sr-cat">'+a.cat+'</div></div>'}).join('')||'<div class="sr-item"><div class="sr-title">Aucun résultat</div></div>';d.style.display='block'}
+function cp(id,btn){var a=IDX[id],u=(a&&a.url&&a.url!=='#')?a.url:location.href;try{navigator.clipboard.writeText(u).then(function(){btn.textContent=T().copied})}catch(e){}}
+
+/* Recherche */
+function doSearch(q){
+  var d=$('srdrop');q=q.trim().toLowerCase();if(q.length<2){d.style.display='none';return}
+  var r=Object.keys(IDX).map(function(k){return IDX[k]}).filter(function(a){return (ti(a)+' '+re(a)+' '+(a.categorie||'')).toLowerCase().indexOf(q)>-1}).slice(0,6);
+  d.innerHTML=r.map(function(a){return '<div class="sr-item" onclick="clearS();openM(\''+esc(a.id)+'\')"><div class="sr-title">'+esc(ti(a))+'</div><div class="sr-cat">'+esc(a.categorie||'')+'</div></div>'}).join('')||'<div class="sr-item"><div class="sr-title">'+T().noresult+'</div></div>';
+  d.style.display='block';
+}
 function clearS(){$('si').value='';$('srdrop').style.display='none'}
-var L={FR:['Accueil','Actualité','Politique','Archives','Rechercher…','L’information <em>vérifiée</em>,<br>analysée pour vous.','Raccourci : <kbd>/</kbd> pour rechercher · <kbd>Échap</kbd> pour fermer'],EN:['Home','News','Politics','Archive','Search…','Verified <em>information</em>,<br>analysed for you.','Shortcut: <kbd>/</kbd> to search · <kbd>Esc</kbd> to close']};
-function setLang(b,dir){document.querySelectorAll('.lang-btn').forEach(function(x){x.classList.toggle('on',x===b)});document.documentElement.dir=dir;LG=b.textContent;var t=L[b.textContent];if(!t)return;['home','actu','pol','arch'].forEach(function(k,i){$('nb-'+k).textContent=t[i]});$('si').placeholder=t[4];document.querySelector('.hero-title').innerHTML=t[5];$('hkbd').innerHTML=t[6]}
-function reveal(){setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})},60)}
-$('nav-date').textContent=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}).toUpperCase();
-$('upd-label').textContent='Mis à jour il y a 1 h';$('stat-total').textContent=A.length;
-$('home-grid').innerHTML=A.filter(function(a,i){return i%4===0}).concat(A.filter(function(a,i){return i%4===1}).slice(0,0)).concat(A.slice(1,4)).slice(0,6).map(lc).join('');
-$('ticker-track').innerHTML=(function(){var s=A.slice(0,8).map(function(a){return '<span class="tk-item"><b>'+a.cat+'</b>'+a.t+' <span class="'+(a.id%2?'mdn':'mup')+'">'+(a.id%2?'▼':'▲')+(0.2+a.id%5*.3).toFixed(1)+'%</span></span>'}).join('');return s+s})();
-$('ctabs').innerHTML=Object.keys(C).map(function(k,i){return '<button class="tab'+(i?'':' on')+'" onclick="switchC(this,\''+k+'\')">'+C[k]+'</button>'}).join('');
-switchC($('ctabs').firstChild,'monde');
-Object.keys(P).forEach(function(k){$('pol-'+k).innerHTML=bl(P[k])});
-switchArch(document.querySelector('#s-arch .tab'),'actu');reveal();
-addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;$('prog').style.width=(h>0?scrollY/h*100:0)+'%';$('totop').classList.toggle('show',scrollY>500)},{passive:true});
-addEventListener('keydown',function(e){if(e.key==='Escape')closeM();if(e.key==='/'&&document.activeElement!==$('si')){e.preventDefault();$('si').focus()}});
+
+/* Favoris */
 function sv(){try{localStorage.setItem('vs',JSON.stringify(S))}catch(e){}$('favn').textContent=Object.keys(S).length}
 function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('show')},1800)}
-function tog(id,b,m){if(S[id])delete S[id];else S[id]=1;sv();b.classList.toggle('on',!!S[id]);if(m)b.textContent=S[id]?'★ Sauvegardé':'☆ Sauvegarder';toast(S[id]?'Ajouté aux favoris':'Retiré des favoris')}
-function openFavs(){var k=Object.keys(S);$('mbody').innerHTML='<div class="modal-body"><div class="mtag">Mes favoris</div><div class="mtitle">'+k.length+' article(s) sauvegardé(s)</div><div class="mbody">'+(k.map(function(i){return '<div class="mrow" style="cursor:pointer" onclick="openM('+i+')"><span>'+A[i].t+'</span><span class="mup">Lire →</span></div>'}).join('')||'<p>Touchez ★ sur une carte pour en ajouter.</p>')+'</div></div>';$('modal').classList.add('open')}
-function counters(){var e=document.querySelectorAll('.stat-num');[A.length,6].forEach(function(n,i){var t0=performance.now();(function f(t){var p=Math.min((t-t0)/900,1);e[i].textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)})}
+function tog(id,b,m){if(S[id])delete S[id];else S[id]=1;sv();b.classList.toggle('on',!!S[id]);if(m)b.textContent=S[id]?T().saved:T().save;toast(S[id]?T().fav_add:T().fav_rm)}
+function openFavs(){
+  var t=T(),k=Object.keys(S).filter(function(i){return IDX[i]});
+  $('mbody').innerHTML='<div class="modal-body"><div class="mtag">'+t.favs+'</div><div class="mtitle">'+t.favn.replace('{n}',k.length)+'</div><div class="mbody">'+(k.map(function(i){return '<div class="mrow" style="cursor:pointer" onclick="openM(\''+esc(i)+'\')"><span>'+esc(ti(IDX[i]))+'</span><span class="mup">'+t.readsm+'</span></div>'}).join('')||'<p>'+t.favempty+'</p>')+'</div></div>';
+  $('modal').classList.add('open');
+}
+
+/* Effets du design */
+function reveal(){setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})},60)}
+function counters(){var e=document.querySelectorAll('.stat-num');if(e.length<2)return;[TOTAL,6].forEach(function(n,i){var t0=performance.now();(function f(t){var p=Math.min((t-t0)/900,1);e[i].textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)})}
+addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;$('prog').style.width=(h>0?scrollY/h*100:0)+'%';$('totop').classList.toggle('show',scrollY>500)},{passive:true});
+addEventListener('keydown',function(e){if(e.key==='Escape')closeM();if(e.key==='/'&&document.activeElement!==$('si')){e.preventDefault();$('si').focus()}});
 document.addEventListener('mousemove',function(e){var c=e.target.closest&&e.target.closest('.lcard,.hcard,.stat-card');if(!c)return;var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--mx',x+'px');c.style.setProperty('--my',y+'px');if(c.classList.contains('lcard')&&!matchMedia('(prefers-reduced-motion:reduce)').matches)c.style.transform='perspective(700px) rotateX('+((.5-y/r.height)*8)+'deg) rotateY('+((x/r.width-.5)*8)+'deg) translateY(-5px)'});
 document.addEventListener('mouseout',function(e){var c=e.target.closest&&e.target.closest('.lcard');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
-var W={FR:['vérifiée','sourcée','recoupée','décryptée'],EN:['information','news','facts']},wi=0;
-setInterval(function(){var el=document.querySelector('.hero-title em');if(!el||document.hidden)return;var w=W[LG]||W.FR;el.classList.add('rot','out');setTimeout(function(){wi=(wi+1)%w.length;el.textContent=w[wi];el.classList.remove('out')},350)},2600);
-(function(){var cv=$('cv'),x=cv.getContext('2d'),P=[],m={x:-999,y:-999},W2,H,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;function rs(){var r=cv.parentNode.getBoundingClientRect();if(!r.height)return;W2=cv.width=innerWidth;H=cv.height=r.height;P=[];for(var i=0;i<Math.min(70,W2/18);i++)P.push({x:Math.random()*W2,y:Math.random()*H,vx:Math.random()-.5,vy:Math.random()-.5})}
-rs();addEventListener('resize',rs);addEventListener('mousemove',function(e){var r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
-(function d(){requestAnimationFrame(d);if(cv.offsetParent===null)return;if(!P.length)rs();x.clearRect(0,0,W2,H);P.forEach(function(p,i){if(!rm){p.x+=p.vx*.35;p.y+=p.vy*.35;if(p.x<0||p.x>W2)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}x.fillStyle='rgba(200,161,92,.55)';x.beginPath();x.arc(p.x,p.y,1.3,0,7);x.fill();for(var j=i+1;j<P.length;j++){var q=P[j],dd=Math.hypot(p.x-q.x,p.y-q.y);if(dd<110){x.strokeStyle='rgba(200,161,92,'+(.16*(1-dd/110))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}var dm=Math.hypot(p.x-m.x,p.y-m.y);if(dm<150){x.strokeStyle='rgba(228,192,120,'+(.4*(1-dm/150))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}})})()})();
+var RW={fr:['vérifiée','sourcée','recoupée','décryptée'],en:['information','news','facts']},wi=0;
+setInterval(function(){var el=document.querySelector('.hero-title em'),w=RW[LG];if(!el||!w||document.hidden)return;el.classList.add('rot','out');setTimeout(function(){wi=(wi+1)%w.length;el.textContent=w[wi];el.classList.remove('out')},350)},2600);
+
+/* Chargement des vraies données (mises à jour toutes les heures par GitHub Actions) */
+function load(){
+  fetch('news_data.json?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    NEWS=d.articles||{};POL=d.politique||[];LAST=d.last_updated||'';LOADED=true;
+    build();applyStatic();renderAll();counters();
+  }).catch(function(){LOADED=true;renderAll()});
+}
+(function(){
+  var saved='fr';try{saved=localStorage.getItem('vl')||'fr'}catch(e){}
+  document.querySelectorAll('.lang-btn').forEach(function(b){if(CODE[b.textContent.trim()]===saved&&saved!=='fr')setLang(b,(b.getAttribute('onclick')||'').indexOf("'rtl'")>-1?'rtl':'ltr')});
+  applyStatic();renderAll();load();setInterval(load,300000);
+})();
+
+
+(function(){var cv=$('cv'),x=cv.getContext('2d'),hero=cv.parentNode,W,H,CH,R,cx,cy,rot=-.2,vel=0,dr=null,mx=.5,my=.5,pt=0,P=Math.PI,rd=P/180,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,
+B=atob('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg/wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA/v8/AOD//z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+///D/////5//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPAH/j/+//////8PAAAAgB0AAHgAAAAAAH8AAAAAAAAAAAAAAAAAAAAAAAAAAOD//wP8//////8BAACAfx4AAAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAAA4+I73//n///////8AAAAAfwAAAAAAAAAAAAAfAAAAAAAAAAAAAAAAAAAAAOAQACDwP4D///////8BAAAAPAQAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAADzAgPP5H8D//////38AAAAAAAAAAAAA4AEAAAD+DwAAAAAAAAAAAAAAAAAAAIC/g7PfBwAA/v////8AAAAAAAAAAADgBwAAwP//PwAA4B8AAAAAAAAAAAAAAAAMAAB8AgAA+P////8AAAAAAAAAAABwAAAA/P//AwAAAAAAAAAAAAAAAAAAAP8Ahvc5OwAA8P///38AAAAAAAAAAAAcAADg////34cHAAcAAAAAAAAAAAAAgN9/xzf8RwAA4P///z8AAAAAAAAAAAAPAB7g//////8fgD8AAAAAAQAAAAAAAO//B3f8/wsA4P///z8AAAAAAAAAAAAPAG////////8f2f8HAAAAAAD4HwAAAAD4H/D4/38A4P///xMAAAAAAPAHAAAAgN//////////////DwAAAAD+///h/4//H+/Bg/8BwP7//w8AAAAAwP8fAAAAj9///////////////88/A+D///////8DB8TPB/4AAP///wAAAAAA8P//AwDjf77/////////////////DwD////////////vh/kPwP//BwAAAAAA/P//H/P//5//////////////////34H8////////////Afw/gP//AQAQAAAA/v8fH////+///////////////////vD///////////9fAPwYgP8PAOA/AAAA/+N/8P//////////////////////QID4///////////Pw/0DAP8HAMAfAACA//F//v////////////////////8/AAP4///////////BBPAHAP4HAAAAAADg//z///////////////////////9/AID///////////8AQ4ABAPwBAAAAAAD8P/7///////////////////////9fAMD//////////z8AwA8AAPgBAAAAAAD+H/7/////////////////////Of8BAID///z//////z8AwD8AAMABAAAAAAD+P/z///////////////////9/wH8AAAD8MwD//////x8AwH8MAAAAAAAAAAD+P2D///////////////////95cAAAAACAAwD8/////38AwP8eAAAAAAAAgAGcH/D//////////////////wEAOAAAAADADgDA/////38AgP8/AAAAAAAAwANAH/T//////////////////wAAfgAAAAAwAAAA//////8PgP8/AAAAAAAAwAFwD/7/////////////////PwAAfwAAAAAGAAAA//////8/wP//AAAAAAAAwAOwA/7/////////////////DwCAPwAAAIAAAAAA/v//////8///BwAAAAAAOAcgcP//////////////////HwAAHwAAAAAAAACA+P//////4///DwAAAAAAOA74/////////////////////wUADwAAAAAAAAAA8P//////4///DwAAAAAAGD///////////////////////wUAAwAAAAAAAAAA8P//////7///FwAAAAAAAB///////////////////////wUAAgAAAAAAAAAA0P//////////DAAAAAAAgOH//////////////////////w0AAAAAAAAAAAAAYP////////8xLAAAAAAAAPz//////////////////////wwAAAAAAAAAAAAAAP7//////38HfgAAAAAAgP///////////////////////wQAAAAAAAAAAAAAAP3///////8HUAAAAAAAAP7/////////////////////fwQAAAAAAAAAAAAAAP////////+XAAAAAAAAAPz///93/D/+////////////PwwAAAAAAAAAAAAAAP////////9/AAAAAAAAAPj//f9j/g/+////////////HwAAAAAAAAAAAAAAAP////////8MAAAAAAAAAPj/+P8B/Mf/////////////DwQAAAAAAAAAAAAAAP///////z8AAAAAAAAAcPzH8/8A8I//////////////Bx4AAAAAAAAAAAAAAP///////x8AAAAAAAAA+H+Aw/8AwA/+//////////9/AA8AAAAAAAAAAAAAAP///////x8AAAAAAAAA+D8Aj//w4R/8//////////8/AAAAAAAAAAAAAAAAAP///////wMAAAAAAAAA+B8wuE/+/z/+/////////98fAAMAAAAAAAAAAAAAAP///////wMAAAAAAAAA+A8wEMf//x/+/////////0cOAAMAAAAAAAAAAAAAAP7//////wEAAAAAAAAA+A8AAM7//x/8/////////wMOAAEAAAAAAAAAAAAAAP7//////wAAAAAAAAAA+AcABob//z/8/////////zccwAEAAAAAAAAAAAAAAPz//////wAAAAAAAAAAQOB/AAQ2/////////////x8c8AEAAAAAAAAAAAAAAPj//////wAAAAAAAAAAQPx/AAAA/////////////w8Y/gEAAAAAAAAAAAAAAPD/////fwAAAAAAAAAA4P8/AAAA/////////////w+EGwAAAAAAAAAAAAAAAMD/////HwAAAAAAAAAA8P9/AACA/////////////x/AAwAAAAAAAAAAAAAAAID/////DwAAAAAAAAAA+P//BwaA/////////////x/AAAAAAAAAAAAAAAAAAID9////BwAAAAAAAAAA/P//D3+E/////////////z9AAAAAAAAAAAAAAAAAAAD5////BwAAAAAAAAAA/P//f////////////////x8AAAAAAAAAAAAAAAAAAADy/x8GBgAAAAAAAAAA/P/////v/8///////////z8AAAAAAAAAAAAAAAAAAAD0/w8ABgAAAAAAAAAA/v////+//4///////////z8AAAAAAAAAAAAAAAAAAADu/wcADgAAAAAAAACA//////8f/x/+/////////x8AAAAAAAAAAAAAAAAAAACI/wcALAAAAAAAAADA//////8//z/g/////////w8AAAAAAAAAAAAAAAAAAACQ/wcACAAAAAAAAADg//////9//r+A/////////wcAAAAAAAAAAAAAAAAAAAAQ/wMAAAAAAAAAAADg//////9//n8cgP///////ycAAAAAAAAAAAAAAAAAAAAA/gMAAAAAAAAAAADw////////+P9/AP///////xEAAAAAAAAAAAAAAAAAAAAA/AMAHQAAAAAAAADw////////+P//APz/f///fxAAAAAAAAAAAAAAAAAAAAAA+AcAYAAAAAAAAAD4////////+f9/APz/B///BgAAAAAAAAAAAAAAAAAAAAAA/AccgAEAAAAAAADw////////8f9/AOD/B/5/AAAAAAAAAAAAAAAAAQAAAAAA+A8eADgAAAAAAADw////////4f8/AOD/Afw/BgAAAAAAAAAAAAAAAAAAAAAA8J8PAPwCAAAAAADw////////4/8fAOD/APw/AgAAAAAAAAAAAAAAAAAAAAAAgP8PAAAAAAAAAADw////////x/8HAOB/APx/ADAAAAAAAAAAAAAAAAAAAAAAAP4PAAAAAAAAAAD4////////h/8BAOA/APz/ADAAAAAAAAAAAAAAAAAAAAAAAID/AAAAAAAAAAD4////////j/8AAMAPAMD/ATAAAAAAAAAAAAAAAAAAAAAAAAD/AQAAAAAAAAD4////////nx8AAMAPAMD/ATAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAD4////////vwcAAIAPAMD/AcAAAAAAAAAAAAAAAAAAAAAAAADgAQAAAAAAAAD4////////fwAAAIAPAMD8AQABAAAAAAAAAAAAAAAAAAAAAADAAAgAAAAAAADw////////f2AAAAAPAID4AUACAAAAAAAAAAAAAAAAAAAAAADAAe9TAAAAAADg/////////34AAAAPAEBwAAgAAAAAAAAAAAAAAAAAAAAAAAAAE+9/AAAAAADA/////////38AAAAXAEAgAAQCAAAAAAAAAAAAAAAAAAAAAAAAz///AAAAAACA/////////z8AAAASAMAAAIACAAAAAAAAAAAAAAAAAAAAAAAAyP//AQAAAACA/////////z8AAAAwAIAAAEAHAAAAAAAAAAAAAAAAAAAAAAAAgP//AwAAAAAA/v///////x8AAAAwAAADAAMBAAAAAAAAAAAAAAAAAAAAAAAAwP//fwAAAAAA/A/+/////x8AAAAAAAAHAAcAAAAAAAAAAAAAAAAAAAAAAAAAgP///wAAAAAAEAD8/////w8AAAAAADAGwAcAAAAAAAAAAAAAAAAAAAAAAAAAgP///wEAAAAAAADA/////wcAAAAAAGAG4AEAAAAAAAAAAAAAAAAAAAAAAAAA4P///wEAAAAAAADA/////wMAAAAAAMAM+AMAAAAAAAAAAAAAAAAAAAAAAAAA4P///wMAAAAAAADg/////wEAAAAAAIAL/gMQAAAAAAAAAAAAAAAAAAAAAAAA8P///wMAAAAAAADg////fwAAAAAAAIAH/vMQAAAAAAAAAAAAAAAAAAAAAAAA8P///wcAAAAAAADg////PwAAAAAAAAAP/gMAAQAAAAAAAAAAAAAAAAAAAAAA+P///38AAAAAAADg////PwAAAAAAAAAO/DmAAwAAAAAAAAAAAAAAAAAAAAAA+P///38BAAAAAADA////HwAAAAAAAAA+/DkA8gAAAAAAAAAAAAAAAAAAAAAA8P////8fAAAAAACA////DwAAAAAAAAA8wChE/gcAAAAAAAAAAAAAAAAAAAAA+P////8/AAAAAACA////BwAAAAAAAAA4AEAA8B8AAAAAAAAAAAAAAAAAAAAA+P//////AQAAAAAA////BwAAAAAAAAAwAEAAxD8NAAAAAAAAAAAAAAAAAAAA+P//////AQAAAAAA////BwAAAAAAAADAAQAAxP+AAAAAAAAAAAAAAAAAAAAA8P//////AQAAAAAA/v//BwAAAAAAAACAHwAAwH8ABAAAAAAAAAAAAAAAAAAA4P//////AQAAAAAA/v//BwAAAAAAAAAAQFYEAMcAAAAAAAAAAAAAAAAAAAAA4P//////AAAAAAAA/v//DwAAAAAAAAAAAAgBAIABMAAAAAAAAAAAAAAAAAAAwP//////AAAAAAAA/v//DwAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAgP////9/AAAAAAAA/P//DwAAAAAAAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAgP////8/AAAAAAAA/v//HyAAAAAAAAAAAACAHwQAAAAAAAAAAAAAAAAAAAAAAP////8fAAAAAAAA/v//HyAAAAAAAAAAAADADwwAAAAAAAAAAAAAAAAAAAAAAP////8fAAAAAAAA////HzAAAAAAAAAAAADsDxwAAAAAAAAAAAAAAAAAAAAAAP7///8fAAAAAAAA////DzgAAAAAAAAAAAD/DxwAAAAAAAAAAAAAAAAAAAAAAPj///8fAAAAAAAA////Dz8AAAAAAAAAAAD/Pz4AAAiAAAAAAAAAAAAAAAAAAOD///8fAAAAAAAA////Ax8AAAAAAAAAAMD//z4AAABAAAAAAAAAAAAAAAAAAMD///8PAAAAAAAA////AB8AAAAAAAAAAMD//z8AAAAAAAAAAAAAAAAAAAAAAMD///8PAAAAAAAA/v9/AB8AAAAAAAAAAOD//38AAAAAAAAAAAAAAAAAAAAAAMD///8PAAAAAAAA/v9/AB8AAAAAAAAAAPz///8BAAEAAAAAAAAAAAAAAAAAAMD///8HAAAAAAAA/P9/gA8AAAAAAAAAgP////8BAAIAAAAAAAAAAAAAAAAAAMD///8DAAAAAAAA/P//gA8AAAAAAAAAwP////8DAAAAAAAAAAAAAAAAAAAAAMD//38AAAAAAAAA/P9/AA8AAAAAAAAAwP////8HAAAAAAAAAAAAAAAAAAAAAOD//x8AAAAAAAAA+P9/AAcAAAAAAAAA4P////8PAAAAAAAAAAAAAAAAAAAAAOD//w8AAAAAAAAA+P8fAAIAAAAAAAAAwP////8fAAAAAAAAAAAAAAAAAAAAAOD//wcAAAAAAAAA+P8fAAAAAAAAAAAA4P////8fAAAAAAAAAAAAAAAAAAAAAOD//wcAAAAAAAAA+P8fAAAAAAAAAAAAwP////8fAAAAAAAAAAAAAAAAAAAAAOD//wcAAAAAAAAA8P8PAAAAAAAAAAAAgP////8/AAAAAAAAAAAAAAAAAAAAAOD//wMAAAAAAAAA4P8HAAAAAAAAAAAAgP////8fAAAAAAAAAAAAAAAAAAAAAPD//wMAAAAAAAAA4P8HAAAAAAAAAAAAgP////8fAAAAAAAAAAAAAAAAAAAAAPD//wEAAAAAAAAAwP8DAAAAAAAAAAAAAP////8fAAAAAAAAAAAAAAAAAAAAAOD//wAAAAAAAAAAwP8BAAAAAAAAAAAAAP8D/P8PAAAAAAAAAAAAAAAAAAAAAPD/fwAAAAAAAAAAwH8AAAAAAAAAAAAAgP8A2P8HAAAAAAAAAAAAAAAAAAAAAPD/OwAAAAAAAAAAgAEAAAAAAAAAAAAAAAcA6P8HAAAAAAAAAAAAAAAAAAAAAPj/BwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwP8DAAACAAAAAAAAAAAAAAAAAPj/BwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8DAAAEAAAAAAAAAAAAAAAAAPz/BwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8DAAAIAAAAAAAAAAAAAAAAAPj/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGgAAAA4AAAAAAAAAAAAAAAAAPg/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAAAPw/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAPwHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAALAAAAAAAAAAAAAAAAAPwfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAIADAAAAAAAAAAAAAAAAAPgHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAMABAAAAAAAAAAAAAAAAAPwHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAP4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAP4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAP4DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAIAfAAAAAAAeeADADwAAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAAPD/AADA/////////z8AAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAgP///wH4//////////8DAAAAAAAAAAAAAAAAAAAAADAfAAAAAAAAAAAAAADw8////wP+////////////AwAAAAAAAAAAAAAAAAAAAHA/AAAAAAAAAAA8//P//////+D/////////////HwAAAAAAAAAAAAAAAAAAAP5+AAAAAAAA5v////////////D//////////////38AAAAAAAAAAAAAAAAAAAB+AAAAAACA/////////////////////////////38AAAAAAAAAYAYA4ON/OPh/AAAAAADw/////////////////////////////x8AAAAAAADwv/EXgP////8fAAAAAADw/////////////////////////////wMAAAAAAPz///////////8HAAAAAAD+/////////////////////////////wAAAAAAAPz//////////z8AAAAAAP///////////////////////////////wAAAADA/////////////wEAAAAA8P///////////////////////////////wAAAACH////////////PwAAAPgA/////////////////////////////////wcAAAAcgP//////////fwAAAP4BwP//////////////////////////////HwAAAAAAAP7//////////wf8wD8AwP//////////////////////////////DwAAAAAA/v////////////8HAAD4////////////////////////////////HwAAAAAA+P//////////////4f///////////////////////////////////wAAAAAA/P///////////////////////////////////////////////////x8A3x8AAP7///////////////////////////////////////////////////8/////f///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////'),L=[],
+CT=[['PARIS',48.85,2.35],['NEW YORK',40.7,-74],['P\u00c9KIN',39.9,116.4],['MOSCOU',55.75,37.6],['T\u00c9H\u00c9RAN',35.7,51.4],['TOKYO',35.7,139.7],['S\u00c3O PAULO',-23.5,-46.6],['LAGOS',6.5,3.4],['SYDNEY',-33.9,151.2],['LONDRES',51.5,-.1]],
+AR=[[0,1],[0,2],[0,3],[0,4],[3,2],[1,6],[2,5],[0,7],[2,8],[9,1],[4,3],[7,6]];
+for(var r=0;r<180;r++){var la=(89.5-r)*rd,cl=Math.cos(la),st=Math.max(1,Math.round(1/Math.max(cl,.05)));for(var c=0;c<360;c+=st){var i=r*360+c;if((B.charCodeAt(i>>3)>>(i&7))&1)L.push([Math.sin(la),cl,(-179.5+c)*rd])}}
+function V(la,lo){la*=rd;lo*=rd;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+CT.forEach(function(c){c.v=V(c[1],c[2])});
+AR.forEach(function(a){var u=CT[a[0]].v,v=CT[a[1]].v,d=Math.max(-1,Math.min(1,u[0]*v[0]+u[1]*v[1]+u[2]*v[2]));a.w=Math.acos(d)});
+var tl=.2;
+function pr(X,Y,Z,s){var c=Math.cos(rot),n=Math.sin(rot),X2=X*c+Z*n,Z2=Z*c-X*n,y2=Y*Math.cos(tl)-Z2*Math.sin(tl),z2=Y*Math.sin(tl)+Z2*Math.cos(tl);s=s||1;return[cx+R*s*X2,cy-R*s*y2,z2,X2*X2+y2*y2]}
+function sl(a,f){var u=CT[a[0]].v,v=CT[a[1]].v,w=a.w,s=Math.sin(w),p=Math.sin((1-f)*w)/s,q=Math.sin(f*w)/s,h=1+.3*Math.sin(P*f)*Math.min(1,w/2);return pr(p*u[0]+q*v[0],p*u[1]+q*v[1],p*u[2]+q*v[2],h)}
+function rs(){var r=hero.getBoundingClientRect();if(!r.height)return;var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=r.height;CH=H+300;cv.width=W*d;cv.height=CH*d;x.setTransform(d,0,0,d,0,0);R=Math.max(300,Math.min(W*.5,440));cx=W/2;cy=H+60}
+rs();addEventListener('resize',rs);
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight;});
+(function d(t){requestAnimationFrame(d);if(cv.offsetParent===null)return;if(!W)rs();
+var dt=Math.min((t-pt)/1000,.05);pt=t;if(!dr&&!rm){rot+=dt*(.07+(mx-.5)*.1)+vel;vel*=.94}tl=.2+(my-.5)*.1;
+x.clearRect(0,0,W,CH);
+var g=x.createRadialGradient(cx,cy,0,cx,cy,R*1.08);g.addColorStop(0,'rgba(200,161,92,0)');g.addColorStop(.9,'rgba(200,161,92,0)');g.addColorStop(.925,'rgba(228,192,120,.3)');g.addColorStop(1,'rgba(200,161,92,0)');x.fillStyle=g;x.fillRect(0,0,W,CH);
+g=x.createRadialGradient(cx-R*.3,cy-R*.5,R*.1,cx,cy,R);g.addColorStop(0,'#17171f');g.addColorStop(1,'#0b0b0e');x.fillStyle=g;x.beginPath();x.arc(cx,cy,R,0,2*P);x.fill();
+x.strokeStyle='rgba(228,192,120,.4)';x.lineWidth=1;x.stroke();
+x.strokeStyle='rgba(255,255,255,.07)';
+for(var m=0;m<12;m++){x.beginPath();var on=0;for(var la=-80;la<=80;la+=8){var p=V(la,m*30),q=pr(p[0],p[1],p[2]);if(q[2]>0){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=1}else on=0}x.stroke()}
+for(var la=-60;la<=60;la+=30){x.beginPath();var on=0;for(var lo=0;lo<=360;lo+=8){var p=V(la,lo),q=pr(p[0],p[1],p[2]);if(q[2]>0){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=1}else on=0}x.stroke()}
+x.fillStyle='#E4C078';var sz=Math.max(1.8,R/300),c=Math.cos(rot),n=Math.sin(rot),ct=Math.cos(tl),stl=Math.sin(tl);
+for(var k=0;k<L.length;k++){var q=L[k],cl=q[1],Y=q[0],l=q[2],X=cl*Math.sin(l),Z=cl*Math.cos(l),X2=X*c+Z*n,Z2=Z*c-X*n,z2=Y*stl+Z2*ct;if(z2<=0)continue;x.globalAlpha=.22+.6*z2;x.fillRect(cx+R*X2,cy-R*(Y*ct-Z2*stl),sz,sz)}
+x.globalAlpha=1;
+var s=t/1000;
+AR.forEach(function(a,j){var hd=(s*.16+j*.137)%1,pv=null;for(var i=0;i<=36;i++){var f=i/36,q=sl(a,f),vis=q[2]>0||q[3]>1;if(pv&&vis&&pv[4]){var dd=(hd-f+1)%1,it=dd<.28?1-dd/.28:0;x.strokeStyle='rgba(244,221,160,'+(.07+.85*it)+')';x.lineWidth=.8+1.2*it;x.beginPath();x.moveTo(pv[0],pv[1]);x.lineTo(q[0],q[1]);x.stroke()}q[4]=vis;pv=q}
+var h=sl(a,hd);if(h[2]>0||h[3]>1){x.fillStyle='#FFF1C8';x.shadowColor='#E4C078';x.shadowBlur=14;x.beginPath();x.arc(h[0],h[1],2.4,0,2*P);x.fill();x.shadowBlur=0}});
+x.font='600 10px Inter,sans-serif';x.textAlign='left';
+CT.forEach(function(ct2,i){var p=pr(ct2.v[0],ct2.v[1],ct2.v[2]);if(p[2]<=.05)return;var ph=(s*.7+i*.31)%1;x.strokeStyle='rgba(228,192,120,'+(.55*(1-ph))+')';x.lineWidth=1;x.beginPath();x.arc(p[0],p[1],3+ph*14,0,2*P);x.stroke();x.fillStyle='#E4C078';x.beginPath();x.arc(p[0],p[1],2.4,0,2*P);x.fill();x.fillStyle='rgba(244,241,234,'+Math.min(.8,p[2]*1.6)+')';x.fillText(ct2[0],p[0]+8,p[1]-8)})
+})(0)})();
 sv();counters();
 </script>
 </body>
