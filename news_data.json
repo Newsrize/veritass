@@ -1,7 +1,66 @@
 {
-  "last_updated": "07/12/2026 à 23h38",
+  "last_updated": "08/12/2026 à 09h54",
   "articles": {
     "monde": [
+      {
+        "id": "monde_759194",
+        "titre": "Floridiens votent pour affaiblir défenses climatiques",
+        "titre_en": "Floridians vote to weaken climate defenses",
+        "titre_zh": "佛罗里达人投票削弱气候防护",
+        "titre_ru": "Floridians just voted to kneecap their state’s climate defenses",
+        "titre_fa": "Floridians just voted to kneecap their state’s climate defenses",
+        "titre_ar": "Floridians just voted to kneecap their state’s climate defenses",
+        "titre_original": "Floridians just voted to kneecap their state’s climate defenses",
+        "resume": "Une réduction massive des taxes foncières en Floride laisse peu de fonds locaux pour l’adaptation climatique et la récupération après catastrophes. Cette décision pourrait aggraver les risques futurs pour les populations côtières. Les écologistes dénoncent une négligence politique face à l’urgence climatique.",
+        "resume_en": "A sweeping property tax cut in Florida leaves little local funding for climate adaptation and disaster recovery. This decision may worsen future risks for coastal populations. Environmentalists condemn political neglect in the face of climate urgency.",
+        "resume_zh": "佛罗里达大幅减税后，当地资金严重不足以应对气候变化和灾后恢复。这一决定可能加剧沿海地区未来的风险。环保人士谴责政府忽视气候紧急状况。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La Floride, exposée aux ouragans et à l’élévation du niveau de la mer, est un laboratoire des conséquences du changement climatique. Les enjeux incluent la résilience des infrastructures et la justice sociale face aux catastrophes. Les causes profondes sont une priorité politique insuffisante et une dépendance aux intérêts économiques à court terme. À court terme, les communautés côtières seront plus vulnérables aux inondations et érosions. À moyen terme, les coûts de reconstruction pourraient exploser, pesant sur les budgets publics. Long terme, cela pourrait accélérer les migrations climatiques et aggraver les inégalités. Les élus locaux, souvent influencés par les lobbies immobiliers, pourraient maintenir cette politique, tandis que les ONG et scientifiques appellent à des mesures urgentes.",
+        "analyse_en": "Florida, exposed to hurricanes and rising sea levels, is a case study for climate change consequences. Stakes involve infrastructure resilience and social justice in disaster response. Root causes include insufficient political priority and short-term economic interests. Short-term, coastal communities will be more vulnerable to floods and erosion. Medium-term, reconstruction costs may skyrocket, straining public budgets. Long-term, this could accelerate climate migration and worsen inequalities. Local officials, often influenced by real estate lobbies, may uphold this policy, while NGOs and scientists call for urgent measures.",
+        "analyse_zh": "佛罗里达面临飓风和海平面上升，是气候变化影响的典型案例。核心问题涉及基础设施韧性和灾难面前的社会公平。深层原因包括政治优先级不足和短期经济利益。短期内，沿海社区将更易受洪水和侵蚀影响。中期内，重建成本可能暴涨，加重公共预算压力。长期来看，这可能加速气候移民并加剧不平等。当地官员可能会受房地产行业游说影响，维持现有政策，而非政府组织和科学家则呼吁采取紧急措施。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Environnement",
+        "source": "Grist",
+        "url": "https://grist.org/elections/florida-property-tax-amendment-3-climate-adaptation-disaster/",
+        "image": "https://grist.org/wp-content/uploads/2026/12/Broward-flooding.jpg",
+        "date": "2026-12-07",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Assurance catastrophe naturelle (Floride)",
+            "hausse": true
+          },
+          {
+            "label": "▼ Marché immobilier résidentiel côtier",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Assurance catastrophe naturelle (Floride)",
+            "secteur_en": "Natural disaster insurance (Florida)",
+            "secteur_zh": "佛罗里达自然灾害保险",
+            "effet_fr": "La réduction des fonds pour l’adaptation climatique pourrait entraîner une hausse des primes d’assurance et une augmentation des exclusions de couverture pour les zones à risque.",
+            "effet_en": "Reduced climate adaptation funds may drive up insurance premiums and increase coverage exclusions for high-risk areas.",
+            "effet_zh": "减少气候适应资金可能导致保险费用上涨和对高风险区域的保险覆盖排除增加。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Marché immobilier résidentiel côtier",
+            "secteur_en": "Coastal residential real estate market",
+            "secteur_zh": "沿海住宅房地产市场",
+            "effet_fr": "Les propriétés côtières pourraient voir leur valeur diminuer en raison des risques climatiques accrus, affectant les investisseurs et propriétaires.",
+            "effet_en": "Coastal properties may see declining values due to increased climate risks, impacting investors and homeowners.",
+            "effet_zh": "沿海房产价值可能因气候风险增加而下降，影响投资者和房主。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-08T09:54:44.537503"
+      },
       {
         "id": "monde_595073",
         "titre": "Brooksville envisage réduire contrat police municipale",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-11-20T01:43:58.147466"
-      },
-      {
-        "id": "monde_385900",
-        "titre": "Rôle gouvernemental de Lutnick : où s’arrêtent ses intérêts commerciaux ?",
-        "titre_en": "Where do Lutnick’s business interests end and his government role begin?",
-        "titre_zh": "卢特尼克的商业利益与政府角色何时终止？",
-        "titre_ru": "Где заканчиваются бизнес-интересы Латника и начинается его правительственная роль?",
-        "titre_fa": "سرحد فعالیت‌های تجاری لاتنیک کجاست و کجا نقش دولتی او آغاز می‌شود؟",
-        "titre_ar": "أين تنتهي مصالح لاتنيك التجارية وابدأ دوره الحكومي؟",
-        "titre_original": "Where Do Lutnick’s Business Interests End — And His Government Role Begin?",
-        "resume": "Le secrétaire au Commerce américain, Gina Raimondo, a nommé David Lutnick à un poste clé, malgré les liens familiaux de ce dernier avec des entreprises controversées. Les critiques soulignent un conflit d’intérêts potentiel entre ses activités commerciales et ses responsabilités officielles. Cette nomination interroge sur la transparence et l’éthique dans les nominations gouvernementales américaines.",
-        "resume_en": "U.S. Commerce Secretary Gina Raimondo appointed David Lutnick to a key role despite his family’s ties to controversial businesses. Critics highlight a potential conflict of interest between his commercial activities and official duties. The appointment raises questions about transparency and ethics in U.S. government appointments.",
-        "resume_zh": "美国商务部长吉娜·雷蒙多任命大卫·卢特尼克担任关键职位，尽管其家庭与争议性企业有关联。批评者指出其商业活动与官方职责之间存在潜在利益冲突。这一任命质疑了美国政府任命中的透明度和伦理标准。",
-        "resume_ru": "Министр торговли США Гай Латник стал объектом пристального внимания из-за своих бизнес-связей, особенно в отношении семейных коммерческих интересов. Скептики сомневаются в его объективности, поскольку его родственники владеют компаниями, связанными с отраслями, регулируемыми его ведомством. Это вызывает вопросы о возможном конфликте интересов и прозрачности принятия решений. Такие ситуации часто подрывают доверие к правительству и ставят под сомнение его компетентность.",
-        "resume_fa": "گای لاتنیک، وزیر تجارت آمریکا، به دلیل ارتباطات تجاری خود، به ویژه در مورد منافع تجاری خانواده‌اش، مورد بررسی دقیق قرار گرفته است. سкеپتیک‌ها شک دارند که آیا او مستقل است یا خیر، زیرا اعضای خانواده‌اش مالک شرکت‌هایی هستند که در صنایع مرتبط با وزارتخانه‌اش فعالیت می‌کنند. این موضوع سوالاتی در مورد احتمال تضاد منافع و شفافیت تصمیم‌گیری ایجاد کرده است. چنین شرایطی اغلب اعتماد به دولت را زیر سؤال می‌برد و توانایی آن را در تصمیم‌گیری زیر سوال می‌برد.",
-        "resume_ar": "أصبح وزير التجارة الأمريكي غاي لاتنيك هدفًا للاهتمام المتزايد بسبب مصالحه التجارية الخاصة به، خاصة فيما يتعلق بمصالح عائلته التجارية. يشك السкеبتون في استقلال قراراته، حيث أن أفراد عائلته يملكون شركات تعمل في قطاعات تنظمها وزارةه. هذا يثير أسئلة حول احتمال وجود تضارب في المصالح وشفافية اتخاذ القرارات. غالبًا ما تؤدي مثل هذه الحالات إلى تشكيك في ثقة الحكومة وتحدي قدرتها على اتخاذ القرارات.",
-        "analyse_detaillee": "Cette affaire s’inscrit dans une tradition américaine de conflits d’intérêts récurrents, notamment sous les administrations républicaines. Les intérêts familiaux de Lutnick, liés à des secteurs comme la finance ou les médias, pourraient influencer des décisions réglementaires critiques. À court terme, cela pourrait éroder la confiance dans les institutions américaines et relancer les débats sur la réforme de l’éthique publique. À moyen terme, cela pourrait accélérer les pressions pour des lois plus strictes sur les conflits d’intérêts. Long terme, cela pourrait renforcer les critiques envers le lobbying et la rotation des élites entre secteur privé et public. Les acteurs concernés incluent les lobbies financiers, les médias et les think tanks, qui pourraient tirer parti de cette opacité pour leurs propres intérêts.",
-        "analyse_en": "This case reflects a recurring pattern of U.S. conflicts of interest, particularly under Republican administrations. Lutnick’s family ties to finance or media sectors could influence critical regulatory decisions. Short-term, this may erode trust in U.S. institutions and reignite debates on public ethics reforms. Medium-term, it could accelerate pressures for stricter conflict-of-interest laws. Long-term, it may intensify criticism of lobbying and the revolving door between private and public sectors. Key actors include financial lobbies, media outlets, and think tanks that could exploit this opacity for their own gains.",
-        "analyse_zh": "此事反映了美国反复出现的利益冲突问题，特别是在共和党执政期间。卢特尼克的家庭与金融或媒体行业有关联，可能影响关键监管决策。短期内，这可能侵蚀对美国机构的信任，并重新点燃公共伦理改革的讨论。中期内，这可能加速对利益冲突法规的压力。长期来看，这将加剧对游说和公私部门人才流动的批评。相关利益方包括金融游说集团、媒体机构和智库，他们可能利用这种不透明度谋取私利。",
-        "analyse_ru": "Конфликт интересов в правительстве США — это не новость, но в случае Латника он приобретает особую остроту из-за его влиятельной роли. Его бизнес-интересы могут косвенно влиять на политику, что вызывает опасения по поводу коррупции и неэффективности. Такие ситуации часто становятся предметом расследований и политических скандалов. В перспективе, это может привести к ужесточению законодательства о прозрачности или даже отставке чиновника. Важно отметить, что общество ожидает от высших должностных лиц пример честности и беспристрастности. В противном случае, это подрывает доверие к институтам власти.",
-        "analyse_fa": "تضاد منافع در دولت آمریکا خبری جدید نیست، اما در مورد لاتنیک این موضوع به شدت حساس شده است. منافع تجاری او می‌تواند به صورت غیرمستقیم بر سیاست‌ها تأثیر بگذارد، که این موضوع نگرانی‌هایی در مورد فساد و عدم کارایی ایجاد می‌کند. چنین شرایطی اغلب موضوع تحقیقات و اسکاندال‌های سیاسی می‌شوند. در آینده، این ممکن است منجر به تشدید قوانین شفافیت یا حتی استعفا از سمت مسئول شود. باید توجه داشت که جامعه انتظار دارد از مقامات عالی‌رتبه نمونه‌ای از صحت و بی‌طرفی داشته باشند. در غیر این صورت، این اعتماد به نهادهای قدرت را زیر سؤال می‌برد.",
-        "analyse_ar": "تضارب المصالح في حكومة الولايات المتحدة ليس جديدًا، ولكن في حالة لاتنيك أصبح الأمر أكثر حدة. يمكن أن تؤثر مصالحه التجارية بشكل غير مباشر على السياسات، مما يثير مخاوف بشأن الفساد وعدم الكفاءة. غالبًا ما تصبح مثل هذه الحالات موضوعًا لبحوث وإسقاطات سياسية. في المستقبل، قد يؤدي هذا إلى تشديد القوانين الشفافية أو حتى استقالة المسؤول. يجب أن نتذكر أن المجتمع يتوقع من المسؤولين العليا أن يكونوا نماذج للصدق والحياد. وإلا، فإن ذلك سيضع ثقة المؤسسات الحكومية في خطر.",
-        "categorie": "Géopolitique",
-        "source": "The Daily Caller",
-        "url": "https://dailycaller.com/2026/11/18/howard-lutnick-cantor-fitzgerald-kyle-brandon-nvidia-chips-trump-administration-china-scott-bessent/",
-        "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled%2520(7%2520x%25203%2520in)-74.png",
-        "date": "2026-11-18",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▼ Marchés financiers réglementés (Bourse, dérivés)",
-            "hausse": false
-          },
-          {
-            "label": "▼ Secteur des médias et de la communication",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marchés financiers réglementés (Bourse, dérivés)",
-            "secteur_en": "Regulated financial markets (stock exchanges, derivatives)",
-            "secteur_zh": "监管金融市场（证券交易所、衍生品）",
-            "effet_fr": "Les décisions de Lutnick pourraient favoriser des acteurs spécifiques au détriment de la neutralité des marchés, affectant la confiance des investisseurs.",
-            "effet_en": "Lutnick’s decisions may benefit specific actors at the expense of market neutrality, undermining investor confidence.",
-            "effet_zh": "卢特尼克的决定可能偏袒特定利益方，损害市场中立性，影响投资者信心。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Secteur des médias et de la communication",
-            "secteur_en": "Media and communication sector",
-            "secteur_zh": "媒体和传媒行业",
-            "effet_fr": "Ses liens familiaux pourraient influencer les politiques de contenu ou les régulations sur les plateformes numériques, créant des distorsions concurrentielles.",
-            "effet_en": "His family ties may influence content policies or digital platform regulations, creating competitive distortions.",
-            "effet_zh": "其家庭关系可能影响内容政策或数字平台监管，造成竞争扭曲。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-19T19:59:24.860611"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_968024",
+        "titre": "Scandale Nvidia : risque d’un nouveau procès à Trump ?",
+        "titre_en": "Nvidia scandal risks new Trump impeachment",
+        "titre_zh": "英伟达丑闻或引发特朗普再次弹劾",
+        "titre_ru": "Could the Nvidia scandal trigger another Trump impeachment? | Planet America",
+        "titre_fa": "Could the Nvidia scandal trigger another Trump impeachment? | Planet America",
+        "titre_ar": "Could the Nvidia scandal trigger another Trump impeachment? | Planet America",
+        "titre_original": "Could the Nvidia scandal trigger another Trump impeachment? | Planet America",
+        "resume": "L’avocat de l’ex-administration Trump, Ty Cobb, accuse le président d’avoir commis trahison dans le cadre du scandale Nvidia. Les révélations s’accumulent sur des liens présumés entre l’administration et des acteurs financiers. Ce nouveau rebondissement pourrait relancer les débats sur une éventuelle destitution politique.",
+        "resume_en": "Former Trump White House lawyer Ty Cobb claims President Trump committed treason over the Nvidia scandal. New revelations suggest ties between the administration and financial actors. This fresh development may reignite discussions on potential impeachment proceedings.",
+        "resume_zh": "特朗普前白宫律师泰·科布指控特朗普在英伟达丑闻中犯有叛国罪。新的曝光显示政府与金融界存在利益关联。这一新进展可能再次引发弹劾特朗普的讨论。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Le scandale Nvidia s’inscrit dans une série de controverses financières impliquant des figures politiques américaines, remontant aux affaires comme celle de Hunter Biden. Les enjeux portent sur la transparence des conflits d’intérêts et la légitimité des décisions présidentielles. Les causes profondes incluent une culture de lobbying intense et une opacité des transactions. À court terme, cela pourrait affaiblir la crédibilité de Trump et relancer des enquêtes judiciaires. À moyen terme, cela pourrait influencer les élections de 2024 en polarisant l’opinion publique. Long terme, cela pourrait redéfinir les normes éthiques en politique américaine. Les républicains pourraient minimiser les accusations, tandis que les démocrates chercheront à exploiter le sujet pour des fins politiques.",
+        "analyse_en": "The Nvidia scandal fits into a series of financial controversies involving American political figures, echoing cases like Hunter Biden’s. The stakes involve transparency on conflicts of interest and the legitimacy of presidential decisions. Root causes include intense lobbying culture and transaction opacity. Short-term, this could undermine Trump’s credibility and reignite judicial investigations. Medium-term, it may influence the 2024 elections by polarizing public opinion. Long-term, it could redefine ethical standards in U.S. politics. Republicans may downplay the accusations, while Democrats will seek to leverage the issue for political gains.",
+        "analyse_zh": "英伟达丑闻属于美国政界金融丑闻系列，类似于亨特·拜登案。核心问题涉及政治人物利益冲突的透明度和决策的合法性。深层原因包括强大的游说文化和交易不透明。短期内，这可能削弱特朗普的公信力并重启司法调查。中期内，可能影响2024年选举，通过极化民意。长期来看，可能重塑美国政治伦理标准。共和党可能会淡化指控，而民主党则会利用此事进行政治攻势。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/2c923fe744f0de08",
+        "image": "https://cdn.biztoc.com/2c923fe744f0de08_s.webp",
+        "date": "2026-12-07",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▼ Marché des actions technologiques (NASDAQ)",
+            "hausse": false
+          },
+          {
+            "label": "▲ Marché des obligations souveraines américaines",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des actions technologiques (NASDAQ)",
+            "secteur_en": "Technology stock market (NASDAQ)",
+            "secteur_zh": "科技股市场（纳斯达克）",
+            "effet_fr": "Les accusations pourraient entraîner une volatilité accrue des actions liées aux technologies et à la défense, affectant les valorisations d’entreprises comme Nvidia.",
+            "effet_en": "Accusations may trigger increased volatility in tech and defense-related stocks, impacting valuations of companies like Nvidia.",
+            "effet_zh": "指控可能导致科技和国防相关股票波动加剧，影响英伟达等公司的估值。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Marché des obligations souveraines américaines",
+            "secteur_en": "U.S. sovereign bond market",
+            "secteur_zh": "美国主权债券市场",
+            "effet_fr": "Les doutes sur la stabilité politique pourraient faire grimper les rendements des obligations, reflétant une méfiance accrue envers la gestion économique.",
+            "effet_en": "Uncertainty over political stability may drive up bond yields, reflecting increased skepticism about economic management.",
+            "effet_zh": "政治稳定性的疑虑可能推高债券收益率，反映出对经济管理的不信任。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-08T09:54:44.537469"
+      },
       {
         "id": "usa_298614",
         "titre": "Putine mise sur hiver pour affaiblir Ukraine",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-11-20T01:43:58.147434"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_72552",
-        "titre": "Trump accepte cadeau artistique indien après l’avoir qualifié de « pays infernal »",
-        "titre_en": "Trump accepts Indian art gift months after calling India a 'hellhole'",
-        "titre_zh": "特朗普接受印度艺术礼物后称印度为「地狱国」",
-        "titre_ru": "Трамп принимает художественный подарок из Индии после обвинений в «адском» статусе страны",
-        "titre_fa": "ترمپ پس از نامیدن هند به عنوان «دوزخ»، هدیه هنری از هند را می‌پذیرد",
-        "titre_ar": "ترمب يقبل الهدية الفنية من الهند بعد وصفها بـ«جحيم»",
-        "titre_original": "Trump Accepts Artistic Gift from India Just Months After Branding it a “Hellhole” Country",
-        "resume": "Donald Trump a reçu un cadeau artistique traditionnel indien lors de la visite du Premier ministre Narendra Modi aux sommets ASEAN et Quad. Cette acceptation contraste avec ses déclarations passées où il qualifiait l’Inde de « pays infernal ». L’incident soulève des questions sur les relations diplomatiques et la cohérence des discours politiques américains.",
-        "resume_en": "Donald Trump received traditional Indian art gifts during Narendra Modi’s visit to ASEAN and Quad summits. This acceptance follows his past remarks calling India a 'hellhole,' raising diplomatic tensions. The incident highlights inconsistencies in U.S. political rhetoric and shifting diplomatic priorities.",
-        "resume_zh": "特朗普在莫迪访问东盟和四边安全对话期间接受了印度传统艺术礼物。这与他此前称印度为「地狱国」形成鲜明对比，引发外交争议。事件凸显美国政治言论不一致及外交优先事项的变化。",
-        "resume_ru": "Президент США Дональд Трамп принял традиционные индийские художественные подарки от премьер-министра Нарендры Моди всего через несколько месяцев после того, как назвал Индию «страной-адом». Это произошло на фоне визита Моди на саммит АСЕАН и встречу лидеров «Квадрата». Инцидент вызвал интерес к культурному диалогу между двумя странами, несмотря на прежние противоречия. Такие жесты символизируют попытку смягчить напряженность в отношениях.",
-        "resume_fa": "دонаلد ترمپ، رئیس‌جمهور آمریکا، چند ماه پس از نامیدن هند به «دوزخ»، هدایای هنری سنتی از سوی نرندرا مودی، نخست‌وزیر هند، را پذیرفت. این اتفاق در حین حضور مودی در سمینار آسه‌ان و دیدار رهبران «کواد» رخ داد. این رویداد توجه جهانیان را به دیالوگ فرهنگی بین دو کشور جلب کرد. این اقدام نشان‌دهنده تلاش برای کاهش تنش‌ها در روابط دو کشور است.",
-        "resume_ar": "قبل من قبول الرئيس الأمريكي دونالد ترمب هدايا فنية تقليدية من الهند من قبل رئيس الوزراء الهندي ناريندرا مودي بعد من وصف الهند بـ«جحيم» في الأشهر القليلة الماضية. حدث هذا خلال زيارة مودي إلى قمة أسيان ومقابلة قادة «الكواد». هذا الحدث جذب اهتمام العالم نحو الحوار الثقافي بين البلدين. هذه الخطوة تعبر عن محاولة تخفيف التوتر في العلاقات بين البلدين.",
-        "analyse_detaillee": "Ce revirement s’inscrit dans une stratégie géopolitique américaine visant à renforcer les alliances avec l’Inde face à la montée de la Chine. Les déclarations antérieures de Trump reflétaient une approche transactionnelle et impulsive, typique de son mandat. L’acceptation du cadeau pourrait aussi visiter des intérêts économiques, comme les partenariats technologiques ou commerciaux dans le cadre du Quad. À court terme, cela renforce l’image de l’Inde comme acteur clé en Asie du Sud-Est. À moyen terme, cela pourrait influencer les dynamiques régionales, notamment dans la rivalité sino-américaine. Long terme, cela pourrait ancrer l’Inde dans une alliance anti-chinoise, mais aussi créer des attentes diplomatiques accrues envers Washington. Les États-Unis cherchent à équilibrer leur position entre la Chine et l’Inde, tandis que New Delhi joue un rôle de médiateur dans les tensions régionales.",
-        "analyse_en": "This shift reflects a U.S. geopolitical strategy to strengthen ties with India amid China’s rise. Trump’s past remarks were emblematic of transactional, impulsive diplomacy during his presidency. The gift acceptance may also serve economic interests, such as tech or trade partnerships under the Quad framework. Short-term, it boosts India’s regional standing as a key player in Southeast Asia. Medium-term, it could reshape Sino-American rivalries in the region. Long-term, it may solidify India as an anti-China ally, but also raise diplomatic expectations from Washington. The U.S. aims to balance its stance between China and India, while New Delhi navigates regional tensions as a mediator.",
-        "analyse_zh": "此举反映了美国试图在中印竞争中加强与印度合作的地缘战略。特朗普之前的言论体现了其任内的交易性外交风格。接受礼物可能也服务于经济利益，如在四边机制框架下的科技或贸易合作。短期内，这提升了印度在东南亚的区域地位。中期内，可能重塑中美在地区的竞争格局。长期来看，印度可能成为反华联盟的核心，但也会增加华盛顿对印度的外交期望。美国试图在中印之间保持平衡，而印度则在地区紧张局势中扮演调解者角色。",
-        "analyse_ru": "Инцидент с подарками стал ярким примером того, как дипломатия может сочетаться с символикой. Трамп, известный своими резкими высказываниями, демонстрирует готовность к культурному диалогу, что может быть стратегическим ходом для улучшения имиджа США на международной арене. Однако критики отмечают, что такие жесты часто остаются поверхностными без реальных изменений в политике. Индия, в свою очередь, использует культурные инициативы для укрепления своего влияния в регионе. В перспективе, подобные действия могут способствовать сближению, но требуют последовательных действий от обеих сторон. Важно отметить, что подобные жесты часто воспринимаются как попытка компенсировать прежние ошибки в коммуникации.",
-        "analyse_fa": "این رویداد نمونه‌ای روشن از ترکیب دیپلماسی با نمادگرایی است. ترمپ، که به سخنان تندش معروف است، آمادگی خود را برای گفتگوی فرهنگی نشان می‌دهد، که ممکن است یک حرکت استراتژیک برای بهبود تصویر آمریکا در عرصه بین‌المللی باشد. اما منتقدان این اقدام را سطحی و بدون تغییرات واقعی در سیاست می‌دانند. هند نیز از این اقدامات فرهنگی برای تقویت نفوذ خود در منطقه استفاده می‌کند. در آینده، چنین اقداماتی می‌توانند به نزدیکی دو کشور کمک کنند، اما نیاز به اقدامات پیوسته از هر دو طرف دارند. باید توجه داشت که چنین اقداماتی اغلب به عنوان تلاش برای جبران خطاهای گذشته در ارتباطات در نظر گرفته می‌شوند.",
-        "analyse_ar": "حدث قبول الهدايا هو مثال واضح على كيفية دمج الدبلوماسية مع الرمزية. ترمب، المعروف بعباراته القاسية، يظهر استعداده للحوار الثقافي، وهو ما قد يكون خطوة استراتيجية لتحسين صورة الولايات المتحدة على الصعيد الدولي. ومع ذلك، فإن النقاد يعتبرون هذه الخطوة سطحية دون تغييرات حقيقية في السياسة. من جانبها، تستخدم الهند هذه المبادرات الثقافية لتعزيز نفوذها في المنطقة. في المستقبل، قد تساعد هذه الإجراءات على تقرب البلدين، ولكن يتطلب الأمر إجراءات مستمرة من كلا الطرفين. يجب ملاحظة أن مثل هذه الخطوات غالبًا ما تُعتبر محاولة تعويض الأخطاء السابقة في التواصل.",
-        "categorie": "Géopolitique",
-        "source": "ARTnews",
-        "url": "https://www.artnews.com/art-news/news/indian-pm-narendra-modi-gift-art-crafts-world-leaders-1234806707/",
-        "image": "https://www.artnews.com/wp-content/uploads/2026/11/Narendra-Modi-ASEAN-summit.jpg",
-        "date": "2026-11-18",
-        "pays": "usa",
+        "id": "chine_880545",
+        "titre": "SK Hynix renforce partenariats pour mémoire HBM",
+        "titre_en": "SK Hynix strengthens HBM partnerships",
+        "titre_zh": "三星存储加强HBM合作伙伴关系",
+        "titre_ru": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+        "titre_fa": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+        "titre_ar": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+        "titre_original": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+        "resume": "SK Hynix étend ses collaborations avec TSMC et des fournisseurs japonais pour développer des puces HBM (High Bandwidth Memory). Cette stratégie vise à renforcer sa position dans la course technologique face à Intel et AMD. L’entreprise mise sur l’innovation pour dominer le marché des data centers et de l’IA.",
+        "resume_en": "SK Hynix expands partnerships with TSMC and Japanese suppliers to develop HBM (High Bandwidth Memory) chips. This strategy aims to strengthen its position in the tech race against Intel and AMD. The company bets on innovation to dominate the data center and AI markets.",
+        "resume_zh": "三星存储与台积电和日本供应商加强合作，开发高带宽内存（HBM）芯片。这一战略旨在在与英特尔和AMD的竞争中巩固其地位。公司依赖创新来主导数据中心和人工智能市场。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La course aux semi-conducteurs avancés s’inscrit dans une dynamique de compétition technologique mondiale, où la Chine et les États-Unis s’affrontent indirectement via leurs alliés. Les enjeux incluent la souveraineté technologique et la domination des infrastructures critiques comme l’IA et le cloud. Les causes profondes sont la dépendance des États-Unis à l’Asie pour la fabrication et la recherche en R&D. À court terme, cette alliance pourrait accélérer le développement de puces plus performantes, mais aussi intensifier les tensions commerciales. À moyen terme, cela pourrait redéfinir les chaînes d’approvisionnement mondiales et renforcer la position de la Corée du Sud dans l’écosystème tech. Long terme, cela pourrait accélérer la diversification des usines de fabrication hors de Taïwan. TSMC et les fournisseurs japonais y voient une opportunité stratégique, tandis que les États-Unis pourraient durcir leurs restrictions à l’export pour limiter cette coopération.",
+        "analyse_en": "The race for advanced semiconductors fits into a global tech competition dynamic, where China and the U.S. indirectly compete via their allies. Stakes involve technological sovereignty and dominance of critical infrastructures like AI and cloud computing. Root causes include U.S. dependence on Asia for manufacturing and R&D. Short-term, this alliance may accelerate the development of more powerful chips but also intensify trade tensions. Medium-term, it could redefine global supply chains and strengthen South Korea’s position in the tech ecosystem. Long-term, this could accelerate the diversification of manufacturing plants outside Taiwan. TSMC and Japanese suppliers see this as a strategic opportunity, while the U.S. may tighten export restrictions to limit this cooperation.",
+        "analyse_zh": "先进半导体竞赛属于全球科技竞争动态，中国和美国间接通过盟友竞争。核心问题涉及技术主权和人工智能、云计算等关键基础设施的主导权。深层原因包括美国对亚洲制造和研发的依赖。短期内，这一联盟可能加速高性能芯片开发，但也可能加剧贸易紧张关系。中期内，可能重塑全球供应链并增强韩国在科技生态系统中的地位。长期来看，可能加速将制造工厂多元化到台湾以外。台积电和日本供应商将此视为战略机遇，而美国可能加强出口限制以限制这种合作。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Technologie",
+        "source": "Digitimes",
+        "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
+        "image": "https://www.digitimes.com/newsshow/20261207VL228_files/3_b.jpg",
+        "date": "2026-12-07",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Marchés des matières premières stratégiques (acier, métaux rares)",
+            "label": "▲ Marché des semi-conducteurs haute performance",
             "hausse": true
           },
           {
-            "label": "▲ Finance publique et investissements étrangers directs (FDI)",
+            "label": "▲ Marché des infrastructures data centers",
             "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marchés des matières premières stratégiques (acier, métaux rares)",
-            "secteur_en": "Strategic commodities markets (steel, rare metals)",
-            "secteur_zh": "战略性商品市场（钢铁、稀有金属）",
-            "effet_fr": "Les tensions géopolitiques entre les États-Unis et la Chine pourraient perturber les chaînes d’approvisionnement en métaux rares, essentiels pour les technologies vertes et la défense.",
-            "effet_en": "Geopolitical tensions between the U.S. and China may disrupt supply chains for rare metals critical to green tech and defense industries.",
-            "effet_zh": "美中地缘紧张可能扰乱稀有金属供应链，这些金属对绿色科技和国防至关重要。",
+            "secteur_fr": "Marché des semi-conducteurs haute performance",
+            "secteur_en": "High-performance semiconductor market",
+            "secteur_zh": "高性能半导体市场",
+            "effet_fr": "Cette alliance pourrait renforcer la position de SK Hynix face à Intel et AMD, stimulant une course à l’innovation et une hausse des investissements en R&D dans le secteur.",
+            "effet_en": "This alliance may strengthen SK Hynix’s position against Intel and AMD, driving innovation and increasing R&D investments in the sector.",
+            "effet_zh": "这一联盟可能增强三星存储相对于英特尔和AMD的地位，推动行业创新并增加研发投资。",
             "hausse": true
           },
           {
-            "secteur_fr": "Finance publique et investissements étrangers directs (FDI)",
-            "secteur_en": "Public finance and foreign direct investments (FDI)",
-            "secteur_zh": "公共财政和外国直接投资（FDI）",
-            "effet_fr": "L’Inde pourrait attirer davantage d’investissements américains dans les infrastructures et les énergies renouvelables, mais sous conditions géopolitiques strictes.",
-            "effet_en": "India may attract more U.S. investments in infrastructure and renewables, but under stringent geopolitical terms.",
-            "effet_zh": "印度可能吸引更多美国基础设施和可再生能源投资，但需在严格的地缘政治条件下进行。",
+            "secteur_fr": "Marché des infrastructures data centers",
+            "secteur_en": "Data center infrastructure market",
+            "secteur_zh": "数据中心基础设施市场",
+            "effet_fr": "Les puces HBM améliorent les performances des data centers, augmentant la demande pour des solutions plus rapides et énergivores, avec des implications sur les coûts énergétiques.",
+            "effet_en": "HBM chips enhance data center performance, increasing demand for faster and more energy-intensive solutions, with implications for energy costs.",
+            "effet_zh": "HBM芯片提升数据中心性能，增加对更快速和耗能解决方案的需求，影响能源成本。",
             "hausse": true
           }
         ],
-        "created_at": "2026-11-19T19:59:24.860585"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-08T09:54:44.537520"
+      },
       {
         "id": "chine_195619",
         "titre": "Shanghai bat record de chaleur en décembre",
@@ -3706,68 +3765,68 @@
           }
         ],
         "created_at": "2026-11-17T12:48:08.357404"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_233721",
-        "titre": "Huang Jensen crée un contournement pour placer Pékin en tête de la course AI",
-        "titre_en": "Huang Jensen builds backdoor route to keep Beijing in AI race",
-        "titre_zh": "黄仁勋构建后门路线让北京领跑AI竞赛",
-        "titre_ru": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-        "titre_fa": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-        "titre_ar": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-        "titre_original": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-        "resume": "Des centres de données en Asie du Sud-Est exploitent une faille dans les sanctions américaines pour fournir une puissance de calcul cruciale aux entreprises chinoises. Ce réseau, utilisé pour contourner les restrictions, est aussi suspecté d’être lié à des activités de contrebande de puces. L’opération, basée à Malaisie, illustre la résilience de Pékin dans la course technologique malgré les pressions extérieures.",
-        "resume_en": "Data centers in Southeast Asia exploit a loophole in U.S. sanctions to provide critical computing power to Chinese firms. The network, used to bypass restrictions, is also suspected of facilitating chip smuggling. Based in Malaysia, the operation showcases Beijing’s resilience in the tech race despite external pressures.",
-        "resume_zh": "东南亚的数据中心利用美国制裁漏洞为中国企业提供关键计算能力。这张网络被用于绕过限制，也被怀疑参与芯片走私活动。基地位于马来西亚的这一操作展示了北京在技术竞赛中面对外部压力的韧性。",
+        "id": "russie_742365",
+        "titre": "CIA : Putin improbable pour un cessez-le-feu cet hiver",
+        "titre_en": "CIA: Putin unlikely to seek ceasefire this winter",
+        "titre_zh": "CIA称普京今冬不太可能寻求停火",
+        "titre_ru": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "titre_fa": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "titre_ar": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "titre_original": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "resume": "Le directeur du CIA, John Ratcliffe, estime que Vladimir Putin ne négociera pas de paix avant le printemps, misant sur la pression hivernale pour briser la résistance ukrainienne. Zelenskyy appelle les États-Unis à reconsidérer leur stratégie. Cette analyse reflète une impasse militaire et politique prolongée.",
+        "resume_en": "CIA Director John Ratcliffe says Vladimir Putin is unlikely to seek peace talks before spring, betting on winter pressure to break Ukraine’s resilience. Zelenskyy urges the U.S. to reconsider its strategy. This analysis highlights an extended military and political stalemate.",
+        "resume_zh": "美国中情局局长约翰·拉特克利夫表示，普京今冬不太可能寻求和平谈判，而是赌冬季压力能打破乌克兰的抵抗。泽连斯基呼吁美国重新考虑其战略。这一分析反映出持续的军事和政治僵局。",
         "resume_ru": "",
         "resume_fa": "",
         "resume_ar": "",
-        "analyse_detaillee": "Cette stratégie s’inscrit dans une dynamique de contournement des embargos technologiques imposés par les États-Unis depuis des années, reflétant la dépendance croissante de la Chine aux infrastructures externes. Les enjeux incluent la souveraineté technologique et la capacité à maintenir un avantage compétitif malgré les sanctions. Les causes profondes résident dans la dépendance aux semi-conducteurs étrangers et la nécessité de sécuriser des ressources alternatives. À court terme, cette pratique pourrait intensifier les tensions commerciales avec Washington. À moyen terme, elle pourrait accélérer les investissements chinois dans les puces locales. Long terme, cela pourrait renforcer l’autonomie technologique de Pékin, mais aussi attirer de nouvelles sanctions ciblées. Les acteurs clés sont les entreprises chinoises comme Huawei, les gouvernements de l’ASEAN et les institutions américaines de régulation.",
-        "analyse_en": "This strategy reflects years of U.S.-imposed tech embargo circumvention, highlighting China’s growing reliance on external infrastructure. Key stakes involve technological sovereignty and maintaining a competitive edge despite sanctions. Root causes lie in dependence on foreign semiconductors and the need for alternative resources. Short-term, this could escalate trade tensions with Washington. Medium-term, it may accelerate Chinese investments in local chip production. Long-term, it could strengthen Beijing’s tech autonomy but also trigger targeted new sanctions. Key actors include Chinese firms like Huawei, ASEAN governments, and U.S. regulatory bodies.",
-        "analyse_zh": "这一策略反映了美国多年来实施的技术禁运规避行为，展示了中国对外部基础设施日益依赖。主要影响包括技术主权和在制裁下保持竞争优势。深层原因在于对外国半导体的依赖和寻求替代资源的需求。短期内，这可能加剧与华盛顿的贸易紧张局势。中期内，它可能加速中国在本土芯片生产上的投资。长期来看，这将增强北京的技术自主性，但也可能引发针对性的新制裁。关键利益相关者包括华为等中国企业、东盟政府和美国监管机构。",
+        "analyse_detaillee": "La guerre en Ukraine s’inscrit dans un contexte géopolitique post-guerre froide marqué par la rivalité entre puissances, notamment entre l’OTAN et la Russie. Les enjeux actuels concernent la souveraineté ukrainienne et l’équilibre des forces en Europe de l’Est. Les causes profondes incluent l’expansionnisme russe et la dépendance énergétique européenne. À court terme, l’escalade militaire pourrait s’intensifier avec des frappes ciblées ou des cyberattaques. À moyen terme, une fatigue occidentale pourrait émerger, réduisant l’engagement en Ukraine. Long terme, cela pourrait redessiner les alliances en Europe et accélérer la diversification énergétique. La Russie, confiante dans sa résilience, pourrait maintenir sa stratégie, tandis que l’Ukraine et ses alliés cherchent à éviter une défaite stratégique.",
+        "analyse_en": "The Ukraine war fits into a post-Cold War geopolitical context marked by power rivalry, particularly between NATO and Russia. Current stakes involve Ukrainian sovereignty and the balance of power in Eastern Europe. Root causes include Russian expansionism and European energy dependence. Short-term, military escalation could intensify with targeted strikes or cyberattacks. Medium-term, Western fatigue may emerge, reducing engagement in Ukraine. Long-term, this could redraw European alliances and accelerate energy diversification. Russia, confident in its resilience, may maintain its strategy, while Ukraine and its allies seek to avoid a strategic defeat.",
+        "analyse_zh": "乌克兰战争发生在冷战后的地缘政治背景下，主要由北约和俄罗斯之间的权力竞争主导。当前问题涉及乌克兰主权和东欧力量平衡。深层原因包括俄罗斯扩张主义和欧洲能源依赖。短期内，军事升级可能通过精确打击或网络攻击加剧。中期内，西方可能出现疲劳，减少对乌克兰的参与。长期来看，这可能重新绘制欧洲盟友关系并加速能源多样化。俄罗斯对自身韧性有信心，可能坚持现有战略，而乌克兰及其盟友则试图避免战略性失败。",
         "analyse_ru": "",
         "analyse_fa": "",
         "analyse_ar": "",
         "categorie": "Géopolitique",
-        "source": "Freerepublic.com",
-        "url": "https://freerepublic.com/focus/f-news/4403074/posts",
-        "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80",
-        "date": "2026-11-15",
-        "pays": "chine",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/16933dd98c3fc2e1",
+        "image": "https://cdn.biztoc.com/16933dd98c3fc2e1_s.webp",
+        "date": "2026-12-07",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▼ Marché des semi-conducteurs et technologies critiques",
-            "hausse": false
+            "label": "▲ Marché des matières premières énergétiques (gaz, pétrole)",
+            "hausse": true
           },
           {
-            "label": "▲ Financement des infrastructures technologiques en Asie du Sud-Est",
+            "label": "▲ Marché des armes et sécurité internationale",
             "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des semi-conducteurs et technologies critiques",
-            "secteur_en": "Semiconductor market and critical tech",
-            "secteur_zh": "半导体市场和关键技术",
-            "effet_fr": "Cette pratique pourrait déstabiliser les chaînes d’approvisionnement mondiales et renforcer la dépendance de Pékin aux réseaux parallèles, affectant la stabilité des prix des puces.",
-            "effet_en": "This practice may destabilize global supply chains and increase Beijing’s reliance on parallel networks, impacting chip price stability.",
-            "effet_zh": "这种做法可能破坏全球供应链稳定性，并增强北京对平行网络的依赖，影响芯片价格稳定性。",
-            "hausse": false
+            "secteur_fr": "Marché des matières premières énergétiques (gaz, pétrole)",
+            "secteur_en": "Energy commodities market (gas, oil)",
+            "secteur_zh": "能源大宗商品市场（天然气、石油）",
+            "effet_fr": "La prolongation du conflit pourrait maintenir ou augmenter les prix de l’énergie en Europe, renforçant la dépendance aux approvisionnements alternatifs.",
+            "effet_en": "Prolonged conflict may sustain or raise energy prices in Europe, reinforcing dependence on alternative supplies.",
+            "effet_zh": "战争延长可能维持或提高欧洲能源价格，加强对替代供应的依赖。",
+            "hausse": true
           },
           {
-            "secteur_fr": "Financement des infrastructures technologiques en Asie du Sud-Est",
-            "secteur_en": "Tech infrastructure financing in Southeast Asia",
-            "secteur_zh": "东南亚技术基础设施融资",
-            "effet_fr": "Les investissements chinois dans ces centres pourraient attirer des capitaux étrangers, mais aussi renforcer les risques géopolitiques pour les pays hôtes comme la Malaisie.",
-            "effet_en": "Chinese investments in these centers may attract foreign capital but also increase geopolitical risks for host countries like Malaysia.",
-            "effet_zh": "中国对这些中心的投资可能吸引外资，但也会增加东道国如马来西亚的地缘政治风险。",
+            "secteur_fr": "Marché des armes et sécurité internationale",
+            "secteur_en": "Arms and international security market",
+            "secteur_zh": "军火和国际安全市场",
+            "effet_fr": "L’escalade militaire pourrait stimuler les ventes d’armes à l’Ukraine et à ses alliés, mais aussi augmenter les risques de prolifération et d’escalade régionale.",
+            "effet_en": "Military escalation may boost arms sales to Ukraine and its allies, but also increase proliferation and regional escalation risks.",
+            "effet_zh": "军事升级可能刺激向乌克兰及其盟友销售军火，但也可能增加武器扩散和地区升级的风险。",
             "hausse": true
           }
         ],
-        "created_at": "2026-11-16T02:35:09.063152"
-      }
-    ],
-    "russie": [
+        "created_at": "2026-12-08T09:54:44.537511"
+      },
       {
         "id": "russie_633474",
         "titre": "Arabie Saoudite abat troisième drone houthiste",
@@ -4888,68 +4947,68 @@
           }
         ],
         "created_at": "2026-11-19T19:59:24.860631"
-      },
+      }
+    ],
+    "iran": [
       {
-        "id": "russie_496763",
-        "titre": "États-Unis conseillent à l’Ukraine d’éviter frappes profondes",
-        "titre_en": "U.S. advises Ukraine to avoid deep strikes",
-        "titre_zh": "美国劝乌克兰避免深度打击",
-        "titre_ru": "США предупреждают союзников Украины: глубокие удары неэффективны, настаивают на снабжении фронтовой техникой",
-        "titre_fa": "آمریکا به حامیان اوکراین می‌گوید: «ضربات عمیق کارآمد نیستند»، از تأمین تجهیزات خط مقدم می‌خواهد",
-        "titre_ar": "تقول الولايات المتحدة لمدعمي أوكرانيا: «الضربات العميقة غير فعالة»، تدعو لتوفير المعدات الأمامية",
-        "titre_original": "US Tells Ukraine’s Backers Deep Strikes Don’t Work, Urges Focus On Front-Line Equipment",
-        "resume": "Les États-Unis ont averti les soutiens de l’Ukraine que les frappes profondes en territoire russe ne sont pas efficaces et pourraient aggraver la situation. Ils insistent sur l’importance de fournir un équipement adapté pour les combats frontaux. Cette stratégie reflète une approche pragmatique face à la guerre prolongée.",
-        "resume_en": "The U.S. warned Ukraine’s backers that deep strikes into Russian territory are ineffective and could escalate tensions. They emphasize the need for frontline equipment to sustain combat operations. This strategy reflects a pragmatic approach to the prolonged war.",
-        "resume_zh": "美国警告乌克兰支持者，对俄罗斯领土的深度打击无效且可能加剧局势。他们强调提供前线装备以维持战斗行动的必要性。这一策略反映了对持久战争的务实态度。",
-        "resume_ru": "Соединённые Штаты обратились к союзникам Украины с предупреждением о неэффективности глубоких ударов по территории России. Американские чиновники утверждают, что такие операции не приносят значимого ущерба и требуют больших ресурсов. Вместо этого США настаивают на снабжении украинской армии современной фронтовой техникой, такой как танки и артиллерия. Это связано с необходимостью поддержания устойчивого сопротивления на переднем крае. В то же время, Украина продолжает использовать дроны для ударов по нефтеперерабатывающим заводам и другим объектам глубоко в России.",
-        "resume_fa": "آمریکا به حامیان اوکراین هشدار داد که ضربات عمیق به روسیه کارآمد نیستند و منابع زیادی را مصرف می‌کنند. مسئولان آمریکایی ادعا می‌کنند که چنین عملیات‌هایی آسیب جدی به روسیه وارد نمی‌کنند. در عوض، آمریکا از تأمین تجهیزات مدرن خط مقدم مانند تانک‌ها و توپخانه برای ارتش اوکراین می‌خواهد. این اقدام برای حفظ مقاومت پایدار در خط مقدم ضروری است. در همین حال، اوکراین همچنان از درون‌ها برای حمله به کارخانجات نفت و سایر تأسیسات عمیق در روسیه استفاده می‌کند.",
-        "resume_ar": "تقول الولايات المتحدة لمدعمي أوكرانيا إن الضربات العميقة لروسيا غير فعالة وتستهلك موارد كبيرة. يدعي المسؤولون الأمريكيين أن مثل هذه العمليات لا تسبب ضررًا كبيرًا لروسيا. بدلاً من ذلك، تدعو الولايات المتحدة لتوفير معدات مدرنة للأمامية مثل الدبابات والمدفعية للجيش الأوكراني. هذا ضروري للحفاظ على مقاومة مستمرة على الخط الأمامي. في الوقت نفسه، تستمر أوكرانيا في استخدام الطائرات بدون طيار لتهاجم مصانع النفط والمعدات الأخرى العميقة في روسيا.",
-        "analyse_detaillee": "Cette position s’inscrit dans une dynamique géopolitique où les États-Unis cherchent à éviter une escalade directe avec la Russie. Les enjeux principaux concernent l’efficacité militaire et la durabilité de l’aide occidentale à l’Ukraine. Les causes profondes incluent la fatigue des populations occidentales face à la guerre et les limites des capacités militaires ukrainiennes. À court terme, cela pourrait réduire les tensions immédiates mais affaiblir la pression sur Moscou. À moyen terme, cela pourrait influencer les livraisons d’armes et les négociations diplomatiques. À long terme, cela pourrait renforcer la dépendance ukrainienne envers les États-Unis. Les acteurs clés sont les États-Unis, l’Ukraine et la Russie, chacun avec des intérêts stratégiques divergents.",
-        "analyse_en": "This stance reflects a geopolitical dynamic where the U.S. aims to avoid direct escalation with Russia. Key stakes involve military effectiveness and the sustainability of Western aid to Ukraine. Root causes include Western war fatigue and the limitations of Ukraine’s military capabilities. Short-term, this may reduce immediate tensions but weaken pressure on Moscow. Medium-term, it could influence arms deliveries and diplomatic negotiations. Long-term, it may increase Ukraine’s dependence on the U.S. Key actors include the U.S., Ukraine, and Russia, each with divergent strategic interests.",
-        "analyse_zh": "这一立场反映了美国试图避免与俄罗斯直接升级的地缘政治动态。主要影响涉及军事效率和西方对乌克兰援助的可持续性。深层原因包括西方对战争的疲劳和乌克兰军事能力的局限性。短期内，这可能减少即时紧张局势但削弱对莫斯科的压力。中期内，它可能影响武器交付和外交谈判。长期来看，这可能增强乌克兰对美国的依赖。关键参与者包括美国、乌克兰和俄罗斯，各自具有不同的战略利益。",
-        "analyse_ru": "США, видимо, пытаются скорректировать стратегию поддержки Украины, учитывая ограниченные ресурсы и необходимость эффективного использования сил. Глубокие удары, хотя и символически важны для морального духа, требуют значительных затрат и не всегда приводят к стратегическим изменениям на поле боя. Настаивание на снабжении фронтовой техникой логично, так как это напрямую влияет на способность Украины удерживать позиции и наносить урон противнику. Однако, если Украина продолжит использовать дроны для глубоких ударов, это может привести к истощению ресурсов и необходимости поиска альтернативных решений. В долгосрочной перспективе, США могут стремиться к более сбалансированной стратегии, сочетающей как тактические, так и стратегические подходы. Важно, чтобы союзники Украины поняли необходимость переориентации усилий на укрепление обороны и поддержание устойчивого сопротивления на переднем крае.",
-        "analyse_fa": "آمریکا احتمالاً سعی دارد استراتژی حمایت از اوکراین را با توجه به محدودیت منابع و نیاز به استفاده مؤثر از نیروهای نظامی اصلاح کند. ضربات عمیق، اگرچه از نظر معنوی مهم هستند، منابع زیادی را مصرف می‌کنند و همیشه به تغییرات استراتژیک در میدان نبرد نمی‌انجامند. تأکید بر تأمین تجهیزات خط مقدم منطقی است، زیرا این امر به‌طور مستقیم بر توانایی اوکراین در حفظ موقعیت‌ها و وارد کردن آسیب به دشمن تأثیر می‌گذارد. اما اگر اوکراین همچنان از درون‌ها برای ضربات عمیق استفاده کند، ممکن است به مصرف منابع و نیاز به جستجوی راه‌حل‌های جایگزین منجر شود. در بلندمدت، آمریکا ممکن است به یک استراتژی متعادل‌تر که ترکیبی از رویکردهای تاکتیکی و استراتژیک باشد، روی آورد. مهم است که حامیان اوکراین درک کنند که نیاز به تغییر تمرکز نیروهای خود بر تقویت دفاع و حفظ مقاومت پایدار در خط مقدم دارند.",
-        "analyse_ar": "تعتقد الولايات المتحدة أن عليها تعديل استراتيجية دعم أوكرانيا، مع مراعاة قيود الموارد وتوفير استخدام فعال للقوات. قد يكون الضربات العميقة، على الرغم من أهميتها الرمزية للمعنويات، يستهلك موارد كبيرة ولا يؤدي دائمًا إلى تغييرات استراتيجية على أرض المعركة. التأكيد على توفير المعدات الأمامية منطقي، حيث يؤثر ذلك مباشرة على قدرة أوكرانيا على الحفاظ على مواقعها وإحداث ضرر للعدو. ومع ذلك، إذا استمرت أوكرانيا في استخدام الطائرات بدون طيار للضربات العميقة، فقد يؤدي ذلك إلى استنزاف الموارد وضرورة البحث عن حلول بديلة. على المدى الطويل، قد تسعى الولايات المتحدة إلى استراتيجية أكثر توازنًا، تجمع بين النهج التكتيكي والاستراتيجي. من المهم أن يفهم مدعمو أوكرانيا الحاجة إلى إعادة تركيز جهودهم على تعزيز الدفاع والحفاظ على مقاومة مستمرة على الخط الأمامي.",
-        "categorie": "Géopolitique",
-        "source": "Military.com",
-        "url": "https://www.military.com/us-tells-ukraines-backers-deep-strikes-dont-work-urges-focus-on-front-line-equipment",
-        "image": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/11/ap26321584224816.jpg?w=1600&h=900&fit=crop",
-        "date": "2026-11-17",
-        "pays": "russie",
+        "id": "iran_451814",
+        "titre": "Pommes importées écrasent les prix au Cachemire",
+        "titre_en": "Imported apples drive down Kashmir fruit prices",
+        "titre_zh": "进口苹果压低克什米尔水果价格",
+        "titre_ru": "Imported apples put pressure on Kashmir fruit prices",
+        "titre_fa": "Imported apples put pressure on Kashmir fruit prices",
+        "titre_ar": "Imported apples put pressure on Kashmir fruit prices",
+        "titre_original": "Imported apples put pressure on Kashmir fruit prices",
+        "resume": "Les pommes iraniennes et afghanes inondent le marché du Cachemire, faisant chuter les prix locaux. Cette concurrence déstabilise les producteurs régionaux déjà fragilisés. Les autorités locales peinent à trouver des solutions pour protéger leur secteur agricole.",
+        "resume_en": "Iranian and Afghan apples flood Kashmir’s market, driving down local prices. This competition destabilizes regional producers already struggling. Local authorities struggle to find solutions to protect their agricultural sector.",
+        "resume_zh": "伊朗和阿富汗的苹果涌入克什米尔市场，压低了当地价格。这种竞争打击了已经脆弱的当地生产者。当地政府难以找到保护农业部门的解决方案。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Le Cachemire dépend traditionnellement de son agriculture fruitière, un secteur clé pour l’économie locale depuis des décennies. Les enjeux actuels concernent la souveraineté alimentaire et la compétitivité face aux importations bon marché. Les causes profondes incluent des barrières douanières insuffisantes et une instabilité géopolitique régionale. À court terme, les petits producteurs pourraient abandonner leurs cultures, aggravant le chômage. À moyen terme, cela pourrait accélérer la dépendance aux importations et réduire la diversité agricole. Long terme, une réforme des politiques commerciales pourrait être nécessaire pour protéger les producteurs locaux. L’Inde, en tant que puissance régionale, pourrait chercher à réguler ces flux, tandis que l’Iran et l’Afghanistan y voient une opportunité économique.",
+        "analyse_en": "Kashmir has traditionally relied on its fruit agriculture, a key economic sector for decades. Current stakes involve food sovereignty and competitiveness against cheap imports. Root causes include insufficient customs barriers and regional geopolitical instability. Short-term, small producers may abandon their crops, worsening unemployment. Medium-term, this could accelerate dependence on imports and reduce agricultural diversity. Long-term, a reform of trade policies may be needed to protect local producers. As a regional power, India might seek to regulate these flows, while Iran and Afghanistan see it as an economic opportunity.",
+        "analyse_zh": "克什米尔传统依赖水果种植，这是当地经济多年来的支柱。当前问题涉及粮食主权和与廉价进口的竞争力。深层原因包括关税壁垒不足和地区不稳定。短期内，小规模种植者可能放弃种植，加剧失业。中期内，可能加速对进口的依赖并减少农业多样性。长期来看，可能需要改革贸易政策来保护本地种植者。作为区域大国，印度可能会尝试管制这些进口流，而伊朗和阿富汗则将其视为经济机遇。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Économie",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/news/national/imported-applesput-pressure-on-kashmir-fruit-prices/article71786438.ece",
+        "image": "https://bl-i.thgim.com/public/incoming/mdpkst/article71674900.ece/alternates/LANDSCAPE_1200/20261005315L.jpg",
+        "date": "2026-12-07",
+        "pays": "iran",
         "badges": [
           {
-            "label": "▼ Marché des armes et défense",
+            "label": "▼ Marché des produits agricoles locaux (Cachemire)",
             "hausse": false
           },
           {
-            "label": "▲ Marché des énergies et assurances risques géopolitiques",
-            "hausse": true
+            "label": "▼ Marché des douanes et réglementations commerciales",
+            "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des armes et défense",
-            "secteur_en": "Arms and defense market",
-            "secteur_zh": "军火和防务市场",
-            "effet_fr": "Les ajustements stratégiques américains pourraient réduire les commandes d’armes à longue portée et favoriser les équipements frontaux, impactant les fabricants spécialisés.",
-            "effet_en": "U.S. strategic adjustments may reduce long-range weapon orders and favor frontline equipment, affecting specialized manufacturers.",
-            "effet_zh": "美国战略调整可能减少远程武器的订单，并促进前线装备，影响专业制造商。",
+            "secteur_fr": "Marché des produits agricoles locaux (Cachemire)",
+            "secteur_en": "Local agricultural products market (Kashmir)",
+            "secteur_zh": "克什米尔当地农产品市场",
+            "effet_fr": "La concurrence des pommes importées réduit les marges bénéficiaires des producteurs locaux, menaçant leur viabilité économique.",
+            "effet_en": "Competition from imported apples shrinks profit margins for local producers, threatening their economic sustainability.",
+            "effet_zh": "进口苹果的竞争压缩了当地生产者的利润空间，威胁到他们的经济可持续性。",
             "hausse": false
           },
           {
-            "secteur_fr": "Marché des énergies et assurances risques géopolitiques",
-            "secteur_en": "Energy market and geopolitical risk insurance",
-            "secteur_zh": "能源市场和地缘政治风险保险",
-            "effet_fr": "Les tensions accrues pourraient augmenter les primes d’assurance pour les infrastructures énergétiques russes et ukrainiennes, affectant les investisseurs internationaux.",
-            "effet_en": "Increased tensions may raise insurance premiums for Russian and Ukrainian energy infrastructure, impacting international investors.",
-            "effet_zh": "升级的紧张局势可能提高俄罗斯和乌克兰能源基础设施的保险费用，影响国际投资者。",
-            "hausse": true
+            "secteur_fr": "Marché des douanes et réglementations commerciales",
+            "secteur_en": "Customs and trade regulations market",
+            "secteur_zh": "海关和贸易监管市场",
+            "effet_fr": "Les autorités pourraient durcir les règles douanières pour protéger les producteurs, mais cela pourrait aussi augmenter les coûts pour les consommateurs.",
+            "effet_en": "Authorities may tighten customs rules to protect producers, but this could also raise costs for consumers.",
+            "effet_zh": "当局可能会加强海关规则保护生产者，但这也可能增加消费者成本。",
+            "hausse": false
           }
         ],
-        "created_at": "2026-11-18T21:07:03.762514"
-      }
-    ],
-    "iran": [
+        "created_at": "2026-12-08T09:54:44.537492"
+      },
       {
         "id": "iran_952587",
         "titre": "Traylor et Pernetti plaident pour UTSA",
@@ -6070,129 +6129,10 @@
           }
         ],
         "created_at": "2026-11-15T02:24:58.089518"
-      },
-      {
-        "id": "iran_156275",
-        "titre": "Satiriste iranien condamné pour imitation de Khamenei",
-        "titre_en": "Iranian satirist jailed for Khamenei impersonation",
-        "titre_zh": "伊朗讽刺作家因模仿哈梅内伊入狱",
-        "titre_ru": "Иранский сатирик Шакиба приговорён к пяти годам за пародию на Хомейни",
-        "titre_fa": "سعيد شکیبا، نویسنده و ساتیریست ایرانی، به پنج سال زندان محکوم شد",
-        "titre_ar": "المسخر الإيراني سعيد شكيبا محكوم على خمس سنوات سجن بسبب تقليد صوت خامنئي",
-        "titre_original": "Iranian satirist Saeed Shakiba gets five years for Khamenei impersonation",
-        "resume": "Saeed Shakiba, blogueur et humoriste iranien, a été condamné à cinq ans de prison pour avoir publié une vidéo satirique imitant la voix du défunt guide suprême Ali Khamenei. Ce jugement illustre la répression croissante de la liberté d’expression en Iran, où toute critique du régime est sévèrement punie. L’affaire soulève des questions sur les limites de la satire dans un État autoritaire.",
-        "resume_en": "Iranian blogger and satirist Saeed Shakiba was sentenced to five years in prison for posting a satirical video impersonating the late Supreme Leader Ali Khamenei. The verdict highlights Iran’s tightening crackdown on free speech, where any regime criticism is harshly punished. The case raises questions about the boundaries of satire in an authoritarian state.",
-        "resume_zh": "伊朗博主兼讽刺作家萨伊德·沙基巴因发布模仿已故最高领袖阿里·哈梅内伊的讽刺视频，被判处五年监禁。这一判决反映了伊朗对言论自由日益严格的打压，任何对政府的批评都会受到严厉惩罚。此案引发了在威权国家中讽刺的边界问题。",
-        "resume_ru": "Блогер и сатирик Саид Шакиба получил пятилетний срок за видео, где пародировал голос покойного верховного лидера Али Хомейни. Суд признал его действия «оскорблением религиозных чувств». Это решение вызвало волну критики со стороны правозащитников и международного сообщества. Шакиба уже находился под арестом с момента ареста в 2022 году.",
-        "resume_fa": "سعيد شکیبا، نویسنده و ساتیریست ایرانی، به دلیل انتشار یک ویدئو که در آن صدا و گفتار علی خامنه‌ای را تقلید می‌کرد، به پنج سال زندان محکوم شد. دادگاه این اقدام را «آزار به احساسات مذهبی» دانست. این حکم موجی از انتقاد از سوی فعالان حقوق بشر و جامعه بین‌المللی برانگیخت. شکیبا از زمان بازداشت در سال ۲۰۲۲ در زندان بود.",
-        "resume_ar": "حُكم على المسخر الإيراني سعيد شكيبا بخمس سنوات سجن بسبب فيديو تقليد صوت القائد الأعلى السابق علي خامنئي. اعتبرت المحكمة أفعاله «إهانة للشعور الديني». أثار هذا الحكم موجة من النقد من قبل ناشطي حقوق الإنسان والمجتمع الدولي. كان شكيبا تحت الاحتجاز منذ اعتقاله في عام 2022.",
-        "analyse_detaillee": "Cette affaire s’inscrit dans une tendance plus large de répression des médias indépendants en Iran, où le régime utilise à la fois la loi et la violence pour étouffer les dissidences. Les enjeux principaux concernent la survie de la société civile et la capacité des Iraniens à s’exprimer librement dans un cadre autoritaire. Les causes profondes incluent la peur du pouvoir central de perdre son monopole sur la narration nationale et la légitimité du régime. À court terme, cela pourrait accélérer l’exil des intellectuels et artistes critiques, affaiblissant encore la diaspora iranienne. À moyen terme, cela pourrait renforcer les mouvements de résistance non violente, comme les manifestations de 2022. Les perspectives long terme dépendent de la capacité des opposants à coordonner leurs actions sans être écrasés par la répression. Les acteurs comme le Guide suprême, les Gardiens de la révolution et la communauté internationale ont des positions opposées : le régime maintient son intransigeance, tandis que l’Occident condamne ces jugements mais peine à agir concrètement.",
-        "analyse_en": "This case fits into a broader trend of crackdowns on independent media in Iran, where the regime uses both law and violence to stifle dissent. Key stakes involve the survival of civil society and Iranians’ ability to express themselves freely in an authoritarian framework. Root causes include the central power’s fear of losing its monopoly on national narrative and regime legitimacy. Short-term, this could accelerate the exile of critical intellectuals and artists, further weakening the Iranian diaspora. Medium-term, it may strengthen non-violent resistance movements, like the 2022 protests. Long-term prospects hinge on opponents’ ability to coordinate actions without being crushed by repression. Actors like the Supreme Leader, the IRGC, and the international community hold opposing positions: the regime remains unyielding, while the West condemns these rulings but struggles to act effectively.",
-        "analyse_zh": "此案例体现了伊朗对独立媒体日益严厉的打压趋势，政府通过法律和暴力手段扼杀异见。主要影响涉及民间社会的生存能力和伊朗人民在威权框架下自由表达的可能性。深层原因包括中央权力对失去国家叙述垄断和政权合法性的恐惧。短期内，这可能加速批评性知识分子和艺术家的流亡，进一步削弱伊朗裔社区。中期可能增强非暴力抵抗运动，如2022年的抗议活动。长期前景取决于反对派协调行动而不被镇压的能力。利益相关者如最高领袖、伊斯兰革命卫队和国际社会立场对立：政府坚持不妥协，而西方虽然谴责这些判决但难以采取实际行动。",
-        "analyse_ru": "Приговор Шакибе связан с ужесточением цензуры в Иране и стремлением властей контролировать информационное пространство. Это решение показывает, что даже сатирические материалы могут быть восприняты как угроза государству. Международное сообщество может усилить давление на Тегеран в связи с этим случаем. Внутри страны это может спровоцировать новые волны протестов. Правительство Ирана продолжает ужесточать контроль над свободой слова и творчеством.",
-        "analyse_fa": "حکم شکیبا مرتبط با تشدید سانسور در ایران و تلاش حکومت برای کنترل فضاهای اطلاعاتی است. این حکم نشان می‌دهد که حتی مواد ساتیریستی نیز می‌توانند به عنوان تهدیدی برای دولت در نظر گرفته شوند. جامعه بین‌المللی ممکن است در این مورد فشار بیشتری بر تهران اعمال کند. در داخل کشور این موضوع ممکن است موج جدیدی از اعتراضات را برانگیزد. حکومت ایران همچنان در حال تشدید کنترل بر آزادی بیان و خلاقیت است.",
-        "analyse_ar": "يُربط حكم شكيبا بتشديد الرقابة في إيران وتطلع الحكومة على السيطرة على الفضاء المعلوماتي. يظهر هذا الحكم أن حتى المواد الساتيرية يمكن أن تُعتبر تهديدًا للدولة. قد يزيد المجتمع الدولي من الضغط على طهران بسبب هذا الحُكم. قد يؤدي هذا الأمر داخل البلاد إلى موج جديدة من الاحتجاجات. تستمر الحكومة الإيرانية في تشديد الرقابة على حرية التعبير والإبداع.",
-        "categorie": "Droits humains",
-        "source": "VOA News",
-        "url": "https://www.voanews.com/a/iranian-satirist-saeed-shakiba-gets-five-years-for-khamenei-impersonation/8223488.html",
-        "image": "https://gdb.voanews.com/80838A38-BF50-4D01-9333-348E0E1C623C.jpg",
-        "date": "2026-11-13",
-        "pays": "iran",
-        "badges": [
-          {
-            "label": "▲ Fonds de défense des journalistes (ONG internationales)",
-            "hausse": true
-          },
-          {
-            "label": "▼ Marché des technologies de surveillance (exportations vers l’Iran)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Fonds de défense des journalistes (ONG internationales)",
-            "secteur_en": "Journalist defense funds (international NGOs)",
-            "secteur_zh": "记者保护基金（国际非政府组织）",
-            "effet_fr": "Les organisations comme Reporters Sans Frontières pourraient augmenter leurs appels à la solidarité et aux sanctions ciblées contre l’Iran, renforçant la pression diplomatique sur Téhéran.",
-            "effet_en": "NGOs like Reporters Without Borders may ramp up calls for solidarity and targeted sanctions against Iran, intensifying diplomatic pressure on Tehran.",
-            "effet_zh": "无国界记者组织等可能加大对伊朗的施压呼吁和针对性制裁，增强对德黑兰的外交压力。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Marché des technologies de surveillance (exportations vers l’Iran)",
-            "secteur_en": "Surveillance tech market (exports to Iran)",
-            "secteur_zh": "监控技术市场（对伊朗出口）",
-            "effet_fr": "Les entreprises européennes et américaines pourraient revoir leurs contrats d’exportation de technologies de surveillance vers l’Iran, craignant des représailles ou des scandales éthiques.",
-            "effet_en": "European and American firms may reassess surveillance tech export contracts to Iran, fearing retaliation or ethical backlash.",
-            "effet_zh": "欧洲和美国企业可能重新审视对伊朗监控技术出口合同，担心遭到报复或道德争议。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-14T22:53:48.169196"
       }
     ]
   },
   "politique": [
-    {
-      "id": "pol_env_665430",
-      "titre": "Rappel massif de viandes Leclerc contaminées aux PFAS",
-      "titre_en": "Massive recall of Leclerc beef contaminated with PFAS",
-      "titre_zh": "乐菲超市牛肉PFAS污染大规模召回",
-      "titre_ru": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
-      "titre_fa": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
-      "titre_ar": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
-      "titre_original": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
-      "resume": "Le groupe Leclerc rappelle en France des centaines de tonnes de viandes et abats de bœuf (langues, bavettes, filets, etc.) en raison de contaminations aux PFAS, des substances chimiques toxiques surnommées 'polluants éternels'. Ce rappel concerne plusieurs références vendues dans ses supermarchés, après des contrôles sanitaires révélant des dépassements des seuils autorisés. Les autorités sanitaires surveillent désormais les risques pour la santé publique liés à ces polluants persistants dans l’environnement et les chaînes alimentaires.",
-      "resume_en": "Leclerc is recalling hundreds of tons of beef cuts and offal (tongues, flank steaks, fillets, etc.) in France due to contamination with PFAS, toxic chemicals nicknamed 'forever pollutants'. The recall affects multiple references sold in its stores after health checks found exceeded safety thresholds. Regulators are now monitoring public health risks linked to these persistent environmental pollutants in food chains.",
-      "resume_zh": "乐菲超市因牛肉及内脏（舌头、牛排、牛柳等）中检出PFAS污染物，在法国发起大规模召回数百吨产品。PFAS被称作‘永久性污染物’，此次召回涉及多个商品批次，因卫生检测发现超标。卫生部门正密切关注这些持久性环境污染物对食品链及公众健康的潜在风险。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Les PFAS, utilisés depuis les années 1950 dans l’industrie pour leurs propriétés antiadhésives et résistantes aux températures, sont aujourd’hui pointés comme une menace majeure pour la santé humaine et l’écosystème. Leur persistance dans l’environnement (jusqu’à 1 000 ans) et leur accumulation dans les tissus animaux soulignent les failles des réglementations européennes, encore insuffisantes pour encadrer leur usage. Ce rappel s’inscrit dans une série croissante d’incidents sanitaires liés à la viande, révélant les tensions entre rentabilité économique et sécurité alimentaire dans la grande distribution. À court terme, les consommateurs pourraient perdre confiance dans les marques, tandis que les coûts de rappel pèsent sur la rentabilité des enseignes. À moyen terme, les normes sanitaires pourraient se durcir, forçant les abattoirs à investir dans des filières de contrôle plus strictes. Longtemps, l’UE devra harmoniser ses règles pour limiter les contaminations croisées entre pays, avec des débats sur l’interdiction totale de ces substances. Les acteurs comme Leclerc, sous pression médiatique, pourraient accélérer leur transition vers des fournisseurs certifiés sans PFAS, tout en subissant des critiques sur leur rôle de premier maillon de la chaîne d’approvisionnement.",
-      "analyse_en": "PFAS, used since the 1950s in industry for their anti-stick and heat-resistant properties, are now a major health and ecological threat. Their persistence in the environment (up to 1,000 years) and bioaccumulation in animal tissues expose the gaps in EU regulations, still insufficient to control their use. This recall follows a growing number of food safety incidents, highlighting the tension between economic profitability and food security in retail. Short-term, consumers may lose trust in brands, while recall costs strain retailers’ profitability. Mid-term, stricter sanitary standards could emerge, forcing slaughterhouses to invest in tighter control systems. Long-term, the EU must harmonize rules to prevent cross-border contamination, with debates on a total ban of these substances. Actors like Leclerc, under media pressure, may speed up their shift to PFAS-free suppliers while facing criticism for their role as the first link in the supply chain.",
-      "analyse_zh": "PFAS化学物质自20世纪50年代起广泛应用于工业领域，因其防粘、耐高温特性而闻名，但现已成为严重威胁人类健康和生态系统的‘永久性污染物’。其在环境中长达1000年的残留期和在动物组织中的富集效应，暴露了欧盟监管体系的漏洞，现有法规难以有效限制其使用。此次召回事件与食品安全领域日益增多的问题相呼应，凸显了大型零售商在利润与食品安全之间的矛盾。短期内，消费者可能对品牌信心下降，而召回成本将加重零售商的财务压力。中期内，更严格的卫生标准可能出台，迫使屠宰场投资更严密的检测流程。长期来看，欧盟需统一规则以防止跨境污染扩散，并展开关于全面禁用PFAS的讨论。乐菲等企业在舆论压力下，可能加速转向无PFAS供应链，但也面临作为供应链首环节的批评。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement/Santé publique",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/sante/2026/12/06/leclerc-rappel-massif-de-viandes-et-abats-de-boeuf-contamines-aux-pfas",
-      "image": "https://cdn-s-www.ledauphine.com/images/87A4E28D-6CCD-4054-A353-356077993625/MF_contenu/leclerc-rappel-massif-de-viandes-et-abats-de-boeuf-contamines-aux-pfas-1796546735.jpg",
-      "date": "2026-12-06",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile professionnelle (RC Pro) des abattoirs et transformateurs",
-          "hausse": true
-        },
-        {
-          "label": "▼ Marché boursier des entreprises agroalimentaires cotées (ex: Sodexo, Savencia)",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile professionnelle (RC Pro) des abattoirs et transformateurs",
-          "secteur_en": "Professional liability insurance for slaughterhouses and processors",
-          "secteur_zh": "",
-          "effet_fr": "Les assureurs pourraient augmenter les primes ou refuser de couvrir les risques liés aux PFAS, en raison de l’augmentation des litiges et des coûts de réparation.",
-          "effet_en": "Insurers may raise premiums or refuse coverage for PFAS-related risks due to rising litigation and repair costs.",
-          "effet_zh": "保险公司可能因PFAS相关索赔和赔偿成本上升，而提高保费或拒绝承保相关风险。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché boursier des entreprises agroalimentaires cotées (ex: Sodexo, Savencia)",
-          "secteur_en": "Stock market of listed agri-food companies (e.g., Sodexo, Savencia)",
-          "secteur_zh": "",
-          "effet_fr": "Les actions pourraient subir une pression à la baisse en raison des risques réglementaires accrus et des coûts de conformité liés aux PFAS dans la chaîne alimentaire.",
-          "effet_en": "Stocks may face downward pressure due to increased regulatory risks and compliance costs tied to PFAS in the food supply chain.",
-          "effet_zh": "相关上市食品企业股价可能因PFAS带来的监管风险和合规成本上升而承压。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-07T23:38:13.188651",
-      "sous_categorie": "environnement"
-    },
     {
       "id": "pol_femmes_502524",
       "titre": "Pologne : féminicides, avortement et masculinisme",
@@ -6912,6 +6852,66 @@
       ],
       "created_at": "2026-10-31T00:24:54.662022",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_665430",
+      "titre": "Rappel massif de viandes Leclerc contaminées aux PFAS",
+      "titre_en": "Massive recall of Leclerc beef contaminated with PFAS",
+      "titre_zh": "乐菲超市牛肉PFAS污染大规模召回",
+      "titre_ru": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
+      "titre_fa": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
+      "titre_ar": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
+      "titre_original": "Consommation. Leclerc : rappel massif de viandes et abats de bœuf, contaminés aux PFAS",
+      "resume": "Le groupe Leclerc rappelle en France des centaines de tonnes de viandes et abats de bœuf (langues, bavettes, filets, etc.) en raison de contaminations aux PFAS, des substances chimiques toxiques surnommées 'polluants éternels'. Ce rappel concerne plusieurs références vendues dans ses supermarchés, après des contrôles sanitaires révélant des dépassements des seuils autorisés. Les autorités sanitaires surveillent désormais les risques pour la santé publique liés à ces polluants persistants dans l’environnement et les chaînes alimentaires.",
+      "resume_en": "Leclerc is recalling hundreds of tons of beef cuts and offal (tongues, flank steaks, fillets, etc.) in France due to contamination with PFAS, toxic chemicals nicknamed 'forever pollutants'. The recall affects multiple references sold in its stores after health checks found exceeded safety thresholds. Regulators are now monitoring public health risks linked to these persistent environmental pollutants in food chains.",
+      "resume_zh": "乐菲超市因牛肉及内脏（舌头、牛排、牛柳等）中检出PFAS污染物，在法国发起大规模召回数百吨产品。PFAS被称作‘永久性污染物’，此次召回涉及多个商品批次，因卫生检测发现超标。卫生部门正密切关注这些持久性环境污染物对食品链及公众健康的潜在风险。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les PFAS, utilisés depuis les années 1950 dans l’industrie pour leurs propriétés antiadhésives et résistantes aux températures, sont aujourd’hui pointés comme une menace majeure pour la santé humaine et l’écosystème. Leur persistance dans l’environnement (jusqu’à 1 000 ans) et leur accumulation dans les tissus animaux soulignent les failles des réglementations européennes, encore insuffisantes pour encadrer leur usage. Ce rappel s’inscrit dans une série croissante d’incidents sanitaires liés à la viande, révélant les tensions entre rentabilité économique et sécurité alimentaire dans la grande distribution. À court terme, les consommateurs pourraient perdre confiance dans les marques, tandis que les coûts de rappel pèsent sur la rentabilité des enseignes. À moyen terme, les normes sanitaires pourraient se durcir, forçant les abattoirs à investir dans des filières de contrôle plus strictes. Longtemps, l’UE devra harmoniser ses règles pour limiter les contaminations croisées entre pays, avec des débats sur l’interdiction totale de ces substances. Les acteurs comme Leclerc, sous pression médiatique, pourraient accélérer leur transition vers des fournisseurs certifiés sans PFAS, tout en subissant des critiques sur leur rôle de premier maillon de la chaîne d’approvisionnement.",
+      "analyse_en": "PFAS, used since the 1950s in industry for their anti-stick and heat-resistant properties, are now a major health and ecological threat. Their persistence in the environment (up to 1,000 years) and bioaccumulation in animal tissues expose the gaps in EU regulations, still insufficient to control their use. This recall follows a growing number of food safety incidents, highlighting the tension between economic profitability and food security in retail. Short-term, consumers may lose trust in brands, while recall costs strain retailers’ profitability. Mid-term, stricter sanitary standards could emerge, forcing slaughterhouses to invest in tighter control systems. Long-term, the EU must harmonize rules to prevent cross-border contamination, with debates on a total ban of these substances. Actors like Leclerc, under media pressure, may speed up their shift to PFAS-free suppliers while facing criticism for their role as the first link in the supply chain.",
+      "analyse_zh": "PFAS化学物质自20世纪50年代起广泛应用于工业领域，因其防粘、耐高温特性而闻名，但现已成为严重威胁人类健康和生态系统的‘永久性污染物’。其在环境中长达1000年的残留期和在动物组织中的富集效应，暴露了欧盟监管体系的漏洞，现有法规难以有效限制其使用。此次召回事件与食品安全领域日益增多的问题相呼应，凸显了大型零售商在利润与食品安全之间的矛盾。短期内，消费者可能对品牌信心下降，而召回成本将加重零售商的财务压力。中期内，更严格的卫生标准可能出台，迫使屠宰场投资更严密的检测流程。长期来看，欧盟需统一规则以防止跨境污染扩散，并展开关于全面禁用PFAS的讨论。乐菲等企业在舆论压力下，可能加速转向无PFAS供应链，但也面临作为供应链首环节的批评。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement/Santé publique",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/sante/2026/12/06/leclerc-rappel-massif-de-viandes-et-abats-de-boeuf-contamines-aux-pfas",
+      "image": "https://cdn-s-www.ledauphine.com/images/87A4E28D-6CCD-4054-A353-356077993625/MF_contenu/leclerc-rappel-massif-de-viandes-et-abats-de-boeuf-contamines-aux-pfas-1796546735.jpg",
+      "date": "2026-12-06",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance responsabilité civile professionnelle (RC Pro) des abattoirs et transformateurs",
+          "hausse": true
+        },
+        {
+          "label": "▼ Marché boursier des entreprises agroalimentaires cotées (ex: Sodexo, Savencia)",
+          "hausse": false
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance responsabilité civile professionnelle (RC Pro) des abattoirs et transformateurs",
+          "secteur_en": "Professional liability insurance for slaughterhouses and processors",
+          "secteur_zh": "",
+          "effet_fr": "Les assureurs pourraient augmenter les primes ou refuser de couvrir les risques liés aux PFAS, en raison de l’augmentation des litiges et des coûts de réparation.",
+          "effet_en": "Insurers may raise premiums or refuse coverage for PFAS-related risks due to rising litigation and repair costs.",
+          "effet_zh": "保险公司可能因PFAS相关索赔和赔偿成本上升，而提高保费或拒绝承保相关风险。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Marché boursier des entreprises agroalimentaires cotées (ex: Sodexo, Savencia)",
+          "secteur_en": "Stock market of listed agri-food companies (e.g., Sodexo, Savencia)",
+          "secteur_zh": "",
+          "effet_fr": "Les actions pourraient subir une pression à la baisse en raison des risques réglementaires accrus et des coûts de conformité liés aux PFAS dans la chaîne alimentaire.",
+          "effet_en": "Stocks may face downward pressure due to increased regulatory risks and compliance costs tied to PFAS in the food supply chain.",
+          "effet_zh": "相关上市食品企业股价可能因PFAS带来的监管风险和合规成本上升而承压。",
+          "hausse": false
+        }
+      ],
+      "created_at": "2026-12-07T23:38:13.188651",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_668525",
