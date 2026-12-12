@@ -1,7 +1,66 @@
 {
-  "last_updated": "11/12/2026 à 22h56",
+  "last_updated": "12/12/2026 à 12h11",
   "articles": {
     "monde": [
+      {
+        "id": "monde_16265",
+        "titre": "DOJ cible Bluesky via espionnage numérique",
+        "titre_en": "DOJ targets Bluesky via digital surveillance",
+        "titre_zh": "司法部利用数字监控针对蓝天",
+        "titre_ru": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
+        "titre_fa": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
+        "titre_ar": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
+        "titre_original": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
+        "resume": "L’administration Trump cherche à identifier les utilisateurs de Bluesky critiquant sa politique de déportations massives. Une enquête de plusieurs mois révèle une tentative d’espionnage numérique pour traquer les opposants. Cette démarche soulève des questions sur les limites de la surveillance gouvernementale et les risques pour la liberté d’expression.",
+        "resume_en": "The Trump administration aims to uncover Bluesky users criticizing its mass deportation campaign. A months-long investigation exposes a digital surveillance effort to track down opponents. This raises concerns about government surveillance limits and threats to free speech.",
+        "resume_zh": "特朗普政府试图揭露批评其大规模遣返政策的蓝天用户身份。为期数月的调查揭露了政府数字监控行动，旨在追踪反对者。这引发了对政府监控边界和言论自由威胁的担忧。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Les États-Unis ont une longue histoire de surveillance numérique, notamment après les attentats du 11 septembre 2001. Cette affaire illustre une escalade des méthodes intrusives pour cibler les critiques politiques, surtout sous des administrations conservatrices. Les causes profondes incluent la polarisation politique et la volonté de contrôler l’information en ligne. À court terme, cela pourrait renforcer la censure et la paranoïa parmi les utilisateurs de réseaux sociaux. À moyen terme, cela pourrait accélérer la fragmentation des plateformes alternatives comme Bluesky. Long terme, cela pourrait normaliser une surveillance de masse, au détriment des libertés individuelles. Les acteurs clés sont le DOJ, les plateformes technologiques et les militants pour les droits numériques, divisés entre défense de la sécurité nationale et protection de la vie privée.",
+        "analyse_en": "The U.S. has a long history of digital surveillance, particularly post-9/11. This case highlights an escalation in intrusive methods to target political critics, especially under conservative administrations. Root causes include political polarization and the desire to control online information. Short-term, this could intensify censorship and paranoia among social media users. Medium-term, it may accelerate the fragmentation of alternative platforms like Bluesky. Long-term, it could normalize mass surveillance at the expense of individual freedoms. Key actors include the DOJ, tech platforms, and digital rights advocates, divided between national security and privacy protection.",
+        "analyse_zh": "美国在911事件后建立了数字监控的长期历史。此事展示了政府为了打击政治批评者而升级侵入性手段，特别是在保守派执政期间。深层原因包括政治极化和控制网络信息的需求。短期内，这可能加剧网络平台上的审查和恐慌。中期内，可能加速像蓝天这样的替代平台的分裂。长期来看，这可能正常化大规模监控，损害个人自由。关键利益相关者包括司法部、科技平台和数字权利倡导者，他们在国家安全和隐私保护上存在分歧。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/us/marco-rubio-accepts-patriot-awards-honor-more-top-headlines",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/rubio-and-hannity-trophy.png",
+        "date": "2026-12-11",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Technologies de surveillance et cryptomonnaies (anonymat)",
+            "hausse": true
+          },
+          {
+            "label": "▼ Médias sociaux et régulation gouvernementale",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Technologies de surveillance et cryptomonnaies (anonymat)",
+            "secteur_en": "Surveillance technologies and cryptocurrencies (anonymity)",
+            "secteur_zh": "监控技术与加密货币（匿名性）",
+            "effet_fr": "Cette affaire pourrait accélérer le développement de technologies de contournement pour protéger l’anonymat en ligne, notamment via les cryptomonnaies décentralisées.",
+            "effet_en": "This case may accelerate the development of circumvention technologies to protect online anonymity, particularly through decentralized cryptocurrencies.",
+            "effet_zh": "此事可能加速开发绕过监控的技术，特别是通过去中心化加密货币保护在线匿名性。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Médias sociaux et régulation gouvernementale",
+            "secteur_en": "Social media and government regulation",
+            "secteur_zh": "社交媒体与政府监管",
+            "effet_fr": "Les plateformes comme Bluesky pourraient renforcer leurs politiques de modération pour éviter des pressions similaires de régulateurs futurs.",
+            "effet_en": "Platforms like Bluesky may strengthen their moderation policies to avoid similar pressures from future regulators.",
+            "effet_zh": "蓝天等平台可能加强内容审核政策，以避免未来监管机构施加类似压力。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-12T12:10:07.730811"
+      },
       {
         "id": "monde_185097",
         "titre": "Pourquoi Kim Jong-un pourrait revenir vers Trump",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-11-21T16:05:38.788439"
-      },
-      {
-        "id": "monde_687118",
-        "titre": "CJI condamne Myanmar pour génocide, mais aide aux Rohingya incertaine",
-        "titre_en": "ICJ rules Myanmar guilty of genocide, Rohingya aid uncertain",
-        "titre_zh": "国际法庭裁定缅甸犯有种族灭绝罪 罗兴亚援助前景不明",
-        "titre_ru": "Историческое решение МЖС: Мьянма признана виновной в геноциде. Но поможет ли это рохинджа?",
-        "titre_fa": "قضاوت تاریخی دادگاه بین‌المللی: ميانمار در گنوساید مجرم شناخته شد، اما آیا به روهینگیا کمک می‌کند؟",
-        "titre_ar": "قضاء دولي تاريخي: ميانمار محكوم بالجنocide، هل سيساعد ذلك الروهينغيا؟",
-        "titre_original": "A seismic ICJ ruling has found Myanmar responsible for genocide. But will it help the Rohingya?",
-        "resume": "La Cour internationale de Justice (CJI) a rendu un arrêt historique condamnant Myanmar pour génocide contre les Rohingyas, marquant une première dans l’histoire judiciaire internationale. Cependant, l’efficacité de cette décision reste floue, notamment en raison de l’absence de mécanismes coercitifs contraignants. Les Rohingyas, déjà en situation de crise humanitaire, voient leur espoir de justice se heurter à des réalités politiques complexes.",
-        "resume_en": "The International Court of Justice (ICJ) issued a landmark ruling condemning Myanmar for genocide against the Rohingya, a first in international judicial history. Yet, enforcement remains uncertain due to the lack of binding coercive mechanisms. Rohingya, already in a humanitarian crisis, face the harsh reality of political complexities blocking justice.",
-        "resume_zh": "国际法庭裁定缅甸对罗兴亚犯有种族灭绝罪，这是国际司法史上的里程碑。然而，由于缺乏强制执行机制，判决的实际效果存疑。罗兴亚人已经陷入人道主义危机，面临政治复杂性阻碍司法正义的现实。",
-        "resume_ru": "Международный суд поспорил с Мьянмой в деле о геноциде против рохинджа. Суд признал страну ответственной за преступления против человечности, но остается неясным, как будет реализовано это решение. Международное сообщество надеется на изменения, однако Мьянма может игнорировать вердикт или искажать его исполнение. Вопрос о безопасности рохинджа остается открытым, так как судебные решения часто не имеют прямого влияния на реальные условия жизни.",
-        "resume_fa": "دادگاه بین‌المللی در مورد جنایات علیه بشریت علیه روهینگیا در برابر ميانمار حکم داد و این کشور را مسئول شناخته شد. اما همچنان روشن نیست که چگونه این حکم اجرا خواهد شد. جامعه بین‌المللی امیدوار است که تغییراتی ایجاد شود، اما ميانمار ممکن است حکم را نادیده بگیرد یا اجرای آن را تغییر دهد. سوال امنیت روهینگیا همچنان باز است، زیرا حکم‌های قضایی اغلب تأثیر مستقیم بر شرایط واقعی زندگی ندارند.",
-        "resume_ar": "أصدرت محكمة العدل الدولية حكمًا تاريخيًا ضد ميانمار في قضية الجنايات ضد الإنسانية ضد الروهينغيا، وأدانت الدولة مسؤوليتها. لكن ما يزال غير واضح كيف سيتم تنفيذ هذا الحكم. تتطلع المجتمع الدولي إلى تغييرات، لكن ميانمار قد تجاهل الحكم أو يغير من تنفيذه. سؤال أمن الروهينغيا ما يزال مفتوحًا، حيث أن الأحكام القضائية غالبًا ما لا تؤثر مباشرة على الظروف الحقيقية للحياة.",
-        "analyse_detaillee": "Ce jugement s’inscrit dans une série de tentatives internationales pour faire respecter le droit humanitaire, après des décennies d’impunité pour les crimes contre l’humanité. Les enjeux incluent la reconnaissance juridique des crimes de masse et la pression sur les régimes autoritaires comme celui de Myanmar. Les causes profondes sont liées à l’échec des Nations Unies à imposer des sanctions efficaces et à la fragmentation des acteurs humanitaires. À court terme, on peut s’attendre à des réactions diplomatiques et à une escalade des tensions régionales. À moyen terme, cela pourrait renforcer les mécanismes de justice internationale, mais aussi diviser les États sur leur engagement. Long terme, cela dépendra de la capacité des Rohingyas à obtenir une protection durable et de la volonté géopolitique des grandes puissances.",
-        "analyse_en": "This ruling follows decades of international efforts to enforce humanitarian law after decades of impunity for crimes against humanity. Key stakes involve the legal recognition of mass crimes and pressure on authoritarian regimes like Myanmar. Root causes stem from the UN’s failure to impose effective sanctions and the fragmentation of humanitarian actors. Short-term, expect diplomatic reactions and regional tensions to escalate. Medium-term, this could strengthen international justice mechanisms but also divide states on their commitments. Long-term prospects hinge on Rohingya’s ability to secure lasting protection and geopolitical willpower.",
-        "analyse_zh": "此判决是在国际社会多年努力后，试图对人道主义法规施加约束，结束对人类罪行的免责。主要影响包括对大规模犯罪的法律认定和对缅甸等独裁政权的压力。深层原因包括联合国未能实施有效制裁和人道主义机构的分裂。短期内，可能出现外交反应和地区紧张局势升级。中期内，这可能加强国际司法机制，但也可能使各国在承诺上产生分歧。长期前景取决于罗兴亚人获得持久保护的能力和大国的政治意愿。",
-        "analyse_ru": "Это первое в истории решение МЖС по геноциду может стать прецедентом для будущих судебных дел. Однако его реализация зависит от политической воли стран-участниц и готовности Мьянмы сотрудничать. Последствия могут включать международные санкции или давление на правительство, но без поддержки ООН и региональных организаций эффект будет ограничен. Позиция Мьянмы остается непредсказуемой: с одной стороны, она может использовать решение для внутренней легитимации, с другой — игнорировать его под давлением Китая и России. Рохинджа же продолжат жить в условиях нестабильности и дискриминации, пока не будет реальной политической воли к их защите.",
-        "analyse_fa": "این حکم تاریخی دادگاه بین‌المللی برای اولین بار در مورد جنایات علیه بشریت ممکن است به عنوان پیشینه برای دعاوی آینده عمل کند. اما اجرای آن به اراده سیاسی کشورهای عضو و آمادگی ميانمار برای همکاری بستگی دارد. پیامدهای این حکم ممکن است شامل تحریم‌های بین‌المللی یا فشار بر دولت باشد، اما بدون حمایت سازمان ملل متحد و سازمان‌های منطقه‌ای، تأثیر محدود خواهد بود. موضع ميانمار نامشخص است: از یک سو می‌تواند از این حکم برای مشروعیت داخلی استفاده کند، اما از سوی دیگر ممکن است آن را تحت فشار چین و روسیه نادیده بگیرد. روهینگیا همچنان در شرایط ناپایداری و تبعیض زندگی می‌کنند تا زمانی که اراده سیاسی واقعی برای حمایت از آن‌ها وجود نداشته باشد.",
-        "analyse_ar": "قد يكون هذا الحكم التاريخي للمحكمة الدولية أول مثال في تاريخ الجنايات ضد الإنسانية، وقد يصبح مرجعًا للقضايا المستقبلية. لكن تنفيذ هذا الحكم يعتمد على إرادة سياسية للدول الأعضاء ومدى استعداد ميانمار للتعاون. قد تشمل العواقب فرض عقوبات دولية أو ضغط على الحكومة، لكن بدون دعم الأمم المتحدة والمنظمات الإقليمية، سيكون التأثير محدودًا. موقف ميانمار غير مؤكد: من جانب قد تستخدم الحكم لتبريرها داخليًا، لكن من جانب آخر قد تجاهله تحت ضغط الصين وروسيا. سيستمر الروهينغيا في العيش في ظروف عدم استقرار وتمييز حتى يتم وجود إرادة سياسية حقيقية لحمايتهم.",
-        "categorie": "Géopolitique",
-        "source": "The Conversation Africa",
-        "url": "https://theconversation.com/a-seismic-icj-ruling-has-found-myanmar-responsible-for-genocide-but-will-it-help-the-rohingya-296700",
-        "image": "https://images.theconversation.com/files/773191/original/file-20261119-62-ythk1j.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C7626%2C3813&q=45&auto=format&w=1356&h=668&fit=crop",
-        "date": "2026-11-20",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▲ Assurance risques politiques (Asie du Sud-Est)",
-            "hausse": true
-          },
-          {
-            "label": "▼ Fonds d’aide humanitaire (ONU/ONG)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Assurance risques politiques (Asie du Sud-Est)",
-            "secteur_en": "Political risk insurance (Southeast Asia)",
-            "secteur_zh": "东南亚政治风险保险",
-            "effet_fr": "Les assureurs pourraient augmenter les primes pour les entreprises opérant en Myanmar ou dans les zones à risque humanitaire voisin, en raison de l’instabilité juridique accrue.",
-            "effet_en": "Insurers may raise premiums for firms operating in Myanmar or neighboring humanitarian-risk zones due to heightened legal instability.",
-            "effet_zh": "保险公司可能因缅甸及邻近人道主义风险区的法律不稳定性而提高在当地经营企业的保费。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Fonds d’aide humanitaire (ONU/ONG)",
-            "secteur_en": "Humanitarian aid funds (UN/NGOs)",
-            "secteur_zh": "联合国/非政府组织人道主义援助基金",
-            "effet_fr": "Les dons pourraient diminuer si les donateurs perçoivent un risque accru de détournement ou d’échec des mécanismes de justice internationale.",
-            "effet_en": "Donations may decline if donors perceive higher risks of diversion or failure of international justice mechanisms.",
-            "effet_zh": "如果捐助者认为存在更高的挪用或国际司法机制失败的风险，捐款可能会减少。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-21T00:38:45.867683"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_277229",
+        "titre": "Bombardement à Kiev : quatre morts dans attaque russe",
+        "titre_en": "Kyiv bombing kills four in Russian strike",
+        "titre_zh": "基辅爆炸案四人死亡遭俄袭击",
+        "titre_ru": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
+        "titre_fa": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
+        "titre_ar": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
+        "titre_original": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
+        "resume": "Un attentat à la voiture piégée dans Kiev a fait quatre morts et une blessée, selon le maire Vitali Klitschko. Les autorités ukrainiennes confirment que les frappes russes ciblent plusieurs villes du pays. Les identités des victimes restent inconnues pour l’instant.",
+        "resume_en": "A car bombing in Kyiv killed four people and wounded a woman, according to Mayor Vitali Klitschko. Ukrainian authorities confirm Russian strikes target multiple cities across the country. Victims' identities remain unknown for now.",
+        "resume_zh": "基辅市长克利奇科确认，基辅一起汽车炸弹袭击造成四人死亡，一人受伤。乌克兰当局确认俄罗斯袭击多个城市。受害者身份暂时未知。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La guerre en Ukraine, déclenchée en 2022 par l’invasion russe, montre une escalade des tactiques terroristes hybrides, mêlant frappes militaires et attentats civils. Les causes profondes incluent la volonté russe de démoraliser la population ukrainienne et de justifier une occupation prolongée. À court terme, cela pourrait intensifier les représailles ukrainiennes et une radicalisation des groupes pro-russes. À moyen terme, cela pourrait prolonger le conflit et augmenter les risques de frappes sur des infrastructures civiles. Long terme, cela pourrait normaliser l’usage du terrorisme comme arme de guerre, avec des conséquences géopolitiques majeures en Europe de l’Est. Les acteurs principaux sont la Russie, l’Ukraine et les puissances occidentales, dont les positions divergent entre soutien militaire et diplomatie.",
+        "analyse_en": "The war in Ukraine, triggered in 2022 by Russia’s invasion, shows an escalation in hybrid terrorist tactics, blending military strikes and civilian bombings. Root causes include Russia’s desire to demoralize Ukraine’s population and justify prolonged occupation. Short-term, this could intensify Ukrainian retaliation and radicalization of pro-Russian groups. Medium-term, it may prolong the conflict and increase risks of strikes on civilian infrastructure. Long-term, it could normalize terrorism as a weapon of war, with major geopolitical consequences in Eastern Europe. Key actors include Russia, Ukraine, and Western powers, whose positions diverge between military support and diplomacy.",
+        "analyse_zh": "2022年俄乌战争展示了混合恐怖战术的升级，结合军事打击和平民袭击。深层原因包括俄罗斯试图打击乌克兰民众士气，并为长期占领辩护。短期内，这可能加剧乌克兰的报复行动和亲俄团体的激进化。中期内，可能延长战争并增加对平民基础设施的袭击风险。长期来看，恐怖主义可能被正常化为战争武器，对东欧产生重大地缘政治影响。主要利益相关者包括俄罗斯、乌克兰和西方国家，后者在军事支持和外交上立场分歧。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "TPM",
+        "url": "https://talkingpointsmemo.com/news/how-a-doj-effort-to-unmask-social-media-critics-turned-into-a-threat-to-prosecute-bluesky",
+        "image": "https://talkingpointsmemo.com/wp-content/uploads/2026/08/GettyImages-2284371606.jpg",
+        "date": "2026-12-11",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▲ Assurances et réassurances (guerre/terrorisme)",
+            "hausse": true
+          },
+          {
+            "label": "▲ Marché des armes et exportations",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Assurances et réassurances (guerre/terrorisme)",
+            "secteur_en": "Insurance and reinsurance (war/terrorism)",
+            "secteur_zh": "保险与再保险（战争/恐怖主义）",
+            "effet_fr": "Les primes d’assurance pour les zones de conflit pourraient exploser, rendant les investissements dans ces régions encore plus risqués.",
+            "effet_en": "Insurance premiums for conflict zones may skyrocket, making investments in these regions even riskier.",
+            "effet_zh": "冲突区域的保险费用可能飙升，使该地区的投资风险进一步加大。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Marché des armes et exportations",
+            "secteur_en": "Arms market and exports",
+            "secteur_zh": "军火市场与出口",
+            "effet_fr": "Les ventes d’armes à l’Ukraine pourraient connaître une hausse spectaculaire, mais avec des risques de sanctions accrues pour les pays fournisseurs.",
+            "effet_en": "Arms sales to Ukraine may see a dramatic increase, but with heightened risks of sanctions for supplying countries.",
+            "effet_zh": "向乌克兰的军火销售可能大幅增加，但供应国面临更高的制裁风险。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-12T12:10:07.730832"
+      },
       {
         "id": "usa_792700",
         "titre": "Australie accuse un comptable de travail clandestin pour renseignement chinois",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-11-21T16:05:38.788467"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_36565",
-        "titre": "Chaos après retard alarmant sur explosion toxique en Iowa",
-        "titre_en": "Chaos after toxic blast alert delay in Iowa",
-        "titre_zh": "美国爱荷华爆炸警报延误引发混乱",
-        "titre_ru": "Безумие: хаос после задержки предупреждения о потенциально токсичном взрыве в США",
-        "titre_fa": "جنون: آشفتگی پس از تأخیر هشدار در مورد انفجار احتمالی سمی در آیووا",
-        "titre_ar": "الجنون: الفوضى بعد تأخير تحذير عن انفجار محتمل سامٍ في آيوا",
-        "titre_original": "'Madness': Chaos after Trump admin delays alert about potentially toxic blast",
-        "resume": "L’armée américaine a provoqué une crise en retardant l’alerte sur une explosion potentiellement toxique d’explosifs dégradés en Iowa. Les autorités locales ont découvert l’information seulement quelques jours avant l’événement, déclenchant des critiques virulentes. Ce scandale révèle des failles majeures dans la gestion des risques environnementaux et sécuritaires.",
-        "resume_en": "The U.S. Army sparked chaos by delaying an alert on a potentially toxic blast of deteriorating explosives in Iowa. State officials learned of the risk only days before detonation, sparking fierce backlash. The incident exposes critical failures in environmental and security risk management.",
-        "resume_zh": "美国军方在爱荷华推迟了关于可能有毒爆炸物爆炸的警报，引发混乱。当地官员仅在爆炸前几天才获悉风险，引发强烈批评。此事件暴露了环境和安全风险管理中的严重漏洞。",
-        "resume_ru": "В четверг разразился скандал после того, как армия США объявила о планах взорвать устаревшие взрывчатые вещества в Айове. Официальные лица штата сообщили, что узнали о возможной токсичности взрыва всего за несколько дней до его проведения. Общественность и местные власти выразили озабоченность по поводу безопасности и прозрачности действий властей.",
-        "resume_fa": "در چهارشنبه پس از اعلام ارتش آمریکا در مورد برنامه انفجار مواد منفجره قدیمی در آیووا، موجی از انتقادات و اعتراضات ایجاد شد. مسئولان ایالت اعلام کردند که تنها چند روز پیش از انجام انفجار، از خطر سمی آن آگاه شده‌اند. این موضوع نگرانی‌های عمومی و مقامات محلی را در مورد امنیت و شفافیت اقدامات دولت برانگیخت.",
-        "resume_ar": "فشلت يوم الخميس فضيحة بعد إعلان الجيش الأمريكي عن خطط تفجير مواد نارية قديمة في ولاية آيوا. أعلن المسؤولون في الولاية أنهم علموا باحتمال سمية الانفجار قبل أيام قليلة من تنفيذه. أثارت هذه الأخبار قلق الجمهور والموظفين المحليين بشأن السلامة والشفافية في إجراءات الحكومة.",
-        "analyse_detaillee": "Ce scandale s’inscrit dans une série de négligences récurrentes des autorités américaines en matière de sécurité industrielle et militaire. Les enjeux incluent la protection des populations locales, la responsabilité environnementale et la crédibilité des institutions fédérales. Les causes profondes remontent à des coupes budgétaires dans les programmes de maintenance et à une culture de l’urgence militaire primant sur la prévention. À court terme, on peut craindre des poursuites judiciaires et une perte de confiance dans les projets militaires. À moyen terme, cela pourrait accélérer les réformes de régulation des explosifs civils et militaires. Long terme, cela interroge la capacité des États-Unis à gérer leurs infrastructures vieillissantes. Les acteurs impliqués, comme l’armée et les élus locaux, se retrouvent sous pression médiatique et politique, tandis que les associations environnementales gagnent en influence.",
-        "analyse_en": "This scandal reflects recurring negligence by U.S. authorities in industrial and military safety protocols. Key stakes involve protecting local populations, environmental accountability, and federal institutional credibility. Root causes stem from budget cuts in maintenance programs and a military culture prioritizing urgency over prevention. Short-term risks include lawsuits and erosion of trust in military projects. Medium-term, this could accelerate regulations for civilian and military explosives. Long-term, it questions America’s ability to manage aging infrastructure. Stakeholders like the military and local officials face media and political backlash, while environmental groups gain leverage.",
-        "analyse_zh": "此事件反映了美国当局在工业和军事安全管理中的长期疏忽。主要影响包括保护当地居民、环境责任和联邦机构的信誉。深层原因包括军事维护预算削减和军事文化中“急功近利”胜过预防的现象。短期内，可能面临法律诉讼和对军事项目信任的丧失。中期内，这可能加速民用和军用爆炸物的监管改革。长期来看，这质疑美国管理老化基础设施的能力。相关方如军方和地方官员面临媒体和政治压力，而环保组织则获得更大影响力。",
-        "analyse_ru": "Этот инцидент демонстрирует хронические проблемы в системе управления рисками и коммуникации в американских военных структурах. Задержка в предоставлении информации может быть связана с бюрократическими процедурами или нежеланием властей адекватно оценивать потенциальные угрозы. Последствия могут включать экологические повреждения, травмы местных жителей и ущерб репутации армии. В перспективе это может привести к ужесточению контроля за подобными операциями и требованиям к прозрачности. Позиции сторон разделились: местные власти обвиняют федеральные структуры в некомпетентности, в то время как армия утверждает, что все меры безопасности были приняты.",
-        "analyse_fa": "این حادثه نشان‌دهنده مشکلات مزمن در سیستم مدیریت ریسک و ارتباطات در ساختارهای نظامی آمریکا است. تأخیر در ارائه اطلاعات ممکن است به دلیل فرایندهای اداری یا عدم تمایل مقامات به ارزیابی دقیق خطرات باشد. پیامدهای این موضوع ممکن است شامل آسیب‌های زیست‌محیطی، آسیب‌های جسمی به ساکنان محلی و آسیب به اعتبار ارتش باشد. در آینده، این ممکن است منجر به سخت‌گیری بیشتر در کنترل چنین عملیات‌هایی و الزامات شفافیت شود. مواضع طرفین تقسیم شده است: مسئولان محلی دولت فدرال را در عدم توانایی متهم می‌کنند، در حالی که ارتش ادعا می‌کند که همه اقدامات امنیتی انجام شده است.",
-        "analyse_ar": "يظهر هذا الحادث مشاكل مزمنة في نظام إدارة المخاطر والاتصال داخل الهياكل العسكرية الأمريكية. قد يكون تأخير في تقديم المعلومات بسبب إجراءات بيروقراطية أو عدم رغبة السلطات في تقييم المخاطر بشكل كاف. قد تشمل العواقب ضرر بيئي، إصابات للسكان المحليين، وتضرر سمعة الجيش. في المستقبل، قد يؤدي هذا إلى تشديد الرقابة على مثل هذه العمليات وتطلبات الشفافية. انقسمت مواقف الأطراف: يتهم المسؤولون المحليون الهياكل الفيدرالية بالضعف، بينما يدعي الجيش أن جميع التدابير الأمنية اتخذت.",
-        "categorie": "Géopolitique",
-        "source": "Raw Story",
-        "url": "https://www.rawstory.com/army-2678462298/",
-        "image": "https://www.rawstory.com/media-library/first-us-army-convoys-carrying-military-equipment-arrive-in-romania.jpg?id=29305477&width=1200&height=1200&coordinates=267%2C0%2C267%2C0",
-        "date": "2026-11-20",
-        "pays": "usa",
+        "id": "chine_146866",
+        "titre": "Rubio reçoit distinction prestigieuse des Patriot Awards",
+        "titre_en": "Rubio wins top Patriot Awards honor",
+        "titre_zh": "鲁比奥获荣誉爱国奖章",
+        "titre_ru": "China Using Academic Research to Boost Spy Capabilities? British Agency Flags Institute With 'Strong' Beijing…",
+        "titre_fa": "China Using Academic Research to Boost Spy Capabilities? British Agency Flags Institute With 'Strong' Beijing…",
+        "titre_ar": "China Using Academic Research to Boost Spy Capabilities? British Agency Flags Institute With 'Strong' Beijing…",
+        "titre_original": "China Using Academic Research to Boost Spy Capabilities? British Agency Flags Institute With 'Strong' Beijing…",
+        "resume": "Marco Rubio, sénateur américain, a été récompensé par les Patriot Awards pour ses contributions politiques. Ce titre souligne son influence dans les cercles conservateurs et son rôle dans les débats nationaux. L’événement met en avant des figures clés de la droite américaine.",
+        "resume_en": "U.S. Senator Marco Rubio was honored by the Patriot Awards for his political contributions. This title highlights his influence in conservative circles and his role in national debates. The event showcases key figures of the American right.",
+        "resume_zh": "美国参议员马科·鲁比奥因政治贡献获得荣誉爱国奖章。此殊荣凸显了他在保守派圈子中的影响力及其在全国辩论中的作用。该活动展示了美国右翼的关键人物。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Les Patriot Awards, créés en 2016, reflètent l’évolution de la droite américaine post-Trump, avec une montée en puissance des figures médiatisées. Les causes profondes incluent la polarisation politique et la recherche de légitimité par les élites conservatrices. À court terme, cela pourrait renforcer les divisions partisanes et la radicalisation des discours politiques. À moyen terme, cela pourrait influencer les primaires républicaines et les stratégies de communication des candidats. Long terme, cela pourrait normaliser une rhétorique plus agressive dans le débat public. Les acteurs principaux sont les médias conservateurs, les think tanks et les partis politiques, qui exploitent cette dynamique pour mobiliser leur base.",
+        "analyse_en": "The Patriot Awards, created in 2016, reflect the evolution of the post-Trump American right, with a rise in media-savvy figures. Root causes include political polarization and the search for legitimacy by conservative elites. Short-term, this could intensify partisan divisions and political discourse radicalization. Medium-term, it may influence Republican primaries and candidates' communication strategies. Long-term, it could normalize a more aggressive rhetoric in public debate. Key actors include conservative media, think tanks, and political parties exploiting this dynamic to mobilize their base.",
+        "analyse_zh": "2016年创立的爱国奖章反映了美国特朗普后保守派的演变，其中一些媒体化人物崛起。深层原因包括政治极化和保守派精英寻求合法性。短期内，这可能加剧党派分裂和政治言论的激进化。中期内，可能影响共和党初选和候选人的传播策略。长期来看，这可能正常化公共辩论中更激进的言辞。主要利益相关者包括保守派媒体、智库和政党，他们利用这一动态动员自己的支持者。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Politique",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/683adc18e30dfc94",
+        "image": "https://cdn.biztoc.com/683adc18e30dfc94_s.webp",
+        "date": "2026-12-11",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Assurance responsabilité civile (environnementale)",
+            "label": "▲ Médias conservateurs (publicité et influence)",
             "hausse": true
           },
           {
-            "label": "▼ Marché des explosifs et sécurité industrielle",
-            "hausse": false
+            "label": "▲ Financement des campagnes politiques (dons)",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Assurance responsabilité civile (environnementale)",
-            "secteur_en": "Environmental liability insurance",
-            "secteur_zh": "环境责任保险",
-            "effet_fr": "Les primes pourraient exploser en raison de l’augmentation des risques perçus et des litiges potentiels liés à la négligence militaire.",
-            "effet_en": "Premiums may surge due to heightened perceived risks and potential lawsuits over military negligence.",
-            "effet_zh": "保费可能因风险上升和潜在军事疏忽引发的诉讼而大幅上涨。",
+            "secteur_fr": "Médias conservateurs (publicité et influence)",
+            "secteur_en": "Conservative media (advertising and influence)",
+            "secteur_zh": "保守派媒体（广告与影响力）",
+            "effet_fr": "Les récompenses comme celles-ci renforcent l’audience des médias conservateurs, augmentant leurs revenus publicitaires et leur capacité à influencer l’opinion publique.",
+            "effet_en": "Awards like these strengthen the audience of conservative media, increasing their ad revenue and influence on public opinion.",
+            "effet_zh": "这样的奖项增强了保守派媒体的受众群体，提高了其广告收入和对公众舆论的影响力。",
             "hausse": true
           },
           {
-            "secteur_fr": "Marché des explosifs et sécurité industrielle",
-            "secteur_en": "Explosives and industrial safety market",
-            "secteur_zh": "爆炸物及工业安全市场",
-            "effet_fr": "Les investisseurs pourraient se détourner des contrats liés à la gestion des explosifs civils ou militaires en raison des risques accrus de scandales.",
-            "effet_en": "Investors may shy away from explosives-related contracts due to heightened scandal risks.",
-            "effet_zh": "投资者可能因爆炸物相关合同的风险增加而避而远之。",
-            "hausse": false
+            "secteur_fr": "Financement des campagnes politiques (dons)",
+            "secteur_en": "Political campaign financing (donations)",
+            "secteur_zh": "政治竞选资金（捐款）",
+            "effet_fr": "Les distinctions honorifiques peuvent attirer davantage de dons de la part des donateurs conservateurs, renforçant les campagnes des candidats alignés avec ces valeurs.",
+            "effet_en": "Honorary distinctions may attract more donations from conservative donors, bolstering campaigns of aligned candidates.",
+            "effet_zh": "荣誉奖项可能吸引更多保守派捐款人捐款，增强与这些价值观一致的候选人的竞选力量。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-11-21T00:38:45.867656"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-12T12:10:07.730853"
+      },
       {
         "id": "chine_511724",
         "titre": "Zelensky : ‘Putin reviendra. Qui nous défendra alors ?’",
@@ -3706,68 +3765,68 @@
           }
         ],
         "created_at": "2026-11-19T19:59:24.860622"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_351410",
-        "titre": "Chine teste avion électrique sur 250 km",
-        "titre_en": "China tests 250-mile electric aircraft",
-        "titre_zh": "中国测试250公里电动飞机",
-        "titre_ru": "Китай тестирует электрический самолёт на 250 милях: важный прорыв в авиации",
-        "titre_fa": "چین هواپیمای الکتریکی ۲۵۰ مایل را آزمایش کرد: پیشرفت مهم در صنعت هواپیماسازی",
-        "titre_ar": "تجرِّب الصين طائرة كهربائية بمدى 250 ميلًا: تقدم مهم في صناعة الطيران",
-        "titre_original": "China Tests 250-Mile Electric Plane in Major Aviation Milestone",
-        "resume": "La Chine a effectué un premier vol habité de son avion électrique CE-25A, capable de transporter 19 passagers. Ce test marque une avancée majeure dans l’aviation civile verte. L’enjeu est de réduire l’empreinte carbone du transport aérien.",
-        "resume_en": "China conducted its first manned flight of the electric CE-25A aircraft, seating 19 passengers. This test marks a major milestone in green civil aviation. The goal is to reduce the carbon footprint of air travel.",
-        "resume_zh": "中国首次进行了其电动客机CE-25A的载人飞行测试，可搭载19名乘客。这一测试标志着民用绿色航空的重要里程碑。目标是减少航空旅行的碳足迹。",
-        "resume_ru": "Государственный авиастроительный концерн Китая впервые вывел на тесты электрический пассажирский самолёт CE-25A с экипажем на борту. В самолёте 19 мест, и он работает на батареях. Это первый полёт такого типа для китайской авиации, что может стать важным шагом к развитию экологически чистых авиалиний. Тесты проводятся для оценки надёжности и эффективности новой технологии. Успешное завершение испытаний может открыть путь для коммерческого использования таких самолётов в ближайшие годы.",
-        "resume_fa": "شرکت هواپیماسازی دولتی چین برای اولین بار هواپیمای مسافری الکتریکی سی‌ای-۲۵ا با خدمه روی بورد به آزمایشات پرداخت. این هواپیما ۱۹ صندلی دارد و با باتری‌ها کار می‌کند. این اولین پرواز از این نوع برای صنعت هواپیمایی چین است که می‌تواند قدم مهمی در توسعه خطوط هوایی سبز باشد. آزمایش‌ها برای ارزیابی قابلیت اعتماد و کارایی این فناوری جدید انجام می‌شود. اگر این آزمایش‌ها با موفقیت به پایان برسد، می‌تواند راه را برای استفاده تجاری از این هواپیماها در سال‌های آینده باز کند.",
-        "resume_ar": "شركة صناعة الطائرات الحكومية الصينية أجرت أول اختبار للطائرة التجارية الكهربائية CE-25A مع طاقم على متنها. تحتوي الطائرة على 19 مقعدًا وتعمل على بطاريات. هذا أول رحلة من هذا النوع في صناعة الطيران الصينية، وقد يكون خطوة مهمة نحو تطوير خطوط جوية خضراء. يتم إجراء الاختبارات لتقييم موثوقية وكفاءة هذه التكنولوجيا الجديدة. إذا نجحت الاختبارات، فقد يفتح ذلك الطريق لاستخدام هذه الطائرات تجاريًا في السنوات القادمة.",
-        "analyse_detaillee": "Cette innovation s’inscrit dans une transition énergétique mondiale vers des technologies plus propres. Les enjeux principaux concernent la compétitivité industrielle chinoise et la réduction des émissions polluantes. Les causes profondes incluent la pression internationale sur les émissions de CO₂ et les investissements massifs dans les énergies renouvelables. À court terme, cela pourrait accélérer les développements technologiques dans le secteur aéronautique. À moyen terme, cela pourrait influencer les normes environnementales et les politiques de subventions. À long terme, cela pourrait transformer le marché des avions commerciaux. Les acteurs clés sont les constructeurs aéronautiques chinois, les régulateurs internationaux et les compagnies aériennes.",
-        "analyse_en": "This innovation aligns with a global energy transition toward cleaner technologies. Key stakes involve China’s industrial competitiveness and reducing pollutant emissions. Root causes include international pressure on CO₂ emissions and massive investments in renewable energy. Short-term, this may accelerate technological developments in the aerospace sector. Medium-term, it could influence environmental standards and subsidy policies. Long-term, it may reshape the commercial aircraft market. Key actors include Chinese aerospace manufacturers, international regulators, and airlines.",
-        "analyse_zh": "这一创新符合全球向清洁技术过渡的趋势。主要影响涉及中国工业竞争力和减少污染排放。深层原因包括国际对二氧化碳排放的压力和对可再生能源的大规模投资。短期内，这可能加速航空航天领域的技术发展。中期内，它可能影响环保标准和补贴政策。长期来看，这可能改变商用飞机市场。关键参与者包括中国航空制造商、国际监管机构和航空公司。",
-        "analyse_ru": "Электрические самолёты представляют собой одно из ключевых направлений развития авиации в XXI веке, так как они могут значительно снизить выбросы углекислого газа и шум. Китай, как одна из ведущих стран в области авиастроения, стремится занять лидирующие позиции в этой области. Успешные тесты CE-25A могут стать катализатором для разработки новых моделей, способных конкурировать с западными аналогами. Однако перед коммерческим внедрением необходимо решить вопросы надёжности батарей, дальности полёта и стоимости эксплуатации. В долгосрочной перспективе, если технология будет развиваться, электрические самолёты могут стать стандартом для региональных и даже трансконтинентальных рейсов. Важно отметить, что Китай уже демонстрирует амбиции в этой сфере, и его успехи могут повлиять на глобальные стандарты экологической авиации.",
-        "analyse_fa": "هواپیماهای الکتریکی یکی از مهم‌ترین جهت‌های توسعه صنعت هواپیماسازی در قرن بیست و یکم هستند، زیرا می‌توانند انتشار دی‌اکسید کربن و صدا را به‌طور قابل توجهی کاهش دهند. چین، به عنوان یکی از پیشروان صنعت هواپیماسازی، سعی دارد در این زمینه جایگاه رهبری را بدست آورد. موفقیت آزمایش‌های سی‌ای-۲۵ا می‌تواند کاتالیزوری برای توسعه مدل‌های جدید باشد که بتوانند با نمونه‌های غربی رقابت کنند. اما قبل از وارد شدن تجاری، باید به مسائل قابلیت اعتماد باتری‌ها، برد پرواز و هزینه‌های عملیاتی رسیدگی کرد. در بلندمدت، اگر این فناوری پیشرفت کند، هواپیماهای الکتریکی ممکن است به استاندارد برای پروازهای منطقه‌ای و حتی قاره‌ای تبدیل شوند. باید توجه داشت که چین آمادگی‌های خود را در این زمینه نشان داده است و موفقیت‌های آن می‌تواند بر استانداردهای جهانی هواپیمایی سبز تأثیر بگذارد.",
-        "analyse_ar": "تعتبر الطائرات الكهربائية أحد الاتجاهات الرئيسية لتطوير صناعة الطيران في القرن الحادي والعشرين، حيث يمكن أن تقلل بشكل كبير من انبعاثات ثاني أكسيد الكربون والصوت. تسعى الصين، كإحدى الدول الرائدة في صناعة الطائرات، إلى احتلال المراكز القيادية في هذا المجال. قد يكون نجاح اختبارات CE-25A محفزًا لتطوير نماذج جديدة قادرة على المنافسة مع نظيراتها الغربية. ومع ذلك، قبل من إدخالها التجاري، يجب حل مسائل موثوقية البطاريات ومدى الرحلة وتكلفة التشغيل. على المدى الطويل، إذا تطورت هذه التكنولوجيا، قد تصبح الطائرات الكهربائية المعيارًا للرحلات الإقليمية وحتى القارية. من المهم ملاحظة أن الصين تظهر طموحاتها في هذا المجال، وقد يؤثر نجاحها على المعايير العالمية للطيران الأخضر.",
-        "categorie": "Technologie",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/China-Tests-250-Mile-Electric-Plane-in-Major-Aviation-Milestone.html",
-        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x900/2026-11-17_ttcpdavj1x.jpg",
-        "date": "2026-11-17",
-        "pays": "chine",
+        "id": "russie_600320",
+        "titre": "MI5 alerte sur institut chinois lié à espionnage académique",
+        "titre_en": "MI5 warns on China-linked institute tied to academic espionage",
+        "titre_zh": "MI5警告中国相关学术间谍机构",
+        "titre_ru": "Kyiv car bombing kills four as Russian strikes hit cities across Ukraine",
+        "titre_fa": "Kyiv car bombing kills four as Russian strikes hit cities across Ukraine",
+        "titre_ar": "Kyiv car bombing kills four as Russian strikes hit cities across Ukraine",
+        "titre_original": "Kyiv car bombing kills four as Russian strikes hit cities across Ukraine",
+        "resume": "Le MI5 britannique signale un institut financé par Pékin, accusé de financer des recherches académiques liées à l’espionnage dans 20 pays. Cette affaire révèle une stratégie chinoise de collecte d’informations via des canaux légitimes. Les conséquences pourraient être graves pour la sécurité nationale des pays ciblés.",
+        "resume_en": "UK’s MI5 flags a China-funded institute accused of funding academic research tied to espionage across 20 countries. This case exposes China’s strategy of gathering intelligence through legitimate channels. The implications for national security in targeted countries could be severe.",
+        "resume_zh": "英国MI5警告一家中国资助的研究机构，被指在20个国家资助与间谍活动相关的学术研究。此事揭露了中国通过合法渠道收集情报的策略。对目标国家的国家安全可能造成严重影响。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La Chine développe depuis les années 2000 une stratégie d’influence via le soft power académique, inspirée de modèles soviétiques et américains. Les causes profondes incluent la volonté de dominer les technologies futures et de contourner les sanctions économiques. À court terme, cela pourrait renforcer les méfiances envers les collaborations sino-occidentales. À moyen terme, les universités pourraient être contraintes de revoir leurs partenariats internationaux. Long terme, cela pourrait mener à une guerre froide technologique, avec des conséquences sur l’innovation mondiale. Les acteurs clés sont la Chine, les agences de renseignement occidentales et les institutions académiques, souvent prises entre deux feux.",
+        "analyse_en": "China has been developing since the 2000s an influence strategy through academic soft power, inspired by Soviet and American models. Root causes include the desire to dominate future technologies and bypass economic sanctions. Short-term, this could intensify distrust toward Sino-Western collaborations. Medium-term, universities may be forced to review their international partnerships. Long-term, this could lead to a tech cold war, with global implications for innovation. Key actors include China, Western intelligence agencies, and academic institutions often caught in the middle.",
+        "analyse_zh": "中国自20世纪20年代以来，通过学术软实力发展影响力战略，受到苏联和美国模式的启发。深层原因包括试图主导未来技术并绕过经济制裁。短期内，这可能加剧中西方合作的不信任。中期内，大学可能被迫重新审视国际合作伙伴。长期来看，这可能导致技术冷战，对全球创新产生影响。关键利益相关者包括中国、西方情报机构和学术机构，后者常常被置于两难境地。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/europe/kyiv-car-bombing-kills-four-as-russian-strikes-hit-cities-across-ukraine/articleshow/136654408.cms",
+        "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136654587/136654587.jpg",
+        "date": "2026-12-11",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▲ Marché des batteries et énergies vertes",
-            "hausse": true
+            "label": "▼ Financement de la recherche publique (subventions)",
+            "hausse": false
           },
           {
-            "label": "▼ Assurances aéronautiques et risques technologiques",
-            "hausse": false
+            "label": "▲ Cybersécurité et protection des données",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des batteries et énergies vertes",
-            "secteur_en": "Battery and green energy market",
-            "secteur_zh": "电池和绿色能源市场",
-            "effet_fr": "La demande accrue en batteries haute performance pourrait stimuler les investissements dans les technologies de stockage d’énergie et les matériaux innovants.",
-            "effet_en": "Increased demand for high-performance batteries may spur investments in energy storage technologies and innovative materials.",
-            "effet_zh": "对高性能电池的需求增加可能刺激对能源储存技术和创新材料的投资。",
-            "hausse": true
+            "secteur_fr": "Financement de la recherche publique (subventions)",
+            "secteur_en": "Public research funding (grants)",
+            "secteur_zh": "公共研究资助（补助金）",
+            "effet_fr": "Les institutions européennes pourraient réduire leurs collaborations avec des entités chinoises, affectant les budgets de recherche et la crédibilité des projets.",
+            "effet_en": "European institutions may reduce collaborations with Chinese entities, impacting research budgets and project credibility.",
+            "effet_zh": "欧洲机构可能减少与中国实体的合作，影响研究预算和项目的可信度。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Assurances aéronautiques et risques technologiques",
-            "secteur_en": "Aerospace insurance and tech risks",
-            "secteur_zh": "航空保险和技术风险",
-            "effet_fr": "Les assureurs pourraient ajuster leurs couvertures pour intégrer les risques liés aux nouvelles technologies et aux certifications environnementales.",
-            "effet_en": "Insurers may adjust coverage to include risks related to new technologies and environmental certifications.",
-            "effet_zh": "保险公司可能调整保障范围以涵盖新技术和环保认证的风险。",
-            "hausse": false
+            "secteur_fr": "Cybersécurité et protection des données",
+            "secteur_en": "Cybersecurity and data protection",
+            "secteur_zh": "网络安全与数据保护",
+            "effet_fr": "Les entreprises technologiques pourraient renforcer leurs audits de sécurité pour éviter les fuites d’informations sensibles liées à des partenariats académiques.",
+            "effet_en": "Tech companies may strengthen security audits to avoid leaks of sensitive information tied to academic partnerships.",
+            "effet_zh": "科技公司可能加强安全审计，以避免与学术合作相关的敏感信息泄露。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-11-18T21:07:03.762524"
-      }
-    ],
-    "russie": [
+        "created_at": "2026-12-12T12:10:07.730843"
+      },
       {
         "id": "russie_163969",
         "titre": "14 marins américains suicidés pendant la guerre Iran-US, confirme le Pentagone",
@@ -4888,65 +4947,6 @@
           }
         ],
         "created_at": "2026-11-20T18:20:55.066477"
-      },
-      {
-        "id": "russie_894404",
-        "titre": "Musk accuse Zelensky de mensonge sur Starlink",
-        "titre_en": "Musk accuses Zelensky of Starlink misinformation",
-        "titre_zh": "马斯克指责泽连斯基关于星链的谎言",
-        "titre_ru": "Elon Musk tries to explain what’s going on with Ukraine and Starlink",
-        "titre_fa": "Elon Musk tries to explain what’s going on with Ukraine and Starlink",
-        "titre_ar": "Elon Musk tries to explain what’s going on with Ukraine and Starlink",
-        "titre_original": "Elon Musk tries to explain what’s going on with Ukraine and Starlink",
-        "resume": "Elon Musk a contesté les allégations ukrainiennes selon lesquelles Starlink serait perturbé en Ukraine, affirmant que Volodymyr Zelensky cherche à détourner le service pour un usage militaire. Cette déclaration s’inscrit dans un contexte de tensions croissantes autour de l’utilisation des technologies spatiales par l’Ukraine. Musk a également évoqué des risques de détournement de la technologie civile pour des fins militaires.",
-        "resume_en": "Elon Musk disputed Ukrainian claims that Starlink is disrupted in Ukraine, stating that Volodymyr Zelensky is misusing the service for military purposes. This follows escalating tensions over Ukraine’s use of space technologies. Musk also warned about the risk of civilian tech being diverted for military use.",
-        "resume_zh": "埃隆·马斯克否认乌克兰关于星链在乌克兰受到干扰的说法，声称泽连斯基试图将该服务用于军事目的。这一声明发生在乌克兰利用太空技术的紧张局势加剧之际。马斯克还警告称，民用技术可能被转用于军事目的。",
-        "resume_ru": "",
-        "resume_fa": "",
-        "resume_ar": "",
-        "analyse_detaillee": "Ce conflit s’inscrit dans une dynamique géopolitique plus large où les États-Unis et la Russie s’affrontent pour le contrôle des technologies spatiales et des infrastructures critiques. Les enjeux principaux concernent la souveraineté technologique ukrainienne et l’équilibre des pouvoirs entre acteurs privés et États. Les causes profondes incluent la dépendance ukrainienne aux systèmes de communication occidentaux et la volonté de Moscou de limiter cette influence. À court terme, cette dispute pourrait aggraver les tensions entre Kiev et Washington. À moyen terme, elle pourrait accélérer les efforts de diversification technologique de l’Ukraine. Les perspectives à long terme dépendent de la capacité de l’Ukraine à développer ses propres infrastructures spatiales indépendantes.",
-        "analyse_en": "This dispute fits into a broader geopolitical dynamic where the U.S. and Russia compete for control of space technologies and critical infrastructure. Key stakes involve Ukrainian technological sovereignty and the balance of power between private actors and states. Root causes include Ukraine’s dependence on Western communication systems and Russia’s efforts to limit this influence. Short-term, this conflict may escalate tensions between Kiev and Washington. Medium-term, it could accelerate Ukraine’s technological diversification efforts. Long-term prospects hinge on Ukraine’s ability to develop independent space infrastructure.",
-        "analyse_zh": "这一争端属于更广泛的地缘政治动态，美国和俄罗斯争夺太空技术和关键基础设施的控制权。主要影响在于乌克兰的技术主权和私营部门与国家之间的权力平衡。深层原因包括乌克兰对西方通信系统的依赖以及俄罗斯限制这种影响的努力。短期内，这一冲突可能加剧基辅和华盛顿之间的紧张关系。中期内，它可能加速乌克兰技术多元化的努力。长期前景取决于乌克兰发展独立太空基础设施的能力。",
-        "analyse_ru": "",
-        "analyse_fa": "",
-        "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/tech/1037448/elon-musk-ukraine-starlink-starshield-nyt-dealbook",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-        "date": "2026-11-19",
-        "pays": "russie",
-        "badges": [
-          {
-            "label": "▼ Secteur des télécommunications par satellite",
-            "hausse": false
-          },
-          {
-            "label": "▲ Marché des technologies de défense",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Secteur des télécommunications par satellite",
-            "secteur_en": "Satellite telecommunications sector",
-            "secteur_zh": "卫星通信行业",
-            "effet_fr": "Les tensions pourraient entraîner une baisse de la confiance des investisseurs dans les projets spatiaux civils en Ukraine et une hausse des coûts de sécurité pour SpaceX.",
-            "effet_en": "Tensions may reduce investor confidence in Ukraine’s civilian space projects and increase security costs for SpaceX.",
-            "effet_zh": "紧张局势可能降低投资者对乌克兰民用太空项目的信心，并增加SpaceX的安全成本。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Marché des technologies de défense",
-            "secteur_en": "Defense technology market",
-            "secteur_zh": "国防技术市场",
-            "effet_fr": "Les accusations de détournement pourraient stimuler la demande en technologies de contre-mesures spatiales et en cyberdéfense, bénéficiant aux acteurs comme Lockheed Martin ou Raytheon.",
-            "effet_en": "Accusations of diversion may boost demand for space countermeasures and cybersecurity tech, benefiting firms like Lockheed Martin or Raytheon.",
-            "effet_zh": "被指控滥用技术可能刺激对太空反制和网络安全技术的需求，洛克希德·马丁和雷神等公司将受益。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-11-20T01:43:58.147456"
       }
     ],
     "iran": [
@@ -6134,6 +6134,186 @@
   },
   "politique": [
     {
+      "id": "pol_femmes_216944",
+      "titre": "Féminicide de Karen Baldi : appel en cours",
+      "titre_en": "Karen Baldi femicide: appeal underway",
+      "titre_zh": "卡伦·巴尔迪遇害案上诉进行中",
+      "titre_ru": "Апелляция мужа Карен Балди по делу о убийстве",
+      "titre_fa": "اعتراض همسر سابق کارن بالدی به محکومیت به حبس ابد",
+      "titre_ar": "استئناف زوج سابق كارين بالدي ضد حكم السجن المؤبد",
+      "titre_original": "Savoie. Féminicide de Karen Baldi : son ex-mari fait appel de sa condamnation à perpétuité",
+      "resume": "Georges Damiano, l’ex-mari de Karen Baldi, a interjeté appel contre sa condamnation à la perpétuité pour le féminicide de sa compagne en Savoie. Ce procès en appel marque une nouvelle étape dans une affaire déjà médiatisée, soulignant les difficultés persistantes dans la lutte contre les violences conjugales. L’enjeu juridique et symbolique reste crucial pour les associations féministes et les familles de victimes.",
+      "resume_en": "Georges Damiano, Karen Baldi’s ex-husband, has appealed his life sentence for her femicide in Savoie. This appeal marks another phase in a widely publicized case, highlighting ongoing challenges in combating domestic violence. The legal and symbolic stakes remain critical for feminist groups and victims' families.",
+      "resume_zh": "乔治·达米亚诺因在萨瓦杀害前妻卡伦·巴尔迪被判终身监禁，现已提起上诉。这一案件再次曝光家庭暴力问题，并引发民间组织和受害者家属的关注。法律和象征意义的争议依然突出，影响着反暴力运动的进展。",
+      "resume_ru": "Житель Савойи, бывший муж Карен Балди, подал апелляцию на приговор о пожизненном заключении за убийство своей бывшей супруги. Об этом стало известно 7 декабря. Второй суд по этому делу должен состояться в ближайшее время. Дело вызвало широкий общественный резонанс и обсуждение проблем насилия в семье во Франции.",
+      "resume_fa": "مرد سابق کارن بالدی، ساکن ساوای، به محکومیت به حبس ابد خود در قبال قتل همسر سابقش اعتراض کرد. این خبر در ۷ دسامبر منتشر شد و دومین دادگاه در مورد این قتل برگزار خواهد شد. این پرونده توجه عمومی را به خود جلب کرده و به بحث در مورد خشونت خانگی در فرانسه می‌پردازد.",
+      "resume_ar": "أعلنت عن استئناف زوج سابق كارين بالدي حكم السجن المؤبد الذي صدر ضده بسبب قتل زوجته السابقة. تم الإعلان عن هذا في 7 ديسمبر، وسيقام محاكمة ثانية قريبًا. هذا القضية أثارت اهتمامًا واسعًا وتناولت قضايا العنف المنزلي في فرنسا.",
+      "analyse_detaillee": "Le féminicide de Karen Baldi s’inscrit dans une tendance alarmante de violences conjugales en France, où près de 200 femmes sont tuées chaque année par leur partenaire ou ex-partenaire. Les causes profondes incluent la persistance des stéréotypes genrés, l’accès inégal à la justice et les lacunes dans les dispositifs de protection. À court terme, l’appel pourrait retarder la reconnaissance de la culpabilité morale et juridique de Damiano, tout en alimentant les débats sur la peine de perpétuité. À moyen terme, cela pourrait influencer les politiques publiques en matière de prévention et de répression des violences faites aux femmes. Les associations féministes appellent à une réforme des lois et à une meilleure formation des magistrats, tandis que l’État doit renforcer les moyens alloués aux associations d’aide aux victimes.",
+      "analyse_en": "Karen Baldi’s femicide reflects an alarming trend of domestic violence in France, where nearly 200 women are killed annually by their partners or ex-partners. Root causes include persistent gender stereotypes, unequal access to justice, and gaps in protective measures. Short-term, the appeal may delay moral and legal accountability for Damiano while fueling debates on life sentences. Medium-term, this could shape public policies on preventing and prosecuting violence against women. Feminist groups demand law reforms and better magistrate training, while the state must allocate more resources to victims’ support associations.",
+      "analyse_zh": "卡伦·巴尔迪遇害案反映了法国家庭暴力问题日益严重，每年近200名女性死于伴侣或前伴侣之手。深层原因包括性别刻板印象、司法不公和保护措施不足。短期内，上诉可能推迟对达米亚诺的道德和法律责任认定，并进一步引发对终身监禁的争议。中期内，这一案件可能影响政府制定针对女性暴力的预防和打击政策。女性主义组织呼吁法律改革和法官培训加强，而政府则需要加大对受害者援助机构的资金投入。",
+      "analyse_ru": "Убийство Карен Балди стало ярким примером насилия в семье, которое остается актуальной проблемой во Франции. Приговор к пожизненному заключению, вынесенный бывшему мужу, вызвал споры: с одной стороны, это справедливое наказание за тяжкое преступление, с другой — многие эксперты отмечают, что такие случаи часто связаны с хроническим насильем, которое не было своевременно пресечено. Апелляция может быть связана с попыткой пересмотра доказательств или оспариванием психологического состояния обвиняемого на момент преступления. Общество все чаще требует ужесточения мер профилактики насилия, включая обязательную регистрацию домогательств и улучшение работы служб поддержки жертв. Однако, несмотря на законодательные инициативы, коррупция и неэффективность правоохранительных органов продолжают ослаблять эффективность борьбы с подобными преступлениями.",
+      "analyse_fa": "قتل کارن بالدی نمونه‌ای روشن از خشونت خانگی است که همچنان یکی از مسائل مهم فرانسه محسوب می‌شود. محکومیت به حبس ابد همسر سابق او باعث بحث‌هایی شد؛ از یک سو، این حکم به عنوان یک مجازات عادلانه برای یک جرم شدید در نظر گرفته می‌شود، اما از سوی دیگر، بسیاری از کارشناسان اشاره می‌کنند که چنین مواردی اغلب با خشونت مزمن مرتبط هستند که به موقع کنترل نشده بودند. اعتراض به حکم ممکن است به بررسی مجدد شواهد یا چالش بر وضعیت روانی متهم در زمان ارتکاب جرم مربوط باشد. جامعه به تدریج از تشدید اقدامات پیشگیری از خشونت، از جمله ثبت اجباری آزار و آزارهای روانی و بهبود خدمات حمایت از قربانیان می‌خواهد. با این حال، با وجود اقدامات قانونی، فساد و عدم کارایی نهادهای اجرایی همچنان به کاهش اثربخشی مبارزه با این جرایم کمک می‌کنند.",
+      "analyse_ar": "قتل كارين بالدي مثالًا واضحًا للعنف المنزلي الذي يظل من القضايا الهامة في فرنسا. حكم السجن المؤبد الذي صدر ضد زوج سابقها أثار نقاشًا؛ من ناحية، يعتبر هذا الحكم عقوبة عادلة لجريمة خطيرة، لكن من ناحية أخرى، يشير العديد من الخبراء إلى أن مثل هذه الحالات غالبًا ما ترتبط بالعنف المزمن الذي لم يتم وقفه في الوقت المناسب. قد يكون الاستئناف محاولة لإعادة النظر في الأدلة أو تحدي حالة نفسية المتهم في وقت الجريمة. المجتمع يطلب بشكل متزايد تشديد إجراءات الوقاية من العنف، بما في ذلك تسجيل الإساءات الإجبارية وتحسين خدمات دعم الضحايا. ومع ذلك، على الرغم من المبادرات التشريعية، فإن الفساد وعدم فعالية أجهزة إنفاذ القانون ما زالت تقوض فعالية مكافحة هذه الجريمة.",
+      "categorie": "Droits humains et justice",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/11/feminicide-de-karen-baldi-son-ex-mari-fait-appel-de-sa-condamnation-a-perpetuite",
+      "image": "https://cdn-s-www.ledauphine.com/images/666D1A92-8862-44F1-960F-184DE6A6B0EC/MF_contenu/feminicide-de-karen-baldi-son-ex-mari-fait-appel-de-sa-condamnation-a-perpetuite-1796988720.jpg",
+      "date": "2026-12-11",
+      "pays": "pol_femmes",
+      "badges": [
+        {
+          "label": "▲ Assurances responsabilité civile (RC)",
+          "hausse": true
+        },
+        {
+          "label": "▼ Fonds de prévention des violences conjugales",
+          "hausse": false
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurances responsabilité civile (RC)",
+          "secteur_en": "Civil liability insurance sector",
+          "secteur_zh": "",
+          "effet_fr": "Les condamnations pour féminicide pourraient entraîner une hausse des primes pour les assurances couvrant les risques familiaux et conjugaux.",
+          "effet_en": "Femicide convictions may lead to increased premiums for insurers covering domestic and conjugal risks.",
+          "effet_zh": "女性遇害案判决可能导致家庭暴力保险费率上涨。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Fonds de prévention des violences conjugales",
+          "secteur_en": "Domestic violence prevention funds",
+          "secteur_zh": "",
+          "effet_fr": "Les appels en justice pourraient inciter les pouvoirs publics à reconsidérer les financements alloués aux associations de soutien aux victimes.",
+          "effet_en": "Legal appeals may prompt public authorities to re-evaluate funding for victims' support associations.",
+          "effet_zh": "上诉可能促使政府重新审视对受害者援助机构的资金支持。",
+          "hausse": false
+        }
+      ],
+      "created_at": "2026-12-12T12:11:17.658488",
+      "sous_categorie": "femmes"
+    },
+    {
+      "id": "pol_enfants_102184",
+      "titre": "7 000 mineurs sans-abri : crise sociale",
+      "titre_en": "7,000 homeless minors: social crisis",
+      "titre_zh": "7000名无家可归儿童危机",
+      "titre_ru": "Число бездомных детей выросло в 2–3 раза",
+      "titre_fa": "افزایش دو تا سه برابر کودکان بی‌خانمان از سال ۲۰۱۲",
+      "titre_ar": "زيادة عدد الأطفال بلا مأوى إلى ثلاثة أضعاف منذ عام 2012",
+      "titre_original": "Infographie. Deux à trois fois plus de sans-abri qu'en 2012, 7 000 mineurs à la rue... ce que révèle une vaste enquête de l'Insee",
+      "resume": "L’Insee révèle une explosion du nombre de mineurs sans-abri, passant de 3 000 en 2012 à près de 7 000 aujourd’hui, soit une multiplication par deux en quinze ans. Cette hausse s’accompagne de conditions de vie précaires, avec des risques accrus d’exploitation, de maltraitance et de décrochage scolaire. Les causes incluent la précarité économique, les ruptures familiales et l’insuffisance des dispositifs d’accueil.",
+      "resume_en": "The INSEE reports a surge in homeless minors, rising from 3,000 in 2012 to nearly 7,000 today—a doubling in fifteen years. This increase is linked to dire living conditions, heightened risks of exploitation, abuse, and school dropout. Causes include economic precarity, family breakdowns, and insufficient shelter systems.",
+      "resume_zh": "国家统计局公布显示，无家可归儿童数量从2012年的3000人激增至近7000人，15年间翻倍。这导致生活条件恶化，增加了被剥削、虐待和辍学的风险。原因包括经济贫困、家庭破裂和收容设施不足。",
+      "resume_ru": "По данным нового исследования INSEE, за 15 лет количество бездомных людей удвоилось, а число несовершеннолетних без крыши над головой достигло 7 тысяч. Это связано с экономическими кризисами, ростом бедности и нехваткой социальных программ поддержки. Данные вызывают обеспокоенность властей и общественных организаций, которые призывают к срочным мерам по решению проблемы.",
+      "resume_fa": "بر اساس تحقیق جدید INSEE، تعداد افراد بی‌خانمان در ۱۵ سال گذشته دو برابر شده و تعداد کودکان بی‌خانمان به ۷۰۰۰ نفر رسیده است. این افزایش با بحران‌های اقتصادی، افزایش فقر و کمبود برنامه‌های اجتماعی مرتبط است. این داده‌ها نگرانی مقامات و سازمان‌های اجتماعی را برانگیخته است که به اقدامات فوری برای حل این مشکل می‌خوانند.",
+      "resume_ar": "وفقًا لاستطلاع جديد من قبل INSEE، زاد عدد الأشخاص بلا مأوى ثلاث مرات خلال 15 عامًا، حيث وصل عدد الأطفال بلا مأوى إلى 7 آلاف. هذا الزيادة مرتبطة بأزمات اقتصادية، زيادة الفقر، ونقص البرامج الاجتماعية. هذه البيانات أثارت قلق السلطات والمنظمات الاجتماعية التي تدعو إلى تدابير فورية لحل هذه المشكلة.",
+      "analyse_detaillee": "Cette crise s’inscrit dans une dynamique plus large de paupérisation des familles en France, aggravée par les politiques d’austérité et la hausse des loyers. Les causes profondes sont la précarité économique, l’absence de filets sociaux adaptés aux mineurs et la désorganisation des services publics. À court terme, cette situation exacerbe les tensions sociales et alimente les débats sur la protection de l’enfance. À moyen terme, elle pourrait conduire à une réforme des dispositifs d’accueil et de réinsertion. Les associations dénoncent l’insuffisance des moyens alloués, tandis que l’État doit urgemment renforcer les hébergements d’urgence et les programmes de prévention.",
+      "analyse_en": "This crisis reflects broader family impoverishment in France, worsened by austerity policies and rising rents. Root causes include economic precarity, inadequate social safety nets for minors, and public service disorganization. Short-term, this fuels social tensions and debates on child protection. Medium-term, it may drive reforms in shelter and reintegration systems. NGOs criticize insufficient funding, while the state must urgently expand emergency housing and prevention programs.",
+      "analyse_zh": "这一危机反映了法国家庭贫困化趋势加剧，受到紧缩政策和房租上涨的影响。深层原因包括经济贫困、缺乏针对儿童的社会保障和公共服务混乱。短期内，这加剧了社会紧张局势，并引发儿童保护的争议。中期内，可能推动收容和重新融入系统的改革。非政府组织批评资金不足，而政府必须紧急扩大紧急住宿和预防项目。",
+      "analyse_ru": "Рост числа бездомных детей свидетельствует о системных проблемах в социальной политике Франции, где экономическая нестабильность и неравенство усугубляются недостаточной поддержкой молодых семей. Эксперты связывают это с сокращением субсидий на жилье, ростом цен на аренду и отсутствием доступных программ реабилитации для несовершеннолетних. Общественные организации критикуют правительство за медленные реформы и недостаточные инвестиции в социальную инфраструктуру. В то же время, пандемия COVID-19 усугубила ситуацию, оставив многих детей без поддержки родителей или опекунов. Перспективы улучшения ситуации зависят от принятия комплексных мер, включая увеличение бюджета на социальные программы и развитие альтернативных форм проживания для детей из неблагополучных семей.",
+      "analyse_fa": "افزایش تعداد کودکان بی‌خانمان نشان‌دهنده مشکلات سیستماتیک در سیاست اجتماعی فرانسه است که در آن ناپایداری اقتصادی و نابرابری با کمبود حمایت از خانواده‌های جوان تشدید می‌شود. کارشناسان این افزایش را با کاهش کمک‌های مسکن، افزایش قیمت اجاره و عدم وجود برنامه‌های مناسب بازسازی برای کودکان مرتبط می‌دانند. سازمان‌های اجتماعی دولت را به دلیل اصلاحات کند و سرمایه‌گذاری ناکافی در زیرساخت‌های اجتماعی انتقاد می‌کنند. همچنین، همه‌گیری کووید-۱۹ وضعیت را بدتر کرد و بسیاری از کودکان بدون حمایت والدین یا مراقبان باقی ماندند. چشم‌انداز بهبود وضعیت به اجرای اقدامات جامع، از جمله افزایش بودجه برای برنامه‌های اجتماعی و توسعه انواع مختلف مسکن برای کودکان از خانواده‌های نامناسب بستگی دارد.",
+      "analyse_ar": "زيادة عدد الأطفال بلا مأوى تدل على مشاكل نظامية في السياسة الاجتماعية في فرنسا، حيث تتفاقم عدم الاستقرار الاقتصادي والاختلافات مع نقص الدعم للمعائل الشابة. يربط الخبراء هذا الزيادة بتقليل المساعدات السكنية، وارتفاع أسعار الإيجار، ونقص برامج إعادة التأهيل المناسبة للأطفال. تنقد المنظمات الاجتماعية الحكومة بسبب الإصلاحات البطيئة والاستثمار غير الكافي في البنية التحتية الاجتماعية. بالإضافة إلى ذلك، تفاقم جائحة كورونا الوضع، وترك العديد من الأطفال بدون دعم من الوالدين أو الوصيين. آفاق تحسين الوضع تعتمد على تنفيذ تدابير شاملة، بما في ذلك زيادة الميزانية للبرامج الاجتماعية وتطوير أشكال سكن بديلة للأطفال من العائلات غير المستقرة.",
+      "categorie": "Protection sociale et éducation",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/societe/2026/12/10/deux-a-trois-fois-plus-de-sans-abri-qu-en-2012-7-000-mineurs-a-la-rue-ce-que-revele-une-enquete-de-l-insee",
+      "image": "https://cdn-s-www.ledauphine.com/images/2CE7F8E7-42EF-4C15-88B9-66307375378E/MF_contenu/deux-a-trois-fois-plus-de-sans-abri-qu-en-2012-7-000-mineurs-a-la-rue-ce-que-revele-une-vaste-enquete-de-l-insee-1796909081.jpg",
+      "date": "2026-12-10",
+      "pays": "pol_enfants",
+      "badges": [
+        {
+          "label": "▼ Fonds d’insertion professionnelle pour jeunes",
+          "hausse": false
+        },
+        {
+          "label": "▲ Assurances santé pour populations précaires",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Fonds d’insertion professionnelle pour jeunes",
+          "secteur_en": "Youth professional integration funds",
+          "secteur_zh": "",
+          "effet_fr": "L’augmentation des mineurs sans-abri pourrait réduire les budgets alloués aux programmes de réinsertion professionnelle pour les jeunes en difficulté.",
+          "effet_en": "The rise in homeless minors may reduce budgets for youth professional reintegration programs.",
+          "effet_zh": "无家可归儿童数量增加可能减少青年就业重新融入项目的预算。",
+          "hausse": false
+        },
+        {
+          "secteur_fr": "Assurances santé pour populations précaires",
+          "secteur_en": "Health insurance for precarious populations",
+          "secteur_zh": "",
+          "effet_fr": "Les mineurs sans-abri accèdent moins aux soins, ce qui pourrait entraîner une hausse des coûts pour les assurances couvrant les pathologies liées à la précarité.",
+          "effet_en": "Homeless minors have less access to healthcare, potentially increasing costs for insurers covering precarity-related illnesses.",
+          "effet_zh": "无家可归儿童缺乏医疗保障，可能导致贫困相关疾病保险成本上升。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-12T12:11:17.658512",
+      "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_353724",
+      "titre": "Pollution PFAS en Indre : urgence sanitaire",
+      "titre_en": "Indre PFAS pollution: health emergency",
+      "titre_zh": "安德尔省PFAS污染：卫生紧急状态",
+      "titre_ru": "Жители Артона боятся за здоровье из-за «вечных загрязнителей»",
+      "titre_fa": "نگرانی ساکنان آرتون در مورد سلامتی به دلیل «ملوثات ابدی»",
+      "titre_ar": "خوف سكان أرتون على صحتهم بسبب «الملوثات الأبدية»",
+      "titre_original": "« On est très inquiets pour notre santé » : le choc après les révélations de Vert sur une pollution record aux PFAS dans l'Indre",
+      "resume": "Une enquête de *Vert* révèle une pollution record aux PFAS, surnommés « polluants éternels », dans l’Indre, menaçant la santé des habitants d’Arthon sur des décennies. Les riverains, inquiets pour leur exposition prolongée, dénoncent l’inaction des autorités locales et nationales. Cette crise environnementale soulève des questions sur la gestion des sites industriels et la transparence des données toxicologiques.",
+      "resume_en": "An investigation by *Vert* reveals record PFAS pollution, dubbed 'forever chemicals,' in the Indre region, threatening the health of residents in Arthon for decades. Concerned locals denounce the inaction of local and national authorities. This environmental crisis raises questions about industrial site management and the transparency of toxicological data.",
+      "resume_zh": "《绿色》调查揭露安德尔省PFAS污染严重，被称作‘永久性污染物’，威胁当地居民数十年的健康。居民担忧长期暴露，指责地方和国家当局的消极应对。这一环境危机引发了对工业场地管理和毒理学数据透明度的质疑。",
+      "resume_ru": "Жители деревни Артон во Франции обнаружили высокий уровень загрязнения почвы и воды «вечными химикатами» PFAS, которые не разлагаются и накапливаются в организме. После публикации расследования местные жители начали понимать масштаб потенциальной опасности для здоровья. Экологи и власти призывают к срочным мерам по очистке загрязненных территорий и мониторингу населения.",
+      "resume_fa": "ساکنان روستای آرتون در فرانسه سطح بالای آلودگی خاک و آب با «مواد شیمیایی ابدی» PFAS را کشف کردند که تجزیه نمی‌شوند و در بدن تجمع می‌کنند. پس از انتشار تحقیق، ساکنان محلی شروع به درک خطر بالقوه برای سلامتی کردند. اکولوژیست‌ها و مقامات به اقدامات فوری برای پاکسازی مناطق آلوده و نظارت بر جمعیت می‌خوانند.",
+      "resume_ar": "اكتشفت سكان قرية أرتون في فرنسا مستوى عالٍ من تلوث التربة والماء بالمواد الكيميائية «الملوثات الأبدية» PFAS، التي لا تتحلل وتتراكم في الجسم. بعد نشر التحقيق، بدأ السكان المحليون في فهم حجم الخطر المحتمل على الصحة. يدعو علماء البيئة والسلطات إلى اتخاذ تدابير فورية لتنقية المناطق الملوثة ومراقبة السكان.",
+      "analyse_detaillee": "Les PFAS, utilisés dans l’industrie et l’agriculture, sont des substances persistantes et bioaccumulatives, dont les effets cancérigènes et endocriniens sont bien documentés. Cette crise en Indre s’inscrit dans un contexte de multiplication des sites pollués en France, souvent liés à des défaillances réglementaires ou à des négligences industrielles. À court terme, elle pourrait déclencher des mesures d’urgence sanitaires et des contrôles renforcés. À moyen terme, cela pourrait accélérer les réformes sur la gestion des déchets toxiques et la responsabilité des entreprises. Les associations environnementales appellent à une meilleure surveillance des sols et des nappes phréatiques, tandis que l’État doit clarifier les protocoles d’intervention et les compensations pour les victimes.",
+      "analyse_en": "PFAS, used in industry and agriculture, are persistent and bioaccumulative substances with well-documented carcinogenic and endocrine effects. This crisis in Indre reflects a broader trend of polluted sites in France, often linked to regulatory failures or industrial negligence. Short-term, it may trigger urgent health measures and stricter inspections. Medium-term, this could accelerate reforms on toxic waste management and corporate liability. Environmental groups demand better soil and groundwater monitoring, while the state must clarify intervention protocols and compensation for victims.",
+      "analyse_zh": "PFAS广泛用于工业和农业，是一种持久性且生物富集的污染物，其致癌和内分泌干扰作用已被证明。安德尔省的污染事件反映了法国工业污染场地增多的趋势，通常与监管缺失或企业疏忽有关。短期内，这可能引发紧急卫生措施和加强检查。中期内，可能加速对有毒废物管理和企业责任的改革。环保组织呼吁加强土壤和地下水监测，而政府必须明确应对协议和对受害者的赔偿机制。",
+      "analyse_ru": "Загрязнение PFAS, известных как «вечные загрязнители», представляет серьезную угрозу для здоровья, так как эти химические вещества накапливаются в организме и могут вызывать рак, проблемы с иммунной системой и нарушения развития. В Индере ситуация усугубляется отсутствием четкой политики контроля и мониторинга, что позволяет промышленным предприятиям продолжать сбрасывать отходы без наказания. Жители Артона, как и другие пострадавшие общины, сталкиваются с информационным вакуумом и отсутствием прозрачности со стороны властей. Экологические организации требуют ужесточения законодательства и финансирования исследований по очистке загрязненных территорий. Однако, несмотря на общественный резонанс, реальные шаги к решению проблемы затягиваются из-за коррупции и лоббирования промышленных интересов.",
+      "analyse_fa": "آلودگی با PFAS، که به عنوان «ملوثات ابدی» شناخته می‌شوند، تهدیدی جدی برای سلامتی هستند، زیرا این مواد شیمیایی در بدن تجمع می‌کنند و می‌توانند باعث سرطان، مشکلات سیستم ایمنی و اختلال در رشد شوند. در ایندر، وضعیت با عدم وجود سیاست کنترل و نظارت واضح بدتر می‌شود، که به صنایع اجازه می‌دهد بدون مجازات زباله‌ها را تخلیه کنند. ساکنان آرتون، مانند سایر جامعه‌های آسیب‌دیده، با خلأ اطلاعاتی و عدم شفافیت مقامات مواجه هستند. سازمان‌های اکولوژیک تقویت قوانین و تأمین مالی تحقیقات برای پاکسازی مناطق آلوده را می‌خواهند. با این حال، با وجود توجه عمومی، اقدامات واقعی برای حل مشکل به دلیل فساد و حمایت صنایع تأخیر می‌کنند.",
+      "analyse_ar": "تلوث PFAS، المعروفة باسم «الملوثات الأبدية»، تشكل تهديدًا خطيرًا للصحة، حيث تتراكم هذه المواد الكيميائية في الجسم وتسبب السرطان، مشاكل في الجهاز المناعي، واضطرابات في النمو. في إندر، تتفاقم الوضع بسبب عدم وجود سياسة واضحة لمراقبة وتحكم، مما يسمح للشركات الصناعية بإفراغ النفايات دون عقاب. يواجه سكان أرتون، مثل المجتمعات الأخرى المتضررة، فراغ معلوماتي وغياب الشفافية من قبل السلطات. يدعو علماء البيئة إلى تشديد التشريعات وتوفير التمويل للبحوث المتعلقة بتنقية المناطق الملوثة. ومع ذلك، على الرغم من الاهتمام العام، تأخرت الخطوات الحقيقية لحل المشكلة بسبب الفساد ودعم المصالح الصناعية.",
+      "categorie": "Environnement et santé publique",
+      "source": "Vert.eco",
+      "url": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
+      "image": "https://r2.vert.eco/2026/12/10090034/Sans-titre-42.png",
+      "date": "2026-12-10",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurances responsabilité environnementale",
+          "hausse": true
+        },
+        {
+          "label": "▼ Fonds de dépollution industrielle",
+          "hausse": false
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurances responsabilité environnementale",
+          "secteur_en": "Environmental liability insurance",
+          "secteur_zh": "",
+          "effet_fr": "Les litiges liés aux PFAS pourraient entraîner une hausse des primes pour les assurances couvrant les risques industriels et environnementaux.",
+          "effet_en": "PFAS-related lawsuits may lead to increased premiums for insurers covering industrial and environmental risks.",
+          "effet_zh": "PFAS相关诉讼可能导致工业和环境风险保险费率上涨。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Fonds de dépollution industrielle",
+          "secteur_en": "Industrial pollution remediation funds",
+          "secteur_zh": "",
+          "effet_fr": "La crise des PFAS pourrait inciter à réallouer des budgets vers des programmes de dépollution accélérée, réduisant temporairement les investissements dans d’autres secteurs environnementaux.",
+          "effet_en": "The PFAS crisis may prompt budget reallocations toward accelerated remediation programs, temporarily reducing investments in other environmental sectors.",
+          "effet_zh": "PFAS危机可能促使资金重新分配到加速去污项目，暂时减少其他环保领域的投资。",
+          "hausse": false
+        }
+      ],
+      "created_at": "2026-12-12T12:11:17.658525",
+      "sous_categorie": "environnement"
+    },
+    {
       "id": "pol_femmes_575272",
       "titre": "Féminicide aux États-Unis : Kanmacher risque la peine de mort",
       "titre_en": "US femicide case: Kanmacher faces death penalty risk",
@@ -6192,126 +6372,6 @@
       ],
       "created_at": "2026-12-11T22:56:48.720003",
       "sous_categorie": "femmes"
-    },
-    {
-      "id": "pol_enfants_874992",
-      "titre": "Sans-abri en France : 343 000 personnes invisibles",
-      "titre_en": "France’s invisible homeless: 343,000 people",
-      "titre_zh": "法国无家可归者：34.3万人隐形存在",
-      "titre_ru": "Кто из 343 тысяч бездомных во Франции: возраст, пол и семейный статус",
-      "titre_fa": "کدام ۳۴۳ هزار بی‌خانمان در فرانسه؟ سن، جنسیت و وضعیت خانوادگی",
-      "titre_ar": "من هم 343 ألف بلا مأوى في فرنسا؟ العمر والجنس وضعية العائلة",
-      "titre_original": "Age, sexe, situation familiale... Qui sont les 343 000 personnes sans domicile fixe dans l'Hexagone ?",
-      "resume": "L’Insee révèle que 343 000 personnes, dont des femmes et des mineurs, vivent sans domicile fixe en France, souvent invisibles dans l’espace public. Ces chiffres soulignent l’urgence d’une politique sociale plus inclusive et ciblée. Les associations dénoncent un manque de logements adaptés et de soutien psychologique.",
-      "resume_en": "The INSEE reports that 343,000 people, including women and minors, live without a fixed address in France, often invisible in public spaces. These figures highlight the urgency of more inclusive and targeted social policies. NGOs criticize the lack of suitable housing and psychological support.",
-      "resume_zh": "法国国家统计与经济研究所公布，法国有34.3万人无固定住所，其中包括女性和未成年人，他们在公共空间中常常隐形。这些数据凸显了社会政策更加包容和精准的紧迫性。非政府组织批评缺乏适合的住房和心理支持。",
-      "resume_ru": "Институт статистики INSEE опубликовал исследование о бездомных во Франции, где особое внимание уделено женщинам и детям, которые часто остаются незамеченными в обществе. Согласно данным, бездомные включают не только взрослых, но и значительное количество несовершеннолетних и семей с детьми. Анализ показывает, что многие из них сталкиваются с социальной изоляцией и отсутствием доступа к базовым услугам.",
-      "resume_fa": "انستیتو آمار فرانسه (این‌اس‌ای) گزارشی در مورد ۳۴۳ هزار بی‌خانمان در فرانسه منتشر کرد که به زنان و کودکان، که اغلب در فضاهای عمومی دیده نمی‌شوند، توجه ویژه‌ای دارد. بر اساس آمار، بی‌خانمانان شامل بزرگسالان و همچنین تعداد قابل توجهی از کودکان و خانواده‌های دارای فرزند هستند. تحلیل نشان می‌دهد که بسیاری از آن‌ها با انزوای اجتماعی و عدم دسترسی به خدمات اساسی روبرو هستند.",
-      "resume_ar": "أصدر معهد الإحصاء الفرنسي (الإنسي) دراسة حول 343 ألف بلا مأوى في فرنسا، حيث يركز على النساء والأطفال الذين غالبًا ما لا يُلاحظون في الفضاء العام. وفقًا للبيانات، تشمل بلاوالم البالغين والأطفال أيضًا أعدادًا كبيرة من العائلات التي لديها أطفال. يظهر التحليل أن العديد منهم يواجهون عزلة اجتماعية ونقص الوصول إلى الخدمات الأساسية.",
-      "analyse_detaillee": "La précarité du logement en France, bien que documentée, reste un tabou social malgré des crises répétées comme celle de 2008 ou 2020. Les femmes et mineurs sont particulièrement vulnérables en raison de leur marginalisation historique dans l’accès au logement social. Les causes profondes incluent la spéculation immobilière, la baisse des aides publiques et l’absence de politiques de prévention précoce. À court terme, ces chiffres pourraient accélérer les appels à un moratoire sur les expulsions locatives, déjà évoqués par des maires comme Anne Hidalgo. À moyen terme, une réforme du parc social et des quotas de logements très sociaux sont attendus, mais leur mise en œuvre dépendra des budgets locaux. Long terme, une refonte des critères d’éligibilité aux aides pourrait émerger, intégrant des indicateurs de vulnérabilité plus larges. Les associations comme *Le Samu Social* poussent pour une approche communautaire, tandis que l’État hésite entre réformes incrémentales et mesures d’urgence.",
-      "analyse_en": "Housing precarity in France, though documented, remains a social taboo despite repeated crises like those in 2008 or 2020. Women and minors are particularly vulnerable due to their historical marginalization in access to social housing. Root causes include real estate speculation, reduced public aid, and the absence of early prevention policies. Short-term, these figures may accelerate calls for a moratorium on evictions, already proposed by mayors like Anne Hidalgo. Medium-term, a reform of the social housing stock and quotas for very low-cost housing are expected, but their implementation depends on local budgets. Long-term, a redesign of eligibility criteria for aid may emerge, incorporating broader vulnerability indicators. NGOs like *Le Samu Social* advocate for community-based approaches, while the state hesitates between incremental reforms and emergency measures.",
-      "analyse_zh": "法国住房贫困问题虽然有记录，但仍是社会禁忌，尽管2008年和2020年多次爆发危机。女性和未成年人特别易受影响，因为他们在社会住房获得上的历史性边缘化。深层原因包括房地产投机、公共补贴减少和缺乏早期预防政策。短期内，这些数据可能加速呼吁暂停房屋拆迁的呼声，巴黎市长艾迪丝·希拉里已经提出过类似建议。中期内，预计将进行社会住房库存改革和低收入住房配额，但其实施取决于地方预算。长期来看，可能会重新设计补贴资格标准，纳入更广泛的脆弱性指标。非政府组织如*Le Samu Social*倡导社区化解决方案，而政府则在渐进改革和紧急措施之间犹豫不决。",
-      "analyse_ru": "Исследование INSEE раскрывает масштаб проблемы бездомности во Франции, где женщины и дети составляют значительную часть бездомных, но остаются незащищёнными. Причины включают экономическую нестабильность, отсутствие жилья по доступным ценам и социальные барьеры. Правозащитники призывают к увеличению финансирования программ поддержки, а местные власти должны разработать более гибкие механизмы интеграции. Отсутствие данных о бездомных детях усугубляет ситуацию, так как они часто скрываются от статистики. Необходимы комплексные меры, включая доступное жильё и психологическую помощь.",
-      "analyse_fa": "تحقیق این‌اس‌ای ابعاد مشکل بی‌خانمانی در فرانسه را آشکار می‌کند، جایی که زنان و کودکان بخش قابل توجهی از بی‌خانمانان را تشکیل می‌دهند، اما بدون حمایت هستند. دلایل شامل ناپایداری اقتصادی، عدم وجود مسکن ارزان و مانع‌های اجتماعی است. فعالان حقوق بشر از افزایش بودجه برنامه‌های حمایت می‌طلبند، در حالی که مقامات محلی باید مکانیسم‌های انعطاف‌پذیرتر برای ادغام را طراحی کنند. عدم وجود داده‌های مربوط به کودکان بی‌خانمان وضعیت را وخیم‌تر می‌کند، زیرا آن‌ها اغلب از آمار پنهان می‌شوند. اقدامات جامع، از جمله مسکن قابل دسترسی و کمک روانشناختی، ضروری است.",
-      "analyse_ar": "تكشف دراسة المعهد الوطني للإحصاء الفرنسي عن حجم مشكلة بلاوالم في فرنسا، حيث تشكل النساء والأطفال نسبة كبيرة من بلاوالم، ولكنهم غير محميين. تشمل الأسباب عدم الاستقرار الاقتصادي، نقص السكن بأسعار معقولة، والعراقيل الاجتماعية. يدعو ناشطو حقوق الإنسان إلى زيادة تمويل برامج الدعم، بينما يجب على السلطات المحلية تطوير آليات أكثر مرونة للتكامل. نقص البيانات حول الأطفال بلاوالم يفاقم الوضع، حيث يختبئون غالبًا عن الإحصاءات. يتطلب الأمر تدابير شاملة، بما في ذلك السكن المتاح والمساعدة النفسية.",
-      "categorie": "Social",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html",
-      "image": "https://www.franceinfo.fr/pictures/jA7xrgv4ZglMbPyxqU_CsL9DJag/1200x675/2026/12/10/6b1ab075d0ca7346992065.jpg",
-      "date": "2026-12-10",
-      "pays": "pol_enfants",
-      "badges": [
-        {
-          "label": "▲ Assurance habitation (dommages et responsabilité)",
-          "hausse": true
-        },
-        {
-          "label": "▼ Fonds d’investissement sociaux (logement abordable)",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance habitation (dommages et responsabilité)",
-          "secteur_en": "Home insurance (damages and liability)",
-          "secteur_zh": "",
-          "effet_fr": "L’augmentation des demandes d’asile et de protection sociale pourrait entraîner une hausse des sinistres liés à l’habitat précaire, poussant les assureurs à revoir leurs tarifs ou exclusions.",
-          "effet_en": "Increased asylum and social protection claims may drive up insurance claims related to precarious housing, forcing insurers to adjust rates or exclusions.",
-          "effet_zh": "申请避难和社会保护的增加可能导致与不稳定住房相关的理赔案件上升，迫使保险公司调整费率或排除条款。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds d’investissement sociaux (logement abordable)",
-          "secteur_en": "Social investment funds (affordable housing)",
-          "secteur_zh": "",
-          "effet_fr": "Les investisseurs pourraient se détourner des projets de logement social jugés trop risqués, réduisant les financements disponibles pour les associations gestionnaires.",
-          "effet_en": "Investors may pull back from social housing projects deemed too risky, reducing funding available for managing NGOs.",
-          "effet_zh": "投资者可能会避开被视为过于风险的社会住房项目，减少可用于管理非政府组织的资金。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-11T22:56:48.720032",
-      "sous_categorie": "enfants"
-    },
-    {
-      "id": "pol_env_418332",
-      "titre": "Pesticides génétiques : Pollinis exige moratoire",
-      "titre_en": "Genetic pesticides: Pollinis demands moratorium",
-      "titre_zh": "基因农药：Pollinis要求暂停使用",
-      "titre_ru": "Генетические пестициды: экологи опасаются побочных эффектов и требуют моратория",
-      "titre_fa": "آفت‌کش‌های ژنتیکی: هشدار از آسیب‌های جانبی و درخواست تعلیق موقت",
-      "titre_ar": "المبيدات الجينية: تحذير من الآثار الجانبية وتطلب وقف مؤقت",
-      "titre_original": "Pesticides génétiques : Pollinis alerte sur les dégâts collatéraux et demande un moratoire en attendant des évaluations fiables",
-      "resume": "L’association Pollinis alerte sur les effets collatéraux des pesticides génétiques, qui pourraient menacer d’autres insectes non ciblés. Elle réclame un moratoire en attendant des évaluations scientifiques rigoureuses. Ce débat s’inscrit dans la transition vers une agriculture plus durable.",
-      "resume_en": "Pollinis warns about the collateral effects of genetic pesticides, which may threaten non-targeted insects. It demands a moratorium pending rigorous scientific assessments. This debate fits into the transition toward more sustainable agriculture.",
-      "resume_zh": "Pollinis协会警告基因农药可能对非目标昆虫造成副作用，要求在科学评估严格之前暂停使用。这一辩论与向更可持续农业过渡相关。",
-      "resume_ru": "Представленные как более точные, генетические пестициды могут нанести вред множеству насекомых нецелевого действия, предупреждает ассоциация «Поллинис». Организация требует введения моратория до проведения надёжных оценок воздействия на экосистемы. Критики отмечают, что подобные технологии могут нарушить баланс природы и ускорить исчезновение видов.",
-      "resume_fa": "آفت‌کش‌های ژنتیکی که به عنوان راه‌حل دقیق‌تر معرفی شده‌اند، ممکن است به تعداد زیادی از حشرات غیرهدف آسیب بزنند، هشدار می‌دهد سازمان «پولینیس». این گروه درخواست تعلیق موقت را تا انجام ارزیابی‌های قابل اعتماد از تأثیرات بر اکوسیستم‌ها مطرح کرده است. منتقدان اشاره می‌کنند که چنین فناوری‌هایی ممکن است تعادل طبیعت را مختل کنند و سرعت از بین رفتن گونه‌ها را افزایش دهند.",
-      "resume_ar": "تم تقديم المبيدات الجينية كحل أكثر دقة، لكن منظمة بولينيز تحذر من أن هذه المبيدات قد تضر بأعداد كبيرة من الحشرات غير المستهدفة. تطلب المنظمة وقفًا مؤقتًا حتى يتم إجراء تقييمات موثوقة لتأثيرها على الأنظمة البيئية. يشير النقاد إلى أن مثل هذه التكنولوجيا قد تنكسر توازن الطبيعة وتسرع من انقراض الأنواع.",
-      "analyse_detaillee": "Les pesticides génétiques, présentés comme une révolution technologique, s’inscrivent dans une histoire de controverses agrochimiques, depuis le DDT jusqu’aux néonicotinoïdes. Leur développement accéléré par les géants comme Bayer ou Corteva reflète une logique de marché où l’innovation prime sur la précaution. Les risques écologiques, comme la perturbation des écosystèmes ou la résistance accrue des nuisibles, sont mal évalués en raison de conflits d’intérêts industriels. À court terme, ce dossier pourrait relancer les débats sur le droit à l’expérimentation et les dérogations environnementales, déjà au cœur des polémiques sur les OGM. À moyen terme, une régulation européenne plus stricte est probable, mais les lobbies agricoles pourraient bloquer des mesures trop contraignantes. Long terme, une transition vers des alternatives biologiques (comme les phéromones) est envisageable, mais dépendra des subventions publiques. Les écologistes, comme Greenpeace, exigent un moratoire total, tandis que les agriculteurs craignent une baisse de productivité sans solutions de remplacement.",
-      "analyse_en": "Genetic pesticides, touted as a technological revolution, fit into a history of agrochemical controversies, from DDT to neonicotinoids. Their rapid development by giants like Bayer or Corteva reflects a market-driven logic where innovation outweighs precaution. Ecological risks, such as ecosystem disruption or increased pest resistance, are poorly assessed due to industrial conflicts of interest. Short-term, this issue may reignite debates on the right to experiment and environmental exemptions, already at the heart of GMO controversies. Medium-term, stricter EU regulation is likely, but agricultural lobbies may block overly restrictive measures. Long-term, a shift toward biological alternatives (like pheromones) is possible, but will depend on public subsidies. Environmentalists, like Greenpeace, demand a total moratorium, while farmers fear productivity losses without replacement solutions.",
-      "analyse_zh": "基因农药被宣传为技术革命，但其发展史与农药争议一脉相承，从DDT到除虫菊酯。拜耳和科蒂瓦等巨头加速推出这些产品，反映了市场逻辑下创新优先于谨慎的 logic。由于行业利益冲突，生态风险（如生态系统破坏或害虫抗性增加）评估不足。短期内，此议题可能重新点燃关于实验权和环境豁免的辩论，这些问题已成为转基因作物争议的核心。中期内，欧盟可能实施更严格的监管，但农业利益集团可能阻止过于严格的措施。长期来看，向生物替代品（如性信息素）过渡是可能的，但需依赖公共补贴。环保主义者如绿色和平要求全面暂停使用，而农民则担心缺乏替代方案时产量下降。",
-      "analyse_ru": "Генетические пестициды вызывают серьёзные опасения у экологов из-за потенциального разрушительного воздействия на биоразнообразие. Их разработчики утверждают, что технология позволяет снизить негативное влияние на окружающую среду, однако критики ссылаются на недостаток долгосрочных исследований. Мораторий, предложенный ассоциацией «Поллинис», может стать шагом к более ответственному регулированию инноваций. Вопрос заключается в балансе между экономическими интересами и сохранением экосистем. Необходимо разработать строгие протоколы тестирования и мониторинга.",
-      "analyse_fa": "آفت‌کش‌های ژنتیکی نگرانی‌های جدی در میان اکولوگ‌ها به دلیل احتمال تأثیر مخرب بر تنوع زیستی ایجاد کرده‌اند. طراحان این فناوری ادعا می‌کنند که این روش می‌تواند تأثیر منفی بر محیط زیست را کاهش دهد، اما منتقدان به عدم وجود تحقیقات بلندمدت اشاره می‌کنند. تعلیق موقت، که توسط سازمان «پولینیس» پیشنهاد شده، ممکن است گامی در جهت تنظیم مسئولانه‌تر نوآوری‌ها باشد. سوال در تعادل بین منافع اقتصادی و حفظ اکوسیستم‌ها است. لازم است پروتکل‌های دقیق آزمایش و نظارت طراحی شوند.",
-      "analyse_ar": "تثير المبيدات الجينية مخاوف كبيرة لدى علماء البيئة بسبب التأثير المحتمل المدمّر على التنوع البيولوجي. يدّعون صانعو هذه التكنولوجيا أنها تقلل من التأثير السلبي على البيئة، لكن النقاد يشيرون إلى نقص الدراسات طويلة الأمد. قد يكون وقف مؤقت، الذي تطلبته منظمة بولينيز، خطوة نحو تنظيم أكثر مسؤولية للابتكارات. السؤال يتعلق بالتوازن بين المصالح الاقتصادية والحفاظ على الأنظمة البيئية. يجب تطوير بروتوكولات اختبار ومراقبة صارمة.",
-      "categorie": "Environnement",
-      "source": "Lavenir.net",
-      "url": "https://www.lavenir.net/actu/environnement/2026/12/10/pesticides-genetiques-pollinis-alerte-sur-les-degats-collateraux-et-demande-un-moratoire-en-attendant-des-evaluations-fiables-L25JCPVQNBBZJPRPJ4K6UXIIRE/",
-      "image": "https://www.lavenir.net/resizer/v2/QTWJ66NERRDL3KK7HBSFYODXNI.jpg?auth=afe189e8a1d47bdb4592975ff8bb73a738db24c17788621e721944e02660d1ac&width=1620&height=1620&quality=85&focal=550%2C366",
-      "date": "2026-12-10",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité environnementale (ARE)",
-          "hausse": true
-        },
-        {
-          "label": "▼ Marché des biotechnologies agricoles",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité environnementale (ARE)",
-          "secteur_en": "Environmental liability insurance (ELI)",
-          "secteur_zh": "",
-          "effet_fr": "Les risques accrus de pollution due aux pesticides génétiques pourraient entraîner une hausse des primes d’assurance responsabilité environnementale pour les agriculteurs et industriels concernés.",
-          "effet_en": "Increased pollution risks from genetic pesticides may lead to higher premiums for environmental liability insurance for affected farmers and industries.",
-          "effet_zh": "基因农药带来的污染风险增加可能导致涉及农民和工业企业的环境责任保险费率上涨。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des biotechnologies agricoles",
-          "secteur_en": "Agricultural biotechnology market",
-          "secteur_zh": "",
-          "effet_fr": "Un moratoire pourrait freiner les investissements dans les alternatives biologiques, réduisant les financements pour les startups innovantes du secteur.",
-          "effet_en": "A moratorium could slow down investments in biological alternatives, reducing funding for innovative startups in the sector.",
-          "effet_zh": "暂停使用可能会减缓对生物替代品的投资，从而减少该领域创新初创企业的资金。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-11T22:56:48.720041",
-      "sous_categorie": "environnement"
     },
     {
       "id": "pol_femmes_439884",
@@ -6554,64 +6614,64 @@
       "sous_categorie": "femmes"
     },
     {
-      "id": "pol_femmes_535135",
-      "titre": "Violences policières : polémique à Lille",
-      "titre_en": "Police violence sparks outrage in Lille",
-      "titre_zh": "警察暴力引发里尔抗议风波",
-      "titre_ru": "Недопустимое поведение полиции на акции в Лилле",
-      "titre_fa": "رفتار پلیس در اعتراضات علیه خشونت علیه زنان در لیل ناپسند",
-      "titre_ar": "سلوك الشرطة غير مقبول في مظاهرة ضد العنف ضد النساء في ليل",
-      "titre_original": "« Inadmissible dans une telle manifestation » : à Lille, l’attitude de la police dénoncée après la marche contre les violences faites aux femmes",
-      "resume": "Lors d’une manifestation contre les violences faites aux femmes à Lille, des militantes féministes, syndicalistes et une élue locale ont dénoncé des « violences policières » lors de l’interpellation de participantes. Les témoignages évoquent des contrôles d’identité abusifs et des traitements dégradants, aggravant la vulnérabilité des victimes de violences conjugales ou sexuelles. Cette affaire s’inscrit dans un contexte de tensions récurrentes entre mouvements sociaux et forces de l’ordre en France, notamment depuis les réformes sécuritaires et les manifestations féministes de ces dernières années.",
-      "resume_en": "During a protest against gender-based violence in Lille, feminist activists, union members, and a local official accused police of using excessive force during arrests. Witnesses reported abusive identity checks and degrading treatment, exacerbating the vulnerability of victims of domestic or sexual violence. The incident highlights ongoing tensions between social movements and law enforcement in France, particularly following recent security reforms and feminist demonstrations.",
-      "resume_zh": "里尔反对针对妇女暴力的游行中，女权主义者、工会成员和当地议员指控警察在逮捕过程中使用暴力。目击者称遭遇滥权的身份检查和侮辱性对待，加剧了家暴或性暴力受害者的脆弱性。此事反映了法国近年社会运动与执法部门之间持续的紧张关系，特别是在安全改革和女权主义示威后。",
-      "resume_ru": "Феминистки, профсоюзные активисты и местный политик обвинили полицию в применении насилия к женщинам, уже ставшим жертвами домашнего насилия. Во время марша против насилия над женщинами участники зафиксировали случаи грубого обращения и задержаний. Организаторы акции назвали действия правоохранителей «неприемлемыми» и потребовали расследования инцидентов.",
-      "resume_fa": "فعالان فمینیستی، سندیکایی‌ها و یک نماینده محلی رفتار پلیس را در اعتراضات علیه خشونت علیه زنان در لیل «خشونت پلیسی» خواندند. در طول راهپیمایی، شاهدان به خشونت و بازداشت‌های غیرقانونی زنان آسیب‌دیده اشاره کردند. سازمان‌دهندگان این اعتراض، اقدامات پلیس را «ناپسند» توصیف و از تحقیق در این مورد خواستار شدند.",
-      "resume_ar": "دعتت ناشطات نسويات، نقاباتية، وممثلة محلية الشرطة في ليل بالعنف ضد النساء اللاتي تعرضن بالفعل للاعتداء. خلال марш ضد العنف ضد النساء، سجلت المشاركات حالات معاملة قاسية واعتقالات غير قانونية. وصفت منظمة المظاهرة سلوك الشرطة بـ«الغير مقبول» ودعت إلى تحقيق في هذه الحوادث.",
-      "analyse_detaillee": "Cette affaire s’inscrit dans une **histoire de conflits récurrents** entre police et mouvements sociaux en France, depuis les émeutes de 2005 jusqu’aux Gilets jaunes ou aux manifestations contre la réforme des retraites. Les **violences institutionnelles** contre les femmes, déjà marginalisées, révèlent un **manque de formation spécifique** des forces de l’ordre pour gérer les manifestations féministes, souvent perçues comme « subversives ». Les **conséquences immédiates** incluent une défiance accrue envers les institutions, avec un risque de désengagement des victimes de violences vers les canaux de signalement officiels. À moyen terme, cela pourrait **renforcer les alternatives non étatiques** (associations, collectifs autonomes) et légitimer les critiques sur la « surpoliciarisation » des espaces publics. À long terme, le débat sur la **réforme des pratiques policières** (comme le retrait des forces anti-émeutes des manifestations pacifiques) pourrait s’intensifier, sous la pression des ONG et des partis de gauche. Les **acteurs clés** sont divisés : le gouvernement minimise les faits, tandis que les syndicats de police défendent une « mission de sécurité » parfois mal interprétée, et les féministes exigent des **garanties juridiques** contre les violences systémiques.",
-      "analyse_en": "This incident reflects a **long-standing history of conflicts** between police and social movements in France, from the 2005 riots to the Yellow Vests protests and pension reform demonstrations. **Institutional violence** against women—already marginalized—exposes a **lack of specialized training** for police handling feminist protests, often perceived as « subversive ». The **immediate consequences** include growing distrust of institutions, risking victims withdrawing from official reporting channels. In the medium term, this could **strengthen non-state alternatives** (NGOs, autonomous collectives) and legitimize critiques of « over-policing » in public spaces. Long-term, debates on **police practice reforms** (such as excluding riot units from peaceful protests) may intensify under pressure from NGOs and left-wing parties. **Key actors** are divided: the government downplays the facts, police unions defend a « security mission » sometimes misapplied, and feminists demand **legal guarantees** against systemic violence.",
-      "analyse_zh": "此事件反映了法国警察与社会运动之间**长期冲突**的历史，从2005年的骚乱到黄背心运动和退休金改革抗议。对女性（本就边缘化）的**制度性暴力**揭示了警察在处理女权主义游行时**缺乏专业培训**，这些游行常被视为「颠覆性」的。**短期影响**包括公众对机构的信任度下降，受害者可能从官方举报渠道撤离。中期内，这可能**加强非政府替代方案**（NGO、自治集体）的影响力，并合理化对公共空间「过度执法」的批评。长期来看，关于**警察实践改革**（如禁止暴力队伍参与和平游行）的讨论可能在NGO和左翼政党的压力下升温。**关键利益相关者**立场分歧：政府轻描淡写此事，警察工会维护「安全使命」有时被误解，而女权主义者则要求**法律保障**以防止系统性暴力。",
-      "analyse_ru": "Инцидент в Лилле стал очередным примером конфликта между полицией и активистами, выступающими за права женщин. Причины напряженности кроются в недоверии общественности к правоохранительным органам, особенно после многочисленных скандалов с применением силы. Такие случаи подрывают легитимность полиции и усиливают поляризацию в обществе. Феминистки требуют независимого расследования, в то время как власти отказываются признавать системные проблемы. Перспективы улучшения ситуации зависят от готовности властей провести реформы в полиции и обеспечить безопасность протестующих.",
-      "analyse_fa": "این حادثه در لیل نمونه دیگری از تنش بین پلیس و فعالان حقوق زنان است که در پی اعتراضات علیه خشونت علیه زنان رخ داد. دلایل این تنش به عدم اعتماد عمومی به نیروهای انتظامی، به ویژه پس از چندین اسکاندال مربوط به استفاده از خشونت، بازمی‌گردد. چنین مواردی اعتبار پلیس را زیر سؤال می‌برد و شکاف اجتماعی را عمیق‌تر می‌کند. فعالان فمینیستی از تحقیق مستقل خواهان هستند، در حالی که مقامات از پذیرش مشکلات سیستمیک خودداری می‌کنند. آینده بهبود این وضعیت به آمادگی مقامات برای اصلاحات در پلیس و تضمین امنیت اعتراض‌کنندگان بستگی دارد.",
-      "analyse_ar": "حدث ليل هو مثال آخر على التوتر بين الشرطة والناشطات من أجل حقوق النساء خلال مظاهرة ضد العنف ضدهن. أسباب هذا التوتر ترجع إلى عدم الثقة العامة في قوات الأمن، خاصة بعد العديد من الفسادات المتعلقة باستخدام القوة. مثل هذه الحالات تضعف شرعية الشرطة وتعمّق الانقسامات الاجتماعية. تدعو النسويات إلى تحقيق مستقل، بينما يرفض المسؤولون الاعتراف بالمسائل النظامية. آفاق تحسين الوضع تعتمد على استعداد المسؤولين لإجراء إصلاحات في الشرطة وتأمين أمان المتظاهرين.",
-      "categorie": "Société & Droits humains",
-      "source": "Le HuffPost",
-      "url": "https://www.huffingtonpost.fr/france/article/inadmissible-dans-une-telle-manifestation-a-lille-l-attitude-de-la-police-denoncee-apres-la-marche-contre-les-violences-faites-aux-femmes_368366.html",
-      "image": "https://focus.huffingtonpost.fr/2026/12/02/0/0/5000/2812/1820/1023/75/0/18436fd_upload-1-nlzrxgqi6hhb-afp-20261128-hl-agesquiere-3406067-v1-highres-francedemonstrationagainstsexista.jpg",
-      "date": "2026-12-02",
-      "pays": "pol_femmes",
+      "id": "pol_enfants_874992",
+      "titre": "Sans-abri en France : 343 000 personnes invisibles",
+      "titre_en": "France’s invisible homeless: 343,000 people",
+      "titre_zh": "法国无家可归者：34.3万人隐形存在",
+      "titre_ru": "Кто из 343 тысяч бездомных во Франции: возраст, пол и семейный статус",
+      "titre_fa": "کدام ۳۴۳ هزار بی‌خانمان در فرانسه؟ سن، جنسیت و وضعیت خانوادگی",
+      "titre_ar": "من هم 343 ألف بلا مأوى في فرنسا؟ العمر والجنس وضعية العائلة",
+      "titre_original": "Age, sexe, situation familiale... Qui sont les 343 000 personnes sans domicile fixe dans l'Hexagone ?",
+      "resume": "L’Insee révèle que 343 000 personnes, dont des femmes et des mineurs, vivent sans domicile fixe en France, souvent invisibles dans l’espace public. Ces chiffres soulignent l’urgence d’une politique sociale plus inclusive et ciblée. Les associations dénoncent un manque de logements adaptés et de soutien psychologique.",
+      "resume_en": "The INSEE reports that 343,000 people, including women and minors, live without a fixed address in France, often invisible in public spaces. These figures highlight the urgency of more inclusive and targeted social policies. NGOs criticize the lack of suitable housing and psychological support.",
+      "resume_zh": "法国国家统计与经济研究所公布，法国有34.3万人无固定住所，其中包括女性和未成年人，他们在公共空间中常常隐形。这些数据凸显了社会政策更加包容和精准的紧迫性。非政府组织批评缺乏适合的住房和心理支持。",
+      "resume_ru": "Институт статистики INSEE опубликовал исследование о бездомных во Франции, где особое внимание уделено женщинам и детям, которые часто остаются незамеченными в обществе. Согласно данным, бездомные включают не только взрослых, но и значительное количество несовершеннолетних и семей с детьми. Анализ показывает, что многие из них сталкиваются с социальной изоляцией и отсутствием доступа к базовым услугам.",
+      "resume_fa": "انستیتو آمار فرانسه (این‌اس‌ای) گزارشی در مورد ۳۴۳ هزار بی‌خانمان در فرانسه منتشر کرد که به زنان و کودکان، که اغلب در فضاهای عمومی دیده نمی‌شوند، توجه ویژه‌ای دارد. بر اساس آمار، بی‌خانمانان شامل بزرگسالان و همچنین تعداد قابل توجهی از کودکان و خانواده‌های دارای فرزند هستند. تحلیل نشان می‌دهد که بسیاری از آن‌ها با انزوای اجتماعی و عدم دسترسی به خدمات اساسی روبرو هستند.",
+      "resume_ar": "أصدر معهد الإحصاء الفرنسي (الإنسي) دراسة حول 343 ألف بلا مأوى في فرنسا، حيث يركز على النساء والأطفال الذين غالبًا ما لا يُلاحظون في الفضاء العام. وفقًا للبيانات، تشمل بلاوالم البالغين والأطفال أيضًا أعدادًا كبيرة من العائلات التي لديها أطفال. يظهر التحليل أن العديد منهم يواجهون عزلة اجتماعية ونقص الوصول إلى الخدمات الأساسية.",
+      "analyse_detaillee": "La précarité du logement en France, bien que documentée, reste un tabou social malgré des crises répétées comme celle de 2008 ou 2020. Les femmes et mineurs sont particulièrement vulnérables en raison de leur marginalisation historique dans l’accès au logement social. Les causes profondes incluent la spéculation immobilière, la baisse des aides publiques et l’absence de politiques de prévention précoce. À court terme, ces chiffres pourraient accélérer les appels à un moratoire sur les expulsions locatives, déjà évoqués par des maires comme Anne Hidalgo. À moyen terme, une réforme du parc social et des quotas de logements très sociaux sont attendus, mais leur mise en œuvre dépendra des budgets locaux. Long terme, une refonte des critères d’éligibilité aux aides pourrait émerger, intégrant des indicateurs de vulnérabilité plus larges. Les associations comme *Le Samu Social* poussent pour une approche communautaire, tandis que l’État hésite entre réformes incrémentales et mesures d’urgence.",
+      "analyse_en": "Housing precarity in France, though documented, remains a social taboo despite repeated crises like those in 2008 or 2020. Women and minors are particularly vulnerable due to their historical marginalization in access to social housing. Root causes include real estate speculation, reduced public aid, and the absence of early prevention policies. Short-term, these figures may accelerate calls for a moratorium on evictions, already proposed by mayors like Anne Hidalgo. Medium-term, a reform of the social housing stock and quotas for very low-cost housing are expected, but their implementation depends on local budgets. Long-term, a redesign of eligibility criteria for aid may emerge, incorporating broader vulnerability indicators. NGOs like *Le Samu Social* advocate for community-based approaches, while the state hesitates between incremental reforms and emergency measures.",
+      "analyse_zh": "法国住房贫困问题虽然有记录，但仍是社会禁忌，尽管2008年和2020年多次爆发危机。女性和未成年人特别易受影响，因为他们在社会住房获得上的历史性边缘化。深层原因包括房地产投机、公共补贴减少和缺乏早期预防政策。短期内，这些数据可能加速呼吁暂停房屋拆迁的呼声，巴黎市长艾迪丝·希拉里已经提出过类似建议。中期内，预计将进行社会住房库存改革和低收入住房配额，但其实施取决于地方预算。长期来看，可能会重新设计补贴资格标准，纳入更广泛的脆弱性指标。非政府组织如*Le Samu Social*倡导社区化解决方案，而政府则在渐进改革和紧急措施之间犹豫不决。",
+      "analyse_ru": "Исследование INSEE раскрывает масштаб проблемы бездомности во Франции, где женщины и дети составляют значительную часть бездомных, но остаются незащищёнными. Причины включают экономическую нестабильность, отсутствие жилья по доступным ценам и социальные барьеры. Правозащитники призывают к увеличению финансирования программ поддержки, а местные власти должны разработать более гибкие механизмы интеграции. Отсутствие данных о бездомных детях усугубляет ситуацию, так как они часто скрываются от статистики. Необходимы комплексные меры, включая доступное жильё и психологическую помощь.",
+      "analyse_fa": "تحقیق این‌اس‌ای ابعاد مشکل بی‌خانمانی در فرانسه را آشکار می‌کند، جایی که زنان و کودکان بخش قابل توجهی از بی‌خانمانان را تشکیل می‌دهند، اما بدون حمایت هستند. دلایل شامل ناپایداری اقتصادی، عدم وجود مسکن ارزان و مانع‌های اجتماعی است. فعالان حقوق بشر از افزایش بودجه برنامه‌های حمایت می‌طلبند، در حالی که مقامات محلی باید مکانیسم‌های انعطاف‌پذیرتر برای ادغام را طراحی کنند. عدم وجود داده‌های مربوط به کودکان بی‌خانمان وضعیت را وخیم‌تر می‌کند، زیرا آن‌ها اغلب از آمار پنهان می‌شوند. اقدامات جامع، از جمله مسکن قابل دسترسی و کمک روانشناختی، ضروری است.",
+      "analyse_ar": "تكشف دراسة المعهد الوطني للإحصاء الفرنسي عن حجم مشكلة بلاوالم في فرنسا، حيث تشكل النساء والأطفال نسبة كبيرة من بلاوالم، ولكنهم غير محميين. تشمل الأسباب عدم الاستقرار الاقتصادي، نقص السكن بأسعار معقولة، والعراقيل الاجتماعية. يدعو ناشطو حقوق الإنسان إلى زيادة تمويل برامج الدعم، بينما يجب على السلطات المحلية تطوير آليات أكثر مرونة للتكامل. نقص البيانات حول الأطفال بلاوالم يفاقم الوضع، حيث يختبئون غالبًا عن الإحصاءات. يتطلب الأمر تدابير شاملة، بما في ذلك السكن المتاح والمساعدة النفسية.",
+      "categorie": "Social",
+      "source": "Franceinfo.fr",
+      "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html",
+      "image": "https://www.franceinfo.fr/pictures/jA7xrgv4ZglMbPyxqU_CsL9DJag/1200x675/2026/12/10/6b1ab075d0ca7346992065.jpg",
+      "date": "2026-12-10",
+      "pays": "pol_enfants",
       "badges": [
         {
-          "label": "▲ Assurances responsabilité civile des collectivités locales",
+          "label": "▲ Assurance habitation (dommages et responsabilité)",
           "hausse": true
         },
         {
-          "label": "▲ Fonds de solidarité féministe (associations)",
-          "hausse": true
+          "label": "▼ Fonds d’investissement sociaux (logement abordable)",
+          "hausse": false
         }
       ],
       "impact_marches": [
         {
-          "secteur_fr": "Assurances responsabilité civile des collectivités locales",
-          "secteur_en": "Local government civil liability insurance",
-          "secteur_zh": "地方政府公民责任保险",
-          "effet_fr": "Les risques de contentieux judiciaires pourraient augmenter pour les mairies, entraînant des **hausses des primes d’assurance** et des coûts juridiques accrus en cas de plaintes pour violences policières.",
-          "effet_en": "Legal disputes may rise for municipalities, leading to **higher insurance premiums** and increased legal costs in cases of police violence allegations.",
-          "effet_zh": "地方政府可能面临更多司法诉讼风险，导致**保险费用上涨**和处理警察暴力指控的法律成本增加。",
+          "secteur_fr": "Assurance habitation (dommages et responsabilité)",
+          "secteur_en": "Home insurance (damages and liability)",
+          "secteur_zh": "",
+          "effet_fr": "L’augmentation des demandes d’asile et de protection sociale pourrait entraîner une hausse des sinistres liés à l’habitat précaire, poussant les assureurs à revoir leurs tarifs ou exclusions.",
+          "effet_en": "Increased asylum and social protection claims may drive up insurance claims related to precarious housing, forcing insurers to adjust rates or exclusions.",
+          "effet_zh": "申请避难和社会保护的增加可能导致与不稳定住房相关的理赔案件上升，迫使保险公司调整费率或排除条款。",
           "hausse": true
         },
         {
-          "secteur_fr": "Fonds de solidarité féministe (associations)",
-          "secteur_en": "Feminist solidarity funds (NGOs)",
-          "secteur_zh": "女权主义 solidarity基金（NGO）",
-          "effet_fr": "Les dons et subventions vers ces fonds pourraient **augmenter**, reflétant une mobilisation accrue des citoyens et entreprises en soutien aux victimes de violences policières.",
-          "effet_en": "Donations and grants to these funds may **rise**, reflecting heightened citizen and corporate support for victims of police violence.",
-          "effet_zh": "捐款和资助可能**增加**，反映公众和企业对警察暴力受害者支持的加强。",
-          "hausse": true
+          "secteur_fr": "Fonds d’investissement sociaux (logement abordable)",
+          "secteur_en": "Social investment funds (affordable housing)",
+          "secteur_zh": "",
+          "effet_fr": "Les investisseurs pourraient se détourner des projets de logement social jugés trop risqués, réduisant les financements disponibles pour les associations gestionnaires.",
+          "effet_en": "Investors may pull back from social housing projects deemed too risky, reducing funding available for managing NGOs.",
+          "effet_zh": "投资者可能会避开被视为过于风险的社会住房项目，减少可用于管理非政府组织的资金。",
+          "hausse": false
         }
       ],
-      "created_at": "2026-12-05T10:15:47.489753",
-      "sous_categorie": "femmes"
+      "created_at": "2026-12-11T22:56:48.720032",
+      "sous_categorie": "enfants"
     },
     {
       "id": "pol_enfants_272135",
@@ -6854,64 +6914,64 @@
       "sous_categorie": "enfants"
     },
     {
-      "id": "pol_enfants_971246",
-      "titre": "Syndrome de Münchhausen : accusation contre mères",
-      "titre_en": "Münchhausen syndrome: mothers under attack",
-      "titre_zh": "虐待症诊断误用伤害母亲",
-      "titre_ru": "Инцест: врачи-психиатры предупреждают о злоупотреблении диагнозом Мюнхгаузена",
-      "titre_fa": "استفاده نادرست از تشخیص سندرم مانشن بای پروکراتور در مورد مادران متهم به زنا با فرزند",
-      "titre_ar": "الاغتصاب: أطباء النفس الأطفال يحذرون من استغلال تشخيص مانشن باي بروكراتور ضد أمهات متهمات",
-      "titre_original": "Inceste : Des pédopsychiatres alertent sur le diagnostic de Münchhausen utilisé contre des mères accusatrices",
-      "resume": "Des pédopsychiatres alertent sur l’abus du diagnostic de syndrome de Münchhausen par procuration pour discréditer des mères accusatrices d’inceste. Cette pratique, selon eux, vise à discréditer les victimes et à protéger les agresseurs. Les associations de défense des victimes dénoncent une instrumentalisation médicale.",
-      "resume_en": "Child psychiatrists warn of the abuse of Münchhausen syndrome by proxy diagnoses to discredit mothers accusing their ex-partners of incest. They claim this practice targets victims and protects abusers. Victim advocacy groups denounce medical instrumentalization.",
-      "resume_zh": "儿童精神科医生警告称，滥用虐待症诊断来诋毁指控前伴侣强奸的母亲。他们认为这种做法旨在打击受害者并保护加害者。受害者维权组织谴责医学工具化。",
-      "resume_ru": "Группа детских психиатров обратила внимание на то, что диагноз «синдром Мюнхгаузена по уходу» часто используется для дискредитации матерей, обвиняемых в подозрении на инцест со стороны бывших супругов. Это может стать инструментом давления и защиты обвиняемых отцов. Такая практика вызывает обеспокоенность у специалистов, так как может привести к несправедливому осуждению жертв. Врачи призывают к более тщательной проверке таких диагнозов. Вопрос о защите прав детей остаётся открытым.",
-      "resume_fa": "گروهی از روان‌پزشکان کودکان هشدار داده‌اند که تشخیص «سندرم منشن بای پروکراتور» اغلب برای رد کردن مادران متهم به زنا با فرزند توسط همسران سابق استفاده می‌شود. این ممکن است به عنوان ابزاری برای فشار و دفاع از متهمان پدرها استفاده شود. این عمل نگرانی متخصصان را برانگیخته‌است، زیرا ممکن است منجر به محکومیت نامنصفانه قربانیان شود. پزشکان از بررسی دقیق‌تر چنین تشخیص‌هایی دعوت می‌کنند. سوال در مورد حفاظت از حقوق کودکان همچنان باز است.",
-      "resume_ar": "أطباء الأطفال النفسيين يحذرون من استخدام تشخيص «متلازمة منشن باي بروكراتور» بشكل زائد ضد أمهات متهمات بالاغتصاب من قبل أزواج سابقهن. قد يستخدم هذا التشخيص كأداة ضغط أو دفاع عن المتهمين من الآباء. هذا الأمر يثير قلق الخبراء، حيث قد يؤدي إلى محاكمة غير عادلة للضحايا. يدعون إلى إجراء فحوصات أكثر دقة لهذه التشخيصات. السؤال حول حماية حقوق الأطفال لا يزال مفتوحًا.",
-      "analyse_detaillee": "Le syndrome de Münchhausen par procuration, rare mais médiatisé, est souvent utilisé pour discréditer des allégations d’abus sexuels, surtout quand les preuves sont faibles. Ce phénomène s’inscrit dans une méfiance historique envers les femmes qui dénoncent des violences conjugales ou sexuelles. Les causes profondes incluent la défiance envers les victimes et une culture judiciaire lente à croire les mineurs. Court terme, les mères accusatrices voient leur crédibilité érodée, ce qui décourage d’autres victimes de parler. À moyen terme, cela peut affaiblir la lutte contre les violences sexuelles en général. Long terme, sans garde-fous, le système judiciaire pourrait devenir un outil de protection des agresseurs plutôt que des victimes. Les associations réclament des protocoles stricts pour éviter ces abus diagnostiques.",
-      "analyse_en": "Münchhausen syndrome by proxy, rare but media-sensationalized, is often used to discredit sexual abuse allegations, especially when evidence is weak. This reflects historical distrust of women reporting domestic or sexual violence. Root causes include skepticism toward victims and a judicial system slow to believe minors. Short-term, accused mothers lose credibility, deterring other victims from speaking out. Medium-term, this weakens the fight against sexual violence overall. Long-term, without safeguards, the judicial system could become a tool for protecting abusers rather than victims. Advocacy groups demand strict protocols to prevent diagnostic abuses.",
-      "analyse_zh": "虐待症是一种罕见但广受关注的诊断，常被用来诋毁性侵指控，尤其是证据薄弱时。这种现象源于历史上对女性指控家庭或性暴力的不信任。深层原因包括对受害者的怀疑和司法系统对儿童证言反应迟缓。短期内，被指控的母亲信誉受损，可能阻止其他受害者发声。中期内，这可能削弱整体反性暴力斗争。长期来看，如无监管措施，司法系统可能成为保护加害者而非受害者的工具。维权组织要求制定严格协议以防止诊断滥用。",
-      "analyse_ru": "Контекст проблемы связан с попытками оправдать насильников, используя медицинские диагнозы для дискредитации жертв. Причины могут быть связаны с предрассудками и желанием защитить обвиняемых от судебного преследования. Последствия включают травмирование детей и подрыв доверия к медицинским учреждениям. Перспективы улучшения ситуации связаны с ужесточением контроля за диагностикой и повышением осведомлённости общественности. Позиции сторон разделяются: защитники прав детей требуют строгих мер, а врачи настаивают на необходимости комплексного подхода.",
-      "analyse_fa": "زمینه این مشکل با تلاش برای تبرئه مجرمین و استفاده از تشخیص‌های پزشکی برای رد کردن قربانیان مرتبط است. علل ممکن است شامل پیش‌دانی و تمایل به دفاع از متهمان در برابر پیگرد قانونی باشد. پیامدهای این مسئله شامل آسیب روانی به کودکان و کاهش اعتماد عمومی به موسسات پزشکی است. چشم‌انداز بهبود این وضعیت با تشدید کنترل بر تشخیص و افزایش آگاهی عمومی مرتبط است. مواضع بازیگران متفاوت است: مدافعان حقوق کودکان از اقدامات سخت‌گیرانه حمایت می‌کنند، در حالی که پزشکان بر ضرورت رویکردی جامع تأکید می‌کنند.",
-      "analyse_ar": "السياق هنا يتعلق بمحاولات تبرئة المجرمين باستخدام التشخيصات الطبية لردّ على الضحايا. الأسباب قد تشمل التحيزات والتماس حماية المتهمين من المحاكمة. العواقب تشمل إصابات الأطفال النفسية وخفض الثقة العامة في المؤسسات الطبية. الآفاق لتحسين الوضع مرتبطة بتشديد الرقابة على التشخيصات وزيادة الوعي العام. مواقف الأطراف متباينة: مدافعو حقوق الأطفال يدعون إلى تدابير صارمة، بينما يؤكد الأطباء على ضرورة Approach شامل.",
-      "categorie": "Droit & Justice",
-      "source": "20 Minutes",
-      "url": "https://www.20minutes.fr/societe/4260758-20261109-inceste-pedopsychiatres-alertent-diagnostic-munchhausen-utilise-contre-meres-accusatrices",
-      "image": "https://img.20mn.fr/3ohY_YEaSQW1EMmRdAzjfCk/1444x920_en-france-d-apres-le-ministere-de-l-interieur-22-000-enfants-sont-victimes-de-violences-sexuelles-intrafamiliales-chaque-annee",
-      "date": "2026-11-09",
-      "pays": "pol_enfants",
+      "id": "pol_env_418332",
+      "titre": "Pesticides génétiques : Pollinis exige moratoire",
+      "titre_en": "Genetic pesticides: Pollinis demands moratorium",
+      "titre_zh": "基因农药：Pollinis要求暂停使用",
+      "titre_ru": "Генетические пестициды: экологи опасаются побочных эффектов и требуют моратория",
+      "titre_fa": "آفت‌کش‌های ژنتیکی: هشدار از آسیب‌های جانبی و درخواست تعلیق موقت",
+      "titre_ar": "المبيدات الجينية: تحذير من الآثار الجانبية وتطلب وقف مؤقت",
+      "titre_original": "Pesticides génétiques : Pollinis alerte sur les dégâts collatéraux et demande un moratoire en attendant des évaluations fiables",
+      "resume": "L’association Pollinis alerte sur les effets collatéraux des pesticides génétiques, qui pourraient menacer d’autres insectes non ciblés. Elle réclame un moratoire en attendant des évaluations scientifiques rigoureuses. Ce débat s’inscrit dans la transition vers une agriculture plus durable.",
+      "resume_en": "Pollinis warns about the collateral effects of genetic pesticides, which may threaten non-targeted insects. It demands a moratorium pending rigorous scientific assessments. This debate fits into the transition toward more sustainable agriculture.",
+      "resume_zh": "Pollinis协会警告基因农药可能对非目标昆虫造成副作用，要求在科学评估严格之前暂停使用。这一辩论与向更可持续农业过渡相关。",
+      "resume_ru": "Представленные как более точные, генетические пестициды могут нанести вред множеству насекомых нецелевого действия, предупреждает ассоциация «Поллинис». Организация требует введения моратория до проведения надёжных оценок воздействия на экосистемы. Критики отмечают, что подобные технологии могут нарушить баланс природы и ускорить исчезновение видов.",
+      "resume_fa": "آفت‌کش‌های ژنتیکی که به عنوان راه‌حل دقیق‌تر معرفی شده‌اند، ممکن است به تعداد زیادی از حشرات غیرهدف آسیب بزنند، هشدار می‌دهد سازمان «پولینیس». این گروه درخواست تعلیق موقت را تا انجام ارزیابی‌های قابل اعتماد از تأثیرات بر اکوسیستم‌ها مطرح کرده است. منتقدان اشاره می‌کنند که چنین فناوری‌هایی ممکن است تعادل طبیعت را مختل کنند و سرعت از بین رفتن گونه‌ها را افزایش دهند.",
+      "resume_ar": "تم تقديم المبيدات الجينية كحل أكثر دقة، لكن منظمة بولينيز تحذر من أن هذه المبيدات قد تضر بأعداد كبيرة من الحشرات غير المستهدفة. تطلب المنظمة وقفًا مؤقتًا حتى يتم إجراء تقييمات موثوقة لتأثيرها على الأنظمة البيئية. يشير النقاد إلى أن مثل هذه التكنولوجيا قد تنكسر توازن الطبيعة وتسرع من انقراض الأنواع.",
+      "analyse_detaillee": "Les pesticides génétiques, présentés comme une révolution technologique, s’inscrivent dans une histoire de controverses agrochimiques, depuis le DDT jusqu’aux néonicotinoïdes. Leur développement accéléré par les géants comme Bayer ou Corteva reflète une logique de marché où l’innovation prime sur la précaution. Les risques écologiques, comme la perturbation des écosystèmes ou la résistance accrue des nuisibles, sont mal évalués en raison de conflits d’intérêts industriels. À court terme, ce dossier pourrait relancer les débats sur le droit à l’expérimentation et les dérogations environnementales, déjà au cœur des polémiques sur les OGM. À moyen terme, une régulation européenne plus stricte est probable, mais les lobbies agricoles pourraient bloquer des mesures trop contraignantes. Long terme, une transition vers des alternatives biologiques (comme les phéromones) est envisageable, mais dépendra des subventions publiques. Les écologistes, comme Greenpeace, exigent un moratoire total, tandis que les agriculteurs craignent une baisse de productivité sans solutions de remplacement.",
+      "analyse_en": "Genetic pesticides, touted as a technological revolution, fit into a history of agrochemical controversies, from DDT to neonicotinoids. Their rapid development by giants like Bayer or Corteva reflects a market-driven logic where innovation outweighs precaution. Ecological risks, such as ecosystem disruption or increased pest resistance, are poorly assessed due to industrial conflicts of interest. Short-term, this issue may reignite debates on the right to experiment and environmental exemptions, already at the heart of GMO controversies. Medium-term, stricter EU regulation is likely, but agricultural lobbies may block overly restrictive measures. Long-term, a shift toward biological alternatives (like pheromones) is possible, but will depend on public subsidies. Environmentalists, like Greenpeace, demand a total moratorium, while farmers fear productivity losses without replacement solutions.",
+      "analyse_zh": "基因农药被宣传为技术革命，但其发展史与农药争议一脉相承，从DDT到除虫菊酯。拜耳和科蒂瓦等巨头加速推出这些产品，反映了市场逻辑下创新优先于谨慎的 logic。由于行业利益冲突，生态风险（如生态系统破坏或害虫抗性增加）评估不足。短期内，此议题可能重新点燃关于实验权和环境豁免的辩论，这些问题已成为转基因作物争议的核心。中期内，欧盟可能实施更严格的监管，但农业利益集团可能阻止过于严格的措施。长期来看，向生物替代品（如性信息素）过渡是可能的，但需依赖公共补贴。环保主义者如绿色和平要求全面暂停使用，而农民则担心缺乏替代方案时产量下降。",
+      "analyse_ru": "Генетические пестициды вызывают серьёзные опасения у экологов из-за потенциального разрушительного воздействия на биоразнообразие. Их разработчики утверждают, что технология позволяет снизить негативное влияние на окружающую среду, однако критики ссылаются на недостаток долгосрочных исследований. Мораторий, предложенный ассоциацией «Поллинис», может стать шагом к более ответственному регулированию инноваций. Вопрос заключается в балансе между экономическими интересами и сохранением экосистем. Необходимо разработать строгие протоколы тестирования и мониторинга.",
+      "analyse_fa": "آفت‌کش‌های ژنتیکی نگرانی‌های جدی در میان اکولوگ‌ها به دلیل احتمال تأثیر مخرب بر تنوع زیستی ایجاد کرده‌اند. طراحان این فناوری ادعا می‌کنند که این روش می‌تواند تأثیر منفی بر محیط زیست را کاهش دهد، اما منتقدان به عدم وجود تحقیقات بلندمدت اشاره می‌کنند. تعلیق موقت، که توسط سازمان «پولینیس» پیشنهاد شده، ممکن است گامی در جهت تنظیم مسئولانه‌تر نوآوری‌ها باشد. سوال در تعادل بین منافع اقتصادی و حفظ اکوسیستم‌ها است. لازم است پروتکل‌های دقیق آزمایش و نظارت طراحی شوند.",
+      "analyse_ar": "تثير المبيدات الجينية مخاوف كبيرة لدى علماء البيئة بسبب التأثير المحتمل المدمّر على التنوع البيولوجي. يدّعون صانعو هذه التكنولوجيا أنها تقلل من التأثير السلبي على البيئة، لكن النقاد يشيرون إلى نقص الدراسات طويلة الأمد. قد يكون وقف مؤقت، الذي تطلبته منظمة بولينيز، خطوة نحو تنظيم أكثر مسؤولية للابتكارات. السؤال يتعلق بالتوازن بين المصالح الاقتصادية والحفاظ على الأنظمة البيئية. يجب تطوير بروتوكولات اختبار ومراقبة صارمة.",
+      "categorie": "Environnement",
+      "source": "Lavenir.net",
+      "url": "https://www.lavenir.net/actu/environnement/2026/12/10/pesticides-genetiques-pollinis-alerte-sur-les-degats-collateraux-et-demande-un-moratoire-en-attendant-des-evaluations-fiables-L25JCPVQNBBZJPRPJ4K6UXIIRE/",
+      "image": "https://www.lavenir.net/resizer/v2/QTWJ66NERRDL3KK7HBSFYODXNI.jpg?auth=afe189e8a1d47bdb4592975ff8bb73a738db24c17788621e721944e02660d1ac&width=1620&height=1620&quality=85&focal=550%2C366",
+      "date": "2026-12-10",
+      "pays": "pol_env",
       "badges": [
         {
-          "label": "▲ Assurance responsabilité professionnelle (médecins)",
+          "label": "▲ Assurance responsabilité environnementale (ARE)",
           "hausse": true
         },
         {
-          "label": "▼ Fonds de soutien aux victimes (associations)",
+          "label": "▼ Marché des biotechnologies agricoles",
           "hausse": false
         }
       ],
       "impact_marches": [
         {
-          "secteur_fr": "Assurance responsabilité professionnelle (médecins)",
-          "secteur_en": "Professional liability insurance (doctors)",
-          "secteur_zh": "医疗专业责任保险",
-          "effet_fr": "Les pédopsychiatres pourraient voir leurs primes augmenter en raison des risques accrus de poursuites pour diagnostic abusif, poussant certains à éviter les cas sensibles.",
-          "effet_en": "Child psychiatrists may face higher premiums due to increased risks of lawsuits for abusive diagnoses, leading some to avoid sensitive cases.",
-          "effet_zh": "儿童精神科医生可能因滥诊风险上升而面临保费增加，一些医生可能避免处理敏感案件。",
+          "secteur_fr": "Assurance responsabilité environnementale (ARE)",
+          "secteur_en": "Environmental liability insurance (ELI)",
+          "secteur_zh": "",
+          "effet_fr": "Les risques accrus de pollution due aux pesticides génétiques pourraient entraîner une hausse des primes d’assurance responsabilité environnementale pour les agriculteurs et industriels concernés.",
+          "effet_en": "Increased pollution risks from genetic pesticides may lead to higher premiums for environmental liability insurance for affected farmers and industries.",
+          "effet_zh": "基因农药带来的污染风险增加可能导致涉及农民和工业企业的环境责任保险费率上涨。",
           "hausse": true
         },
         {
-          "secteur_fr": "Fonds de soutien aux victimes (associations)",
-          "secteur_en": "Victim support funds (NGOs)",
-          "secteur_zh": "受害者支持基金（NGO）",
-          "effet_fr": "Les dons et subventions pourraient diminuer si les victimes perdent confiance dans les mécanismes de protection, réduisant ainsi les ressources disponibles pour les associations.",
-          "effet_en": "Donations and grants may decline if victims lose trust in protective systems, reducing funds available for advocacy groups.",
-          "effet_zh": "如果受害者对保护机制失去信心，捐款和补助可能减少，从而削弱维权组织的资金来源。",
+          "secteur_fr": "Marché des biotechnologies agricoles",
+          "secteur_en": "Agricultural biotechnology market",
+          "secteur_zh": "",
+          "effet_fr": "Un moratoire pourrait freiner les investissements dans les alternatives biologiques, réduisant les financements pour les startups innovantes du secteur.",
+          "effet_en": "A moratorium could slow down investments in biological alternatives, reducing funding for innovative startups in the sector.",
+          "effet_zh": "暂停使用可能会减缓对生物替代品的投资，从而减少该领域创新初创企业的资金。",
           "hausse": false
         }
       ],
-      "created_at": "2026-11-10T12:09:41.691488",
-      "sous_categorie": "enfants"
+      "created_at": "2026-12-11T22:56:48.720041",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_334324",
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-12-09T06:29:52.667868",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_664662",
-      "titre": "Jouets toxiques : comment les éviter ?",
-      "titre_en": "Toxic toys: how to avoid them?",
-      "titre_zh": "有毒玩具如何避免？",
-      "titre_ru": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
-      "titre_fa": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
-      "titre_ar": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
-      "titre_original": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
-      "resume": "Les jouets en peluche en laine ou en bois peuvent contenir des perturbateurs endocriniens ou des PFAS, dangereux pour la santé des enfants. Le label CE ne garantit pas toujours une absence totale de substances nocives. Vert propose des conseils pour identifier les marques et matériaux sûrs, tout en sensibilisant aux risques cachés.",
-      "resume_en": "Stuffed toys made of wool or wooden toys may contain endocrine disruptors or PFAS, harmful to children’s health. The CE label does not always ensure the absence of toxic substances. Vert offers guidance on choosing safe brands and materials while raising awareness of hidden risks.",
-      "resume_zh": "毛绒玩具和木制玩具可能含有内分泌干扰物或PFAS等有害物质，对儿童健康造成威胁。CE标签并不能保证完全无毒。Vert提供了识别安全品牌和材料的建议，并提高了对隐藏风险的警觉性。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Depuis les années 1990, les préoccupations sur les jouets toxiques ont émergé avec les premières alertes sur les métaux lourds et les plastiques dangereux. Aujourd’hui, les perturbateurs endocriniens et les PFAS, utilisés dans les revêtements imperméables, posent un défi majeur en raison de leur persistance dans l’environnement. Les causes profondes incluent la recherche de rentabilité par les fabricants, souvent au détriment de la sécurité, ainsi que des réglementations européennes jugées insuffisantes par les associations de consommateurs. À court terme, les parents doivent naviguer entre labels trompeurs et informations contradictoires, tandis que les enfants sont exposés à des risques invisibles comme les cancers ou les troubles du développement. À moyen terme, les scandales médiatiques pourraient accélérer les réformes, mais les lobbies industriels freinent souvent les avancées. À long terme, une transition vers des matériaux biosourcés et des certifications indépendantes semble nécessaire pour protéger les générations futures. Les acteurs comme l’UFC-Que Choisir ou Greenpeace jouent un rôle clé en dénonçant les pratiques, tandis que les marques éthiques, bien que minoritaires, gagnent en visibilité grâce à la pression citoyenne.",
-      "analyse_en": "Since the 1990s, concerns about toxic toys have grown following early warnings about heavy metals and hazardous plastics. Today, endocrine disruptors and PFAS—used in waterproof coatings—pose a major challenge due to their persistence in the environment. Root causes include manufacturers prioritizing profitability over safety and European regulations deemed insufficient by consumer groups. Short-term, parents struggle between misleading labels and conflicting information, exposing children to invisible risks like cancer or developmental disorders. In the medium term, media scandals could speed up reforms, but industrial lobbies often hinder progress. Long-term, a shift toward bio-based materials and independent certifications appears essential to protect future generations. Actors like UFC-Que Choisir or Greenpeace play a crucial role in exposing practices, while ethical brands—though few—gain visibility through citizen pressure.",
-      "analyse_zh": "20世纪90年代以来，有毒玩具的担忧随着对重金属和有害塑料的警告而逐渐浮现。如今，内分泌干扰物和PFAS（用于防水涂层）因其在环境中的持久性成为主要挑战。深层原因包括制造商为了利润而牺牲安全，以及欧洲监管被消费者组织认为不足。短期内，家长在误导性标签和矛盾信息之间苦苦挣扎，儿童面临看不见的风险，如癌症或发育障碍。中期内，媒体曝光可能加速法规改革，但工业利益集团往往阻碍进展。长期来看，向生物基材料和独立认证转型对保护未来世代至关重要。如UFC-Que Choisir或绿色和平等组织在揭露行业不当行为中发挥关键作用，而少数伦理品牌则通过公众压力逐渐获得曝光度。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement & Santé publique",
-      "source": "Vert.eco",
-      "url": "https://vert.eco/label-vert/peluches-en-laine-jeux-en-bois-label-ce-comment-choisir-des-jouets-sans-produits-toxiques-pour-les-enfants/",
-      "image": "https://r2.vert.eco/2026/12/04140043/image-42c26cde-a248-8007-b7d8-cccd14c24d4a.jpg",
-      "date": "2026-12-07",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▼ Industrie du jouet (secteur du plastique et matériaux synthétiques)",
-          "hausse": false
-        },
-        {
-          "label": "▲ Assurance responsabilité civile (pour les marques en cas de litige sanitaire)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Industrie du jouet (secteur du plastique et matériaux synthétiques)",
-          "secteur_en": "Toy industry (plastic and synthetic materials sector)",
-          "secteur_zh": "玩具行业（塑料和合成材料产业）",
-          "effet_fr": "Les fabricants de jouets sous pression réglementaire pourraient réduire leurs coûts de R&D pour se conformer aux normes anti-toxiques, impactant leur compétitivité face aux concurrents asiatiques moins stricts.",
-          "effet_en": "Toy manufacturers under regulatory pressure may cut R&D costs to comply with anti-toxic standards, affecting their competitiveness against less strict Asian rivals.",
-          "effet_zh": "受监管压力的玩具制造商可能减少研发投入以符合无毒标准，影响其与监管较宽松的亚洲竞争对手的竞争力。",
-          "hausse": false
-        },
-        {
-          "secteur_fr": "Assurance responsabilité civile (pour les marques en cas de litige sanitaire)",
-          "secteur_en": "Product liability insurance (for brands in case of health disputes)",
-          "secteur_zh": "产品责任保险（品牌在健康纠纷中的保障）",
-          "effet_fr": "Les marques exposées à des poursuites pour jouets toxiques pourraient voir leurs primes d’assurance exploser, poussant certaines à abandonner le marché ou à externaliser la production vers des pays moins régulés.",
-          "effet_en": "Brands facing lawsuits over toxic toys may see insurance premiums skyrocket, forcing some to exit the market or outsource production to less regulated countries.",
-          "effet_zh": "因有毒玩具面临诉讼的品牌可能面临保费暴涨，迫使部分企业退出市场或将生产外包到监管较少的国家。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-08T21:48:09.834786",
       "sous_categorie": "environnement"
     }
   ]
