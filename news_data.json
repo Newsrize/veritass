@@ -1,7 +1,66 @@
 {
-  "last_updated": "16/12/2026 à 03h31",
+  "last_updated": "16/12/2026 à 15h06",
   "articles": {
     "monde": [
+      {
+        "id": "monde_531369",
+        "titre": "Ce gratte-ciel révolutionnaire est trois tours connectées",
+        "titre_en": "This revolutionary skyscraper is three connected towers",
+        "titre_zh": "这座革命性摩天大楼由三座连接塔楼组成",
+        "titre_ru": "This remarkable skyscraper is actually three connected towers in one",
+        "titre_fa": "This remarkable skyscraper is actually three connected towers in one",
+        "titre_ar": "This remarkable skyscraper is actually three connected towers in one",
+        "titre_original": "This remarkable skyscraper is actually three connected towers in one",
+        "resume": "L’architecte ZHA a conçu le Taikang Financial Centre, un immeuble futuriste en forme de trois tours entrelacées. Ce projet architectural audacieux vise à redéfinir les standards des gratte-ciels urbains. Son achèvement marque une avancée majeure dans l’innovation architecturale mondiale.",
+        "resume_en": "ZHA’s Taikang Financial Centre is a futuristic skyscraper blending three interconnected towers. This bold architectural project redefines urban skyscraper standards. Its completion represents a major leap in global architectural innovation.",
+        "resume_zh": "ZHA设计的太康金融中心是一座由三座相连塔楼组成的未来主义摩天大楼。这项大胆的建筑项目重新定义了城市摩天楼的标准。其竣工标志着全球建筑创新的重大飞跃。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce projet s’inscrit dans une tendance mondiale de densification urbaine et d’innovation architecturale post-pandémie. Les enjeux incluent la durabilité environnementale, l’optimisation des espaces et la compétitivité économique des mégapoles. Les causes profondes résident dans la demande croissante de bureaux haut de gamme et d’espaces résidentiels premium. À court terme, cela pourrait stimuler les marchés de la construction et de l’immobilier commercial. À moyen terme, cela pourrait influencer les réglementations urbaines et les normes architecturales. Long terme, ce modèle pourrait devenir un standard pour les projets urbains futurs. Les acteurs clés sont les promoteurs immobiliers, les architectes et les gouvernements locaux cherchant à attirer les investissements.",
+        "analyse_en": "This project reflects a global trend of urban densification and post-pandemic architectural innovation. Key stakes involve environmental sustainability, space optimization, and economic competitiveness of megacities. Root causes lie in the rising demand for premium office and residential spaces. Short-term, it may boost construction and commercial real estate markets. Medium-term, it could influence urban regulations and architectural standards. Long-term, this model may set a new benchmark for future urban projects. Key actors include real estate developers, architects, and local governments seeking to attract investments.",
+        "analyse_zh": "该项目体现了全球后疫情时期城市密集化和建筑创新的趋势。主要影响包括环境可持续性、空间优化和超级城市的经济竞争力。深层原因在于对高端办公和住宅空间需求的持续增长。短期内，这将刺激建筑和商业地产市场。中期内，可能影响城市法规和建筑标准。长期来看，这种模式可能成为未来城市项目的新标准。关键利益相关者包括房地产开发商、建筑师和希望吸引投资的地方政府。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Architecture & Innovation",
+        "source": "New Atlas",
+        "url": "https://newatlas.com/architecture/taikang-financial-centre-zha/",
+        "image": "https://assets.newatlas.com/dims4/default/b4c56fa/2147483647/strip/true/crop/5440x2856+0+317/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2Fc1%2Feffe4c994ae98f91449c4dc9a776%2F01-zha-wuhan-taikang-financial-centre-construction-photography-by-xue-liang.jpg&na.image_optimisation=0",
+        "date": "2026-12-15",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Immobilier commercial haut de gamme",
+            "hausse": true
+          },
+          {
+            "label": "▲ Technologies de construction intelligente",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Immobilier commercial haut de gamme",
+            "secteur_en": "Luxury commercial real estate",
+            "secteur_zh": "高端商业地产",
+            "effet_fr": "Ce projet pourrait relancer la demande pour des espaces de bureaux innovants et écoresponsables dans les zones urbaines stratégiques.",
+            "effet_en": "This project may reignite demand for innovative and sustainable office spaces in key urban areas.",
+            "effet_zh": "该项目可能刺激城市核心区对创新且环保办公空间的需求。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Technologies de construction intelligente",
+            "secteur_en": "Smart construction technologies",
+            "secteur_zh": "智能建造技术",
+            "effet_fr": "L’innovation architecturale pourrait accélérer l’adoption de matériaux et méthodes de construction plus durables et automatisées.",
+            "effet_en": "Architectural innovation may accelerate the adoption of more sustainable and automated construction materials and methods.",
+            "effet_zh": "建筑创新可能加速可持续且自动化建材和方法的采用。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-16T15:05:57.655608"
+      },
       {
         "id": "monde_964778",
         "titre": "Gunther moque John Cena pour anniversaire retraite WWE",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-11-25T09:34:42.724678"
-      },
-      {
-        "id": "monde_246968",
-        "titre": "Inde limite hausse des prix du carburant à 7% malgré hausse mondiale de 70%",
-        "titre_en": "India caps fuel price rise at 7% amid global surge of up to 70%",
-        "titre_zh": "印度限制燃料价格上涨7% 世界涨幅高达70%",
-        "titre_ru": "Индия ограничила рост цен на топливо до 7% при глобальном скачке до 70%",
-        "titre_fa": "هند افزایش قیمت سوخت را تا ۷ درصد محدود کرد در حالی که در سطح جهانی تا ۷۰ درصد افزایش یافت",
-        "titre_ar": "الهند تقليل ارتفاع أسعار الوقود إلى 7% رغم ارتفاع عالمي يصل إلى 70%",
-        "titre_original": "India limited fuel price rise to 7% despite global surge of up to 70%: Puri",
-        "resume": "Le ministre indien Hardeep Singh Puri a annoncé que les prix du carburant dans le pays n’avaient augmenté que de 7%, contre une hausse mondiale allant jusqu’à 70%. Malgré cette modération, les approvisionnements en essence, diesel et GPL restent stables, grâce à des réserves stratégiques et une gestion rigoureuse des stocks. Cette politique reflète une stratégie de protection sociale face à la crise énergétique mondiale.",
-        "resume_en": "Indian Minister Hardeep Singh Puri stated that fuel prices rose only 7% domestically, compared to a global surge of up to 70%. Despite this moderation, supplies of petrol, diesel, and LPG remain uninterrupted, thanks to strategic reserves and stockpile management. This policy reflects a social protection strategy amid the global energy crisis.",
-        "resume_zh": "印度财政部长普里表示，国内燃料价格仅上涨了7%，而全球涨幅高达70%。尽管价格增长受控，但汽油、柴油和液化石油气的供应仍然稳定，得益于战略储备和库存管理。这一政策反映了印度在全球能源危机中保护民生的战略。",
-        "resume_ru": "Министр Хардип Сингх Пури заявил, что цены на топливо в Индии выросли на 7%, в то время как глобальный рост составил 50-70%. Поставки бензина, дизеля и сжиженного газа остаются непрерывными. Правительство страны пытается сбалансировать экономические интересы и потребности граждан.",
-        "resume_fa": "هاردیپ سنگ پوری گفت که قیمت سوخت در هند حدود ۷ درصد افزایش یافته است در حالی که افزایش جهانی بین ۵۰ تا ۷۰ درصد است. تأمین بنزین، دیزل و گاز مایع همچنان بدون وقفه است. دولت این کشور سعی دارد منافع اقتصادی و نیازهای مردم را تعادل دهد.",
-        "resume_ar": "قال هارديب سينغ بورى أن أسعار الوقود في الهند ارتفعت بنسبة 7% بينما ارتفع ارتفاع عالمي بين 50 و70%. إمدادات البنزين والغاز الطبيعي المسال والديزل ما زالت مستمرة. تحاول الحكومة التوازن بين المصالح الاقتصادية واحتياجات المواطنين.",
-        "analyse_detaillee": "L’Inde adopte une approche protectionniste face à la crise énergétique, combinant subventions et réserves stratégiques pour atténuer l’impact sur les ménages les plus vulnérables. Ce contrôle des prix s’inscrit dans une logique de stabilité sociale, mais risque de creuser le déficit commercial et de peser sur la balance des paiements, déjà fragilisée par les importations massives de pétrole. À moyen terme, le pays pourrait être contraint de réévaluer ses partenariats énergétiques (Russie, Moyen-Orient) ou d’accélérer sa transition vers les énergies renouvelables pour réduire la dépendance. Long terme, cette politique pourrait aussi servir de modèle pour d’autres nations émergentes confrontées à des chocs similaires, tout en renforçant l’influence de New Delhi dans les forums internationaux comme le G20.",
-        "analyse_en": "India adopts a protectionist stance toward the energy crisis, blending subsidies and strategic reserves to shield vulnerable households. Price controls aim for social stability but risk widening trade deficits and straining the balance of payments, already weakened by massive oil imports. Medium-term, the country may need to reassess energy partnerships (Russia, Middle East) or accelerate renewable energy transitions to reduce dependence. Long-term, this policy could set a precedent for other emerging nations facing similar shocks while boosting New Delhi’s influence in forums like the G20.",
-        "analyse_zh": "印度在能源危机中采取保护主义策略，通过补贴和战略储备保护最脆弱的家庭。价格管制旨在维护社会稳定，但可能加剧贸易赤字并加重支付平衡压力，后者已经因大规模进口石油而变得脆弱。中期内，印度可能需要重新评估能源伙伴关系（俄罗斯、中东）或加速可再生能源转型以减少依赖。长期来看，这一政策可能为其他面临类似冲击的新兴国家树立典范，并增强印度在G20等国际论坛中的影响力。",
-        "analyse_ru": "Контроль над ценами на топливо в Индии объясняется необходимостью поддержания социальной стабильности и защиты низких слоёв населения от резкого роста цен. Глобальные факторы, такие как санкции и геополитические конфликты, оказывают давление на мировые рынки, но Индия использует внутренние механизмы регулирования. Однако, такие меры могут привести к дефициту бюджета и увеличению зависимости от импорта. В долгосрочной перспективе страна должна искать альтернативные источники энергии для снижения зависимости от мировых цен. Позиция правительства вызывает как поддержку, так и критику со стороны экспертов и общественности.",
-        "analyse_fa": "کنترل قیمت سوخت در هند به دلیل نیاز به حفظ استقرار اجتماعی و محافظت از طبقات پایین جامعه در برابر افزایش شدید قیمت است. عوامل جهانی مانند تحریم‌ها و تنش‌های جغرافیایی سیاسی بر بازارهای جهانی فشار می‌آورند، اما هند از مکانیسم‌های داخلی تنظیم استفاده می‌کند. اما این اقدامات ممکن است منجر به کمبود بودجه و افزایش وابستگی به واردات شود. در بلندمدت، این کشور باید منابع انرژی جایگزین را جستجو کند تا وابستگی به قیمت‌های جهانی را کاهش دهد. موضع دولت هم حمایت و هم انتقاد از سوی متخصصان و مردم را برانگیخته است.",
-        "analyse_ar": "تحكم أسعار الوقود في الهند بسبب الحاجة للحفاظ على الاستقرار الاجتماعي وحماية الطبقات المنخفضة من ارتفاع حاد في الأسعار. العوامل العالمية مثل العقوبات والتوترات الجيوسياسية تضغط على الأسواق العالمية، لكن الهند تستخدم آليات تنظيم داخلية. لكن هذه الإجراءات قد تؤدي إلى نقص في الميزانية وزيادة الاعتماد على الواردات. على المدى الطويل، يجب على البلاد البحث عن مصادر طاقة بديلة لتقليل الاعتماد على أسعار عالمية. موقف الحكومة يثير دعمًا وكثيرًا من النقد من قبل الخبراء والمجتمع.",
-        "categorie": "Économie",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/economy/india-limited-fuel-price-rise-to-7-despite-global-surge-of-up-to-70-puri/article71733312.ece",
-        "image": "https://bl-i.thgim.com/public/incoming/b4qd4o/article71733377.ece/alternates/LANDSCAPE_1200/Oil-Ministry-toGDDGQUDJS.4.jpg.jpg",
-        "date": "2026-11-23",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▼ Fonds de stabilisation des prix (Petroleum and Explosives Safety Organization)",
-            "hausse": false
-          },
-          {
-            "label": "▲ Marché des devises (Rupee indienne)",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Fonds de stabilisation des prix (Petroleum and Explosives Safety Organization)",
-            "secteur_en": "Price stabilization fund (Petroleum and Explosives Safety Organization)",
-            "secteur_zh": "石油和爆炸品安全组织价格稳定基金",
-            "effet_fr": "Le fonds mobilise des réserves stratégiques pour absorber les chocs de prix, mais son épuisement à long terme pourrait nécessiter une réforme fiscale ou une augmentation des taxes sur les carburants.",
-            "effet_en": "The fund taps strategic reserves to cushion price shocks, but long-term depletion may require fiscal reforms or higher fuel taxes.",
-            "effet_zh": "该基金动用战略储备吸收价格冲击，但长期耗尽可能需要财政改革或提高燃料税。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Marché des devises (Rupee indienne)",
-            "secteur_en": "Foreign exchange market (Indian Rupee)",
-            "secteur_zh": "印度卢比外汇市场",
-            "effet_fr": "La dépréciation de la rupee sous l’effet des importations énergétiques accrues pourrait entraîner une hausse des taux d’intérêt pour attirer les capitaux étrangers et stabiliser la monnaie.",
-            "effet_en": "The rupee’s depreciation due to higher energy imports may prompt higher interest rates to attract foreign capital and stabilize the currency.",
-            "effet_zh": "由于能源进口增加，印度卢比贬值可能导致提高利率以吸引外资并稳定货币。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-11-24T04:37:53.183111"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_286086",
+        "titre": "DOJ avertit : mort et chaos si Trump n’obtient pas son arc",
+        "titre_en": "DOJ warns: death and chaos if Trump doesn’t get his arch",
+        "titre_zh": "司法部警告：特朗普若得不到他的拱门将带来死亡与混乱",
+        "titre_ru": "DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch",
+        "titre_fa": "DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch",
+        "titre_ar": "DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch",
+        "titre_original": "DOJ Says There Will Be “Harm and Death” if Trump Doesn’t Get His Arch",
+        "resume": "Le département de la Justice américain a déposé un mémoire menaçant de graves conséquences si Donald Trump obtient son projet de monument controversé. Ce document, perçu comme une manœuvre politique, relance les tensions autour de ce symbole nationaliste. Les critiques dénoncent une instrumentalisation du pouvoir judiciaire pour bloquer un projet privé.",
+        "resume_en": "The U.S. Department of Justice filed a warning about severe consequences if Donald Trump’s controversial monument project is approved. The filing is seen as a political maneuver, reigniting tensions over this nationalist symbol. Critics accuse the DOJ of weaponizing judicial power to block a private project.",
+        "resume_zh": "美国司法部提交了一份警告，称如果特朗普的争议性纪念碑项目获批，将带来严重后果。这份文件被视为政治手段，再次点燃了对这一民族主义象征的争议。批评者指责司法部滥用司法权力阻止私人项目。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce dossier s’inscrit dans une dynamique de polarisation politique aux États-Unis, exacerbée par les élections de 2024. Les enjeux incluent la légitimité des projets publics financés par des fonds privés et la séparation des pouvoirs. Les causes profondes remontent aux tensions entre nationalisme et multiculturalisme depuis les années 1990. À court terme, cela pourrait intensifier les divisions partisanes et les actions judiciaires ciblées. À moyen terme, cela pourrait influencer les débats sur les subventions publiques aux projets symboliques. Long terme, cela pourrait redéfinir les limites entre espace public et intérêts privés aux États-Unis. Les acteurs clés sont Trump, le DOJ, et les groupes de pression conservateurs ou progressistes.",
+        "analyse_en": "This case fits into a trend of U.S. political polarization, heightened by the 2024 elections. Key stakes involve the legitimacy of publicly funded projects backed by private funds and the separation of powers. Root causes trace back to tensions between nationalism and multiculturalism since the 1990s. Short-term, this may deepen partisan divisions and targeted legal actions. Medium-term, it could shape debates on public subsidies for symbolic projects. Long-term, it may redefine the boundaries between public space and private interests in the U.S. Key actors include Trump, the DOJ, and conservative or progressive advocacy groups.",
+        "analyse_zh": "此案例反映了美国2024年选举期间加剧的政治两极分化趋势。主要影响包括公共资金支持私人项目的合法性以及权力分立。深层原因可以追溯到90年代以来民族主义与多元文化之间的紧张关系。短期内，这将加剧党派分裂和针对性的司法行动。中期内，可能影响公共补贴用于象征性项目的辩论。长期来看，这可能重新定义美国公共空间与私人利益之间的边界。关键利益相关者包括特朗普、司法部和保守派或进步派的游说团体。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "The New Republic",
+        "url": "https://newrepublic.com/post/219013/department-justice-donald-trump-arch-harm-death",
+        "image": "https://images.newrepublic.com/8e6a43f868fa68771fb15e08fdf3cd7db35fd00c.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+        "date": "2026-12-15",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▼ Marché des monuments et symboles nationaux",
+            "hausse": false
+          },
+          {
+            "label": "▼ Financement public et privatisation des espaces symboliques",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des monuments et symboles nationaux",
+            "secteur_en": "National monuments and symbols market",
+            "secteur_zh": "国家纪念碑与象征市场",
+            "effet_fr": "Ce conflit pourrait déstabiliser les investissements dans les projets symboliques et réduire la confiance des promoteurs dans les subventions publiques.",
+            "effet_en": "This conflict may destabilize investments in symbolic projects and reduce developers' trust in public subsidies.",
+            "effet_zh": "此争端可能动摇对象征性项目的投资并降低开发商对公共补贴的信心。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Financement public et privatisation des espaces symboliques",
+            "secteur_en": "Public funding and privatization of symbolic spaces",
+            "secteur_zh": "公共资金与象征空间的私有化",
+            "effet_fr": "Les tensions actuelles pourraient accélérer la recherche de financements alternatifs, comme les partenariats public-privé ou les dons privés.",
+            "effet_en": "Current tensions may accelerate the search for alternative funding, such as public-private partnerships or private donations.",
+            "effet_zh": "当前紧张局势可能加速寻找替代融资方式，如公私合营或私人捐赠。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-16T15:05:57.655630"
+      },
       {
         "id": "usa_992820",
         "titre": "Europe divisée lors du G20, BCE sous les projecteurs",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-11-25T09:34:42.724713"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_78205",
-        "titre": "Coen révèle ce qu’un arbitre lui a dit après l’incomplétude de Washington",
-        "titre_en": "Coen reveals what official told him after ruling Washington’s TD incomplete",
-        "titre_zh": "科恩透露裁判称华盛顿触地判罚无效的真相",
-        "titre_ru": "Коэн из Джагуарс раскрыл, что сказал ему чиновник после спорного решения о TD Паркера Вашингтона",
-        "titre_fa": "لیام کوئن جاگوارز درباره سخنی که مسئول به او پس از رد تچ‌داون پاركر واشینگتن گفت، صحبت کرد",
-        "titre_ar": "كُون من جاغوارز يكشف ما قاله له مسؤول بعد قرار رفض هدف باركر واشنطن",
-        "titre_original": "Jaguars’ Liam Coen reveals what official told him after ruling Parker Washington’s TD incomplete",
-        "resume": "Le quarterback des Jaguars de Jacksonville, Liam Coen, a partagé les détails d’un échange avec un arbitre après une décision controversée ayant annulé un touchdown de Parker Washington. Cette décision a contribué à la défaite des Jaguars (23-18) face aux Giants de New York, mettant fin à leur série de trois victoires. L’incident illustre les tensions croissantes autour des arbitrages en NFL et leur impact sur le moral des équipes.",
-        "resume_en": "Jacksonville Jaguars’ QB Liam Coen disclosed details of a post-game exchange with an official after a controversial ruling nullified Parker Washington’s touchdown. The call contributed to the Jaguars’ loss (23-18) to the New York Giants, ending their three-game winning streak. The incident highlights growing tensions over NFL officiating and its psychological impact on teams.",
-        "resume_zh": "杰克逊维尔老鹰队的四分卫科恩透露，他在一场关键判罚后与裁判的交流细节，这场判罚取消了华盛顿的触地得分。这一判罚导致老鹰队以18比23输给了纽约巨人队，结束了三连胜。此事凸显了NFL裁判争议日益加剧，以及对球队士气的影响。",
-        "resume_ru": "Серия побед Джаксонвилл Джагуарс прервалась после поражения от Нью-Йорк Джайентс со счётом 23:18 на стадионе Метлайф. В четвёртом квартале команда пыталась атаковать, но безуспешно. Коэн поделился информацией о разговоре с чиновником после спорного решения о неполноценности тачдауна Вашингтона.",
-        "resume_fa": "سلسله پیروزی جاگوارز جکسونویل با شکست ۱۸ به ۲۳ مقابل جاینتس نیویورک در استادیوم مت‌لایف پایان یافت. تیم در چهارمین ربع تلاش کرد تا بازی را برگرداند، اما نتوانست. کوئن از گفتگویی که با مسئول پس از رد تچ‌داون پاركر واشینگتن داشت، خبر داد.",
-        "resume_ar": "نهاية سلسلة انتصارات جاغوارز جاكسونفيل بعد الهزيمة أمام جاينتس نيويورك بنتيجة 23-18 في ملعب ميتلايف. حاولت الفريق في ربع النهائي استعادة المبادرة، لكن دون نجاح. كُون كشف عن محادثة مع مسؤول بعد قرار رفض هدف باركر واشنطن.",
-        "analyse_detaillee": "L’incident s’inscrit dans une série de polémiques récurrentes autour des arbitres en NFL, où les décisions subjectives (comme les touchdowns ou les *safety*) sont souvent contestées. Les joueurs et entraîneurs dénoncent depuis des années un manque de transparence et une partialité supposée, aggravée par la pression médiatique et les enjeux financiers colossaux du sport. À court terme, cela peut affaiblir la confiance des joueurs, comme en témoigne la réaction de Coen, et encourager les stratégies de contestation (appels, réclamations). À moyen terme, la NFL pourrait être poussée à renforcer les outils technologiques (comme le *Challenge System* étendu) ou à revoir sa formation des arbitres. Long terme, si le problème persiste, cela pourrait éroder l’image de l’intégrité du sport, un enjeu critique pour son attractivité commerciale. Les joueurs syndiqués (NFLPA) pourraient exiger des réformes structurelles, tandis que la ligue privilégiera probablement des solutions minimisant les risques juridiques et financiers.",
-        "analyse_en": "The incident falls within a recurring pattern of NFL officiating controversies, where subjective calls—like touchdowns or safeties—are frequently challenged. Players and coaches have long criticized a perceived lack of transparency and bias, exacerbated by media pressure and the sport’s massive financial stakes. Short-term, this can undermine player confidence, as seen in Coen’s reaction, and prompt more strategic challenges (appeals, protests). Medium-term, the NFL may be forced to expand technological tools (like the *Challenge System*) or overhaul referee training. Long-term, if unresolved, this could erode the sport’s integrity perception—a critical issue for its commercial appeal. The NFL Players Association might push for structural reforms, while the league will likely opt for low-risk solutions to avoid legal and financial fallout.",
-        "analyse_zh": "此事件属于NFL裁判争议的连续性问题，其中主观判罚（如触地得分或安全球）经常遭到质疑。球员和教练长期以来指责裁判缺乏透明度和可能的偏见，这种情况在媒体压力和体育巨大经济利益下更加严重。短期内，这可能会削弱球员的信心，如科恩的反应所示，并促使更多战术性挑战（上诉、抗议）。中期内，NFL可能被迫扩展技术工具（如*Challenge System*）或重新培训裁判。长期来看，如果问题未解决，这可能会损害体育的公正形象——这对其商业吸引力至关重要。NFL球员协会可能推动结构性改革，而联盟则可能选择低风险解决方案，避免法律和财务风险。",
-        "analyse_ru": "Поражение Джагуарс стало логическим следствием нестабильности в нападении и ошибок в защите, особенно в ключевых моментах. Спорное решение о неполноценности тачдауна Вашингтона вызвало недовольство игроков и тренерского штаба, что может повлиять на моральный дух команды. Такие ситуации часто происходят в НФЛ из-за субъективности судейства, но они подрывают доверие фанатов. Джагуарс должны укрепить взаимодействие между игроками и руководством для минимизации конфликтов. В будущем сезон может стать решающим для команды, если они не исправят системные проблемы.",
-        "analyse_fa": "شکست جاگوارز نتیجه طبیعی عدم استقرار در خط حمله و اشتباهات در دفاع، به ویژه در لحظات کلیدی بود. رد تچ‌داون پاركر واشینگتن توسط مسئول باعث نارضایتی بازیکنان و مربیان شد که ممکن است بر روحیه تیم تأثیر بگذارد. چنین اتفاقاتی در ان‌اف‌ال به دلیل subjektivity داوری‌ها رایج است، اما اعتماد مخاطبان را زیر سؤال می‌برد. جاگوارز باید همکاری بین بازیکنان و مدیریت را تقویت کنند تا از درگیری‌ها کاهش دهند. فصل آینده ممکن است برای تیم تعیین‌کننده باشد اگر مشکلات سیستماتیک را اصلاح نکنند.",
-        "analyse_ar": "فشل جاغوارز كان نتيجة طبيعية لضعف هجوم الفريق وخطأات الدفاع، خاصة في اللحظات الحاسمة. قرار رفض هدف باركر واشنطن من قبل المسؤول أثار عدم الرضا بين اللاعبين والمدربين، مما قد يؤثر على معنويات الفريق. مثل هذه الحالات شائعة في إن‌إف‌إل بسبب subjektivity حكم المباراة، لكن ذلك يضع ثقة المشجعين في خطر. يجب على جاغوارز تعزيز التعاون بين اللاعبين والإدارة لتقليل التوترات. قد يكون الموسم المقبل حاسمًا للفريق إذا لم يغيروا المشاكل النظامية.",
-        "categorie": "Sport",
-        "source": "ClutchPoints",
-        "url": "https://clutchpoints.com/nfl/jacksonville-jaguars/jaguars-news-liam-coen-officials-ruling-parker-washington-td-incomplete",
-        "image": "https://s.yimg.com/lo/mysterio/api/8df7d7b334dab7368478bae0a6b6533e9067e80c2b792c842df09412e57ab458/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F7683dc028af79c10a1637ef04d658f05.jpg_up.jpg",
-        "date": "2026-11-23",
-        "pays": "usa",
+        "id": "chine_405793",
+        "titre": "Les ‘Immortocrats’ doivent disparaître selon une fuite vidéo",
+        "titre_en": "'Immortocrats' must die in leaked video",
+        "titre_zh": "泄露视频称‘不死之徒’必须消亡",
+        "titre_ru": "Immortocrats must die",
+        "titre_fa": "Immortocrats must die",
+        "titre_ar": "Immortocrats must die",
+        "titre_original": "Immortocrats must die",
+        "resume": "Une vidéo secrète montre des dirigeants chinois, russes et nord-coréens discutant de l’immortalité artificielle. Ce sujet, lié à des thérapies avancées et à la biotechnologie, soulève des questions géopolitiques et éthiques. Les implications pourraient redéfinir les dynamiques de pouvoir en Asie.",
+        "resume_en": "A leaked video shows Chinese, Russian, and North Korean leaders discussing artificial immortality. This topic, tied to advanced therapies and biotechnology, raises geopolitical and ethical questions. Implications may redefine power dynamics in Asia.",
+        "resume_zh": "泄露的视频显示中国、俄罗斯和朝鲜领导人讨论人工不死。这一与先进疗法和生物技术相关的主题引发了地缘政治和伦理问题。影响可能重新定义亚洲的权力格局。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette fuite révèle les tensions entre innovation scientifique et contrôle géopolitique dans une région déjà instable. Les enjeux incluent la course aux biotechnologies avancées et la légitimité des régimes autoritaires. Les causes profondes remontent à la rivalité sino-américaine et à la quête de supériorité technologique. À court terme, cela pourrait intensifier les sanctions technologiques et les alliances stratégiques. À moyen terme, cela pourrait accélérer les investissements dans la recherche médicale et militaire. Long terme, cela pourrait créer une nouvelle ère de dépendance technologique et de conflits idéologiques. Les acteurs clés sont les gouvernements, les laboratoires et les entreprises privées spécialisées en biotech.",
+        "analyse_en": "This leak exposes tensions between scientific innovation and geopolitical control in an already unstable region. Key stakes involve the race for advanced biotechnologies and the legitimacy of authoritarian regimes. Root causes trace back to Sino-American rivalry and the quest for technological supremacy. Short-term, this may intensify tech sanctions and strategic alliances. Medium-term, it could accelerate investments in medical and military research. Long-term, it may create a new era of technological dependence and ideological conflicts. Key actors include governments, labs, and private biotech firms.",
+        "analyse_zh": "此次泄露揭示了在不稳定地区科学创新与地缘政治控制之间的紧张关系。主要影响包括对先进生物技术的竞争和独裁政权的合法性。深层原因可以追溯到中美竞争和对技术主导权的追求。短期内，这可能加剧技术制裁和战略同盟。中期内，可能加速对医疗和军事研究的投资。长期来看，这可能创造一个新的技术依赖和意识形态冲突时代。关键利益相关者包括政府、实验室和专业生物科技企业。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Freethoughtblogs.com",
+        "url": "https://freethoughtblogs.com/pharyngula/2026/12/15/immortocrats-must-die/",
+        "image": "https://freethoughtblogs.com/pharyngula/wp-content/themes/ftb2-theme/images/logo.gif",
+        "date": "2026-12-15",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Marché des paris sportifs (NFL)",
+            "label": "▲ Biotechnologie et recherche médicale avancée",
             "hausse": true
           },
           {
-            "label": "▲ Assurance responsabilité des arbitres (NFL)",
+            "label": "▲ Sécurité nationale et contrôle technologique",
             "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des paris sportifs (NFL)",
-            "secteur_en": "Sports betting market (NFL)",
-            "secteur_zh": "体育赌博市场（NFL）",
-            "effet_fr": "Les arbitrages controversés augmentent l’incertitude des paris, poussant les bookmakers à ajuster leurs cotes et à renforcer les protections contre les fraudes ou les réclamations massives.",
-            "effet_en": "Controversial calls increase betting market uncertainty, forcing bookmakers to adjust odds and tighten fraud protections against mass claims.",
-            "effet_zh": "争议性判罚增加了赌博市场的不确定性，迫使赌场调整赔率并加强防止集体索赔和欺诈的措施。",
+            "secteur_fr": "Biotechnologie et recherche médicale avancée",
+            "secteur_en": "Biotechnology and advanced medical research",
+            "secteur_zh": "生物技术与先进医学研究",
+            "effet_fr": "Cette révélation pourrait déclencher une course aux brevets et une augmentation des financements publics dans ce secteur en Asie.",
+            "effet_en": "This revelation may trigger a patent race and increased public funding in this sector across Asia.",
+            "effet_zh": "此次曝光可能引发专利竞赛并增加亚洲地区对该领域的公共资金投入。",
             "hausse": true
           },
           {
-            "secteur_fr": "Assurance responsabilité des arbitres (NFL)",
-            "secteur_en": "Referee liability insurance (NFL)",
-            "secteur_zh": "裁判责任保险（NFL）",
-            "effet_fr": "Les polémiques pourraient entraîner une hausse des primes pour couvrir les risques juridiques liés aux décisions arbitrales, surtout si des joueurs ou équipes intentent des recours.",
-            "effet_en": "Controversies may drive up premiums to cover legal risks from officiating decisions, particularly if players or teams file lawsuits.",
-            "effet_zh": "争议可能导致保险费用上涨，以覆盖裁判决定带来的法律风险，特别是如果球员或球队提起诉讼。",
+            "secteur_fr": "Sécurité nationale et contrôle technologique",
+            "secteur_en": "National security and tech control",
+            "secteur_zh": "国家安全与技术控制",
+            "effet_fr": "Les gouvernements pourraient renforcer les restrictions sur les exportations de technologies sensibles et surveiller les collaborations internationales.",
+            "effet_en": "Governments may tighten restrictions on the export of sensitive technologies and monitor international collaborations.",
+            "effet_zh": "政府可能加强对敏感技术出口的限制并监控国际合作。",
             "hausse": true
           }
         ],
-        "created_at": "2026-11-24T04:37:53.183078"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-16T15:05:57.655650"
+      },
       {
         "id": "chine_820276",
         "titre": "Séisme en Chine tue 61 personnes et en blesse 121",
@@ -3706,68 +3765,68 @@
           }
         ],
         "created_at": "2026-11-23T07:20:15.109689"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_287762",
-        "titre": "Restrictions américaines sur puces AI poussent Tencent et Alibaba vers autarcie",
-        "titre_en": "US AI chip curbs force Tencent, Alibaba toward self-reliance",
-        "titre_zh": "美国AI芯片限制推动腾讯和阿里巴巴走向自给自足",
-        "titre_ru": "Ограничения США на чипы для ИИ сжимают Тencent и Alibaba",
-        "titre_fa": "محدودیت‌های آمریکا بر چیپ‌های هوش مصنوعی تنشن و آلی‌بابا را تحت فشار قرار می‌دهد",
-        "titre_ar": "قيود الولايات المتحدة على شips الذكاء الاصطناعي تضيق على تنسنت وألي بابا",
-        "titre_original": "US AI chip curbs squeeze Tencent and Alibaba as China leans on homegrown silicon",
-        "resume": "Les restrictions américaines sur les puces pour l’intelligence artificielle accélèrent la stratégie d’autonomie technologique de Tencent et Alibaba, deux géants chinois. Cette mesure vise à réduire la dépendance aux semi-conducteurs étrangers et à renforcer l’innovation locale. Les conséquences pourraient redessiner l’écosystème technologique mondial, avec une Chine plus autonome et une dépendance accrue des États-Unis envers leurs alliés.",
-        "resume_en": "U.S. restrictions on AI chips accelerate Tencent and Alibaba’s tech self-reliance strategy. The move aims to reduce dependence on foreign semiconductors and boost local innovation. Consequences may reshape the global tech ecosystem, with a more autonomous China and increased U.S. reliance on allies.",
-        "resume_zh": "美国对AI芯片的限制加速了腾讯和阿里巴巴的技术自给自足战略。这一措施旨在减少对外国半导体的依赖，并推动本土创新。后果可能重塑全球科技生态系统，中国更加自主，而美国则更依赖其盟友。",
-        "resume_ru": "Ограничения США на поставки полупроводников для технологий искусственного интеллекта заставляют китайские компании искать альтернативные решения. Тencent и Alibaba вынуждены ускорять разработку отечественных чипов, что может изменить динамику глобальной технологической конкуренции. Это также стимулирует инновации в китайском секторе полупроводников.",
-        "resume_fa": "محدودیت‌های آمریکا در تأمین چیپ‌های هوش مصنوعی شرکت‌های چینی را مجبور به جستجوی راه‌حل‌های جایگزین می‌کند. تنشن و آلی‌بابا باید سرعت توسعه چیپ‌های داخلی خود را افزایش دهند، که می‌تواند دینامیک رقابت جهانی فناوری را تغییر دهد. این همچنین نوآوری در بخش چیپ‌های چین را تشویق می‌کند.",
-        "resume_ar": "قيود الولايات المتحدة على توريد شips الذكاء الاصطناعي تدفع الشركات الصينية إلى البحث عن حلول بديلة. تنسنت وألي بابا مضطرون لزيادة سرعة تطوير شips محلية، مما قد يغير ديناميات المنافسة العالمية في التكنولوجيا. هذا أيضًا يحفز الابتكار في قطاع شips الصيني.",
-        "analyse_detaillee": "La Chine, après les tensions avec les États-Unis sur les puces avancées (comme les restrictions sur SMIC en 2020), accélère son plan *Made in China 2025* pour maîtriser les technologies critiques. À court terme, Tencent et Alibaba pourraient investir massivement dans leurs propres fabs (usines de fabrication) ou partenariats avec des acteurs comme Samsung ou TSMC. À moyen terme, cela pourrait marginaliser les entreprises américaines dans le marché chinois des puces, mais aussi stimuler une course aux innovations entre Pékin et Washington. Long terme, une bipolarisation technologique s’annonce, avec une Chine axée sur l’IA et les données, et des États-Unis renforçant leurs alliances (UE, Japon, Inde) pour contrer cette autonomie. Pékin justifie cette stratégie par la sécurité nationale, tandis que Washington craint une hégémonie technologique asiatique.",
-        "analyse_en": "China, after U.S. chip tensions (like 2020 SMIC restrictions), accelerates its *Made in China 2025* plan to control critical tech. Short-term, Tencent and Alibaba may heavily invest in their own fabs or partnerships with Samsung or TSMC. Medium-term, this could marginalize U.S. chip firms in China but spur a tech innovation race between Beijing and Washington. Long-term, a tech bipolarization emerges, with China focused on AI/data and the U.S. strengthening alliances (EU, Japan, India) to counter autonomy. Beijing justifies this with national security, while Washington fears Asian tech hegemony.",
-        "analyse_zh": "中国在与美国关于先进芯片的紧张关系后（如2020年对SMIC的限制），加速实施《中国制造2025》计划，掌控关键技术。短期内，腾讯和阿里巴巴可能大规模投资于自有芯片厂或与三星或台积电的合作。中期内，这可能边缘化美国芯片企业在华市场，但也可能刺激北京和华盛顿之间的技术创新竞赛。长期来看，技术双极化势在必行，中国专注于AI和数据，而美国则加强与欧盟、日本和印度的盟友关系以遏制中国的自给自足。北京以国家安全为由推动这一战略，而华盛顿则担心亚洲技术霸权。",
-        "analyse_ru": "Эти ограничения могут ускорить процесс самообеспечения Китая в области полупроводников, что сделает его менее зависимым от импорта. Однако, это потребует значительных инвестиций и времени для создания конкурентоспособной индустрии чипов. Компании, такие как Tencent и Alibaba, могут столкнуться с временными трудностями, но в долгосрочной перспективе это может укрепить их позиции на рынке. США, в свою очередь, могут столкнуться с реакцией Китая в других областях, например, в торговле или технологиях. В итоге, это может привести к перераспределению технологических лидеров в мире.",
-        "analyse_fa": "این محدودیت‌ها ممکن است سرعت فرایند خودکفایی چین در زمینه چیپ‌ها را افزایش دهد، که کشور را کمتر وابسته به واردات می‌کند. با این حال، این نیاز به سرمایه‌گذاری قابل توجه و زمان برای ایجاد صنعت چیپ‌های رقابتی دارد. شرکت‌هایی مانند تنشن و آلی‌بابا ممکن است با چالش‌های موقت روبرو شوند، اما در بلندمدت این می‌تواند موقعیت‌های آن‌ها در بازار را تقویت کند. آمریکا ممکن است با واکنش چین در سایر زمینه‌ها، مانند تجارت یا فناوری، روبرو شود. در نهایت، این می‌تواند به تغییر رهبران فناوری جهانی منجر شود.",
-        "analyse_ar": "قد يسرع هذه القيود من عملية استقلال الصين في مجال شips، مما يجعلها أقل اعتمادًا على الواردات. ومع ذلك، هذا يتطلب استثمارات كبيرة وزمانًا لإنشاء صناعة شips منافسة. قد تواجه الشركات مثل تنسنت وألي بابا صعوبات مؤقتة، ولكن على المدى الطويل قد تقوي مواقعها في السوق. قد تواجه الولايات المتحدة ردود فعل من الصين في مجالات أخرى، مثل التجارة أو التكنولوجيا. في النهاية، قد يؤدي هذا إلى إعادة توزيع قادة التكنولوجيا في العالم.",
-        "categorie": "Géopolitique",
-        "source": "Crypto Briefing",
-        "url": "https://cryptobriefing.com/us-ai-chip-curbs-tencent-alibaba/",
-        "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/20104941/library-us-ai-chip-curbs-squeeze-tencent-and-alibaba-as-china-le-800x450.jpg",
-        "date": "2026-11-20",
-        "pays": "chine",
+        "id": "russie_933622",
+        "titre": "Un réalisateur voulait ressusciter Dean via l’IA avant son effondrement",
+        "titre_en": "Director aimed to revive Dean with AI before collapse",
+        "titre_zh": "导演用AI复活迪恩前项目崩溃",
+        "titre_ru": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+        "titre_fa": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+        "titre_ar": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+        "titre_original": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+        "resume": "Un film russe utilisant une version numérique de James Dean a été abandonné en raison de la réaction publique et des crises géopolitiques. Le projet, mêlant technologie et nostalgie, a été éclipsé par la guerre en Ukraine et les restrictions sanitaires. Les conséquences incluent un recul des investissements dans les productions à risque artistique.",
+        "resume_en": "A Russian film using a digital version of James Dean was abandoned due to public backlash and geopolitical crises. The project, blending technology and nostalgia, was overshadowed by the Ukraine war and health restrictions. Consequences include a decline in investments in high-risk artistic productions.",
+        "resume_zh": "一部使用詹姆斯·迪恩数字复制版的俄罗斯电影因公众反弹和地缘政治危机而被放弃。这部结合科技与怀旧的项目被乌克兰战争和健康限制所掩盖。后果包括对高风险艺术项目的投资下降。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce projet illustre les défis posés par l’IA dans le cinéma, où l’éthique et la réception publique priment sur l’innovation technologique. Les enjeux incluent la protection de l’image des célébrités décédées et la régulation des contenus générés par l’IA. Les causes profondes résident dans la méfiance envers les technologies disruptives et les crises sanitaires. À court terme, cela pourrait freiner les investissements dans les films expérimentaux. À moyen terme, cela pourrait renforcer les cadres légaux autour de l’IA et de la propriété intellectuelle. Long terme, cela pourrait redéfinir les limites de la création artistique et de l’héritage culturel. Les acteurs clés sont les plateformes de streaming, les studios et les régulateurs culturels.",
+        "analyse_en": "This project highlights the challenges posed by AI in cinema, where ethics and public reception outweigh technological innovation. Key stakes involve protecting the images of deceased celebrities and regulating AI-generated content. Root causes lie in distrust of disruptive technologies and health crises. Short-term, this may slow investments in experimental films. Medium-term, it could strengthen legal frameworks around AI and intellectual property. Long-term, it may redefine the boundaries of artistic creation and cultural heritage. Key actors include streaming platforms, studios, and cultural regulators.",
+        "analyse_zh": "该项目展示了AI在电影领域面临的挑战，其中伦理和公众接受度高于技术创新。主要影响包括保护已故名人形象和规范AI生成内容。深层原因在于对颠覆性技术的不信任以及健康危机。短期内，这可能减缓对实验性电影的投资。中期内，可能加强AI和知识产权的法律框架。长期来看，这可能重新定义艺术创作和文化遗产的边界。关键利益相关者包括流媒体平台、电影制片厂和文化监管机构。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Culture & Technologie",
+        "source": "IndieWire",
+        "url": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+        "image": "https://www.indiewire.com/wp-content/uploads/2024/04/MSDREWI_EC026_b1e718.jpg",
+        "date": "2026-12-15",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▲ Marché des semi-conducteurs chinois",
-            "hausse": true
+            "label": "▼ Cinéma expérimental et productions à haut risque",
+            "hausse": false
           },
           {
-            "label": "▼ Fonds technologiques américains ciblant l’Asie",
-            "hausse": false
+            "label": "▲ Marché de l’IA et régulation des contenus numériques",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des semi-conducteurs chinois",
-            "secteur_en": "Chinese semiconductor market",
-            "secteur_zh": "中国半导体市场",
-            "effet_fr": "Les investissements locaux pourraient faire bondir la production nationale, réduisant la dépendance aux importations et stimulant l’innovation locale.",
-            "effet_en": "Local investments may surge domestic production, reducing import dependence and boosting local innovation.",
-            "effet_zh": "本土投资可能推动国内生产激增，减少进口依赖并刺激本土创新。",
-            "hausse": true
+            "secteur_fr": "Cinéma expérimental et productions à haut risque",
+            "secteur_en": "Experimental cinema and high-risk productions",
+            "secteur_zh": "实验电影与高风险制作",
+            "effet_fr": "Ce revers pourrait décourager les investisseurs à financer des projets artistiques innovants et controversés en Russie.",
+            "effet_en": "This setback may discourage investors from funding innovative and controversial artistic projects in Russia.",
+            "effet_zh": "此次失败可能使投资者不再支持俄罗斯的创新且争议性艺术项目。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Fonds technologiques américains ciblant l’Asie",
-            "secteur_en": "U.S. tech funds targeting Asia",
-            "secteur_zh": "美国针对亚洲的科技基金",
-            "effet_fr": "Ces fonds pourraient réduire leurs allocations en Chine au profit de l’Inde ou du Vietnam, où les régulations sont moins restrictives.",
-            "effet_en": "These funds may shift allocations from China to India or Vietnam, where regulations are less restrictive.",
-            "effet_zh": "这些基金可能将资金从中国转移到印度或越南，后者的监管更为宽松。",
-            "hausse": false
+            "secteur_fr": "Marché de l’IA et régulation des contenus numériques",
+            "secteur_en": "AI market and digital content regulation",
+            "secteur_zh": "AI市场与数字内容监管",
+            "effet_fr": "Les régulateurs pourraient accélérer l’adoption de lois strictes sur l’utilisation des IA génératives dans les médias.",
+            "effet_en": "Regulators may speed up the adoption of strict laws on the use of generative AI in media.",
+            "effet_zh": "监管机构可能加快通过严格法规，规范媒体中生成式AI的使用。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-11-21T16:05:38.788511"
-      }
-    ],
-    "russie": [
+        "created_at": "2026-12-16T15:05:57.655641"
+      },
       {
         "id": "russie_336811",
         "titre": "Envoyé du Kremlin souligne opportunités d’investissement au G20",
@@ -4888,65 +4947,6 @@
           }
         ],
         "created_at": "2026-11-22T02:50:41.800383"
-      },
-      {
-        "id": "russie_901385",
-        "titre": "Danemark expulse attaché militaire russe",
-        "titre_en": "Denmark expels Russian military attaché",
-        "titre_zh": "丹麦驱逐俄罗斯军事附随",
-        "titre_ru": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-        "titre_fa": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-        "titre_ar": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-        "titre_original": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-        "resume": "Le Danemark a accusé la Russie de comploter pour assassiner un rappeur d’origine ukrainienne et américaine, déclenchant l’expulsion de l’attaché militaire russe. Moscou a démenti ces accusations, qualifiant la mesure de provocation. Cet incident s’inscrit dans un contexte de tensions accrues entre l’OTAN et la Russie depuis l’invasion de l’Ukraine en 2022.",
-        "resume_en": "Denmark accused Russia of plotting to assassinate a Ukrainian-American rapper, leading to the expulsion of the Russian military attaché. Moscow denied the allegations, calling the move a provocation. This incident escalates tensions between NATO and Russia since the 2022 Ukraine invasion.",
-        "resume_zh": "丹麦指控俄罗斯策划暗杀一名乌克兰裔美国 rapper，导致俄罗斯军事附随被驱逐。莫斯科否认指控，称这一举动是挑衅。此事发生在北约和俄罗斯自2022年入侵乌克兰以来关系紧张的背景下。",
-        "resume_ru": "",
-        "resume_fa": "",
-        "resume_ar": "",
-        "analyse_detaillee": "Les tensions entre la Russie et l’OTAN remontent à la guerre froide, avec des pics récurrents depuis l’annexion de la Crimée en 2014. L’invasion de l’Ukraine en 2022 a radicalisé ces relations, transformant la Russie en paria géopolitique. Les accusations d’assassinat ciblé reflètent une escalade des opérations de renseignement et de désinformation, typiques des conflits hybrides modernes. À court terme, cette expulsion pourrait entraîner des représailles russes, comme des expulsions diplomatiques ou des cyberattaques ciblées. À moyen terme, cela pourrait affaiblir les canaux de communication entre Moscou et l’OTAN, rendant toute négociation plus difficile. À long terme, la Russie pourrait renforcer ses alliances avec des acteurs comme la Chine ou l’Iran pour contourner les pressions occidentales. L’OTAN et les pays européens, comme le Danemark, maintiennent une ligne ferme contre Moscou, tandis que la Russie, isolée diplomatiquement, cherche à justifier ses actions par des narratives de sécurité nationale.",
-        "analyse_en": "Tensions between Russia and NATO date back to the Cold War, with recurring peaks since Russia’s annexation of Crimea in 2014. The 2022 Ukraine invasion radicalized these relations, turning Russia into a geopolitical pariah. Accusations of targeted assassination reflect an escalation in intelligence and disinformation operations, typical of modern hybrid conflicts. Short-term, this expulsion could trigger Russian retaliation, such as diplomatic expulsions or targeted cyberattacks. Medium-term, it may weaken communication channels between Moscow and NATO, making negotiations harder. Long-term, Russia could strengthen alliances with actors like China or Iran to bypass Western pressures. NATO and European countries like Denmark maintain a firm stance against Moscow, while Russia, diplomatically isolated, seeks to justify its actions through narratives of national security.",
-        "analyse_zh": "俄美北约关系可追溯到冷战时期，自2014年克里米亚被占领以来，关系反复紧张。2022年入侵乌克兰进一步激化了这一对立，使俄罗斯成为地缘政治上的孤立者。针对性暗杀指控反映了情报和虚假信息战的升级，这是现代杂交战争的典型特征。短期内，这一驱逐可能导致俄罗斯采取报复措施，如驱逐外交人员或针对性的网络攻击。中期内，这可能削弱莫斯科与北约之间的沟通渠道，使谈判变得更加困难。长期来看，俄罗斯可能加强与中国或伊朗等国家的联盟，以规避西方压力。北约和欧洲国家如丹麦坚持对莫斯科的强硬立场，而俄罗斯在外交上孤立的情况下，试图通过国家安全的叙事来为其行动辩护。",
-        "analyse_ru": "",
-        "analyse_fa": "",
-        "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9834/live/684cb9a0-e527-11f1-b32f-b1f1a32fbf0e.jpg",
-        "date": "2026-11-20",
-        "pays": "russie",
-        "badges": [
-          {
-            "label": "▲ Marché des cyberdéfenses (Russie/OTAN)",
-            "hausse": true
-          },
-          {
-            "label": "▼ Tourisme et relations culturelles (sanctions)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché des cyberdéfenses (Russie/OTAN)",
-            "secteur_en": "Cybersecurity market (Russia/NATO)",
-            "secteur_zh": "网络安全市场（俄罗斯/北约）",
-            "effet_fr": "Les tensions accrues pourraient stimuler les investissements dans les technologies de cyberdéfense pour les deux camps, avec une hausse des dépenses militaires dans ce secteur.",
-            "effet_en": "Escalating tensions may boost investments in cybersecurity technologies for both sides, leading to increased military spending in this sector.",
-            "effet_zh": "升级的紧张局势可能刺激双方在网络安全技术上的投资，导致该领域军事开支增加。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Tourisme et relations culturelles (sanctions)",
-            "secteur_en": "Tourism and cultural relations (sanctions)",
-            "secteur_zh": "旅游和文化关系（制裁）",
-            "effet_fr": "Les expulsions diplomatiques et accusations pourraient réduire les échanges culturels et touristiques entre la Russie et les pays occidentaux, affectant les secteurs liés aux visas et aux partenariats.",
-            "effet_en": "Diplomatic expulsions and accusations may reduce cultural and tourist exchanges between Russia and Western countries, impacting visa-related and partnership sectors.",
-            "effet_zh": "外交驱逐和指控可能减少俄罗斯与西方国家之间的文化和旅游交流，影响签证相关和合作伙伴行业。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-21T22:02:48.559204"
       }
     ],
     "iran": [
@@ -6134,6 +6134,126 @@
   },
   "politique": [
     {
+      "id": "pol_env_793231",
+      "titre": "Pesticides : l’eau potable cachée",
+      "titre_en": "Pesticides: Hidden Water Pollution",
+      "titre_zh": "农药污染饮水隐藏真相",
+      "titre_ru": "Экология: власти скрывают заголовок загрязнения воды пестицидами",
+      "titre_fa": "محیط‌زیست: آلودگی آب آشامیدنی با آفت‌کش‌ها «پنهان» توسط دولت‌ها",
+      "titre_ar": "البيئة: تلوث المياه الشرب بالهربات «مخفي» من قبل السلطات",
+      "titre_original": "Environnement. Pesticides : la pollution de l'eau potable « est masquée par les pouvoirs publics », dénonce Générations Futures",
+      "resume": "L’association Générations Futures accuse les pouvoirs publics de minimiser la contamination aux pesticides de l’eau potable, révélant un manque d’information des consommateurs. L’Agence nationale de sécurité sanitaire (Anses) est critiquée pour son approche incomplète, ne prenant pas en compte tous les pesticides. Cette situation soulève des questions sur la transparence et la protection de la santé publique.",
+      "resume_en": "The NGO Générations Futures accuses public authorities of downplaying pesticide contamination in drinking water, exposing a lack of consumer information. The French National Agency for Food, Environmental and Occupational Health Safety (Anses) is criticized for an incomplete approach, failing to account for all pesticides. This raises concerns about transparency and public health protection.",
+      "resume_zh": "环保组织「未来世代」指控政府隐瞒饮用水农药污染问题，消费者缺乏足够信息。法国国家卫生安全局（Anses）因未全面考虑所有农药而受到批评。此事引发了公共卫生透明度和保护的质疑。",
+      "resume_ru": "Экологическая организация «Генерации Будущего» обвинила власти в недостаточной информированности потребителей о загрязнении питьевой воды пестицидами. Она утверждает, что Ансс (Французское агентство по безопасности пищевых продуктов) не учитывает все виды пестицидов. По мнению экспертов, это создаёт риск для здоровья населения.",
+      "resume_fa": "سازمان «نسل آینده» از عدم اطلاع‌رسانی کافی مصرف‌کنندگان در مورد آلودگی آب آشامیدنی با آفت‌کش‌ها به دولت‌ها انتقاد کرد. آن‌ها ادعا می‌کنند که «آنسه» (آژانس امنیت غذایی فرانسه) همه آفت‌کش‌ها را در نظر نمی‌گیرد. این موضوع خطر سلامتی مردم را افزایش می‌دهد.",
+      "resume_ar": "نظم «جيلات المستقبل» اتهمت السلطات بعدم توضيح معلومات المستهلكين حول تلوث المياه الشرب بالهربات. وأكدت أن وكالة «أنس» الفرنسية (وكالة الأمن الغذائي) لا تأخذ جميع أنواع الهربات في الاعتبار. هذا يهدد صحة السكان بشكل كبير.",
+      "analyse_detaillee": "Depuis les années 1990, la France a renforcé ses réglementations sur les pesticides, mais les limites techniques et économiques persistent. Les enjeux actuels portent sur la santé des populations exposées à des mélanges de substances non évalués individuellement. Les causes profondes incluent les lobbies agricoles et une bureaucratie lente à adapter les normes. À court terme, les consommateurs subissent des risques invisibles sans données claires. À moyen terme, les coûts sanitaires pourraient exploser, tandis que les agriculteurs voient leur modèle économique menacé. Long terme, une transition vers des alternatives durables semble inévitable, mais dépend des politiques publiques. Les ONG poussent à une transparence radicale, tandis que l’État et les industriels résistent par crainte de pertes économiques.",
+      "analyse_en": "Since the 1990s, France has strengthened pesticide regulations, but technical and economic limitations remain. Current stakes involve the health of populations exposed to untested mixtures of substances. Root causes include agricultural lobbies and a slow bureaucracy to update standards. Short-term, consumers face invisible risks without clear data. Medium-term, healthcare costs may skyrocket, while farmers see their economic model threatened. Long-term, a shift toward sustainable alternatives seems inevitable but depends on public policies. NGOs advocate for radical transparency, while the government and industry resist due to economic fears.",
+      "analyse_zh": "自上世纪90年代以来，法国加强了农药监管，但技术和经济限制依然存在。当前主要影响是公众暴露在未单独评估的混合物中，健康风险隐匿。深层原因包括农业利益集团和缓慢的官僚体系。短期内，消费者面临无数据支持的潜在风险。中期内，医疗成本可能急剧上升，农民的经济模式受到威胁。长期来看，向可持续替代品转型势在必行，但取决于政府政策。环保组织倡导全面透明，而政府和企业则因经济损失风险而抵制。",
+      "analyse_ru": "Проблема загрязнения воды пестицидами давно известна, но власти предпочитают её замалчивать, чтобы не пугать население. Отсутствие прозрачности в данных приводит к тому, что люди продолжают пить воду с потенциально опасными веществами. Это подрывает доверие к государственным институтам и усиливает недоверие к официальной статистике. Экологические организации требуют ужесточения контроля и обязательной публикации полных данных о загрязнении. Однако власти аргументируют свою позицию сложностью мониторинга и высокими затратами на анализы.",
+      "analyse_fa": "مسئله آلودگی آب آشامیدنی با آفت‌کش‌ها از زمان‌ها پیش شناخته شده است، اما دولت‌ها ترجیح می‌دهند آن را مخفی نگه دارند تا مردم را نگران نکنند. عدم شفافیت در داده‌ها باعث می‌شود مردم همچنان آب آلوده با مواد خطرناک مصرف کنند. این موضوع اعتماد مردم به نهادهای دولتی را زیر سؤال می‌برد و به عدم اعتماد به آمار رسمی منجر می‌شود. سازمان‌های محیط‌زیستی تقاضای تقویت نظارت و انتشار کامل داده‌های آلودگی دارند. اما دولت‌ها با دشواری‌های نظارتی و هزینه‌های بالا برای آزمایش‌ها توجیه می‌کنند.",
+      "analyse_ar": "مشكلة تلوث المياه الشرب بالهربات معروفة منذ زمن، لكن السلطات تفضل إخفاءها لتجنب مخاوف السكان. عدم الشفافية في البيانات يؤدي إلى استهلاك المياه الملوثة بالمواد الخطرة دون وعي. هذا يضر بالثقة في المؤسسات الحكومية ويزيد من عدم الثقة في الإحصاءات الرسمية. المنظمات البيئية تطالب بتشديد الرقابة وإعلان بيانات التلوث الكاملة. لكن السلطات تبرر موقفها بالتشابك في المراقبة وتكاليف التحليلات العالية.",
+      "categorie": "Environnement",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/environnement/2026/12/15/pesticides-la-pollution-de-l-eau-potable-est-masquee-par-les-pouvoirs-publics-denonce-generations-futures",
+      "image": "https://cdn-s-www.ledauphine.com/images/F23D3F01-BA68-4E94-AE8B-D1AC7D5149F9/MF_contenu/pesticides-la-pollution-de-l-eau-potable-est-masquee-par-les-pouvoirs-publics-denonce-generations-futures-1797340010.jpg",
+      "date": "2026-12-15",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance santé publique",
+          "hausse": true
+        },
+        {
+          "label": "▲ Agriculture biologique",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance santé publique",
+          "secteur_en": "Public health insurance",
+          "secteur_zh": "公共卫生保险业",
+          "effet_fr": "Les coûts liés aux maladies liées aux pesticides pourraient entraîner une hausse des primes et des remboursements pour les assurances maladie.",
+          "effet_en": "Costs related to pesticide-linked diseases may lead to increased premiums and reimbursements for health insurers.",
+          "effet_zh": "与农药相关疾病的医疗成本可能导致健康保险费率和报销上涨。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Agriculture biologique",
+          "secteur_en": "Organic farming sector",
+          "secteur_zh": "有机农业行业",
+          "effet_fr": "La demande en alternatives sans pesticides pourrait dynamiser ce secteur, mais les coûts de transition restent un frein pour les petits producteurs.",
+          "effet_en": "Demand for pesticide-free alternatives may boost this sector, though transition costs remain a barrier for small farmers.",
+          "effet_zh": "无农药替代品需求可能推动该行业发展，但过渡成本仍是小农户的障碍。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-16T15:06:47.353992",
+      "sous_categorie": "environnement"
+    },
+    {
+      "id": "pol_femmes_377390",
+      "titre": "Féminicide à Fleury-Mérogis, compagnon arrêté",
+      "titre_en": "Femicide in Fleury-Mérogis, Partner Arrested",
+      "titre_zh": "弗勒里梅罗吉女性遇害案",
+      "titre_ru": "Женщина убита мужчиной в тюрьме Эссона",
+      "titre_fa": "قتل یک مراقب زن در زندان فلوری-مروگیس با چاقو",
+      "titre_ar": "قتل مراقبة سجينة في سجن فلوري-مروجي بالسكين",
+      "titre_original": "Essonne. Une surveillante de Fleury-Mérogis tuée à coups de couteau, son compagnon arrêté",
+      "resume": "Une surveillante pénitentiaire de 25 ans a été assassinée par son compagnon dans la nuit du lundi, marquant un nouveau féminicide en France. L’homme, également surveillant, a été interpellé et placé en garde à vue. Ce drame souligne la persistance des violences conjugales malgré les dispositifs de protection existants. Les associations dénoncent un système judiciaire trop lent et insuffisant pour protéger les victimes.",
+      "resume_en": "A prison guard aged 25 was murdered by her partner last night, marking another femicide in France. The man, also a prison guard, was arrested and placed in custody. This tragedy highlights the persistence of domestic violence despite existing protection measures. NGOs criticize a judicial system that is too slow and inadequate to protect victims.",
+      "resume_zh": "一名25岁的监狱看守在周一夜间被男友杀害，这是法国又一起女性遇害案。该男子也是监狱看守，已被逮捕并取保候审。此案暴露出尽管存在保护措施，家庭暴力依然严重。非政府组织批评司法系统反应迟缓且保护不足。",
+      "resume_ru": "В понедельник вечером 25-летняя женщина была убита своим партнёром в тюрьме Флери-Мерожи. Оба работают надзирателями в исправительном учреждении. Обвиняемый был задержан по факту убийства. Это новый случай женоненавистнического преступления во Франции.",
+      "resume_fa": "یک زن ۲۵ ساله در شب یکشنبه توسط شریک زندگی‌اش در زندان فلوری-مروگیس با چاقو کشته شد. هر دو مراقب زندان هستند. متهم به قتل دستگیر شد. این یک مورد جدید از جنایات ضد زنان در فرانسه است.",
+      "resume_ar": "قُتلت امرأة تبلغ من العمر 25 عامًا في ليلة الاثنين على يد شريكها في سجن فلوري-مروجي بالسكين. كلا منهما يعملان مراقبين في السجن. تم اعتقال المتهم بتهمة القتل. هذا هو حالة جديدة من جرائم العنف ضد النساء في فرنسا.",
+      "analyse_detaillee": "Les féminicides en France ont connu une hausse constante depuis 2012, avec près de 100 victimes par an en moyenne. Les causes profondes incluent une culture patriarcale persistante et un manque de prise de conscience collective. Les conséquences immédiates sont traumatiques pour les familles et la société, avec un climat de peur généralisé. À moyen terme, les coûts sociaux et économiques (santé, justice, éducation) s’alourdissent. Long terme, une transformation des mentalités et des politiques publiques est nécessaire pour briser ce cycle. Les associations militent pour des peines plus lourdes et des dispositifs de prévention renforcés, tandis que l’État peine à coordonner les actions entre police, justice et services sociaux.",
+      "analyse_en": "Femicides in France have steadily increased since 2012, with an average of nearly 100 victims per year. Root causes include persistent patriarchal culture and a lack of collective awareness. Immediate consequences are traumatic for families and society, creating a climate of generalized fear. Medium-term, social and economic costs (health, justice, education) increase. Long-term, a shift in mentalities and public policies is needed to break this cycle. NGOs advocate for harsher penalties and strengthened prevention measures, while the government struggles to coordinate actions between police, courts, and social services.",
+      "analyse_zh": "法国女性遇害案自2012年以来持续上升，平均每年近100起。深层原因包括根深蒂固的男权文化和社会普遍缺乏认知。短期内，家庭和社会承受巨大创伤，恐惧气氛蔓延。中期内，社会和经济成本（医疗、司法、教育）加重。长期来看，需要改变思想和推动公共政策才能打破恶性循环。非政府组织呼吁加重刑罚和加强预防措施，而政府则在警方、司法和社会服务之间协调作战存在困难。",
+      "analyse_ru": "Трагическое убийство в тюрьме снова вызвало волну протестов против насилия над женщинами во Франции. Такие случаи происходят регулярно, но власти редко принимают радикальные меры для их предотвращения. Женщины, работающие в исправительных учреждениях, находятся в зоне повышенного риска из-за контакта с заключёнными. Общество требует ужесточения наказаний для преступников и улучшения охраны для сотрудников тюрем. Однако, по мнению экспертов, корень проблемы лежит в культурных стереотипах и недостаточной поддержке жертв.",
+      "analyse_fa": "قتل تراژیک در زندان بار دیگر موجی از اعتراضات علیه خشونت علیه زنان در فرانسه ایجاد کرد. این موارد به‌طور منظم اتفاق می‌افتد، اما دولت‌ها معمولاً اقدامات رادیکال برای جلوگیری از آن‌ها انجام نمی‌دهند. زنان کارکن زندان‌ها در معرض خطر بالاتر قرار دارند به دلیل تماس با زندانیان. جامعه تقاضای تشدید مجازات برای مجرمین و بهبود امنیت برای کارکنان زندان دارد. اما بر اساس نظر متخصصان، ریشه مشکل در استریوتایپ‌های فرهنگی و عدم حمایت کافی از قربانیان است.",
+      "analyse_ar": "قتل مأساوي في السجن أثار موجًا جديدًا من الاحتجاجات ضد العنف ضد النساء في فرنسا. هذه الحالات تحدث بانتظام، لكن السلطات نادرًا ما تتخذ إجراءات راديكالية لمنعها. النساء العاملات في السجون معرضين لخطر أعلى بسبب الاتصال بالسجناء. تطلب المجتمع تشديد العقوبات على المجرمين وتحسين الأمن للموظفين في السجون. لكن وفقًا للمتخصصين، جذور المشكلة تكمن في السtereotypes الثقافية وعدم الدعم الكافي للقضايا.",
+      "categorie": "Société",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/15/une-surveillante-de-fleury-merogis-tuee-a-coups-de-couteau-son-compagnon-arrete",
+      "image": "https://cdn-s-www.ledauphine.com/images/5CBFD887-66DE-484F-B97C-59E4811FD97A/MF_contenu/une-surveillante-de-fleury-merogis-tuee-a-coups-de-couteau-son-compagnon-arrete-1797324362.jpg",
+      "date": "2026-12-15",
+      "pays": "pol_femmes",
+      "badges": [
+        {
+          "label": "▲ Assurance responsabilité civile",
+          "hausse": true
+        },
+        {
+          "label": "▲ Fonds de prévention des violences conjugales",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance responsabilité civile",
+          "secteur_en": "Civil liability insurance",
+          "secteur_zh": "民事责任保险",
+          "effet_fr": "Les primes pourraient augmenter en raison de la hausse des risques liés aux violences conjugales et des condamnations plus lourdes.",
+          "effet_en": "Premiums may rise due to increased risks of domestic violence and heavier penalties.",
+          "effet_zh": "由于家庭暴力风险和更重的刑罚，保费可能上涨。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Fonds de prévention des violences conjugales",
+          "secteur_en": "Domestic violence prevention funds",
+          "secteur_zh": "家庭暴力预防基金",
+          "effet_fr": "Les budgets alloués pourraient être revus à la hausse pour renforcer les dispositifs d’accompagnement des victimes et la sensibilisation.",
+          "effet_en": "Budgets may be increased to strengthen victim support systems and awareness campaigns.",
+          "effet_zh": "预算可能增加以加强对受害者的支持和宣传工作。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-16T15:06:47.354017",
+      "sous_categorie": "femmes"
+    },
+    {
       "id": "pol_femmes_175732",
       "titre": "YouTube : Anna Baldy dénonce les biais dans les faits divers",
       "titre_en": "YouTube: Anna Baldy Exposes Bias in Crime Narratives",
@@ -6431,66 +6551,6 @@
         }
       ],
       "created_at": "2026-12-11T05:21:32.765347",
-      "sous_categorie": "femmes"
-    },
-    {
-      "id": "pol_femmes_7433",
-      "titre": "Féminicide à Soissons : famille dénonce",
-      "titre_en": "Soissons femicide case: family denounces",
-      "titre_zh": "索瓦松女性遇害案：家属抗议",
-      "titre_ru": "Женщина убита из служебного оружия партнёра в Суассоне: семья подозревает убийство из-за гендера",
-      "titre_fa": "زن جوان در سوآسون با گلوله از سلاح رسمی شریکش کشته شد: خانواده از قتل زن‌ستیزی شک می‌کنند",
-      "titre_ar": "امرأة قتلت برصاص سلاح الخدمة من قبل شريكها في سواسون: العائلة يشك في جريمة قتل نسوية",
-      "titre_original": "Jeune femme tuée par balle avec l'arme de service de son compagnon à Soissons : la famille soupçonne un féminicide",
-      "resume": "Un gendarme accusé du meurtre de sa compagne, Margaux Tinel, a été libéré après trois mois de garde à vue. La famille suspecte un féminicide et exige des réponses sur les dysfonctionnements institutionnels. Ce cas relance le débat sur la violence conjugale et l’efficacité des enquêtes judiciaires.",
-      "resume_en": "A gendarme accused of killing his partner, Margaux Tinel, was released after nearly three months in custody. The family suspects a femicide and demands answers about institutional failures. The case reignites debates on domestic violence and judicial investigation effectiveness.",
-      "resume_zh": "一名宪兵因杀害其女友Margaux Tinel被拘留近三个月后获释。家属怀疑这是一起女性遇害案，并要求对机构失灵作出解释。此案再次引发对家庭暴力和司法调查效率的讨论。",
-      "resume_ru": "В Суассоне гendarme, подозреваемый в убийстве своей жены Марго Тинэль около трёх месяцев назад, был отпущен под залог 8 декабря. Семья убитой подозревает, что это могло быть убийство из-за гендера. Обстоятельства дела всё ещё вызывают вопросы и волнения в обществе.",
-      "resume_fa": "یک گندارم در سوآسون که سه ماه پیش همسرش مارگو تینل را با گلوله کشت، روز ۸ دسامبر آزاد شد. خانواده قربانی از قتل زن‌ستیزی شک دارند و شرایط این حادثه همچنان پرسش‌ها و نگرانی‌ها را در جامعه ایجاد کرده است.",
-      "resume_ar": "تم إطلاق سراح جندار في سواسون، المشتبه به في قتل زوجته مارغو تينيل قبل ثلاثة أشهر، يوم 8 ديسمبر. عائلة الضحية يشك في أن هذا قد يكون جريمة قتل نسوية، حيث ما زالت ظروف القضية تثير أسئلة وتوترات في المجتمع.",
-      "analyse_detaillee": "La France affronte une hausse alarmante des féminicides, avec 146 victimes en 2023 selon les associations. Les mécanismes de protection des victimes restent insuffisants, notamment dans les couples en contact avec les forces de l’ordre. Ce cas révèle des failles dans la formation des gendarmes et la prise en charge des signalements. Les conséquences immédiates incluent une défiance accrue envers les institutions et une polarisation médiatique. À moyen terme, cela pourrait renforcer les lois sur la prévention ou, à l’inverse, affaiblir la confiance dans la justice. Les perspectives long terme dépendent des réformes structurelles, comme l’obligation de signalement systématique. Les associations féministes dénoncent un manque de volonté politique, tandis que les syndicats de gendarmes pointent des moyens limités.",
-      "analyse_en": "France faces an alarming rise in femicides, with 146 victims in 2023 according to NGOs. Victim protection mechanisms remain inadequate, especially in couples involved with law enforcement. This case exposes gaps in gendarme training and handling of reports. Immediate consequences include growing distrust in institutions and media polarization. In the medium term, this could strengthen prevention laws or weaken faith in justice. Long-term prospects hinge on structural reforms, such as mandatory reporting. Feminist groups criticize political will, while gendarme unions cite limited resources.",
-      "analyse_zh": "法国女性遇害案件持续上升，2023年非政府组织统计有146起案件。受害者保护机制不足，特别是涉及警方的家庭暴力案件。此案揭露宪兵培训和报告处理中的漏洞。短期影响包括公众对机构的信任下降和媒体的极化。中期内，可能会加强预防法律或削弱司法信誉。长期前景取决于结构性改革，如强制报告制度。女性组织批评政治意愿不足，而宪兵工会则指责资源不足。",
-      "analyse_ru": "Случай в Суассоне вновь привлёк внимание к проблеме насилия в семье и убийств из-за гендера во Франции. Отпуск подозреваемого под залог вызывает критику со стороны активистов и правозащитников, которые считают, что это сигнал слабости правоохранительных органов. Семья убитой требует полного расследования и наказания виновного, подчёркивая, что подобные преступления часто остаются безнаказанными. Общество всё чаще обращает внимание на необходимость ужесточения мер против домашнего насилия. Однако, отсутствие чётких статистических данных усложняет оценку масштабов проблемы и эффективности мер борьбы с ней.",
-      "analyse_fa": "این حادثه در سوآسون دوباره توجه جامعه به مسئله خشونت خانگی و قتل‌های زن‌ستیزی در فرانسه جلب کرده است. آزاد شدن متهم تحت وثیقه باعث انتقاد فعالان و حقوق‌بازان شده است که این را نشانه ضعف نهادهای اجرایی می‌دانند. خانواده قربانی از تحقیق کامل و مجازات مجرم می‌خواهند و تأکید می‌کنند که این نوع جرایم اغلب بدون مجازات باقی می‌مانند. جامعه بیشتر به اهمیت تشدید اقدامات علیه خشونت خانگی توجه می‌کند، اما عدم وجود آمار دقیق، ارزیابی دقیق مشکل و اثربخشی اقدامات را دشوار می‌کند.",
-      "analyse_ar": "حدث سواسون مرة أخرى جذب اهتمام المجتمع إلى مشكلة العنف المنزلي والقتلات النسوية في فرنسا. إطلاق سراح المشتبه به تحت الضمانات أثار انتقادات من قبل النشطاء والحقوقيين الذين يعتبرونه إشارة ضعف في المؤسسات الأمنية. عائلة الضحية تطالب بإجراء تحقيق شامل ومقاضاة المجرم، مشيرين إلى أن هذا النوع من الجرائم غالبًا ما يبقى دون عقاب. المجتمع يوجه المزيد من الانتباه إلى أهمية تشديد الإجراءات ضد العنف المنزلي، لكن عدم وجود بيانات إحصائية دقيقة يجعل تقييم حجم المشكلة وفعالية الإجراءات صعبًا.",
-      "categorie": "Société",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/faits-divers/jeune-femme-tuee-par-balle-avec-l-arme-de-service-de-son-compagnon-a-soissons-la-famille-soupconne-un-feminicide_8321409.html",
-      "image": "https://www.franceinfo.fr/pictures/9s8VpgWsTA0Sxddm9rcc3EbDZuI/1200x675/2026/12/09/6b1925f2eff5e645824166.png",
-      "date": "2026-12-09",
-      "pays": "pol_femmes",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile professionnelle",
-          "hausse": true
-        },
-        {
-          "label": "▲ Fonds de prévention des violences conjugales",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile professionnelle",
-          "secteur_en": "Professional liability insurance",
-          "secteur_zh": "职业责任保险",
-          "effet_fr": "Les assureurs pourraient subir des réclamations accrues pour négligence dans la couverture des agents publics impliqués dans des violences conjugales.",
-          "effet_en": "Insurers may face increased claims for negligence in covering public officials involved in domestic violence cases.",
-          "effet_zh": "保险公司可能面临更多因公务员涉家暴案件而产生的过失索赔。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds de prévention des violences conjugales",
-          "secteur_en": "Domestic violence prevention funds",
-          "secteur_zh": "家庭暴力预防基金",
-          "effet_fr": "Les budgets alloués pourraient être réévalués à la hausse pour renforcer les dispositifs d’accompagnement des victimes et des auteurs.",
-          "effet_en": "Allocated budgets may be reassessed upward to strengthen support systems for victims and perpetrators.",
-          "effet_zh": "可能会重新评估并增加预算，以加强对受害者和加害者的支持措施。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-10T11:07:03.507281",
       "sous_categorie": "femmes"
     },
     {
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-12-12T12:11:17.658525",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_418332",
-      "titre": "Pesticides génétiques : Pollinis exige moratoire",
-      "titre_en": "Genetic pesticides: Pollinis demands moratorium",
-      "titre_zh": "基因农药：Pollinis要求暂停使用",
-      "titre_ru": "Генетические пестициды: экологи опасаются побочных эффектов и требуют моратория",
-      "titre_fa": "آفت‌کش‌های ژنتیکی: هشدار از آسیب‌های جانبی و درخواست تعلیق موقت",
-      "titre_ar": "المبيدات الجينية: تحذير من الآثار الجانبية وتطلب وقف مؤقت",
-      "titre_original": "Pesticides génétiques : Pollinis alerte sur les dégâts collatéraux et demande un moratoire en attendant des évaluations fiables",
-      "resume": "L’association Pollinis alerte sur les effets collatéraux des pesticides génétiques, qui pourraient menacer d’autres insectes non ciblés. Elle réclame un moratoire en attendant des évaluations scientifiques rigoureuses. Ce débat s’inscrit dans la transition vers une agriculture plus durable.",
-      "resume_en": "Pollinis warns about the collateral effects of genetic pesticides, which may threaten non-targeted insects. It demands a moratorium pending rigorous scientific assessments. This debate fits into the transition toward more sustainable agriculture.",
-      "resume_zh": "Pollinis协会警告基因农药可能对非目标昆虫造成副作用，要求在科学评估严格之前暂停使用。这一辩论与向更可持续农业过渡相关。",
-      "resume_ru": "Представленные как более точные, генетические пестициды могут нанести вред множеству насекомых нецелевого действия, предупреждает ассоциация «Поллинис». Организация требует введения моратория до проведения надёжных оценок воздействия на экосистемы. Критики отмечают, что подобные технологии могут нарушить баланс природы и ускорить исчезновение видов.",
-      "resume_fa": "آفت‌کش‌های ژنتیکی که به عنوان راه‌حل دقیق‌تر معرفی شده‌اند، ممکن است به تعداد زیادی از حشرات غیرهدف آسیب بزنند، هشدار می‌دهد سازمان «پولینیس». این گروه درخواست تعلیق موقت را تا انجام ارزیابی‌های قابل اعتماد از تأثیرات بر اکوسیستم‌ها مطرح کرده است. منتقدان اشاره می‌کنند که چنین فناوری‌هایی ممکن است تعادل طبیعت را مختل کنند و سرعت از بین رفتن گونه‌ها را افزایش دهند.",
-      "resume_ar": "تم تقديم المبيدات الجينية كحل أكثر دقة، لكن منظمة بولينيز تحذر من أن هذه المبيدات قد تضر بأعداد كبيرة من الحشرات غير المستهدفة. تطلب المنظمة وقفًا مؤقتًا حتى يتم إجراء تقييمات موثوقة لتأثيرها على الأنظمة البيئية. يشير النقاد إلى أن مثل هذه التكنولوجيا قد تنكسر توازن الطبيعة وتسرع من انقراض الأنواع.",
-      "analyse_detaillee": "Les pesticides génétiques, présentés comme une révolution technologique, s’inscrivent dans une histoire de controverses agrochimiques, depuis le DDT jusqu’aux néonicotinoïdes. Leur développement accéléré par les géants comme Bayer ou Corteva reflète une logique de marché où l’innovation prime sur la précaution. Les risques écologiques, comme la perturbation des écosystèmes ou la résistance accrue des nuisibles, sont mal évalués en raison de conflits d’intérêts industriels. À court terme, ce dossier pourrait relancer les débats sur le droit à l’expérimentation et les dérogations environnementales, déjà au cœur des polémiques sur les OGM. À moyen terme, une régulation européenne plus stricte est probable, mais les lobbies agricoles pourraient bloquer des mesures trop contraignantes. Long terme, une transition vers des alternatives biologiques (comme les phéromones) est envisageable, mais dépendra des subventions publiques. Les écologistes, comme Greenpeace, exigent un moratoire total, tandis que les agriculteurs craignent une baisse de productivité sans solutions de remplacement.",
-      "analyse_en": "Genetic pesticides, touted as a technological revolution, fit into a history of agrochemical controversies, from DDT to neonicotinoids. Their rapid development by giants like Bayer or Corteva reflects a market-driven logic where innovation outweighs precaution. Ecological risks, such as ecosystem disruption or increased pest resistance, are poorly assessed due to industrial conflicts of interest. Short-term, this issue may reignite debates on the right to experiment and environmental exemptions, already at the heart of GMO controversies. Medium-term, stricter EU regulation is likely, but agricultural lobbies may block overly restrictive measures. Long-term, a shift toward biological alternatives (like pheromones) is possible, but will depend on public subsidies. Environmentalists, like Greenpeace, demand a total moratorium, while farmers fear productivity losses without replacement solutions.",
-      "analyse_zh": "基因农药被宣传为技术革命，但其发展史与农药争议一脉相承，从DDT到除虫菊酯。拜耳和科蒂瓦等巨头加速推出这些产品，反映了市场逻辑下创新优先于谨慎的 logic。由于行业利益冲突，生态风险（如生态系统破坏或害虫抗性增加）评估不足。短期内，此议题可能重新点燃关于实验权和环境豁免的辩论，这些问题已成为转基因作物争议的核心。中期内，欧盟可能实施更严格的监管，但农业利益集团可能阻止过于严格的措施。长期来看，向生物替代品（如性信息素）过渡是可能的，但需依赖公共补贴。环保主义者如绿色和平要求全面暂停使用，而农民则担心缺乏替代方案时产量下降。",
-      "analyse_ru": "Генетические пестициды вызывают серьёзные опасения у экологов из-за потенциального разрушительного воздействия на биоразнообразие. Их разработчики утверждают, что технология позволяет снизить негативное влияние на окружающую среду, однако критики ссылаются на недостаток долгосрочных исследований. Мораторий, предложенный ассоциацией «Поллинис», может стать шагом к более ответственному регулированию инноваций. Вопрос заключается в балансе между экономическими интересами и сохранением экосистем. Необходимо разработать строгие протоколы тестирования и мониторинга.",
-      "analyse_fa": "آفت‌کش‌های ژنتیکی نگرانی‌های جدی در میان اکولوگ‌ها به دلیل احتمال تأثیر مخرب بر تنوع زیستی ایجاد کرده‌اند. طراحان این فناوری ادعا می‌کنند که این روش می‌تواند تأثیر منفی بر محیط زیست را کاهش دهد، اما منتقدان به عدم وجود تحقیقات بلندمدت اشاره می‌کنند. تعلیق موقت، که توسط سازمان «پولینیس» پیشنهاد شده، ممکن است گامی در جهت تنظیم مسئولانه‌تر نوآوری‌ها باشد. سوال در تعادل بین منافع اقتصادی و حفظ اکوسیستم‌ها است. لازم است پروتکل‌های دقیق آزمایش و نظارت طراحی شوند.",
-      "analyse_ar": "تثير المبيدات الجينية مخاوف كبيرة لدى علماء البيئة بسبب التأثير المحتمل المدمّر على التنوع البيولوجي. يدّعون صانعو هذه التكنولوجيا أنها تقلل من التأثير السلبي على البيئة، لكن النقاد يشيرون إلى نقص الدراسات طويلة الأمد. قد يكون وقف مؤقت، الذي تطلبته منظمة بولينيز، خطوة نحو تنظيم أكثر مسؤولية للابتكارات. السؤال يتعلق بالتوازن بين المصالح الاقتصادية والحفاظ على الأنظمة البيئية. يجب تطوير بروتوكولات اختبار ومراقبة صارمة.",
-      "categorie": "Environnement",
-      "source": "Lavenir.net",
-      "url": "https://www.lavenir.net/actu/environnement/2026/12/10/pesticides-genetiques-pollinis-alerte-sur-les-degats-collateraux-et-demande-un-moratoire-en-attendant-des-evaluations-fiables-L25JCPVQNBBZJPRPJ4K6UXIIRE/",
-      "image": "https://www.lavenir.net/resizer/v2/QTWJ66NERRDL3KK7HBSFYODXNI.jpg?auth=afe189e8a1d47bdb4592975ff8bb73a738db24c17788621e721944e02660d1ac&width=1620&height=1620&quality=85&focal=550%2C366",
-      "date": "2026-12-10",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité environnementale (ARE)",
-          "hausse": true
-        },
-        {
-          "label": "▼ Marché des biotechnologies agricoles",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité environnementale (ARE)",
-          "secteur_en": "Environmental liability insurance (ELI)",
-          "secteur_zh": "",
-          "effet_fr": "Les risques accrus de pollution due aux pesticides génétiques pourraient entraîner une hausse des primes d’assurance responsabilité environnementale pour les agriculteurs et industriels concernés.",
-          "effet_en": "Increased pollution risks from genetic pesticides may lead to higher premiums for environmental liability insurance for affected farmers and industries.",
-          "effet_zh": "基因农药带来的污染风险增加可能导致涉及农民和工业企业的环境责任保险费率上涨。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des biotechnologies agricoles",
-          "secteur_en": "Agricultural biotechnology market",
-          "secteur_zh": "",
-          "effet_fr": "Un moratoire pourrait freiner les investissements dans les alternatives biologiques, réduisant les financements pour les startups innovantes du secteur.",
-          "effet_en": "A moratorium could slow down investments in biological alternatives, reducing funding for innovative startups in the sector.",
-          "effet_zh": "暂停使用可能会减缓对生物替代品的投资，从而减少该领域创新初创企业的资金。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-11T22:56:48.720041",
       "sous_categorie": "environnement"
     }
   ]
