@@ -1,7 +1,66 @@
 {
-  "last_updated": "18/12/2026 à 14h44",
+  "last_updated": "18/12/2026 à 19h31",
   "articles": {
     "monde": [
+      {
+        "id": "monde_332372",
+        "titre": "DOJ accuse 5 personnes de vente illégale de clearances",
+        "titre_en": "DOJ charges 5 over illegal clearance sales",
+        "titre_zh": "司法部指控5人非法出售安全许可",
+        "titre_ru": "DOJ charges 5 for allegedly selling access to security clearances",
+        "titre_fa": "DOJ charges 5 for allegedly selling access to security clearances",
+        "titre_ar": "DOJ charges 5 for allegedly selling access to security clearances",
+        "titre_original": "DOJ charges 5 for allegedly selling access to security clearances",
+        "resume": "Le département de la Justice américain a porté des accusations criminelles contre cinq individus, dont deux employés de la marine, pour avoir vendu illégalement l’accès à des clearances de sécurité. Cette affaire révèle des failles graves dans les protocoles de sécurité des informations classifiées. Les conséquences pourraient inclure des sanctions disciplinaires et une révision des processus de vérification.",
+        "resume_en": "The U.S. Department of Justice has charged five individuals, including two Navy employees, with illegally selling access to security clearances. This case exposes serious flaws in classified information security protocols. Consequences may include disciplinary sanctions and a review of vetting processes.",
+        "resume_zh": "美国司法部指控五人（包括两名海军人员）非法出售安全许可证访问权。此案揭示了机密信息安全程序的严重漏洞。后果可能包括纪律处罚和审查背景调查流程。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette affaire s’inscrit dans une série de révélations sur les failles de sécurité au sein des agences américaines, après les scandales de Snowden et d’Edward Snowden. Les causes profondes incluent une surcharge des services de sécurité et une culture de la complaisance face aux abus de pouvoir. Court terme, cela pourrait entraîner des licenciements et une perte de confiance dans les institutions. À moyen terme, cela pourrait accélérer la digitalisation des processus de vérification et renforcer les contrôles automatisés. Long terme, cela pourrait pousser les États-Unis à adopter des lois plus strictes sur la gestion des informations classifiées, tout en fragilisant leur capacité à recruter des talents sensibles.",
+        "analyse_en": "This case follows a series of revelations about U.S. security agency flaws, after Snowden and Snowden scandals. Root causes include overburdened security services and a culture of complacency toward power abuses. Short-term, this could lead to firings and loss of institutional trust. Medium-term, it may accelerate the digitization of vetting processes and strengthen automated controls. Long-term, it could push the U.S. to adopt stricter laws on classified information management while weakening its ability to recruit sensitive talent.",
+        "analyse_zh": "此案发生在美国安全机构漏洞曝光系列事件之后，如斯诺登和斯诺登事件。深层原因包括安全服务超负荷和对权力滥用的宽容文化。短期内，这可能导致解雇和对机构信任的丧失。中期内，这可能加速背景调查流程的数字化并加强自动化监控。长期来看，这可能推动美国采用更严格的机密信息管理法律，同时削弱其招募敏感人才的能力。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Sécurité nationale",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/justice-department-security-clearance-charges/",
+        "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2023/01/29/b60de24f-c245-4941-a122-e97242517ab2/thumbnail/1200x630/8b7c8b2d9928a5cd7747d739696c2e99/gettyimages-1246505343.jpg",
+        "date": "2026-12-17",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Marché des assurances cyber (SOC 2)",
+            "hausse": true
+          },
+          {
+            "label": "▼ Fonds de pension fédéraux (FERS)",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des assurances cyber (SOC 2)",
+            "secteur_en": "Cyber insurance market (SOC 2 compliance)",
+            "secteur_zh": "网络保险市场（SOC 2合规）",
+            "effet_fr": "Les assureurs cyber pourraient augmenter leurs primes pour les entreprises gouvernementales et militaires en raison des risques accrus de fuites de données sensibles.",
+            "effet_en": "Cyber insurers may raise premiums for government and military firms due to heightened risks of sensitive data leaks.",
+            "effet_zh": "网络保险商可能因敏感数据泄露风险增加而提高政府和军事企业的保费。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Fonds de pension fédéraux (FERS)",
+            "secteur_en": "Federal pension funds (FERS)",
+            "secteur_zh": "联邦养老金基金（FERS）",
+            "effet_fr": "Les fonds pourraient réduire leurs investissements dans les contrats de défense et de sécurité en raison des risques juridiques et réputationnels accrus.",
+            "effet_en": "Funds may reduce investments in defense and security contracts due to heightened legal and reputational risks.",
+            "effet_zh": "基金可能因法律和声誉风险增加而减少在防务和安全合同上的投资。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-18T19:30:52.680807"
+      },
       {
         "id": "monde_623094",
         "titre": "Directeur ICE San Francisco témoigne d'arrestations illégales",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-12-05T01:34:25.060026"
-      },
-      {
-        "id": "monde_827492",
-        "titre": "États suppriment limites d’âge dans IVF, risques accrus",
-        "titre_en": "States drop IVF age limits amid rising pregnancy risks",
-        "titre_zh": "多国取消IVF年龄限制 孕育风险上升",
-        "titre_ru": "Несколько штатов отменили возрастные ограничения в страховке ЭКО",
-        "titre_fa": "چند ایالت محدودیت سن در بیمه درمان باروری را لغو کردند",
-        "titre_ar": "عدة ولايات ألغت حدود العمر في تأمين الإخصاب الصناعي",
-        "titre_original": "Several States Now Bar Age Limits in IVF Insurance Mandates as Clinics Weigh Pregnancy Risks for Older Patients",
-        "resume": "Plusieurs États américains ont retiré les plafonds d’âge pour les assurances IVF, mais les cliniques maintiennent des restrictions internes. Les taux de succès baissent avec l’âge, tandis que les risques médicaux augmentent. Cette évolution reflète un débat éthique et économique sur l’accès aux technologies de procréation.",
-        "resume_en": "Several US states have removed IVF age caps from insurance mandates, but clinics still impose internal limits. Success rates decline with age, while medical risks rise. This shift highlights ethical and economic debates over access to reproduction technologies.",
-        "resume_zh": "美国多个州从IVF保险强制条款中移除了年龄上限，但诊所仍保留内部限制。成功率随年龄下降，而医疗风险上升。这一变化反映了对生殖技术可及性的伦理和经济争议。",
-        "resume_ru": "Некоторые штаты США убрали возрастные ограничения в обязательных страховых программах для ЭКО, но клиники могут продолжать ограничивать процедуры для пациентов старше 40 лет из-за повышенных рисков и снижения шансов на успех. Это решение вызвано давлением общественности и желанием расширить доступ к репродуктивным технологиям. Однако врачи отмечают, что возраст все еще играет ключевую роль в эффективности лечения.",
-        "resume_fa": "چند ایالت آمریکا محدودیت سن در برنامه‌های بیمه اجباری درمان باروری را لغو کردند، اما کلینیک‌ها همچنان ممکن است برای بیماران بالای ۴۰ سال از انجام درمان خودداری کنند به دلیل افزایش خطرات و کاهش احتمال موفقیت. این تصمیم تحت تأثیر فشار عمومی و تمایل به گسترش دسترسی به فناوری‌های تولید مثل است. اما پزشکان تأکید می‌کنند که سن همچنان نقش کلیدی در کارایی درمان دارد.",
-        "resume_ar": "ألغت عدة ولايات أمريكية حدود العمر في برامج التأمين الإلزامي للإخصاب الصناعي، ولكن قد تستمر المراكز الطبية في رفض إجراء العلاج للمرضى فوق سن 40 بسبب زيادة المخاطر وانخفاض احتمالات النجاح. هذا القرار ناتج عن ضغط المجتمع و الرغبة في توسيع الوصول إلى تقنيات الإنجاب. ومع ذلك، يشدد الأطباء على أن العمر لا يزال يلعب دورًا حاسمًا في فعالية العلاج.",
-        "analyse_detaillee": "L’IVF, développée dans les années 1970, est devenue un symbole des avancées médicales, mais aussi un enjeu de justice sociale. Les États-Unis, pionniers en la matière, voient aujourd’hui un affaiblissement des régulations face à la pression des lobbies pro-naissance. Court terme, cela pourrait augmenter la demande en traitements coûteux, saturant les systèmes de santé. À moyen terme, les inégalités d’accès persisteront entre riches et pauvres, tandis que les cliniques privilégieront les patients jeunes et solvables. Long terme, cette libéralisation pourrait normaliser la procréation tardive, modifiant les dynamiques démographiques. Les assureurs y voient une opportunité commerciale, tandis que les associations féministes craignent une marchandisation du corps féminin.",
-        "analyse_en": "IVF, developed in the 1970s, symbolizes medical progress but also a social justice issue. The US, a pioneer, now sees weakened regulations under pro-natalist lobbying pressure. Short-term, this may spike demand for expensive treatments, straining healthcare systems. Medium-term, access disparities will persist between rich and poor, with clinics favoring young, solvent patients. Long-term, this liberalization could normalize late-life reproduction, altering demographic trends. Insurers see a business opportunity, while feminist groups fear commodification of women’s bodies.",
-        "analyse_zh": "IVF技术于20世纪70年代问世，既象征着医学进步，也是社会公平的议题。美国作为先驱，现在面对亲生育利益集团压力而放松监管。短期内，这可能增加对昂贵治疗的需求，加重医疗系统负担。中期内，富裕与贫困之间的获取不平等将持续，诊所将优先服务年轻且有经济实力的患者。长期来看，这种自由化可能正常化晚年生育，改变人口趋势。保险公司看见商机，而女性主义组织则担忧女性身体商品化。",
-        "analyse_ru": "Контекст: В последние годы растет спрос на ЭКО среди женщин старше 40 лет из-за откладывания материнства. Причины: Политики и общество начинают понимать важность поддержки репродуктивных прав для всех возрастных групп. Последствия: Это может увеличить нагрузку на системы здравоохранения и страховые компании. Перспективы: Возможно, в будущем будут введены новые стандарты для оценки рисков и эффективности лечения. Позиции сторон: Поддержка пациентов — за клиники и активисты, в то время как страховые компании и врачи обеспокоены финансовыми и медицинскими рисками.",
-        "analyse_fa": "زمینه: در سال‌های اخیر تقاضا برای درمان باروری در زنان بالای ۴۰ سال افزایش یافته است به دلیل تأخیر در مادری. علل: سیاستمداران و جامعه اهمیت حمایت از حقوق تولید مثل برای همه گروه‌های سنی را درک می‌کنند. پیامدها: این می‌تواند بار سیستم‌های بهداشتی و شرکت‌های بیمه را افزایش دهد. چشم‌انداز: ممکن است در آینده استانداردهای جدیدی برای ارزیابی خطرات و کارایی درمان معرفی شود. موضع بازیگران: حمایت از بیماران از سوی کلینیک‌ها و فعالان است، در حالی که شرکت‌های بیمه و پزشکان نگران خطرات مالی و پزشکی هستند.",
-        "analyse_ar": "السياق: زادت طلبات الإخصاب الصناعي لدى النساء فوق سن 40 في السنوات الأخيرة بسبب تأخير الأمومة. الأسباب: بدأ السياسيون والمجتمع في فهم أهمية دعم حقوق الإنجاب لجميع الفئات العمرية. العواقب: هذا قد يزيد من عبء الأنظمة الصحية وشركات التأمين. الآفاق: قد يتم إدخال معايير جديدة في المستقبل لتقييم المخاطر وفاعلية العلاج. مواقف الأطراف: دعم المرضى من قبل المراكز والنشطاء، بينما تشكك شركات التأمين والأطباء في المخاطر المالية والطبية.",
-        "categorie": "Santé / Technologie médicale",
-        "source": "Medical Daily",
-        "url": "https://www.medicaldaily.com/states-remove-age-limits-ivf-insurance-coverage-481990",
-        "image": "https://d.medicaldaily.com/en/full/489398/couple-discussing-fertility-options.jpg?w=1600&h=900&q=88&f=45308623c3763917f0450701ad583903",
-        "date": "2026-12-03",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▲ Assurances santé (coûts IVF)",
-            "hausse": true
-          },
-          {
-            "label": "▲ Biotech (innovation génétique)",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Assurances santé (coûts IVF)",
-            "secteur_en": "Health insurance (IVF costs)",
-            "secteur_zh": "健康保险（IVF成本）",
-            "effet_fr": "L’absence de limites d’âge pourrait entraîner une hausse des remboursements pour les traitements longs et coûteux, pesant sur les budgets des assureurs.",
-            "effet_en": "Removing age caps may increase reimbursement costs for long, expensive treatments, straining insurers' budgets.",
-            "effet_zh": "取消年龄限制可能增加对长期昂贵治疗的报销成本，加重保险公司的预算压力。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Biotech (innovation génétique)",
-            "secteur_en": "Biotech (genetic innovation)",
-            "secteur_zh": "生物科技（基因创新）",
-            "effet_fr": "La demande accrue en IVF pourrait stimuler les recherches sur la cryoconservation des ovocytes et les techniques de modification génétique préimplantatoire.",
-            "effet_en": "Increased IVF demand may spur research into oocyte cryopreservation and pre-implantation genetic modification techniques.",
-            "effet_zh": "IVF需求增加可能推动卵子冷冻和前植入基因修饰技术的研究。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-12-04T09:31:10.050847"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_749836",
+        "titre": "Député MAGA attaque Trump avec virulence",
+        "titre_en": "MAGA Rep viciously attacks Trump",
+        "titre_zh": "MAGA议员激烈抨击特朗普",
+        "titre_ru": "MAGA Rep Turns On Trump In The Most Vicious Way Possible",
+        "titre_fa": "MAGA Rep Turns On Trump In The Most Vicious Way Possible",
+        "titre_ar": "MAGA Rep Turns On Trump In The Most Vicious Way Possible",
+        "titre_original": "MAGA Rep Turns On Trump In The Most Vicious Way Possible",
+        "resume": "Un député républicain du Tennessee a publiquement critiqué Trump après son veto sur un projet de loi exigeant la publication des dossiers Epstein. Ce geste, perçu comme une trahison par les opposants, reflète les fractures croissantes au sein du parti. Les conséquences pourraient inclure une polarisation accrue et une perte de soutien parmi les électeurs modérés.",
+        "resume_en": "A Tennessee Republican lawmaker publicly criticized Trump after his veto on a bill demanding the release of Epstein files. This move, seen as betrayal by opponents, highlights growing fractures within the party. Consequences may include heightened polarization and loss of support among moderate voters.",
+        "resume_zh": "田纳西州一名共和党议员在特朗普否决要求公布埃皮斯坦档案的法案后公开批评他。这一举动被反对者视为背叛，反映了党内日益加深的裂痕。后果可能包括极化加剧和中间选民支持的流失。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette rupture s’inscrit dans une dynamique de fragmentation du Parti républicain, marqué par des divisions entre les partisans de Trump et les conservateurs traditionnels. Les causes profondes incluent la personnalisation de la politique américaine et la manipulation des scandales pour des fins partisanes. Court terme, cela pourrait affaiblir la cohésion du parti et renforcer les mouvements anti-Trump. À moyen terme, cela pourrait accélérer la radicalisation des bases et marginaliser les modérés. Long terme, cela pourrait conduire à une fragmentation durable du parti, avec des conséquences électorales majeures en 2024 et au-delà.",
+        "analyse_en": "This break fits into a dynamic of Republican Party fragmentation, marked by divisions between Trump supporters and traditional conservatives. Root causes include the personalization of U.S. politics and the exploitation of scandals for partisan gain. Short-term, this could weaken party cohesion and strengthen anti-Trump movements. Medium-term, it may accelerate base radicalization and marginalize moderates. Long-term, this could lead to lasting party fragmentation with major electoral consequences in 2024 and beyond.",
+        "analyse_zh": "这一分裂反映了共和党日益分化的动态，党内特朗普支持者与传统保守派之间存在分歧。深层原因包括美国政治的个人化和利用丑闻进行党派争斗。短期内，这可能削弱党内团结并加强反特朗普运动。中期内，这可能加速基层的激进化和边缘化中间派。长期来看，这可能导致共和党持久分裂，并对2024年及以后的选举产生重大影响。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Politique intérieure",
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/tim-burchett-trump-epstein-veto-disgust_n_6b24105ce4b0f4f0202e54b4",
+        "image": "https://img.huffingtonpost.com/asset/6b242fde220000b9e2ed8b5c.jpeg?cache=1hf7uoSQGh&ops=1778_1000",
+        "date": "2026-12-17",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▼ Marché des sondages politiques (Ipsos/YouGov)",
+            "hausse": false
+          },
+          {
+            "label": "▼ Fonds de campagne républicains (RNC)",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des sondages politiques (Ipsos/YouGov)",
+            "secteur_en": "Political polling market (Ipsos/YouGov)",
+            "secteur_zh": "政治民调市场（Ipsos/YouGov）",
+            "effet_fr": "Les sondages pourraient montrer une baisse de popularité de Trump parmi les électeurs modérés et indépendants, reflétant une polarisation accrue.",
+            "effet_en": "Polling may show a decline in Trump’s popularity among moderate and independent voters, reflecting heightened polarization.",
+            "effet_zh": "民调可能显示特朗普在中间选民和独立选民中的支持率下降，反映极化加剧。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Fonds de campagne républicains (RNC)",
+            "secteur_en": "Republican campaign funds (RNC)",
+            "secteur_zh": "共和党竞选基金（RNC）",
+            "effet_fr": "Les dons pourraient diminuer en raison des divisions internes et de la perte de confiance dans les candidats pro-Trump.",
+            "effet_en": "Donations may decline due to internal divisions and loss of confidence in pro-Trump candidates.",
+            "effet_zh": "捐款可能因内部分裂和对亲特朗普候选人的信任下降而减少。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-18T19:30:52.680814"
+      },
       {
         "id": "usa_782854",
         "titre": "Zelensky accuse Trump de soutenir la Russie",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-12-05T01:34:25.059999"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_35802",
-        "titre": "Les juges américains, 300 de plus qu’avant Trump",
-        "titre_en": "US courts now 300 judges stronger than pre-Trump",
-        "titre_zh": "美国法院比特朗普前多300名法官",
-        "titre_ru": "США: суды теперь на 300 судей хуже, чем до Трампа",
-        "titre_fa": "آمریکا: قوه قضائیه اکنون ۳۰۰ قاضی بدتر از دوران ترامپ است",
-        "titre_ar": "الأمريكيون: المحاكم الآن أسوأ بـ300 قاضياً من قبل ترامب",
-        "titre_original": "America is Officially 300 Judges Worse Than What it Was Pre-Trump",
-        "resume": "Donald Trump a nommé des juges à vie influençant durablement les droits reproductifs et les libertés fondamentales. Mini Timmaraju, présidente de Reproductive Rights, souligne l’impact sur l’avenir des soins de santé. Cette nomination massive redessine l’équilibre des pouvoirs judiciaires aux États-Unis.",
-        "resume_en": "Donald Trump has appointed lifetime judges reshaping reproductive rights and fundamental freedoms. Mini Timmaraju warns of lasting impacts on healthcare futures. Massive judicial appointments redefine US power balances.",
-        "resume_zh": "特朗普任命终身法官，深刻影响美国生育权和基本自由。Reproductive Rights首席执行官蒂玛拉朱警告称，这些任命将长期影响医疗保健前景。大规模法官任命重塑美国司法权力平衡。",
-        "resume_ru": "Президент организации «Репродуктивные права» Мини Тиммараджу заявила, что Трамп формирует судебную систему с пожизненными назначениями, которые будут определять будущее репродуктивных прав и основных свобод граждан. Эти назначения могут кардинально изменить доступ к абортам и другим медицинским услугам. Критики подчеркивают, что подобные изменения угрожают демократическим процессам и конституционным правам.",
-        "resume_fa": "مینی تیماراجو، رئیس و مدیرعامل سازمان «حقوق تولید مثل»، گفت که ترامپ در حال پر کردن دادگاه‌ها با منصوبان عمرانی است که قدرت عظیمی بر آینده خدمات بهداشتی تولید مثل و حقوق اساسی دارند. این منصوبان می‌توانند به‌طور اساسی دسترسی به سقط جنین و خدمات پزشکی دیگر را تغییر دهند. منتقدان تأکید می‌کنند که چنین تغییراتی به فرایندهای دموکراتیک و حقوق اساسی اساسی تهدید می‌کنند.",
-        "resume_ar": "قالت مينى تيماراجو، رئيس منظمة حقوق الإنجاب، إن ترامب يقوم بتعبئة المحاكم بقضاة تعيينهم مدى الحياة الذين يمتلكون قوة هائلة على مستقبل خدمات الرعاية الصحية الإنجابية والحقوق الأساسية. هذه التعيينات قد تغير بشكل جذري الوصول إلى الإجهاض والخدمات الطبية الأخرى. يشدد المعارضون على أن مثل هذه التغييرات تشكل تهديدًا للعمليات الديمقراطية والحقوق الدستورية الأساسية.",
-        "analyse_detaillee": "Depuis les années 1930, les nominations judiciaires aux États-Unis sont un enjeu géopolitique majeur, souvent lié aux divisions partisanes. Trump a accéléré cette tendance en ciblant les cours fédérales pour y imposer une majorité conservatrice. Les conséquences immédiates incluent des restrictions accrues sur l’avortement et les droits LGBTQ+, tandis que les États progressistes pourraient voir leurs recours limités. À moyen terme, cela pourrait fragiliser les institutions démocratiques face à des décisions unilatérales. À long terme, le modèle américain de justice pourrait inspirer d’autres pays autoritaires en quête de contrôle judiciaire. Les républicains y voient une victoire idéologique, tandis que les démocrates dénoncent une menace pour l’État de droit.",
-        "analyse_en": "Since the 1930s, judicial appointments in the US have been a major geopolitical issue, often tied to partisan divisions. Trump accelerated this trend by targeting federal courts to impose a conservative majority. Immediate consequences include stricter abortion bans and LGBTQ+ rights restrictions, while progressive states may face limited legal recourse. Medium-term risks include weakened democratic institutions due to unilateral rulings. Long-term, the US judicial model could inspire authoritarian regimes seeking judicial control. Republicans see this as an ideological victory, while Democrats warn of a threat to the rule of law.",
-        "analyse_zh": "自1930年代以来，美国法官任命一直是重大的政治议题，常与党派分歧相关。特朗普加速了这一趋势，通过在联邦法院任命保守派法官，重塑司法平衡。短期内，这将导致更严格的堕胎限制和LGBTQ+权利削弱，进步派州可能面临法律救济受限。中期内，这可能削弱民主制度，因为司法决定可能单方面作出。长期来看，美国司法模式可能成为其他权威国家寻求司法控制的借鉴。共和党视此为意识形态胜利，而民主党则警告这是对法治的威胁。",
-        "analyse_ru": "Контекст: После ухода Трампа из Белого дома его влияние на судебную систему остается значительным благодаря пожизненным назначениям судей. Причины: Стратегия Трампа по формированию консервативного большинства в Верховном суде и апелляционных судах направлена на ограничение прав женщин и либеральных инициатив. Последствия: Это может привести к отмене решений по абортам и другим социальным вопросам, а также усилить контроль над репродуктивными правами. Перспективы: Демократы продолжают бороться за баланс судебной власти, но изменения требуют времени и политической воли. Позиции сторон: Консерваторы поддерживают назначения Трампа, в то время как либералы обвиняют его в подрыве демократии.",
-        "analyse_fa": "زمینه: پس از ترک ترامپ کاخ سفید، تأثیر او بر قوه قضائیه همچنان با وجود منصوبان عمرانی او قابل توجه است. علل: استراتژی ترامپ برای تشکیل اکثریت محافظه‌کارانه در دادگاه عالی و دادگاه‌های تجدیدنظر هدفمند به محدود کردن حقوق زنان و اقدامات لیبرال است. پیامدها: این می‌تواند منجر به لغو تصمیمات مربوط به سقط جنین و سایر مسائل اجتماعی شود و کنترل بیشتری بر حقوق تولید مثل ایجاد کند. چشم‌انداز: دموکرات‌ها همچنان برای تعادل قدرت قضایی مبارزه می‌کنند، اما تغییرات زمان و اراده سیاسی نیاز دارند. موضع بازیگران: محافظه‌کاران منصوبان ترامپ را حمایت می‌کنند، در حالی که لیبرال‌ها او را متهم به زیرساخت دموکراسی می‌کنند.",
-        "analyse_ar": "السياق: بعد من مغادرة ترامب للبيت الأبيض، تأثيره على النظام القضائي لا يزال كبيرًا بفضل تعييناته مدى الحياة. الأسباب: استراتيجية ترامب لتكوين أغلبية محافظة في المحكمة العليا والمحاكم الاستئنافية تهدف إلى تقليل حقوق النساء والاتجاهات الليبرالية. العواقب: هذا قد يؤدي إلى إلغاء قرارات بشأن الإجهاض والمسائل الاجتماعية الأخرى، وتعزيز السيطرة على حقوق الإنجاب. الآفاق: الديمقراطيون يستمرون في القتال من أجل توازن السلطة القضائية، ولكن التغييرات تتطلب وقتًا وسياسة. مواقف الأطراف: المحافظون يدعمون تعيينات ترامب، بينما يتهم الليبراليون إياه بتخريب الديمقراطية.",
-        "categorie": "Géopolitique",
-        "source": "Jezebel",
-        "url": "https://www.jezebel.com/america-is-officially-300-judges-worser-than-what-it-was-pre-trump",
-        "image": "https://www.jezebel.com/wp-content/uploads/2026/12/03/1200x675-converted.webp",
-        "date": "2026-12-03",
-        "pays": "usa",
+        "id": "chine_499384",
+        "titre": "Secrétaire au Commerce Lutnick évincé après prédiction d’inculpation",
+        "titre_en": "Commerce Secretary Lutnick scapegoated after indictment prediction",
+        "titre_zh": "贸易部长卢特尼克被推卸责任后",
+        "titre_ru": "Blanche Throws Lutnick Under the Bus After He Predicts Indictment",
+        "titre_fa": "Blanche Throws Lutnick Under the Bus After He Predicts Indictment",
+        "titre_ar": "Blanche Throws Lutnick Under the Bus After He Predicts Indictment",
+        "titre_original": "Blanche Throws Lutnick Under the Bus After He Predicts Indictment",
+        "resume": "Howard Lutnick, secrétaire au Commerce américain, a été accusé de détourner la responsabilité après avoir prédit une inculpation imminente pour Jensen Huang, PDG de Nvidia, lié à une affaire de maîtresse. Cette révélation survient dans un contexte de tensions accrues entre Washington et Pékin sur les technologies critiques. Les médias américains pointent du doigt une stratégie de protection des élites politiques.",
+        "resume_en": "U.S. Commerce Secretary Howard Lutnick was accused of scapegoating after predicting an imminent indictment for Nvidia CEO Jensen Huang over a mistress affair. This comes amid heightened tensions between Washington and Beijing over critical technologies. U.S. media highlight a pattern of protecting political elites.",
+        "resume_zh": "美国贸易部长霍华德·卢特尼克在预测Nvidia CEO黄仁勋即将被起诉（涉及情妇案）后，被指被推卸责任。这发生在华盛顿和北京在关键技术领域紧张关系加剧之际。美国媒体指出，这反映出保护政治精英的模式。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette affaire s’inscrit dans un contexte de polarisation politique aux États-Unis, où les élites économiques sont souvent protégées des enquêtes judiciaires. Les tensions sino-américaines sur les semi-conducteurs et l’IA ont exacerbé les pressions sur les dirigeants technologiques comme Huang. Les causes profondes incluent une culture de l’impunité pour les figures influentes et une instrumentalisation médiatique des scandales. Court terme, cela pourrait affaiblir la crédibilité du département du Commerce et renforcer les soupçons de favoritisme. À moyen terme, cela pourrait accélérer la régulation des géants tech par Pékin, qui y voit une opportunité de réduire la dépendance américaine. Long terme, cela pourrait fragiliser les alliances technologiques transatlantiques et pousser les États-Unis à durcir encore leur approche envers la Chine.",
+        "analyse_en": "This case fits into a context of U.S. political polarization, where economic elites are often shielded from judicial investigations. Sino-American tensions over semiconductors and AI have intensified pressure on tech leaders like Huang. Root causes include a culture of impunity for influential figures and media exploitation of scandals. Short-term, this could weaken the credibility of the Commerce Department and fuel suspicions of favoritism. Medium-term, it may accelerate Chinese regulation of tech giants, seeing it as an opportunity to reduce U.S. dependence. Long-term, this could weaken transatlantic tech alliances and push the U.S. to further harden its stance toward China.",
+        "analyse_zh": "此事发生在美国政治极化背景下，经济精英通常被免于司法调查。中美在半导体和人工智能领域的紧张关系加剧了对黄仁勋等科技领袖的压力。深层原因包括对有影响力人物的不问责文化和媒体对丑闻的操控。短期内，这可能削弱商业部的信誉，并加剧对特权的怀疑。中期内，这可能加速中国对科技巨头的监管，视其为减少美国依赖的机会。长期来看，这可能削弱跨大西洋科技同盟，并推动美国进一步强硬对华立场。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Affaires",
+        "source": "The New Republic",
+        "url": "https://newrepublic.com/post/219190/blanche-lutnick-indictment-alice-huang-megapseed-nvidia",
+        "image": "https://images.newrepublic.com/f5ddab62e9defadb377aa557159aa2f795e185b3.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+        "date": "2026-12-17",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Marché des assurances santé (droits reproductifs)",
-            "hausse": true
+            "label": "▼ Marché des actions technologiques (NASDAQ)",
+            "hausse": false
           },
           {
-            "label": "▼ Bourse (investissements judiciaires)",
+            "label": "▼ Fonds souverains chinois (CIFC)",
             "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des assurances santé (droits reproductifs)",
-            "secteur_en": "Health insurance market (reproductive rights)",
-            "secteur_zh": "健康保险市场（生育权利）",
-            "effet_fr": "Les décisions judiciaires futures pourraient réduire les couvertures IVG et les soins gynécologiques, augmentant les coûts pour les assurés.",
-            "effet_en": "Future rulings may shrink abortion and gynecological care coverage, raising out-of-pocket costs for insured patients.",
-            "effet_zh": "未来司法裁决可能缩减堕胎和妇科护理保障，增加保险人群的自付费用。",
-            "hausse": true
+            "secteur_fr": "Marché des actions technologiques (NASDAQ)",
+            "secteur_en": "Technology stock market (NASDAQ)",
+            "secteur_zh": "科技股市场（纳斯达克）",
+            "effet_fr": "Les actions de Nvidia et d’autres géants tech pourraient subir une pression vendeuse en raison des soupçons de corruption et de favoritisme.",
+            "effet_en": "Nvidia and other tech giants’ stocks may face selling pressure due to corruption and favoritism allegations.",
+            "effet_zh": "Nvidia和其他科技巨头股票可能因腐败和特权猜疑而承受抛售压力。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Bourse (investissements judiciaires)",
-            "secteur_en": "Stock market (judicial sector investments)",
-            "secteur_zh": "股票市场（司法部门投资）",
-            "effet_fr": "Les fonds spécialisés dans les litiges constitutionnels pourraient voir leur valorisation fluctuer selon l’orientation des nouveaux juges.",
-            "effet_en": "Funds focused on constitutional litigation may see valuation swings based on new judges' rulings.",
-            "effet_zh": "专注于宪法诉讼的基金可能因新法官的裁决而波动估值。",
+            "secteur_fr": "Fonds souverains chinois (CIFC)",
+            "secteur_en": "Chinese sovereign wealth funds (CIFC)",
+            "secteur_zh": "中国主权财富基金（中国投资有限责任公司）",
+            "effet_fr": "Les fonds chinois pourraient réduire leurs investissements dans les entreprises américaines liées à la défense ou à la tech, craignant des risques juridiques accrus.",
+            "effet_en": "Chinese funds may reduce investments in U.S. defense or tech firms, fearing heightened legal risks.",
+            "effet_zh": "中国基金可能减少对美国防务或科技企业的投资，担心法律风险增加。",
             "hausse": false
           }
         ],
-        "created_at": "2026-12-04T09:31:10.050790"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-18T19:30:52.680797"
+      },
       {
         "id": "chine_951608",
         "titre": "Fuite massive de puces Nvidia vers la Chine",
@@ -3706,65 +3765,6 @@
           }
         ],
         "created_at": "2026-11-25T09:34:42.724702"
-      },
-      {
-        "id": "chine_294680",
-        "titre": "Premier taïwanéen convoque dirigeants financiers et industriels face à scandale Huang",
-        "titre_en": "Taiwan premier summons finance, industry leaders over Huang scandal",
-        "titre_zh": "台湾首长召集金融业和产业领袖应对黄氏丑闻",
-        "titre_ru": "Премьер Тайваня созывает финансовых и промышленных лидеров после скандала с Дженсеном Хуангом",
-        "titre_fa": "پرمیر تایوان با رهبران مالی و صنعتی پس از اسکندال جنسن هوانگ ملاقات می‌کند",
-        "titre_ar": "رئيس وزراء تايوان يدعو قادة المالية والصناعة بعد فضيحة جنسن هوانغ",
-        "titre_original": "Taiwan premier summons finance, industry leaders as Jensen Huang scandal ripples outward",
-        "resume": "Le Premier ministre taïwanais, Lai Jung-tai Cho, convoque des représentants des secteurs financier et industriel pour discuter des répercussions du scandale impliquant Jensen Huang, PDG de NVIDIA. Cette réunion intervient alors que les conséquences du conflit entre Huang et ses associés s’étendent, affectant la confiance des investisseurs et la stabilité des chaînes d’approvisionnement technologiques. Le gouvernement cherche à limiter les dégâts sur l’économie locale, fortement dépendante des exportations high-tech.",
-        "resume_en": "Taiwan Premier Lai Jung-tai Cho convenes finance and industry leaders to address fallout from Jensen Huang’s NVIDIA scandal. The meeting follows escalating tensions between Huang and associates, eroding investor confidence and disrupting tech supply chains. The government aims to mitigate economic damage in a region heavily reliant on high-tech exports.",
-        "resume_zh": "台湾首长赖清德召集金融和产业领袖讨论NVIDIA CEO黄仁勋涉及的丑闻影响。此次会议在黄氏与合作伙伴冲突升级之际召开，投资者信心受损且技术供应链受到干扰。政府试图减少对本地经济的损害，后者高度依赖高科技出口。",
-        "resume_ru": "Премьер Тайваня Чжун Тай Чо назначил встречу с представителями финансового сектора и технологических, промышленных ассоциаций в 15:00 23 ноября. Это связано с расширением скандала вокруг Дженсена Хуанга, который может повлиять на экономику и репутацию страны. Правительство стремится минимизировать последствия для бизнеса и экономики.",
-        "resume_fa": "پرمیر تایوان، چو جونگ تای، قرار ملاقات با نمایندگان بخش مالی و انجمن‌های فناوری و صنعتی را در ساعت ۳ بعد از ظهر ۲۳ نوامبر گرفت. این در پی گسترش اسکندال جنسن هوانگ است که ممکن است بر اقتصاد و اعتبار کشور تأثیر بگذارد. دولت سعی دارد اثرات منفی بر کسب و کار و اقتصاد را کاهش دهد.",
-        "resume_ar": "رئيس وزراء تايوان، تشو جونغ تاي، دعا لاجتماع مع ممثلين قطاع المالية و اتحادات التكنولوجيا والصناعة في الساعة 3 مساءً في 23 نوفمبر. هذا بعد از توسع فضيحة جنسن هوانغ التي قد تؤثر على الاقتصاد وشهرة البلاد. الحكومة تسعى لتقليل الآثار السلبية على الأعمال والاقتصاد.",
-        "analyse_detaillee": "Le scandale Huang révèle les failles structurelles du modèle taïwanais, basé sur une concentration extrême des talents et des capitaux dans les pépinières technologiques comme Hsinchu. Les tensions internes au sein des *silicon valleys* locaux (TSMC, MediaTek) pourraient affaiblir la compétitivité face à la Chine continentale, qui accélère son propre écosystème semi-conducteur. À court terme, les investisseurs pourraient reporter leurs projets en attendant une clarification des responsabilités, tandis que les actionnaires de NVIDIA (dont le PDG Huang lui-même) pourraient subir des pressions pour une restructuration. Long terme, Taïwan devra soit renforcer ses mécanismes de gouvernance corporative, soit diversifier son économie pour réduire sa dépendance aux géants technologiques, dont certains sont aussi des acteurs géopolitiques sensibles (comme TSMC).",
-        "analyse_en": "The Huang scandal exposes structural flaws in Taiwan’s model, which relies on extreme concentration of talent and capital in tech hubs like Hsinchu. Internal tensions within local *silicon valleys* (TSMC, MediaTek) could weaken competitiveness against mainland China, which is rapidly expanding its own semiconductor ecosystem. Short-term, investors may delay projects pending clarity on responsibilities, while NVIDIA shareholders (including Huang himself) could face pressure for restructuring. Long-term, Taiwan must either strengthen corporate governance or diversify its economy to reduce dependence on tech giants, some of which are also geopolitically sensitive actors (like TSMC).",
-        "analyse_zh": "黄仁勋丑闻揭示了台湾模式的结构性弱点，即在像新竹这样的技术园区高度集中人才和资本。台湾本土硅谷（台积电、联发科）内部的紧张关系可能削弱其与大陆中国竞争的能力，后者正加速其半导体生态系统建设。短期内，投资者可能会推迟项目以等待责任的明确，而NVIDIA的股东（包括黄仁勋本人）可能面临重组压力。长期来看，台湾需要么加强企业治理，要么多元化经济以减少对技术巨头的依赖，其中一些也是敏感的地缘政治实体（如台积电）。",
-        "analyse_ru": "Скандал с Дженсеном Хуангом, генеральным директором NVIDIA, может нанести серьёзный удар по репутации Тайваня как технологического лидера. Это вызывает вопросы о корпоративной этике и прозрачности в бизнесе. Правительство должно быстро реагировать, чтобы предотвратить утечку капитала и снижение доверия инвесторов. Взаимодействие с финансовыми и промышленными лидерами поможет выработать стратегию по минимизации рисков. В долгосрочной перспективе Тайвань должен укрепить контроль за корпоративной ответственностью и этикой в технологических компаниях.",
-        "analyse_fa": "اسکندال جنسن هوانگ، مدیرعامل ان‌وی‌دی‌آی، ممکن است ضربه جدی به اعتبار تایوان به عنوان رهبر فناوری بزند. این سوال‌هایی دربارهٔ اخلاق کسب و کار و شفافیت در صنعت ایجاد می‌کند. دولت باید سریع واکنش نشان دهد تا از خارج شدن سرمایه و کاهش اعتماد سرمایه‌گذاران جلوگیری کند. همکاری با رهبران مالی و صنعتی راهکارهایی برای کاهش ریسک‌ها ارائه می‌دهد. در بلندمدت، تایوان باید کنترل بر مسئولیت اجتماعی و اخلاق شرکت‌های فناوری را تقویت کند.",
-        "analyse_ar": "فضيحة جنسن هوانغ، رئيس تنفيذي إنفيديا، قد تضرب ضربات قاسية في سمعة تايوان كقائد تكنولوجي. هذا يثير أسئلة حول أخلاقيات الأعمال والشفافية في القطاع. يجب على الحكومة رد الفعل بسرعة لمنع هروب رأس المال وانخفاض ثقة المستثمرين. التعاون مع قادة المالية والصناعة سيوفر استراتيجيات لتقليل المخاطر. على المدى الطويل، يجب على تايوان تعزيز الرقابة على المسؤولية الاجتماعية والأخلاق في الشركات التكنولوجية.",
-        "categorie": "Technologie",
-        "source": "Digitimes",
-        "url": "https://www.digitimes.com/news/a20261123PD221/taiwan-scandal-government-economy-technology.html",
-        "image": "https://www.digitimes.com/newsshow/20261123PD221_files/1_b.jpg",
-        "date": "2026-11-23",
-        "pays": "chine",
-        "badges": [
-          {
-            "label": "▼ Bourse de Taïwan (Taiwan Stock Exchange)",
-            "hausse": false
-          },
-          {
-            "label": "▼ Fonds de pension taïwanais (Investment Corporation of Taiwan)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Bourse de Taïwan (Taiwan Stock Exchange)",
-            "secteur_en": "Taiwan Stock Exchange",
-            "secteur_zh": "台湾证券交易所",
-            "effet_fr": "Les actions des entreprises liées à Huang (NVIDIA, partenaires semi-conducteurs) pourraient subir des corrections brutales, affectant la valorisation globale du marché et la confiance des investisseurs institutionnels.",
-            "effet_en": "Stocks tied to Huang (NVIDIA, semiconductor partners) may face sharp corrections, impacting overall market valuation and institutional investor confidence.",
-            "effet_zh": "与黄仁勋相关的公司股票（如NVIDIA及半导体合作伙伴）可能遭遇剧烈下跌，影响整体市场估值和机构投资者的信心。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Fonds de pension taïwanais (Investment Corporation of Taiwan)",
-            "secteur_en": "Taiwanese pension funds (Investment Corporation of Taiwan)",
-            "secteur_zh": "台湾投资公司养老基金",
-            "effet_fr": "Les fonds pourraient réduire leurs expositions aux secteurs technologiques sensibles (électronique, semi-conducteurs) pour limiter les risques, malgré des pertes potentielles à court terme sur leurs portefeuilles.",
-            "effet_en": "Funds may reduce exposure to sensitive tech sectors (electronics, semiconductors) to limit risks, despite potential short-term losses in portfolios.",
-            "effet_zh": "这些基金可能减少对敏感技术领域（电子、半导体）的投资以限制风险，尽管短期内可能在组合中遭受损失。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-24T04:37:53.183118"
       }
     ],
     "russie": [
@@ -4951,6 +4951,65 @@
     ],
     "iran": [
       {
+        "id": "iran_950610",
+        "titre": "Japon abandonne plan controversé sur armes nucléaires",
+        "titre_en": "Japan abandons nuclear weapons plan shift",
+        "titre_zh": "日本放弃核武器法修改计划",
+        "titre_ru": "Japan drops controversial plan to alter strict nuclear weapons ban",
+        "titre_fa": "Japan drops controversial plan to alter strict nuclear weapons ban",
+        "titre_ar": "Japan drops controversial plan to alter strict nuclear weapons ban",
+        "titre_original": "Japan drops controversial plan to alter strict nuclear weapons ban",
+        "resume": "Face à des tensions régionales croissantes, le Japon renonce à modifier ses lois pour permettre aux navires américains armés d’armes nucléaires d’accoster dans ses ports. Cette décision intervient après des critiques internationales et des craintes d’escalade. Le gouvernement japonais privilégie désormais la stabilité diplomatique dans un contexte de tensions avec la Corée du Nord et l’Iran.",
+        "resume_en": "Amid rising regional tensions, Japan backs away from altering laws to allow U.S. nuclear-armed ships to dock in its ports. The move follows international criticism and fears of escalation. The government now prioritizes diplomatic stability amid tensions with North Korea and Iran.",
+        "resume_zh": "在地区紧张局势加剧背景下，日本放弃修改法律，以允许美国核武装舰船停靠其港口。这一决定在国际批评和升级风险担忧下出台。日本政府现在优先考虑外交稳定，面对朝鲜和伊朗的紧张局势。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Le Japon, allié historique des États-Unis, a longtemps maintenu une posture non-nucléaire stricte depuis la Seconde Guerre mondiale, malgré des pressions américaines pour une flexibilité accrue. Cette décision reflète une volonté de ne pas aggraver les tensions avec la Chine et l’Iran, qui pourraient y voir une provocation. Les causes profondes incluent la peur d’un conflit régional et la dépendance économique japonaise à la stabilité asiatique. À court terme, cela renforce la confiance des partenaires régionaux, mais affaiblit la crédibilité des engagements américains. À moyen terme, cela pourrait inciter d’autres pays à réévaluer leurs alliances stratégiques. Long terme, cela pourrait accélérer une course aux armements en Asie, si la Chine ou la Corée du Nord perçoivent cette décision comme une faiblesse. Les États-Unis pourraient y voir une trahison, tandis que le Japon cherche à préserver son rôle de médiateur.",
+        "analyse_en": "Japan, a long-standing U.S. ally, has maintained a strict non-nuclear stance since World War II, despite American pressure for greater flexibility. This move reflects a desire to avoid escalating tensions with China and Iran, who might interpret it as a provocation. Root causes include fear of regional conflict and Japan’s economic dependence on Asian stability. Short-term, it strengthens regional partner confidence but weakens U.S. commitment credibility. Medium-term, it may prompt other countries to reassess strategic alliances. Long-term, it could accelerate an arms race in Asia if China or North Korea perceive this as weakness. The U.S. may view it as betrayal, while Japan seeks to preserve its mediator role.",
+        "analyse_zh": "日本作为美国长期盟友，自二战以来一直坚持严格的非核政策，尽管美国施压要求灵活性。此举反映出避免与中国和伊朗升级紧张关系的意图，后两者可能将其视为挑衅。深层原因包括对地区冲突的恐惧和日本对亚洲稳定的经济依赖。短期内，这增强了地区伙伴的信心，但削弱了美国承诺的可信度。中期内，可能促使其他国家重新评估战略同盟。长期来看，这可能加速亚洲军备竞赛，如果中国或朝鲜将此视为软弱。美国可能认为这是背叛，而日本试图维护其调解者角色。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
+        "image": "https://live-production.wcms.abc-cdn.net.au/f434f600abcccb6ed3cc83dba9f275d3?impolicy=wcms_crop_resize&cropH=2202&cropW=3914&xPos=0&yPos=206&width=862&height=485",
+        "date": "2026-12-17",
+        "pays": "iran",
+        "badges": [
+          {
+            "label": "▼ Marché des assurances maritimes",
+            "hausse": false
+          },
+          {
+            "label": "▼ Bourse de Tokyo (Nikkei 225)",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des assurances maritimes",
+            "secteur_en": "Maritime insurance market",
+            "secteur_zh": "海运保险市场",
+            "effet_fr": "Les assureurs maritimes pourraient réduire leurs primes pour les navires américains en raison d’une baisse des risques perçus liés aux visites portuaires.",
+            "effet_en": "Maritime insurers may lower premiums for U.S. ships due to reduced perceived risks from port visits.",
+            "effet_zh": "海运保险商可能因美国舰船停靠港口风险降低而降低保费。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Bourse de Tokyo (Nikkei 225)",
+            "secteur_en": "Tokyo Stock Exchange (Nikkei 225)",
+            "secteur_zh": "东京证券交易所（日经225指数）",
+            "effet_fr": "Les investisseurs pourraient réévaluer les actifs japonais liés à la défense, entraînant une volatilité accrue sur le Nikkei.",
+            "effet_en": "Investors may reassess Japan’s defense-related assets, leading to increased volatility in the Nikkei.",
+            "effet_zh": "投资者可能重新评估日本防务相关资产，导致日经指数波动加大。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-18T19:30:52.680774"
+      },
+      {
         "id": "iran_336962",
         "titre": "Premier soldat américain démissionne pour objection de conscience",
         "titre_en": "First US soldier resigns for conscientious objection",
@@ -6070,187 +6129,68 @@
           }
         ],
         "created_at": "2026-11-21T16:05:38.788500"
-      },
-      {
-        "id": "iran_347031",
-        "titre": "Chrétiens accélèrent traduction de la Bible avant changement politique iranien",
-        "titre_en": "Christians rush to translate Scripture before Iran’s political shift",
-        "titre_zh": "基督徒加速翻译圣经以应对伊朗政治变局",
-        "titre_ru": "Христиане спешат перевести Библию до изменения политической ситуации в Иране",
-        "titre_fa": "مسیحیان برای ترجمه کتاب مقدس قبل از تغییر آینده سیاسی ایران به سرعت پیش می‌روند",
-        "titre_ar": "المسيحيون يسرعون في ترجمة الكتاب المقدس قبل تغيير مستقبل سياسي إيران",
-        "titre_original": "Why Christians are racing to translate Scripture before Iran’s political future changes",
-        "resume": "Des groupes chrétiens utilisent l’IA pour traduire la Bible en langues ethniques iraniennes, afin de préparer les communautés avant d’éventuels changements politiques. Cette initiative vise à renforcer l’évangélisation dans un contexte de répression croissante. Les traducteurs soulignent l’urgence de diffuser le message avant que les restrictions ne s’intensifient.",
-        "resume_en": "Christian groups use AI to translate the Bible into Iranian ethnic languages, preparing communities ahead of potential political shifts. This initiative aims to strengthen evangelization amid rising repression. Translators emphasize the urgency of spreading the message before restrictions tighten further.",
-        "resume_zh": "基督教团体利用人工智能将圣经翻译成伊朗少数民族语言，以应对可能的政治变局。这一倡议旨在加强在日益严厉压制下的传教工作。翻译者强调在限制进一步加剧前传播信息的紧迫性。",
-        "resume_ru": "Использование искусственного интеллекта ускоряет перевод Библии на языки этнических групп Ирана, снижая риски для переводчиков и стоимость проекта. Это важно, так как политическая ситуация в стране может измениться, и доступ к религиозным текстам может быть ограничен. Скорость перевода критически важна, поскольку христиане стремятся подготовиться к возможным переменам. Технологии позволяют сделать процесс более безопасным и доступным для широкой аудитории.",
-        "resume_fa": "استفاده از هوش مصنوعی سرعت ترجمه کتاب مقدس به زبان‌های گروه‌های قومی ایران را افزایش داده و خطر و هزینه این پروژه را کاهش می‌دهد. این مهم است، زیرا وضعیت سیاسی کشور ممکن است تغییر کند و دسترسی به متون مذهبی محدود شود. سرعت ترجمه بسیار مهم است، زیرا مسیحیان سعی در آماده‌سازی برای تغییرات احتمالی دارند. فناوری‌ها این فرآیند را امن‌تر و قابل دسترسی برای مخاطبان گسترده‌تر می‌کند.",
-        "resume_ar": "استخدام الذكاء الاصطناعي يسرع من ترجمة الكتاب المقدس إلى لغات مجموعات عرقية إيران، ويقلل من المخاطر والتكلفة للمشروع. هذا مهم لأن الوضع السياسي في البلاد قد يتغير، وقد يتم تقليل الوصول إلى النصوص الدينية. السرعة في الترجمة أمر حاسم، حيث يسعى المسيحيين إلى التحضير للتغيرات المحتملة. تسمح التكنولوجيا بتحويل هذا العملية إلى أكثر أمانًا ووصولًا إلى جمهور واسع.",
-        "analyse_detaillee": "Cette initiative s’inscrit dans une stratégie de résistance culturelle face à l’islamisation croissante imposée par le régime iranien. Les minorités ethniques, comme les Kurdes ou les Arabes, sont particulièrement ciblées par la répression, ce qui rend leur accès à l’éducation et à la liberté religieuse de plus en plus difficile. À court terme, cela pourrait renforcer les réseaux clandestins de diffusion religieuse et accélérer l’exil des chrétiens. À moyen terme, cela pourrait attiser les tensions communautaires et pousser le gouvernement à durcir encore ses politiques de contrôle. Long terme, cela pourrait contribuer à une fragmentation sociale accrue, avec un risque de conflits ethniques ou religieux. Les acteurs clés incluent les minorités chrétiennes, qui voient cela comme une survie culturelle, et le gouvernement iranien, qui pourrait y répondre par des arrestations ou des restrictions supplémentaires sur les technologies numériques.",
-        "analyse_en": "This initiative reflects a cultural resistance strategy against Iran’s increasing Islamization imposed by the regime. Ethnic minorities, such as Kurds or Arabs, face heightened repression, making access to education and religious freedom increasingly difficult. Short-term, this may strengthen clandestine religious networks and accelerate Christian exile. Medium-term, it could fuel community tensions and push the government to tighten control policies further. Long-term, it may contribute to greater social fragmentation, with risks of ethnic or religious conflicts. Key actors include Christian minorities, who see this as cultural survival, and the Iranian government, which may respond with arrests or additional digital technology restrictions.",
-        "analyse_zh": "这一倡议反映了对伊朗日益强化的伊斯兰化政策的文化抵抗策略。库尔德人或阿拉伯人等少数民族面临日益严厉的镇压，使他们获得教育和宗教自由变得越来越困难。短期内，这可能加强地下宗教网络并加速基督徒的流亡。中期内，这可能加剧社区紧张局势，并促使政府进一步加强控制政策。长期来看，这可能加剧社会分裂，并带来民族或宗教冲突的风险。关键利益方包括基督教少数民族，视此为文化生存手段，以及伊朗政府，可能通过逮捕或进一步限制数字技术回应。",
-        "analyse_ru": "Использование ИИ в переводе религиозных текстов — это инновационный подход, который позволяет обойти цензуру и ограничения, характерные для Ирана. Это особенно актуально в условиях политической нестабильности, когда доступ к информации может быть ограничен. Такие проекты также способствуют сохранению культурного наследия и религиозной свободы для меньшинств. Однако, важно учитывать, что даже с помощью технологий переводчики могут оставаться под риском преследования. В перспективе, это может стать примером для других стран с ограниченными свободами. Важно, чтобы такие инициативы не прекращались и продолжали поддерживаться международным сообществом.",
-        "analyse_fa": "استفاده از هوش مصنوعی در ترجمه متون مذهبی یک رویکرد نوآورانه است که به ترجمه بدون محدودیت‌های سانسور و محدودیت‌هایی که در ایران وجود دارد، کمک می‌کند. این موضوع در شرایط ناپایداری سیاسی بسیار مهم است، زمانی که دسترسی به اطلاعات ممکن است محدود شود. چنین پروژه‌هایی همچنین به حفظ میراث فرهنگی و آزادی مذهبی برای اقلیت‌ها کمک می‌کنند. با این حال، باید در نظر داشت که حتی با استفاده از فناوری، ترجمه‌کنندگان همچنان در معرض خطر تعقیب قرار دارند. در آینده، این می‌تواند یک نمونه برای کشورهای دیگر با آزادی‌های محدود شود. مهم است که چنین اقداماتی ادامه یابند و توسط جامعه بین‌المللی حمایت شوند.",
-        "analyse_ar": "استخدام الذكاء الاصطناعي في ترجمة النصوص الدينية هو نهج مبتكر يسمح بتجاوز الرقابة والقيود التي تتميز بها إيران. هذا مهم بشكل خاص في ظل عدم الاستقرار السياسي، حيث قد يتم تقليل الوصول إلى المعلومات. مثل هذه المشاريع تساعد أيضًا في الحفاظ على التراث الثقافي والحرية الدينية للأقليات. ومع ذلك، يجب أن يؤخذ في الاعتبار أن حتى مع استخدام التكنولوجيا، قد يظل المترجمون معرضين لخطر الاضطهاد. في المستقبل، قد يصبح هذا مثالاً للدول الأخرى ذات الحريات المحدودة. من المهم أن تستمر هذه المبادرات وتظل مدعومة من قبل المجتمع الدولي.",
-        "categorie": "Société & Religion",
-        "source": "Freerepublic.com",
-        "url": "https://freerepublic.com/focus/f-religion/4403529/posts",
-        "image": "https://images.unsplash.com/photo-1527576539890-dfa815648363?w=800&q=80",
-        "date": "2026-11-18",
-        "pays": "iran",
-        "badges": [
-          {
-            "label": "▲ Technologies éducatives et logiciels de traduction (IA)",
-            "hausse": true
-          },
-          {
-            "label": "▼ Médias alternatifs et réseaux sociaux (Télégram, VPN)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Technologies éducatives et logiciels de traduction (IA)",
-            "secteur_en": "Educational technologies and translation software (AI)",
-            "secteur_zh": "教育技术和翻译软件（人工智能）",
-            "effet_fr": "L’utilisation de l’IA accélère la diffusion des textes religieux, mais expose aussi les traducteurs à des risques de surveillance et de censure par les autorités iraniennes.",
-            "effet_en": "AI usage speeds up religious text dissemination but also exposes translators to surveillance and censorship risks by Iranian authorities.",
-            "effet_zh": "人工智能使用加速了宗教文本的传播，但也使翻译人员面临伊朗当局监控和审查的风险。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Médias alternatifs et réseaux sociaux (Télégram, VPN)",
-            "secteur_en": "Alternative media and social networks (Telegram, VPN)",
-            "secteur_zh": "替代媒体和社交网络（Telegram、VPN）",
-            "effet_fr": "Ces plateformes permettent de contourner la censure, mais augmentent aussi la vulnérabilité aux cyberattaques et aux pressions gouvernementales.",
-            "effet_en": "These platforms enable bypassing censorship but also increase vulnerability to cyberattacks and government pressures.",
-            "effet_zh": "这些平台可绕过审查，但也增加了遭受网络攻击和政府压力的风险。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-11-19T19:59:24.860639"
       }
     ]
   },
   "politique": [
     {
-      "id": "pol_enfants_383357",
-      "titre": "Crimes sexuels sur mineurs : imprescriptibilité adoptée",
-      "titre_en": "Sexual crimes on minors: statute of limitations abolished",
-      "titre_zh": "儿童性侵犯罪：废除时效制度通过",
-      "titre_ru": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
-      "titre_fa": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
-      "titre_ar": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
-      "titre_original": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
-      "resume": "Le Parlement français a définitivement adopté l’imprescriptibilité des crimes sexuels commis sur des mineurs, après des négociations entre députés et sénateurs. Cette mesure, validée en lecture finale au Sénat, met fin à un débat de plusieurs années sur la justice pour les victimes. Elle s’inscrit dans une volonté croissante de protéger les plus vulnérables et de lutter contre l’impunité.",
-      "resume_en": "France’s Parliament has definitively passed the non-statutory limitation for sexual crimes against minors after negotiations between deputies and senators. The measure, approved in final reading by the Senate, ends years of debate over justice for victims. It reflects a growing commitment to protecting the most vulnerable and combating impunity.",
-      "resume_zh": "法国议会最终通过了针对儿童性侵犯罪的无时效规定，经过国民议会和参议院的多轮协商。这一措施结束了多年来关于受害者司法保护的争议，体现了对弱势群体的保护和打击逃避制裁的决心。",
+      "id": "pol_env_971830",
+      "titre": "UE rejette recours anti-glyphosate",
+      "titre_en": "EU dismisses glyphosate lawsuit",
+      "titre_zh": "欧盟驳回除草剂诉讼",
+      "titre_ru": "Glyphosate : le Tribunal de l'UE rejette le recours de plusieurs associations françaises",
+      "titre_fa": "Glyphosate : le Tribunal de l'UE rejette le recours de plusieurs associations françaises",
+      "titre_ar": "Glyphosate : le Tribunal de l'UE rejette le recours de plusieurs associations françaises",
+      "titre_original": "Glyphosate : le Tribunal de l'UE rejette le recours de plusieurs associations françaises",
+      "resume": "Le Tribunal de l’Union européenne a rejeté le 16 décembre 2026 le recours de plusieurs associations françaises, dont le Collectif des maires anti-pesticides et le Criigen, contre l’autorisation du glyphosate. Cette décision met fin à des années de contentieux juridique autour de la sécurité de cet herbicide controversé. Les plaignants dénonçaient un manque de transparence et des risques sanitaires non évalués correctement.",
+      "resume_en": "The EU Court of Justice dismissed on December 16, 2026, the appeal by French associations, including the Anti-Pesticide Mayors Collective and Criigen, against glyphosate’s authorization. This ends years of legal disputes over the safety of this controversial herbicide. Plaintiffs had accused authorities of insufficient transparency and underassessed health risks.",
+      "resume_zh": "欧盟法院于2026年12月16日驳回了法国多个环保组织（如反农药市长联盟和独立研究委员会）对除草剂“草甘膦”许可的上诉。此举终结了长达数年的法律争端，涉及该化学品的安全性质疑。原告指控当局缺乏透明度且未充分评估健康风险。",
       "resume_ru": "",
       "resume_fa": "",
       "resume_ar": "",
-      "analyse_detaillee": "Cette adoption s’inscrit dans un contexte historique marqué par des scandales médiatiques (comme l’affaire Outreau ou les révélations sur les réseaux pédocriminels) qui ont sensibilisé l’opinion publique. Les enjeux principaux concernent la justice rétrospective pour les victimes, souvent âgées aujourd’hui, et la prévention des récidives via une dissuasion renforcée. Les causes profondes incluent un système judiciaire perçu comme trop lent et une méfiance envers les institutions, aggravée par des affaires non résolues. À court terme, cette loi pourrait saturer les tribunaux et retarder d’autres dossiers, tandis qu’à moyen terme, elle pourrait améliorer la confiance dans la justice. À long terme, son efficacité dépendra de l’allocation de ressources pour les enquêtes et la prise en charge des victimes. Les associations de défense des mineurs y voient une avancée majeure, tandis que certains juristes craignent des dérives procédurales.",
-      "analyse_en": "This adoption follows a historical context marked by media scandals (such as the Outreau case or revelations of pedophile networks) that raised public awareness. The main stakes involve retrospective justice for victims, now often adults, and preventing recidivism through stronger deterrence. Root causes include a judicial system perceived as too slow and public distrust in institutions, worsened by unresolved cases. Short-term, this law may overwhelm courts and delay other cases, while medium-term it could improve trust in justice. Long-term success depends on resources allocated for investigations and victim support. Child protection associations see it as a major step forward, while some legal experts fear procedural abuses.",
-      "analyse_zh": "此举背景下，法国近年曝光的多起性侵案件（如奥特勒事件或儿童色情网络案）引发了公众关注，推动了立法进程。主要影响在于为已长大的受害者提供司法追责机会，并通过加强威慑力防止犯罪重复发生。深层原因包括司法程序被认为效率低下，以及公众对机构信任度下降，特别是未解决的案件增强了这种不信任。短期内，法院可能面临案件积压，影响其他审判进度；中期内，可能提升公众对司法体系的信心。长期效果取决于对调查和受害者援助的资源投入。儿童保护组织认为这是重大进步，但部分法律专家担忧可能引发程序性滥权问题。",
+      "analyse_detaillee": "Le glyphosate, autorisé depuis les années 1970, incarne un symbole des tensions entre innovation agricole et santé publique en Europe. Son renouvellement en 2023 par la Commission européenne avait déjà suscité des polémiques, malgré des études épidémiologiques controversées comme celles du CIRC classant-le comme « probablement cancérigène ». Les associations françaises, portées par une mobilisation locale (comme les « communes sans pesticides »), ont exploité des failles juridiques pour contester les évaluations de l’EFSA. Le rejet du Tribunal reflète une tendance à la stabilité réglementaire, malgré la pression des lobbies agrochimiques et des écologistes. À court terme, les agriculteurs français pourraient voir leurs coûts de production baisser, tandis que les alternatives biologiques restent marginales. À moyen terme, l’UE pourrait renforcer les contrôles indépendants, comme le suggère la directive REACH. Long terme, la décision pourrait accélérer une transition vers des pratiques agricoles durables, poussée par l’opinion publique et les réglementations climatiques. Les États membres divisés (comme la France vs Allemagne) joueront un rôle clé dans l’évolution future.",
+      "analyse_en": "Glyphosate, authorized since the 1970s, embodies the tension between agricultural innovation and public health in Europe. Its 2023 renewal by the EU Commission sparked controversy despite disputed epidemiological studies, including the IARC’s classification as ‘probably carcinogenic.’ French associations, backed by local movements like ‘pesticide-free municipalities,’ exploited legal loopholes to challenge EFSA evaluations. The Court’s dismissal highlights a trend toward regulatory stability, despite lobbying pressures from agrochemical firms and environmentalists. Short-term, French farmers may see reduced production costs, while organic alternatives remain niche. Medium-term, the EU could tighten independent oversight, as suggested by REACH directives. Long-term, the decision may accelerate a shift toward sustainable farming, driven by public opinion and climate regulations. Divided member states (France vs Germany) will be pivotal in future developments.",
+      "analyse_zh": "草甘膦自上世纪70年代以来被批准使用，成为欧洲农业创新与公共卫生冲突的象征。2023年欧盟委员会重新批准其使用后，引发争议，尽管国际癌症研究机构（IARC）将其列为“可能致癌”，但相关流行病学研究存在争议。法国环保组织依托地方运动（如“无农药市镇联盟”）利用法律漏洞质疑欧盟食品安全局（EFSA）的评估。法院驳回上诉反映了欧盟在监管稳定性上的倾向，尽管农化行业和生态组织施压。短期内，法国农民可能降低生产成本，但生物替代品仍处于边缘地位。中期内，欧盟可能加强独立监管，如《化学品注册、评估、许可和限制法规》（REACH）所建议。长期来看，此决定可能加速向可持续农业转型，由公众舆论和气候法规推动。分裂的成员国（如法国与德国）将在未来发展中扮演关键角色。",
       "analyse_ru": "",
       "analyse_fa": "",
       "analyse_ar": "",
-      "categorie": "Droit et société",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs-definitivement-adoptee-par-le-parlement_8333508.html",
-      "image": "https://www.franceinfo.fr/pictures/Q9gXS6VXV6YGWnWW1Tagj377M2Q/1200x675/2026/12/17/6b23ce86af812644228116.jpg",
-      "date": "2026-12-17",
-      "pays": "pol_enfants",
-      "badges": [
-        {
-          "label": "▲ Assurances responsabilité civile (RC)",
-          "hausse": true
-        },
-        {
-          "label": "▲ Fonds de garantie des victimes",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurances responsabilité civile (RC)",
-          "secteur_en": "Civil liability insurance sector",
-          "secteur_zh": "",
-          "effet_fr": "Les assureurs devront désormais couvrir des risques rétroactifs pour les crimes sexuels sur mineurs, augmentant leurs coûts de provisionnement et leurs primes.",
-          "effet_en": "Insurers must now cover retrospective risks for sexual crimes against minors, increasing their provisioning costs and premiums.",
-          "effet_zh": "保险公司将面临追溯性责任理赔风险，导致准备金成本和保费上升。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds de garantie des victimes",
-          "secteur_en": "Victims' compensation fund",
-          "secteur_zh": "",
-          "effet_fr": "Les fonds publics dédiés aux victimes pourraient voir leur budget sous pression en raison de l’augmentation des demandes liées à ces crimes imprescriptibles.",
-          "effet_en": "Public funds allocated to victims may face budgetary pressure due to increased claims from these non-statutory crimes.",
-          "effet_zh": "专门用于受害者赔偿的公共基金可能因案件增加而面临预算压力。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-18T14:44:20.712183",
-      "sous_categorie": "enfants"
-    },
-    {
-      "id": "pol_env_70060",
-      "titre": "Savoie : 2M€ pour traiter polluants éternels",
-      "titre_en": "Savoie invests €2M to treat ‘forever pollutants’",
-      "titre_zh": "萨瓦省投资200万欧元治理‘永久污染物’",
-      "titre_ru": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_fa": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_ar": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_original": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "resume": "La métropole du Grand Chambéry alloue 2 millions d’euros pour traiter les PFAS, des substances chimiques persistantes détectées à deux reprises en 2024 dans un puits alimentant 140 000 habitants. Ces ‘polluants éternels’ posent un risque sanitaire majeur, notamment pour les populations vulnérables. L’investissement vise à moderniser les infrastructures de traitement de l’eau potable.",
-      "resume_en": "The Grand Chambéry metropolitan area allocates €2 million to treat PFAS, persistent chemicals detected twice in 2024 in a well supplying 140,000 people. These ‘forever pollutants’ pose a major health risk, particularly for vulnerable populations. The investment aims to modernize drinking water treatment infrastructure.",
-      "resume_zh": "萨瓦省大尚贝里都会区投资200万欧元治理PFAS（永久性污染物），这些化学物质在2024年两次被检测出，污染一口为14万人供水的井。这些‘永久污染物’对健康构成严重威胁，特别是脆弱人群。投资旨在升级饮用水处理设施。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Les PFAS, surnommés ‘polluants éternels’ en raison de leur persistance dans l’environnement, sont liés à des risques cancérigènes et endocriniens, comme le montrent des études récentes. Leur présence dans l’eau potable soulève des questions sur la régulation insuffisante des industries polluantes, notamment les sites industriels historiques. Les conséquences à court terme incluent des coûts immédiats pour les collectivités et une perte de confiance des citoyens dans la qualité de l’eau. À moyen terme, cette crise pourrait accélérer les normes européennes sur les limites de ces substances. Long-termement, une transition vers des technologies de dépollution innovantes (comme l’oxydation avancée) sera nécessaire. Les acteurs locaux, comme la métropole, sont sous pression pour agir, tandis que les industriels pourraient être tenus responsables en cas de non-respect des normes.",
-      "analyse_en": "PFAS, nicknamed ‘forever pollutants’ due to their persistence in the environment, are linked to carcinogenic and endocrine risks, as recent studies show. Their presence in drinking water raises questions about insufficient regulation of polluting industries, particularly historical industrial sites. Short-term consequences include immediate costs for local authorities and a loss of public trust in water quality. Medium-term, this crisis could accelerate European standards on PFAS limits. Long-term, a shift toward innovative pollution treatment technologies (such as advanced oxidation) will be necessary. Local actors, like the metropolitan area, are under pressure to act, while industries may be held liable for non-compliance.",
-      "analyse_zh": "PFAS因其在环境中长期存在而被称为‘永久污染物’，与多项癌症和内分泌系统风险相关，近期研究进一步确认。其在饮用水中的检出引发对工业污染监管不足的质疑，特别是历史工业遗址。短期内，当地政府将面临直接成本压力，公众对水质的信任度下降。中期内，此次危机可能加速欧洲对PFAS限值标准的修订。长期来看，需要转向先进的污染处理技术（如高级氧化法）。当地政府面临行动压力，而工业企业可能因违规而承担法律责任。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement et santé publique",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/economie/2026/12/17/on-recherche-les-secteurs-contamines-pour-les-cartographier-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable",
-      "image": "https://cdn-s-www.ledauphine.com/images/6C730FC9-5BD5-4180-BA0B-9E585075D28F/MF_contenu/comment-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable-1797438470.jpg",
+      "categorie": "Environnement",
+      "source": "Actu-environnement.com",
+      "url": "https://www.actu-environnement.com/ae/news/glyphosate-tribunal-ue-recours-rejet-48943.php4",
+      "image": "https://www.actu-environnement.com/images/illustrations/breve/48943_reseaux_sociaux.jpg",
       "date": "2026-12-17",
       "pays": "pol_env",
       "badges": [
         {
-          "label": "▲ Assurances responsabilité environnementale",
+          "label": "▲ Agrochimie (syndicats agricoles et entreprises comme Bayer)",
           "hausse": true
         },
         {
-          "label": "▲ Technologies de dépollution (startups et PME)",
-          "hausse": true
+          "label": "▼ Assurances agricoles (coûts sanitaires et litiges)",
+          "hausse": false
         }
       ],
       "impact_marches": [
         {
-          "secteur_fr": "Assurances responsabilité environnementale",
-          "secteur_en": "Environmental liability insurance",
-          "secteur_zh": "",
-          "effet_fr": "Les assureurs pourraient voir leurs primes augmenter en raison de l’extension des risques couverts par les normes environnementales renforcées, notamment pour les industries historiques.",
-          "effet_en": "Insurers may face higher premiums due to expanded coverage under stricter environmental regulations, particularly for historical industries.",
-          "effet_zh": "保险公司可能因扩大环保责任覆盖范围而提高保费，特别是针对历史工业企业。",
+          "secteur_fr": "Agrochimie (syndicats agricoles et entreprises comme Bayer)",
+          "secteur_en": "Agrochemicals (farmers' unions and firms like Bayer)",
+          "secteur_zh": "农化行业（农民联合会和拜耳等企业）",
+          "effet_fr": "Les acteurs de l’agrochimie voient leur position renforcée, avec une stabilité juridique favorisant les ventes de glyphosate et de produits associés.",
+          "effet_en": "Agrochemical stakeholders gain legal certainty, boosting glyphosate and related product sales with reduced regulatory uncertainty.",
+          "effet_zh": "农化行业受益于法律稳定性，有利于草甘膦及相关产品的销售和市场确定性。",
           "hausse": true
         },
         {
-          "secteur_fr": "Technologies de dépollution (startups et PME)",
-          "secteur_en": "Pollution treatment technologies (startups and SMEs)",
-          "secteur_zh": "",
-          "effet_fr": "Les acteurs innovants dans la dépollution pourraient bénéficier d’un marché en croissance, mais devront faire face à des défis techniques et financiers pour déployer des solutions à grande échelle.",
-          "effet_en": "Innovative players in pollution treatment could benefit from a growing market, but will face technical and financial challenges to deploy large-scale solutions.",
-          "effet_zh": "创新型污染治理企业可能迎来市场增长机遇，但需要克服技术和资金障碍，实现大规模部署。",
-          "hausse": true
+          "secteur_fr": "Assurances agricoles (coûts sanitaires et litiges)",
+          "secteur_en": "Agricultural insurance (healthcare and litigation costs)",
+          "secteur_zh": "农业保险（医疗和诉讼成本）",
+          "effet_fr": "Les assureurs pourraient réduire leurs primes pour les cultures traitées au glyphosate, mais risquent des réclamations futures en cas de nouveaux scandales sanitaires.",
+          "effet_en": "Insurers may lower premiums for glyphosate-treated crops but face potential future claims if new health scandals emerge.",
+          "effet_zh": "保险公司可能降低使用草甘膦作物的保费，但面临未来健康丑闻带来的索赔风险。",
+          "hausse": false
         }
       ],
-      "created_at": "2026-12-18T14:44:20.712203",
+      "created_at": "2026-12-18T19:31:39.968250",
       "sous_categorie": "environnement"
     },
     {
@@ -6614,6 +6554,66 @@
       "sous_categorie": "femmes"
     },
     {
+      "id": "pol_enfants_383357",
+      "titre": "Crimes sexuels sur mineurs : imprescriptibilité adoptée",
+      "titre_en": "Sexual crimes on minors: statute of limitations abolished",
+      "titre_zh": "儿童性侵犯罪：废除时效制度通过",
+      "titre_ru": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
+      "titre_fa": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
+      "titre_ar": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
+      "titre_original": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
+      "resume": "Le Parlement français a définitivement adopté l’imprescriptibilité des crimes sexuels commis sur des mineurs, après des négociations entre députés et sénateurs. Cette mesure, validée en lecture finale au Sénat, met fin à un débat de plusieurs années sur la justice pour les victimes. Elle s’inscrit dans une volonté croissante de protéger les plus vulnérables et de lutter contre l’impunité.",
+      "resume_en": "France’s Parliament has definitively passed the non-statutory limitation for sexual crimes against minors after negotiations between deputies and senators. The measure, approved in final reading by the Senate, ends years of debate over justice for victims. It reflects a growing commitment to protecting the most vulnerable and combating impunity.",
+      "resume_zh": "法国议会最终通过了针对儿童性侵犯罪的无时效规定，经过国民议会和参议院的多轮协商。这一措施结束了多年来关于受害者司法保护的争议，体现了对弱势群体的保护和打击逃避制裁的决心。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Cette adoption s’inscrit dans un contexte historique marqué par des scandales médiatiques (comme l’affaire Outreau ou les révélations sur les réseaux pédocriminels) qui ont sensibilisé l’opinion publique. Les enjeux principaux concernent la justice rétrospective pour les victimes, souvent âgées aujourd’hui, et la prévention des récidives via une dissuasion renforcée. Les causes profondes incluent un système judiciaire perçu comme trop lent et une méfiance envers les institutions, aggravée par des affaires non résolues. À court terme, cette loi pourrait saturer les tribunaux et retarder d’autres dossiers, tandis qu’à moyen terme, elle pourrait améliorer la confiance dans la justice. À long terme, son efficacité dépendra de l’allocation de ressources pour les enquêtes et la prise en charge des victimes. Les associations de défense des mineurs y voient une avancée majeure, tandis que certains juristes craignent des dérives procédurales.",
+      "analyse_en": "This adoption follows a historical context marked by media scandals (such as the Outreau case or revelations of pedophile networks) that raised public awareness. The main stakes involve retrospective justice for victims, now often adults, and preventing recidivism through stronger deterrence. Root causes include a judicial system perceived as too slow and public distrust in institutions, worsened by unresolved cases. Short-term, this law may overwhelm courts and delay other cases, while medium-term it could improve trust in justice. Long-term success depends on resources allocated for investigations and victim support. Child protection associations see it as a major step forward, while some legal experts fear procedural abuses.",
+      "analyse_zh": "此举背景下，法国近年曝光的多起性侵案件（如奥特勒事件或儿童色情网络案）引发了公众关注，推动了立法进程。主要影响在于为已长大的受害者提供司法追责机会，并通过加强威慑力防止犯罪重复发生。深层原因包括司法程序被认为效率低下，以及公众对机构信任度下降，特别是未解决的案件增强了这种不信任。短期内，法院可能面临案件积压，影响其他审判进度；中期内，可能提升公众对司法体系的信心。长期效果取决于对调查和受害者援助的资源投入。儿童保护组织认为这是重大进步，但部分法律专家担忧可能引发程序性滥权问题。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Droit et société",
+      "source": "Franceinfo.fr",
+      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs-definitivement-adoptee-par-le-parlement_8333508.html",
+      "image": "https://www.franceinfo.fr/pictures/Q9gXS6VXV6YGWnWW1Tagj377M2Q/1200x675/2026/12/17/6b23ce86af812644228116.jpg",
+      "date": "2026-12-17",
+      "pays": "pol_enfants",
+      "badges": [
+        {
+          "label": "▲ Assurances responsabilité civile (RC)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Fonds de garantie des victimes",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurances responsabilité civile (RC)",
+          "secteur_en": "Civil liability insurance sector",
+          "secteur_zh": "",
+          "effet_fr": "Les assureurs devront désormais couvrir des risques rétroactifs pour les crimes sexuels sur mineurs, augmentant leurs coûts de provisionnement et leurs primes.",
+          "effet_en": "Insurers must now cover retrospective risks for sexual crimes against minors, increasing their provisioning costs and premiums.",
+          "effet_zh": "保险公司将面临追溯性责任理赔风险，导致准备金成本和保费上升。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Fonds de garantie des victimes",
+          "secteur_en": "Victims' compensation fund",
+          "secteur_zh": "",
+          "effet_fr": "Les fonds publics dédiés aux victimes pourraient voir leur budget sous pression en raison de l’augmentation des demandes liées à ces crimes imprescriptibles.",
+          "effet_en": "Public funds allocated to victims may face budgetary pressure due to increased claims from these non-statutory crimes.",
+          "effet_zh": "专门用于受害者赔偿的公共基金可能因案件增加而面临预算压力。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-18T14:44:20.712183",
+      "sous_categorie": "enfants"
+    },
+    {
       "id": "pol_enfants_874868",
       "titre": "ASE en grève : crise des places d’accueil",
       "titre_en": "ASE strike: childcare shelter crisis",
@@ -6914,6 +6914,66 @@
       "sous_categorie": "enfants"
     },
     {
+      "id": "pol_env_70060",
+      "titre": "Savoie : 2M€ pour traiter polluants éternels",
+      "titre_en": "Savoie invests €2M to treat ‘forever pollutants’",
+      "titre_zh": "萨瓦省投资200万欧元治理‘永久污染物’",
+      "titre_ru": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
+      "titre_fa": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
+      "titre_ar": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
+      "titre_original": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
+      "resume": "La métropole du Grand Chambéry alloue 2 millions d’euros pour traiter les PFAS, des substances chimiques persistantes détectées à deux reprises en 2024 dans un puits alimentant 140 000 habitants. Ces ‘polluants éternels’ posent un risque sanitaire majeur, notamment pour les populations vulnérables. L’investissement vise à moderniser les infrastructures de traitement de l’eau potable.",
+      "resume_en": "The Grand Chambéry metropolitan area allocates €2 million to treat PFAS, persistent chemicals detected twice in 2024 in a well supplying 140,000 people. These ‘forever pollutants’ pose a major health risk, particularly for vulnerable populations. The investment aims to modernize drinking water treatment infrastructure.",
+      "resume_zh": "萨瓦省大尚贝里都会区投资200万欧元治理PFAS（永久性污染物），这些化学物质在2024年两次被检测出，污染一口为14万人供水的井。这些‘永久污染物’对健康构成严重威胁，特别是脆弱人群。投资旨在升级饮用水处理设施。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les PFAS, surnommés ‘polluants éternels’ en raison de leur persistance dans l’environnement, sont liés à des risques cancérigènes et endocriniens, comme le montrent des études récentes. Leur présence dans l’eau potable soulève des questions sur la régulation insuffisante des industries polluantes, notamment les sites industriels historiques. Les conséquences à court terme incluent des coûts immédiats pour les collectivités et une perte de confiance des citoyens dans la qualité de l’eau. À moyen terme, cette crise pourrait accélérer les normes européennes sur les limites de ces substances. Long-termement, une transition vers des technologies de dépollution innovantes (comme l’oxydation avancée) sera nécessaire. Les acteurs locaux, comme la métropole, sont sous pression pour agir, tandis que les industriels pourraient être tenus responsables en cas de non-respect des normes.",
+      "analyse_en": "PFAS, nicknamed ‘forever pollutants’ due to their persistence in the environment, are linked to carcinogenic and endocrine risks, as recent studies show. Their presence in drinking water raises questions about insufficient regulation of polluting industries, particularly historical industrial sites. Short-term consequences include immediate costs for local authorities and a loss of public trust in water quality. Medium-term, this crisis could accelerate European standards on PFAS limits. Long-term, a shift toward innovative pollution treatment technologies (such as advanced oxidation) will be necessary. Local actors, like the metropolitan area, are under pressure to act, while industries may be held liable for non-compliance.",
+      "analyse_zh": "PFAS因其在环境中长期存在而被称为‘永久污染物’，与多项癌症和内分泌系统风险相关，近期研究进一步确认。其在饮用水中的检出引发对工业污染监管不足的质疑，特别是历史工业遗址。短期内，当地政府将面临直接成本压力，公众对水质的信任度下降。中期内，此次危机可能加速欧洲对PFAS限值标准的修订。长期来看，需要转向先进的污染处理技术（如高级氧化法）。当地政府面临行动压力，而工业企业可能因违规而承担法律责任。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement et santé publique",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/economie/2026/12/17/on-recherche-les-secteurs-contamines-pour-les-cartographier-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable",
+      "image": "https://cdn-s-www.ledauphine.com/images/6C730FC9-5BD5-4180-BA0B-9E585075D28F/MF_contenu/comment-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable-1797438470.jpg",
+      "date": "2026-12-17",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurances responsabilité environnementale",
+          "hausse": true
+        },
+        {
+          "label": "▲ Technologies de dépollution (startups et PME)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurances responsabilité environnementale",
+          "secteur_en": "Environmental liability insurance",
+          "secteur_zh": "",
+          "effet_fr": "Les assureurs pourraient voir leurs primes augmenter en raison de l’extension des risques couverts par les normes environnementales renforcées, notamment pour les industries historiques.",
+          "effet_en": "Insurers may face higher premiums due to expanded coverage under stricter environmental regulations, particularly for historical industries.",
+          "effet_zh": "保险公司可能因扩大环保责任覆盖范围而提高保费，特别是针对历史工业企业。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Technologies de dépollution (startups et PME)",
+          "secteur_en": "Pollution treatment technologies (startups and SMEs)",
+          "secteur_zh": "",
+          "effet_fr": "Les acteurs innovants dans la dépollution pourraient bénéficier d’un marché en croissance, mais devront faire face à des défis techniques et financiers pour déployer des solutions à grande échelle.",
+          "effet_en": "Innovative players in pollution treatment could benefit from a growing market, but will face technical and financial challenges to deploy large-scale solutions.",
+          "effet_zh": "创新型污染治理企业可能迎来市场增长机遇，但需要克服技术和资金障碍，实现大规模部署。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-18T14:44:20.712203",
+      "sous_categorie": "environnement"
+    },
+    {
       "id": "pol_env_818905",
       "titre": "Pesticides cachés : l’eau du robinet sous surveillance",
       "titre_en": "Hidden pesticides: tap water under scrutiny",
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-12-17T03:03:02.710990",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_414034",
-      "titre": "Condamnation d’une lanceuse d’alerte pour dénigrement des vins de Bordeaux",
-      "titre_en": "Environmental activist sentenced for defamation of Bordeaux wines",
-      "titre_zh": "环保人士因诋毁波尔多葡萄酒被判有罪",
-      "titre_ru": "« Grotesque », réagit la lanceuse d’alerte anti pesticides condamnée en appel pour avoir critiqué les vins de Bordeaux",
-      "titre_fa": "« Grotesque », réagit la lanceuse d’alerte anti pesticides condamnée en appel pour avoir critiqué les vins de Bordeaux",
-      "titre_ar": "« Grotesque », réagit la lanceuse d’alerte anti pesticides condamnée en appel pour avoir critiqué les vins de Bordeaux",
-      "titre_original": "« Grotesque », réagit la lanceuse d’alerte anti pesticides condamnée en appel pour avoir critiqué les vins de Bordeaux",
-      "resume": "La cour d’appel de Bordeaux a confirmé la condamnation de Valérie Murat, présidente d’Alerte aux toxiques, pour dénigrement des vins de Bordeaux. Elle avait critiqué les pratiques agricoles intensives et les pesticides utilisés dans la région viticole. Cette décision suscite des débats sur la liberté d’expression et la protection des lanceurs d’alerte environnementaux.",
-      "resume_en": "The Bordeaux Court of Appeal upheld the conviction of Valérie Murat, president of Alerte aux toxiques, for defamation of Bordeaux wines. She had criticized intensive agricultural practices and pesticide use in the wine region. This ruling sparks debates on free speech and the protection of environmental whistleblowers.",
-      "resume_zh": "波尔多上诉法院确认了环保人士瓦莱丽·穆拉因诋毁波尔多葡萄酒而被判有罪。她曾批评当地强化农业和农药使用。此判决引发了关于言论自由和环保举报者保护的争议。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Ce jugement s’inscrit dans un contexte historique où les conflits entre défenseurs de l’environnement et industries locales, comme le vignoble bordelais, sont récurrents. Les enjeux principaux tournent autour de la liberté d’expression face à des accusations de dénigrement économique, et de la légitimité des critiques environnementales. Les causes profondes incluent la pression économique des secteurs viticoles et la méfiance envers les lanceurs d’alerte perçus comme nuisibles. À court terme, cette décision pourrait décourager les critiques publiques sur les pratiques industrielles. À moyen terme, elle pourrait renforcer les mécanismes de censure ou de modération des discours critiques. À long terme, elle interroge la capacité des institutions à concilier protection de l’environnement et préservation des intérêts économiques locaux. Les acteurs comme les associations écologistes dénoncent une atteinte à la liberté d’expression, tandis que les professionnels du vin y voient une protection nécessaire contre les attaques infondées.",
-      "analyse_en": "This ruling falls within a historical context where conflicts between environmental defenders and local industries, like Bordeaux’s wine sector, are recurring. The main stakes revolve around free speech versus accusations of economic defamation, and the legitimacy of environmental criticism. Deep-rooted causes include the economic pressure from viticultural sectors and skepticism toward whistleblowers seen as harmful. Short-term, this decision may deter public criticism of industrial practices. Medium-term, it could strengthen censorship mechanisms or self-censorship in critical discourse. Long-term, it questions institutions’ ability to balance environmental protection and local economic interests. Actors like environmental groups denounce an attack on free speech, while wine professionals see it as necessary protection against unfounded attacks.",
-      "analyse_zh": "此判决发生在环保人士与当地产业（如波尔多葡萄酒业）之间长期冲突的背景下。主要矛盾在于言论自由与经济诽谤指控之间的平衡，以及环保批评的合法性。深层原因包括葡萄酒产业的经济压力和对举报者的不信任。短期内，此判决可能会抑制对工业实践的公开批评。中期内，它可能加强对批评言论的审查或自律机制。长期来看，它质疑机构在环保保护与地方经济利益之间的平衡能力。环保组织谴责此举侵犯言论自由，而葡萄酒业者则认为这是必要的保护措施。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Droit et société",
-      "source": "20 Minutes",
-      "url": "https://www.20minutes.fr/justice/4270228-20261215-grotesque-reagit-lanceuse-alerte-anti-pesticides-condamnee-appel-avoir-critique-vins-bordeaux",
-      "image": "https://img.20mn.fr/ltFT0vnMRtuhAnM0vRiLXik/1444x920_valerie-murat-presidente-de-l-association-alerte-aux-toxiques-estime-que-la-cour-d-appel-n-a-pas-pris-la-mesure-de-l-enjeu-societal-represente-par-son-affaire",
-      "date": "2026-12-15",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▼ Secteur viticole et œnologique",
-          "hausse": false
-        },
-        {
-          "label": "▼ Médias et liberté d’expression",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Secteur viticole et œnologique",
-          "secteur_en": "Wine and oenology sector",
-          "secteur_zh": "葡萄酒及酿酒行业",
-          "effet_fr": "Cette condamnation pourrait entraîner une baisse de la confiance des consommateurs envers les vins de Bordeaux perçus comme défendus par des mesures judiciaires répressives.",
-          "effet_en": "This conviction may lead to decreased consumer trust in Bordeaux wines, seen as protected by repressive judicial measures.",
-          "effet_zh": "此判决可能导致消费者对波尔多葡萄酒的信任下降，认为其受到打压性司法措施保护。",
-          "hausse": false
-        },
-        {
-          "secteur_fr": "Médias et liberté d’expression",
-          "secteur_en": "Media and freedom of speech",
-          "secteur_zh": "媒体与言论自由",
-          "effet_fr": "Ce cas pourrait inciter les médias à plus de prudence dans la couverture des sujets environnementaux sensibles, craignant des poursuites similaires.",
-          "effet_en": "This case may encourage media outlets to exercise greater caution in covering sensitive environmental topics, fearing similar lawsuits.",
-          "effet_zh": "此案例可能促使媒体在报道敏感环保话题时更加谨慎，以避免类似诉讼。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-16T22:56:22.936575",
       "sous_categorie": "environnement"
     }
   ]
