@@ -1,7 +1,66 @@
 {
-  "last_updated": "18/12/2026 à 01h14",
+  "last_updated": "18/12/2026 à 07h48",
   "articles": {
     "monde": [
+      {
+        "id": "monde_623094",
+        "titre": "Directeur ICE San Francisco témoigne d'arrestations illégales",
+        "titre_en": "ICE SF director testifies on illegal pre-arrest detentions",
+        "titre_zh": "旧金山ICE主管证实非法先行拘捕",
+        "titre_ru": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
+        "titre_fa": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
+        "titre_ar": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
+        "titre_original": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
+        "resume": "Le directeur de l’ICE à San Francisco a révélé devant un tribunal fédéral que des agents avaient arrêté des personnes avant même l’émission des mandats d’arrêt. Ce témoignage soulève des questions sur les dérives possibles des pratiques policières migratoires. Les autorités locales et fédérales pourraient être contraintes de clarifier ces procédures pour éviter des poursuites judiciaires.",
+        "resume_en": "ICE’s San Francisco director testified in federal court that officers detained individuals before arrest warrants were issued. This revelation raises concerns about potential abuses in immigration enforcement practices. Local and federal authorities may face pressure to clarify procedures to avoid legal repercussions.",
+        "resume_zh": "美国移民执法局旧金山主管在联邦法庭上证实，执法人员在逮捕令发布前就已拘捕了人。此举引发对移民执法程序滥权的质疑。当地和联邦当局可能面临压力，澄清此类行为以避免法律后果。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce scandale s’inscrit dans une série de controverses autour des pratiques de l’ICE, déjà critiquée pour ses méthodes coercitives et son manque de transparence. Les enjeux portent sur la légalité des arrestations et le respect des droits fondamentaux des migrants, notamment dans un contexte de tensions politiques croissantes. Les causes profondes incluent une surcharge des services migratoires et une culture de l’impunité au sein de certaines unités. À court terme, cela pourrait entraîner des enquêtes internes et des sanctions disciplinaires, tandis qu’à moyen terme, des réformes législatives pourraient être envisagées. Long terme, cela pourrait affaiblir la crédibilité de l’ICE et renforcer les mouvements abolitionnistes. Les acteurs clés sont les avocats des détenus, les élus démocrates et les associations de défense des droits humains, qui exigent des comptes.",
+        "analyse_en": "This scandal follows a series of controversies over ICE’s practices, already criticized for coercive methods and lack of transparency. The stakes involve the legality of arrests and respect for migrants' fundamental rights, amid rising political tensions. Root causes include overburdened immigration services and a culture of impunity within certain units. Short-term, this may lead to internal investigations and disciplinary actions, while medium-term reforms could be considered. Long-term, it may undermine ICE’s credibility and strengthen abolitionist movements. Key actors include detained individuals' lawyers, Democratic lawmakers, and human rights groups demanding accountability.",
+        "analyse_zh": "此事件属于美国移民执法局（ICE）一系列争议中的最新一起，该机构因强制手段和缺乏透明度而多次受到批评。核心问题涉及逮捕的合法性以及对移民基本权利的尊重，特别是在政治紧张局势加剧的背景下。深层原因包括移民执法机构超负荷运转和部分执法单位的不问责文化。短期内，这可能导致内部调查和纪律处分，中期可能推动立法改革。长期来看，这可能削弱ICE的公信力，并加强废除移民执法机构的运动。关键利益相关者包括被拘捕者的律师、民主党议员和人权组织，他们要求追究责任。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Abcnews.com",
+        "url": "https://abcnews.com/US/wireStory/ice-san-francisco-director-testifies-officers-detained-people-138989526",
+        "image": "https://i.abcnewsfe.com/a/138429ef-b683-4652-ae12-9711d2250518/wirestory_8bf19c3bc244b75fe4bf946fab4f402e_16x9.jpg?w=1600",
+        "date": "2026-12-17",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▼ Marchés des obligations souveraines américaines",
+            "hausse": false
+          },
+          {
+            "label": "▲ Assurance-crédit et risques politiques",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marchés des obligations souveraines américaines",
+            "secteur_en": "US sovereign bond markets",
+            "secteur_zh": "美国主权债券市场",
+            "effet_fr": "Les révélations sur les dérives de l’ICE pourraient renforcer les craintes d’instabilité politique aux États-Unis, pesant sur la confiance des investisseurs dans les titres publics.",
+            "effet_en": "Disclosures about ICE abuses may heighten fears of US political instability, pressuring investor confidence in sovereign bonds.",
+            "effet_zh": "ICE滥权曝光可能加剧对美国政治不稳定的担忧，影响投资者对主权债券的信心。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Assurance-crédit et risques politiques",
+            "secteur_en": "Political risk insurance",
+            "secteur_zh": "政治风险保险",
+            "effet_fr": "Les assureurs pourraient rehausser les primes pour couvrir les risques liés aux actions migratoires controversées, aggravant les coûts pour les entreprises opérant aux États-Unis.",
+            "effet_en": "Insurers may increase premiums to cover risks tied to controversial immigration enforcement, raising costs for US-based businesses.",
+            "effet_zh": "保险公司可能提高涵盖移民执法争议风险的保费，增加美国企业的成本负担。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-18T07:47:08.269022"
+      },
       {
         "id": "monde_981307",
         "titre": "Trio MS-13 condamné pour carnage inter-États",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-12-04T09:31:10.050847"
-      },
-      {
-        "id": "monde_647012",
-        "titre": "Blancs de Trump sans porte-parole depuis 6 semaines",
-        "titre_en": "Trump White House sets record for longest press secretary absence",
-        "titre_zh": "特朗普政府创造无发言人纪录",
-        "titre_ru": "США рассматривают новую арктическую стратегию с увеличением расходов союзников",
-        "titre_fa": "ایالات متحده طرح جدیدی برای افزایش هزینه‌های امنیتی متحدان در قطب شمال در نظر دارد",
-        "titre_ar": "تدرس الولايات المتحدة استراتيجية جديدة للقطب الشمالي تضغط على الحلفاء على زيادة الإنفاق",
-        "titre_original": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "resume": "L’administration Trump n’a pas de porte-parole depuis plus de six semaines, un record historique pour une présidence américaine. Cette absence prolongée suscite des interrogations sur la communication gouvernementale et la gestion de crise. Aucun nom n’a été annoncé pour remplacer le dernier titulaire, Sarah Sanders, démissionnaire en 2021.",
-        "resume_en": "The Trump administration has been without a press secretary for over six weeks, setting a new record for US presidencies. This prolonged absence raises questions about government communication and crisis management. No replacement has been named since Sarah Sanders resigned in 2021.",
-        "resume_zh": "特朗普政府已经6周没有发言人，创下美国总统任期内无发言人时间的纪录。这一长期缺位引发了对政府沟通和危机管理的质疑。自2021年萨拉·桑德斯辞职后，尚未有新人接任。",
-        "resume_ru": "Согласно проекту документа, США хотят заставить Канаду, Великобританию и другие страны увеличить военные расходы в Арктике. Это часть стратегии по укреплению присутствия в регионе с растущими геополитическими рисками. BBC получил доступ к черновой версии плана, что подтверждает серьезность намерений Вашингтона.",
-        "resume_fa": "بر اساس طرحی که توسط بی‌بی‌سی دریافت شد، ایالات متحده می‌خواهد کانادا، بریتانیا و سایر کشورها هزینه‌های نظامی خود در قطب شمال را افزایش دهند. این اقدام بخشی از استراتژی ایالات متحده برای تقویت حضور در این منطقه با افزایش ریسک‌های ژئوپولیتیکی است. این طرح نشان می‌دهد که واشنگتن قصد جدی برای اجرای این سیاست دارد.",
-        "resume_ar": "وفقًا لمشروع الوثيقة التي حصل عليها بي بي سي، تسعى الولايات المتحدة إلى إجبار كندا والمملكة المتحدة وغيرها من الدول على زيادة الإنفاق العسكري في القطب الشمالي. هذا جزء من استراتيجية لتعزيز الوجود في المنطقة مع ارتفاع المخاطر الجيوسياسية. الحصول على نسخة أولية من الخطة يؤكد جدية نوايا واشنطن.",
-        "analyse_detaillee": "Le rôle du porte-parole est crucial pour la légitimité d’une présidence, surtout dans un contexte de polarisation politique accrue. L’absence prolongée reflète soit une stratégie délibérée de désengagement médiatique, soit un dysfonctionnement institutionnel lié à la transition ou aux divisions internes. Les précédents montrent que ces vacuité communicationnelle affaiblissent la capacité à gérer les crises (ex. : pandémie, élections). À court terme, les médias et l’opposition exploitent ce vide pour critiquer l’administration, tandis que les alliés internationaux perçoivent une instabilité accrue. À moyen terme, cela pourrait renforcer les réseaux alternatifs de communication (réseaux sociaux, porte-paroles informels), mais aussi fragiliser la cohésion du gouvernement. Long terme, cette pratique pourrait devenir un modèle pour d’autres administrations, normalisant l’absence de porte-parole officiel. Les acteurs clés comme les médias et les lobbies y gagnent en influence, tandis que le public perd en transparence.",
-        "analyse_en": "The press secretary role is vital for presidential legitimacy, especially in an era of heightened political polarization. The prolonged absence suggests either a deliberate media disengagement strategy or institutional dysfunction tied to transition or internal divisions. Historical precedents show such communication gaps weaken crisis management (e.g., pandemic, elections). Short-term, media and opposition exploit this void to criticize the administration, while international allies perceive increased instability. Medium-term, this could strengthen alternative communication networks (social media, informal spokespeople), but also weaken government cohesion. Long-term, this practice might become a model for other administrations, normalizing the absence of an official spokesperson. Key actors like media and lobbies gain influence, while the public loses transparency.",
-        "analyse_zh": "发言人这一角色在总统合法性中至关重要，尤其是在政治极化加剧的背景下。长期缺位可能反映出政府有意减少媒体接触的策略，或者是由于过渡期或内部分歧导致的制度性失灵。历史案例表明，这种沟通真空会削弱危机管理能力（如疫情、选举）。短期内，媒体和反对派将利用这个空白批评政府，而国际盟友则会感知到更大的不稳定性。中期内，这可能会加强替代沟通渠道（社交媒体、非正式发言人），但也会削弱政府的凝聚力。长期来看，这种做法可能成为其他政府的模式，使得正式发言人的缺位成为常态。关键利益相关者如媒体和利益集团将获得更大影响力，而公众则失去透明度。",
-        "analyse_ru": "Арктика привлекает внимание из-за её стратегического значения для транспортировки грузов, ресурсов и военных баз. США стремятся предотвратить монополию России и Китая на регион, но их давление на союзников может вызвать сопротивление. Канада и Великобритания уже выражают озабоченность по поводу финансовых обязательств. В долгосрочной перспективе это может усилить роль НАТО, но потребует диалога с Москвой и Пекином. Риск эскалации остаётся высоким из-за нестабильности в регионе.",
-        "analyse_fa": "قطب شمال به دلیل اهمیت استراتژیک در حمل و نقل کالا، منابع و پایگاه‌های نظامی توجه جهانی را به خود جلب کرده است. ایالات متحده می‌خواهد از تسلط روسیه و چین بر این منطقه جلوگیری کند، اما فشار آن بر متحدان ممکن است به مقاومت منجر شود. کانادا و بریتانیا از افزایش هزینه‌ها نگران هستند و ممکن است این موضوع به بحث‌های سیاسی تبدیل شود. در بلندمدت، این اقدام می‌تواند نقش ناتو را تقویت کند، اما نیاز به گفتگو با روسیه و چین برای کاهش خطر تصاعد تنش‌ها دارد.",
-        "analyse_ar": "القطب الشمالي يجذب الانتباه بسبب أهميته الاستراتيجية في نقل السلع، الموارد والبنى العسكرية. تسعى الولايات المتحدة إلى منع سيطرة روسيا والصين على المنطقة، لكن ضغطها على الحلفاء قد يؤدي إلى مقاومة. كندا والمملكة المتحدة يعبران عن قلقهما بشأن التزامات المالية، وقد يؤدي ذلك إلى نقاشات سياسية. على المدى الطويل، قد يعزز هذا الدور حلف شمال الأطلسي، لكن يتطلب حوارًا مع موسكو وبكين لتخفيف خطر تصعيد التوترات.",
-        "categorie": "Politique intérieure",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
-        "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
-        "date": "2026-12-02",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▼ Médias et communication politique",
-            "hausse": false
-          },
-          {
-            "label": "▲ Marché des consultants en relations publiques",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Médias et communication politique",
-            "secteur_en": "Media and political communication",
-            "secteur_zh": "媒体与政治沟通",
-            "effet_fr": "L’absence de porte-parole renforce la dépendance des médias traditionnels à des sources alternatives, accélérant la désinformation et la polarisation.",
-            "effet_en": "The lack of a press secretary increases reliance on alternative media sources, accelerating misinformation and polarization.",
-            "effet_zh": "缺少发言人加剧了对替代媒体来源的依赖，加速了虚假信息和极化的传播。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Marché des consultants en relations publiques",
-            "secteur_en": "PR consulting market",
-            "secteur_zh": "公关咨询市场",
-            "effet_fr": "Les cabinets spécialisés dans la crise communicationnelle pourraient voir leurs tarifs augmenter avec la demande pour des stratégies de gestion de réputation.",
-            "effet_en": "Consulting firms specializing in crisis communication may see fee hikes due to demand for reputation management strategies.",
-            "effet_zh": "专注于危机沟通的咨询公司可能因需求增加而提高收费，以提供声誉管理策略。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-12-03T10:20:58.988195"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_782854",
+        "titre": "Zelensky accuse Trump de soutenir la Russie",
+        "titre_en": "Zelensky accuses Trump of backing Russia",
+        "titre_zh": "泽连斯基指责特朗普支持俄罗斯",
+        "titre_ru": "Trump ‘taking Russia’s side’, says Zelensky",
+        "titre_fa": "Trump ‘taking Russia’s side’, says Zelensky",
+        "titre_ar": "Trump ‘taking Russia’s side’, says Zelensky",
+        "titre_original": "Trump ‘taking Russia’s side’, says Zelensky",
+        "resume": "Le président ukrainien a accusé Donald Trump de prendre le parti de Moscou, rejetant comme « absurdité » l’idée qu’il hésiterait à mettre fin à la guerre. Cette déclaration survient dans un contexte de tensions accrues entre Washington et Kiev. Les implications géopolitiques pourraient s’aggraver si les États-Unis réduisent leur soutien à l’Ukraine.",
+        "resume_en": "Ukrainian President Zelensky accused Donald Trump of siding with Russia, dismissing as 'nonsense' the suggestion he might hesitate to end the war. This comes amid heightened tensions between Washington and Kyiv. Geopolitical implications could worsen if the US reduces support for Ukraine.",
+        "resume_zh": "乌克兰总统泽连斯基指责特朗普站在俄罗斯一边，否认他可能犹豫结束战争的说法。此言论出现在华盛顿和基辅关系紧张的背景下。如果美国减少对乌克雨的支持，地缘政治影响可能恶化。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette accusation s’inscrit dans une dynamique de polarisation croissante entre l’Ukraine et les États-Unis, marquée par des divergences sur la stratégie de guerre. Les enjeux incluent la stabilité de l’OTAN et la crédibilité des engagements américains en Europe de l’Est. Les causes profondes remontent aux tensions préexistantes entre Trump et Zelensky, ainsi qu’à la perception d’un affaiblissement de l’alliance atlantique. Court terme, cela pourrait intensifier les divisions au sein de la coalition pro-ukrainienne. À moyen terme, une réduction du soutien américain pourrait forcer Kiev à négocier avec Moscou. Long terme, cela pourrait fragiliser l’unité occidentale et renforcer l’influence russe en Europe.",
+        "analyse_en": "This accusation reflects growing polarization between Ukraine and the US, marked by strategic disagreements over the war. Stakes include NATO stability and the credibility of US commitments in Eastern Europe. Root causes trace back to pre-existing tensions between Trump and Zelensky, as well as perceptions of weakened Atlantic alliance cohesion. Short-term, this may deepen divisions within the pro-Ukraine coalition. Medium-term, reduced US support could force Kyiv to negotiate with Moscow. Long-term, this could undermine Western unity and bolster Russian influence in Europe.",
+        "analyse_zh": "这一指控反映了乌克兰和美国之间日益加剧的分裂，主要体现在战争策略上的分歧。核心问题涉及北约的稳定性以及美国在东欧承诺的可信度。深层原因包括特朗普和泽连斯基之间的既有紧张关系，以及对北约联盟松散的担忧。短期内，这可能加剧支持乌克兰联盟内部的分歧。中期内，美国支持减少可能迫使基辅与俄罗斯谈判。长期来看，这可能削弱西方联盟的凝聚力，并增强俄罗斯在欧洲的影响力。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-taking-russia-s-side-says-zelensky",
+        "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/09/70fad9bc-ad87-4cb2-86a5-ae6c8939da21-Zelensky.jpg",
+        "date": "2026-12-17",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▲ Marchés des matières premières énergétiques",
+            "hausse": true
+          },
+          {
+            "label": "▲ Assurance contre les risques de guerre",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marchés des matières premières énergétiques",
+            "secteur_en": "Energy commodity markets",
+            "secteur_zh": "能源商品市场",
+            "effet_fr": "Une escalade des tensions pourrait relancer la volatilité des prix de l’énergie, notamment du gaz et du pétrole, en raison des incertitudes géopolitiques accrues.",
+            "effet_en": "Escalating tensions could reignite energy price volatility, particularly for gas and oil, due to heightened geopolitical uncertainties.",
+            "effet_zh": "地缘政治紧张局势升级可能再度引发能源价格波动，特别是天然气和石油市场。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Assurance contre les risques de guerre",
+            "secteur_en": "War risk insurance",
+            "secteur_zh": "战争风险保险",
+            "effet_fr": "Les assureurs pourraient exiger des primes plus élevées pour couvrir les risques liés à une possible extension du conflit, rendant les transactions commerciales plus coûteuses.",
+            "effet_en": "Insurers may demand higher premiums to cover risks of conflict escalation, increasing the cost of commercial transactions.",
+            "effet_zh": "保险公司可能要求更高的保费以覆盖冲突扩大的风险，增加商业交易成本。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-18T07:47:08.269044"
+      },
       {
         "id": "usa_689907",
         "titre": "Trump annonce accord moral sur l'IA",
@@ -2524,65 +2583,6 @@
           }
         ],
         "created_at": "2026-12-04T09:31:10.050790"
-      },
-      {
-        "id": "usa_578667",
-        "titre": "Constructeurs chinois EV étendent influence dans le Golfe",
-        "titre_en": "Chinese EV makers deepen Gulf push with showrooms and supply chains",
-        "titre_zh": "中国电动车企在海湾扩张销售与供应链",
-        "titre_ru": "Белый дом Трампа установил рекорд без пресс-секретаря",
-        "titre_fa": "اداره ترامپ رکورد طولانی‌ترین دوران بدون سخنگوی مطبوعاتی را شکست",
-        "titre_ar": "بيت الأبيض ترامب يقطع رصيد أطول فترة بدون سكرتير صحفي",
-        "titre_original": "Trump White House Breaks Record for Longest Time Without Press Secretary",
-        "resume": "Les géants chinois comme BYD et NIO renforcent leur présence dans le Golfe en ouvrant des showrooms et en développant des chaînes d’approvisionnement locales. Cette stratégie vise à contourner les barrières douanières et à sécuriser des marchés clés pour les véhicules électriques. Le magazine *Fortune Gulf Brief* souligne cette dynamique dans son édition hebdomadaire.",
-        "resume_en": "Chinese EV giants like BYD and NIO are expanding in the Gulf by opening showrooms and building local supply chains. This strategy aims to bypass customs barriers and secure key markets for electric vehicles. Fortune Gulf Brief highlights this trend in its weekly edition.",
-        "resume_zh": "中国电动车企如比亚迪和蔚来正通过开设展厅和建设本地供应链在海湾地区扩张。这一策略旨在绕过关税壁垒，并确保电动车市场的关键地位。财富海湾简报在其周刊中强调了这一趋势。",
-        "resume_ru": "Белый дом Трампа уже более шести недель не имеет пресс-секретаря, что стало рекордным периодом для администрации. После ухода Стефани Гришам в мае 2024 года вакансия остаётся незаполненной. Это создаёт проблемы в коммуникации с прессой и обществом. Специалисты отмечают, что отсутствие пресс-секретаря ослабляет контроль над информацией.",
-        "resume_fa": "اداره ترامپ بیش از شش هفته بدون سخنگوی مطبوعاتی است که رکورد جدیدی در این زمینه ایجاد کرده است. پس از استعفا استیفانی گریشام در ماه مه ۲۰۲۴، این پست خالی مانده است. این وضعیت مشکلاتی در ارتباط با مطبوعات و جامعه ایجاد کرده است. تحلیلگران معتقدند که عدم وجود سخنگوی مطبوعاتی کنترل اطلاعات را کاهش می‌دهد.",
-        "resume_ar": "بيت الأبيض ترامب لا يزال بدون سكرتير صحفي منذ أكثر من ستة أسابيع، مما يقطع رصيد أطول فترة في تاريخ الإدارة. بعد استقالة ستيفاني غريشم في مايو 2024، لم يتم شغل هذا المنصب. هذا يخلق مشاكل في التواصل مع الصحافة والمجتمع. يشير الخبراء إلى أن غياب سكرتير الصحفي يضعف السيطرة على المعلومات.",
-        "analyse_detaillee": "Le Golfe, riche en ressources pétrolières mais confronté à une transition énergétique accélérée, devient un terrain de concurrence pour les constructeurs chinois face aux modèles occidentaux (Tesla, Renault). Cette offensive s’inscrit dans une stratégie globale de Pékin pour réduire sa dépendance aux matières premières et diversifier ses exportations. Les tensions géopolitiques (ex. : embargo sur les semi-conducteurs) poussent la Chine à sécuriser des chaînes d’approvisionnement locales, notamment via des partenariats avec des pays comme les Émirats ou l’Arabie saoudite. À court terme, cette expansion pourrait réduire les coûts pour les consommateurs locaux tout en marginalisant les marques européennes. À moyen terme, elle pourrait renforcer l’influence chinoise dans la région, mais aussi déclencher des réactions protectionnistes (ex. : subventions locales pour les marques locales). Long terme, le Golfe pourrait devenir un hub pour les technologies vertes chinoises, avec un risque de dépendance accrue aux investissements asiatiques. Les États-Unis et l’UE y voient une menace pour leurs parts de marché, tandis que les pays du Golfe cherchent à équilibrer leurs relations avec Pékin et Washington.",
-        "analyse_en": "The Gulf, rich in oil but accelerating its energy transition, becomes a battleground for Chinese automakers against Western models (Tesla, Renault). This push is part of China’s broader strategy to reduce raw material dependence and diversify exports. Geopolitical tensions (e.g., semiconductor embargoes) drive Beijing to secure local supply chains via partnerships with countries like the UAE or Saudi Arabia. Short-term, this expansion could lower costs for local consumers while marginalizing European brands. Medium-term, it may strengthen China’s regional influence but trigger protectionist backlash (e.g., local subsidies for domestic brands). Long-term, the Gulf could become a hub for Chinese green tech, with increased dependence on Asian investments. The US and EU see this as a threat to their market shares, while Gulf states seek to balance relations with Beijing and Washington.",
-        "analyse_zh": "海湾地区虽然富有石油资源，但正加速能源转型，成为中国汽车企业与西方品牌（特斯拉、雷诺）竞争的战场。这一进攻策略是中国减少对原材料依赖和多元化出口的全球战略的一部分。地缘政治紧张（如半导体禁运）推动中国通过与阿联酋或沙特等国的合作，在当地建立供应链。短期内，这一扩张可能降低当地消费者成本，同时边缘化欧洲品牌。中期内，它可能增强中国在地区的影响力，但也可能引发保护主义回应（如对本土品牌的补贴）。长期来看，海湾可能成为中国绿色科技的枢纽，但地区对亚洲投资的依赖也会加深。美国和欧盟视之为对其市场份额的威胁，而海湾国家则试图在北京和华盛顿之间保持平衡。",
-        "analyse_ru": "Отсутствие пресс-секретаря может ухудшить имидж администрации и создать впечатление хаоса. Это также ослабляет способность Белого дома реагировать на кризисы и управлять повесткой дня. В прошлом подобные ситуации приводили к утечкам информации и спекуляциям. Политические противники могут использовать это для критики, подчёркивая неорганизованность. В долгосрочной перспективе это может повлиять на доверие общественности к правительству.",
-        "analyse_fa": "عدم وجود سخنگوی مطبوعاتی می‌تواند تصویر اداره را خراب کند و حس آشفتگی را ایجاد کند. این وضعیت همچنین توانایی اداره سفید را در پاسخ به بحران‌ها و مدیریت دستور کار کاهش می‌دهد. در گذشته، چنین شرایطی منجر به نشت اطلاعات و افسانه‌های سیاسی شده است. مخالفان سیاسی می‌توانند از این موضوع برای انتقاد استفاده کنند و عدم سازماندهی را برجسته کنند. در بلندمدت، این می‌تواند تأثیر منفی بر اعتماد عمومی به دولت داشته باشد.",
-        "analyse_ar": "غياب سكرتير الصحفي قد يضر بسمعة الإدارة ويخلق انطباعًا بالتوتر. هذا أيضًا يضعف قدرة بيت الأبيض على ردود الفعل على الأزمات وإدارة أجندة العمل. في الماضي، أدى هذا إلى تسربات معلومات وتخمينات سياسية. قد يستغل المعارضون هذا الموضوع للانتقاد، مشددين على عدم التنظيم. على المدى الطويل، قد يؤثر هذا سلبًا على ثقة الجمهور بالحكومة.",
-        "categorie": "Économie internationale",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/483d4b916d666f28",
-        "image": "https://biztoc.com/cdn/996/og.png",
-        "date": "2026-12-02",
-        "pays": "usa",
-        "badges": [
-          {
-            "label": "▼ Marché automobile électrique global",
-            "hausse": false
-          },
-          {
-            "label": "▲ Industrie des batteries et métaux critiques",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché automobile électrique global",
-            "secteur_en": "Global electric vehicle market",
-            "secteur_zh": "全球电动汽车市场",
-            "effet_fr": "La présence accrue des constructeurs chinois pourrait déstabiliser les parts de marché des marques européennes et américaines, forçant une adaptation technologique et tarifaire.",
-            "effet_en": "Growing Chinese automaker presence may destabilize European and American market shares, forcing technological and pricing adaptations.",
-            "effet_zh": "中国汽车企业的扩张可能动摇欧洲和美国品牌的市场份额，迫使它们进行技术和定价调整。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Industrie des batteries et métaux critiques",
-            "secteur_en": "Battery and critical metals industry",
-            "secteur_zh": "电池与关键金属产业",
-            "effet_fr": "Les investissements locaux dans les chaînes de valeur des batteries pourraient relancer la demande en lithium et cobalt, soutenant les prix à moyen terme.",
-            "effet_en": "Local investments in battery value chains may revive demand for lithium and cobalt, supporting medium-term prices.",
-            "effet_zh": "在电池价值链中的当地投资可能会刺激锂和钴的需求，在中期内支持其价格。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-12-03T10:20:58.988206"
       }
     ],
     "chine": [
@@ -3769,6 +3769,65 @@
     ],
     "russie": [
       {
+        "id": "russie_22395",
+        "titre": "Envoyés américains échouent à négocier échange de prisonniers",
+        "titre_en": "US envoys fail to secure prisoner swap deal",
+        "titre_zh": "美国使团未能达成囚徒交换协议",
+        "titre_ru": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap, are expected to return. And we had our hopes up [Obvious]",
+        "titre_fa": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap, are expected to return. And we had our hopes up [Obvious]",
+        "titre_ar": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap, are expected to return. And we had our hopes up [Obvious]",
+        "titre_original": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap, are expected to return. And we had our hopes up [Obvious]",
+        "resume": "Les envoyés américains Kushner et Witkoff ont participé à un échange de prisonniers Russie-Ukraine, mais leur mission semble avoir échoué à obtenir des résultats concrets. Cette déception renforce les critiques sur l’efficacité de la diplomatie américaine en Ukraine. Les conséquences pourraient peser sur les relations entre Moscou et Washington.",
+        "resume_en": "US envoys Kushner and Witkoff attended a Russia-Ukraine prisoner swap but failed to secure concrete results. This disappointment fuels criticism of US diplomacy effectiveness in Ukraine. Consequences may weigh on Moscow-Washington relations.",
+        "resume_zh": "美国使团库什纳和维特科夫参加了俄乌囚徒交换，但未能达成具体成果。这一失败加剧了对美国在乌克兰外交效率的批评。后果可能影响莫斯科和华盛顿之间的关系。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cet échec s’inscrit dans une série de frustrations diplomatiques entre les États-Unis et la Russie, marquées par des divergences sur la guerre en Ukraine. Les enjeux incluent la crédibilité des médiateurs internationaux et la capacité de Washington à influencer le conflit. Les causes profondes remontent à une méfiance mutuelle historique et à des objectifs géopolitiques irréconciliables. Court terme, cela pourrait affaiblir la position des États-Unis dans les négociations futures. À moyen terme, cela pourrait accélérer une recherche de solutions alternatives par Kiev. Long terme, cela pourrait renforcer l’isolement diplomatique de l’Occident et donner plus de marge de manœuvre à Moscou.",
+        "analyse_en": "This failure follows a string of diplomatic frustrations between the US and Russia over Ukraine. Stakes include the credibility of international mediators and Washington’s ability to influence the conflict. Root causes trace back to historical mutual distrust and irreconcilable geopolitical objectives. Short-term, this may weaken the US position in future negotiations. Medium-term, it could accelerate Kyiv’s search for alternative solutions. Long-term, it may strengthen Western diplomatic isolation and give Moscow more room to maneuver.",
+        "analyse_zh": "这一失败属于美国和俄罗斯在乌克兰问题上外交挫折的系列之一，双方在战争问题上存在分歧。核心问题涉及国际调解者的可信度以及华盛顿影响冲突的能力。深层原因包括历史上的互不信任和无法调和的地缘政治目标。短期内，这可能削弱美国在未来谈判中的地位。中期内，可能加速基辅寻找替代解决方案。长期来看，这可能加剧西方外交孤立，并为俄罗斯赢得更多谈判空间。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Fark.com",
+        "url": "https://www.fark.com/comments/14294244/US-envoys-Kushner-Witkoff-attend-Russia-Ukraine-prisoner-swap-are-expected-to-return-And-we-had-our-hopes-up",
+        "image": "https://usrimg-full.fark.net/y/yv/fark_yvB_NrNjoFu_4ajeg3_eZpOwq0w.jpg?AWSAccessKeyId=JO3ELGV4BGLFW7Y3EZXN&Expires=1797829200&Signature=%2BanTBCvDXX3VYH%2FMAjRieLvG4mg%3D",
+        "date": "2026-12-17",
+        "pays": "russie",
+        "badges": [
+          {
+            "label": "▼ Marchés des devises (rouble/dollar)",
+            "hausse": false
+          },
+          {
+            "label": "▲ Assurance contre les risques politiques en Russie",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marchés des devises (rouble/dollar)",
+            "secteur_en": "Currency markets (ruble/dollar)",
+            "secteur_zh": "外汇市场（卢布/美元）",
+            "effet_fr": "L’échec des négociations pourrait renforcer les pressions sur le rouble, déjà fragilisé par les sanctions, et peser sur les taux de change, affectant les investisseurs internationaux.",
+            "effet_en": "The failure of negotiations may intensify pressures on the ruble, already weakened by sanctions, and impact exchange rates, affecting international investors.",
+            "effet_zh": "谈判失败可能加剧对卢布的压力，该货币已因制裁而脆弱，并影响汇率，影响国际投资者。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Assurance contre les risques politiques en Russie",
+            "secteur_en": "Political risk insurance in Russia",
+            "secteur_zh": "俄罗斯政治风险保险",
+            "effet_fr": "Les assureurs pourraient rehausser les primes pour couvrir les risques liés à l’instabilité diplomatique, rendant les investissements en Russie plus risqués et coûteux.",
+            "effet_en": "Insurers may increase premiums to cover risks tied to diplomatic instability, making investments in Russia riskier and more expensive.",
+            "effet_zh": "保险公司可能提高保费以覆盖外交不稳定带来的风险，使俄罗斯投资更具风险且成本更高。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-18T07:47:08.269064"
+      },
+      {
         "id": "russie_139595",
         "titre": "Blair cherchait à renforcer liens avec Poutine",
         "titre_en": "Blair sought to strengthen ties with Putin",
@@ -4888,68 +4947,68 @@
           }
         ],
         "created_at": "2026-12-01T18:40:50.641907"
-      },
+      }
+    ],
+    "iran": [
       {
-        "id": "russie_671829",
-        "titre": "38 000 enfants ukrainiens déplacés vers Russie",
-        "titre_en": "38,000 Ukrainian children relocated to Russia",
-        "titre_zh": "俄军占领下38000乌克兰儿童被转移",
-        "titre_ru": "До 38 тысяч детей из Украины перевезли в Россию во время войны, по данным отчета",
-        "titre_fa": "تا ۳۸ هزار کودک از اوکراین به روسیه منتقل شدند، گزارش جدید",
-        "titre_ar": "تبلغ عدد الأطفال الذين نقلوا من أوكرانيا إلى روسيا خلال الحرب 38 ألفًا حسب تقرير جديد",
-        "titre_original": "As many as 38,000 children taken from Ukraine to Russia during war, report finds | CNN Politics",
-        "resume": "Un rapport révèle que près de 38 601 enfants ukrainiens ont été déplacés vers la Russie ou la Crimée occupée depuis l’invasion de 2022. Cette pratique soulève des questions éthiques et juridiques majeures, notamment sur les droits de l’enfant et le droit international. Les conséquences humanitaires sont dramatiques, avec des familles déchirées et des enfants exposés à des risques psychologiques.",
-        "resume_en": "A report finds that approximately 38,601 Ukrainian children have been relocated to Russia or occupied Crimea since the 2022 invasion. This practice raises major ethical and legal concerns, particularly regarding children’s rights and international law. The humanitarian consequences are dire, with families torn apart and children exposed to psychological risks.",
-        "resume_zh": "一份报告显示，自2022年入侵以来，近38601名乌克兰儿童被转移到俄罗斯或占领的克里米亚。这一做法引发了严重的伦理和法律问题，特别是关于儿童权利和国际法。人道主义后果严重，家庭被拆散，儿童面临心理风险。",
-        "resume_ru": "Согласно новому отчету, с начала вторжения России в Украину в 2022 году до 38 601 ребенок был перевезен в Россию и оккупированный Крым. Эти данные вызывают озабоченность международного сообщества и требуют дальнейшего расследования. Организации по правам человека призывают к принятию мер для возвращения детей на родину.",
-        "resume_fa": "بر اساس گزارش جدید، تا ۳۸۶۰۱ کودک از اوکراین به روسیه و کریمه اشغالی در طول تهاجم روسیه در سال ۲۰۲۲ منتقل شده‌اند. این داده‌ها نگرانی بین‌المللی را برانگیخته و نیاز به تحقیق بیشتر دارد. سازمان‌های حقوق بشر از اقدامات برای بازگرداندن کودکان به کشور خود می‌طلبند.",
-        "resume_ar": "حسب تقرير جديد، نقل ما بين 38 ألفًا و601 طفل من أوكرانيا إلى روسيا وقرمة المحتلة منذ بداية الغزو الروسي في عام 2022. هذه البيانات أثارت قلق المجتمع الدولي ودعت إلى تحقيقات إضافية. المنظمات الحقوقية تدعو إلى اتخاذ إجراءات لاستعادة الأطفال إلى وطنهم.",
-        "analyse_detaillee": "Cette pratique s’inscrit dans une stratégie plus large de russification et de contrôle démographique de la part de la Russie, remontant aux politiques soviétiques. Les enjeux incluent la violation du droit international humanitaire et la manipulation des populations locales. Les causes profondes sont liées à la doctrine de la 'démocratisation' forcée et à la légitimation de l’annexion. À court terme, cela pourrait intensifier les sanctions internationales et les pressions diplomatiques. À moyen terme, cela renforce les tensions avec l’Ukraine et l’OTAN. Long terme, cela pourrait consolider le régime autoritaire russe ou, au contraire, accélérer son isolement international.",
-        "analyse_en": "This practice fits into a broader strategy of Russification and demographic control by Russia, tracing back to Soviet-era policies. Stakes include violations of international humanitarian law and the manipulation of local populations. Root causes lie in the doctrine of forced 'democratization' and the legitimization of annexation. Short-term, this may intensify international sanctions and diplomatic pressure. Medium-term, it escalates tensions with Ukraine and NATO. Long-term, it may solidify Russia’s authoritarian regime or, conversely, accelerate its international isolation.",
-        "analyse_zh": "这一做法是俄罗斯更广泛的俄化和人口控制策略的一部分，源自苏联时期的政策。主要影响包括违反国际人道主义法和操控当地人口。深层原因在于强制‘民主化’的教条和占领的合法化。短期内，可能加剧国际制裁和外交压力。中期内，加剧与乌克兰和北约的紧张关系。长期来看，可能巩固俄罗斯的专制政权或加速其国际孤立。",
-        "analyse_ru": "Эти данные подтверждают опасения о возможных нарушениях прав детей и их незаконном перемещении. Международное сообщество должно принять меры для предотвращения подобных практик и защиты детей. Россия отрицает обвинения, но факты требуют независимого расследования. Возвращение детей на родину — приоритетная задача для международных организаций. Однако реализация этой задачи осложняется политическими противоречиями и отсутствием доверия.",
-        "analyse_fa": "این داده‌ها نگرانی‌های مربوط به نقض حقوق کودکان و انتقال غیرقانونی آن‌ها را تأیید می‌کند. جامعه بین‌المللی باید اقداماتی برای جلوگیری از چنین اقداماتی و حفاظت از کودکان انجام دهد. روسیه این اتهامات را انکار می‌کند، اما واقعیت‌ها نیاز به تحقیق مستقل دارند. بازگرداندن کودکان به کشور خود، اولویت سازمان‌های بین‌المللی است. اما اجرای این هدف با اختلافات سیاسی و عدم اعتماد به چالش می‌خورد.",
-        "analyse_ar": "تؤكد هذه البيانات مخاوف بشأن انتهاكات حقوق الأطفال ونقلهم غير القانوني. يجب على المجتمع الدولي اتخاذ إجراءات لمنع مثل هذه الممارسات وحماية الأطفال. تنفي روسيا لهذه التهمات، لكن الحقائق تتطلب تحقيقًا مستقلًا. استعادة الأطفال إلى وطنهم هي أولوية للمؤسسات الدولية. ومع ذلك، تعقد تنفيذ هذه المهمة بسبب التناقضات السياسية وعدم الثقة.",
-        "categorie": "Droits humains",
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/11/29/politics/ukrainian-children-taken-russia-war",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1445014236.jpg?c=original",
-        "date": "2026-11-30",
-        "pays": "russie",
+        "id": "iran_336962",
+        "titre": "Premier soldat américain démissionne pour objection de conscience",
+        "titre_en": "First US soldier resigns for conscientious objection",
+        "titre_zh": "美国首位因良心反对退役军人",
+        "titre_ru": "Zeteo interviews 2nf Lt. Alejandro Muniz, the first US servicemember to get approval to leave the military as a conscientious objector because of the US-Israel War against Iran [Hero]",
+        "titre_fa": "Zeteo interviews 2nf Lt. Alejandro Muniz, the first US servicemember to get approval to leave the military as a conscientious objector because of the US-Israel War against Iran [Hero]",
+        "titre_ar": "Zeteo interviews 2nf Lt. Alejandro Muniz, the first US servicemember to get approval to leave the military as a conscientious objector because of the US-Israel War against Iran [Hero]",
+        "titre_original": "Zeteo interviews 2nf Lt. Alejandro Muniz, the first US servicemember to get approval to leave the military as a conscientious objector because of the US-Israel War against Iran [Hero]",
+        "resume": "Le lieutenant Alejandro Muniz est devenu le premier soldat américain à obtenir l’autorisation de quitter l’armée pour objection de conscience, en lien avec la guerre US-Israël contre l’Iran. Son cas illustre les tensions croissantes entre devoir militaire et éthique personnelle. Cette décision pourrait inspirer d’autres militaires à suivre son exemple.",
+        "resume_en": "Lieutenant Alejandro Muniz became the first US servicemember to resign for conscientious objection, tied to the US-Israel war against Iran. His case highlights growing tensions between military duty and personal ethics. This decision may inspire other servicemembers to follow suit.",
+        "resume_zh": "亚历杭德罗·穆尼斯上尉成为第一位因良心反对退役的美国军人，原因与美国-以色列对伊朗的战争相关。他的案例反映了军事职责与个人伦理之间的紧张关系。这一决定可能激励其他军人效仿。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ce cas s’inscrit dans un contexte de débats éthiques sur les guerres modernes, notamment celles menées au nom de la sécurité nationale ou des alliances stratégiques. Les enjeux incluent la légitimité des interventions militaires et le respect des droits humains, souvent bafoués dans les conflits asymétriques. Les causes profondes remontent à une militarisation accrue des politiques étrangères et à une désensibilisation progressive des soldats face aux missions controversées. Court terme, cela pourrait déclencher des débats au Congrès sur les protections pour les objecteurs de conscience. À moyen terme, cela pourrait affaiblir la cohésion des forces armées. Long terme, cela pourrait accélérer une remise en question des guerres préventives et des alliances militaires unilatérales.",
+        "analyse_en": "This case falls within ethical debates over modern wars, particularly those justified by national security or strategic alliances. Stakes include the legitimacy of military interventions and respect for human rights, often violated in asymmetric conflicts. Root causes trace back to increased militarization of foreign policy and desensitization of soldiers to controversial missions. Short-term, this may trigger congressional debates on protections for conscientious objectors. Medium-term, it could weaken military cohesion. Long-term, it may accelerate questioning of preemptive wars and unilateral military alliances.",
+        "analyse_zh": "这一案例反映了现代战争伦理争议，特别是以国家安全或战略同盟为由发动的战争。核心问题涉及军事干预的合法性以及人权尊重，在非对称冲突中往往被践踏。深层原因包括外交政策军事化加剧和军人对争议任务的麻木。短期内，这可能在国会引发关于良心反对者保护的辩论。中期内，可能削弱军队的凝聚力。长期来看，这可能加速对预防性战争和单边军事同盟的质疑。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Fark.com",
+        "url": "https://www.fark.com/comments/14294254/Zeteo-interviews-2nf-Lt-Alejandro-Muniz-first-US-servicemember-to-get-approval-to-leave-military-as-a-conscientious-objector-because-of-US-Israel-War-against-Iran",
+        "image": "https://usrimg-850.fark.net/W/WM/fark_WMO2coXZEnbTMpdjjfWgH3Uh-pQ.jpg?AWSAccessKeyId=JO3ELGV4BGLFW7Y3EZXN&Expires=1797829200&Signature=w9mbTKGReucqmrWglZEqHJTV9kI%3D",
+        "date": "2026-12-17",
+        "pays": "iran",
         "badges": [
           {
-            "label": "▲ Fonds d’aide humanitaire et ONG",
-            "hausse": true
+            "label": "▼ Marchés des obligations vertes",
+            "hausse": false
           },
           {
-            "label": "▲ Marchés des assurances et risques politiques",
+            "label": "▲ Assurance responsabilité civile militaire",
             "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Fonds d’aide humanitaire et ONG",
-            "secteur_en": "Humanitarian aid funds and NGOs",
-            "secteur_zh": "人道主义援助基金和非政府组织",
-            "effet_fr": "Cette crise pourrait entraîner une augmentation des dons et des financements pour les organisations aidant les enfants déplacés et leurs familles.",
-            "effet_en": "This crisis may drive up donations and funding for organizations aiding displaced children and their families.",
-            "effet_zh": "这一危机可能导致对帮助被转移儿童和家庭的组织捐款和资金增加。",
-            "hausse": true
+            "secteur_fr": "Marchés des obligations vertes",
+            "secteur_en": "Green bond markets",
+            "secteur_zh": "绿色债券市场",
+            "effet_fr": "Les tensions éthiques autour des guerres pourraient influencer les investisseurs à reconsidérer leur soutien aux entreprises impliquées dans des conflits, réduisant la demande pour les obligations vertes liées à la défense.",
+            "effet_en": "Ethical tensions over wars may prompt investors to reconsider support for companies involved in conflicts, reducing demand for green bonds tied to defense.",
+            "effet_zh": "战争伦理争议可能影响投资者对参与冲突企业的支持，减少与国防相关绿色债券的需求。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Marchés des assurances et risques politiques",
-            "secteur_en": "Insurance markets and political risks",
-            "secteur_zh": "保险市场和政治风险",
-            "effet_fr": "Les assureurs pourraient revoir leurs primes pour couvrir les risques liés aux déplacements forcés et aux conflits en Ukraine.",
-            "effet_en": "Insurers may adjust premiums to cover risks related to forced displacements and conflicts in Ukraine.",
-            "effet_zh": "保险公司可能调整保费以覆盖强制转移和乌克兰冲突带来的风险。",
+            "secteur_fr": "Assurance responsabilité civile militaire",
+            "secteur_en": "Military liability insurance",
+            "secteur_zh": "军事责任保险",
+            "effet_fr": "Les assureurs pourraient augmenter les primes pour couvrir les risques liés aux litiges éthiques et juridiques entourant les objecteurs de conscience, augmentant les coûts pour les institutions militaires.",
+            "effet_en": "Insurers may raise premiums to cover ethical and legal risks tied to conscientious objector disputes, increasing costs for military institutions.",
+            "effet_zh": "保险公司可能提高保费以覆盖围绕良心反对者引发的伦理和法律风险，增加军事机构的成本。",
             "hausse": true
           }
         ],
-        "created_at": "2026-12-01T01:06:30.998806"
-      }
-    ],
-    "iran": [
+        "created_at": "2026-12-18T07:47:08.269054"
+      },
       {
         "id": "iran_155087",
         "titre": "Yémen : crise humanitaire en progression",
@@ -6070,129 +6129,10 @@
           }
         ],
         "created_at": "2026-11-19T19:59:24.860639"
-      },
-      {
-        "id": "iran_752717",
-        "titre": "Tensions navales : Navy chief sous pression",
-        "titre_en": "Navy chief under pressure over war strain",
-        "titre_zh": "海军首长因战争压力受质疑",
-        "titre_ru": "Глава ВМС США говорит о напряжении в морских силах из-за возможной войны с Ираном",
-        "titre_fa": "سرپرست نیروی دریایی آمریکا از تنش در نیروهای دریایی به دلیل احتمال جنگ با ایران سخن می‌گوید",
-        "titre_ar": "رئيس البحرية الأمريكية يتحدث عن التوتر في القوات البحرية بسبب احتمال حرب مع إيران",
-        "titre_original": "US Navy chief says Iran war has put ‘strain’ on maritime forces",
-        "resume": "Un haut gradé américain, Hung Cao, est interrogé sur l’expansion du conflit, les remaniements opaques et le moral des équipages. Ces questions soulèvent des inquiétudes sur la préparation des forces navales américaines. La situation reflète les défis logistiques et politiques liés aux conflits prolongés.",
-        "resume_en": "A top U.S. official, Hung Cao, is grilled over war expansion, opaque leadership changes, and low crew morale. These questions raise concerns about U.S. naval preparedness. The situation highlights logistical and political challenges of prolonged conflicts.",
-        "resume_zh": "美国高级官员Hung Cao因战争扩大、模糊的领导变动和低落的船员士气受到质询。这些问题引发了对美国海军准备状况的担忧。这一局势反映了持久战争带来的后勤和政治挑战。",
-        "resume_ru": "Во время слушаний по подтверждению должности, члены Конгресса США спрашивали главу ВМС о последствиях возможной войны с Ираном. Он признал, что такая перспектива создаёт значительное напряжение в морских силах, включая низкую моральный дух среди экипажей. Также обсуждались вопросы расширения конфликта и прозрачности руководства. Конгрессмены выразили обеспокоенность по поводу готовности флота к новым вызовам.",
-        "resume_fa": "در طول جلسات تأیید سمت، اعضای کنگره آمریکا از سرپرست نیروی دریایی دربارهٔ پیامدهای احتمالی جنگ با ایران پرسیدند. او اعتراف کرد که چنین پیش‌بینی‌ای تنش قابل توجهی در نیروهای دریایی ایجاد می‌کند، از جمله کاهش روحیه خدمه. همچنین به موضوع گسترش درگیری و شفافیت رهبری پرداخته شد. کنگره‌نشینان نگرانی خود را دربارهٔ آمادگی نیروی دریایی برای چالش‌های جدید ابراز کردند.",
-        "resume_ar": "خلال جلسات تأكيد المنصب، سأل أعضاء الكونغرس الأمريكي رئيس البحرية عن نتائج حرب محتملة مع إيران. اعترف بأن مثل هذه الاحتمالية تخلق توترًا كبيرًا في القوات البحرية، بما في ذلك انخفاض معنويات الطواقم. تم أيضًا مناقشة توسيع الصراع وشفافية القيادة. عبّر النواب عن قلقهم بشأن استعداد البحرية لمواجهة التحديات الجديدة.",
-        "analyse_detaillee": "Cette audition s’inscrit dans un contexte de tensions géopolitiques croissantes, notamment dans le Golfe Persique. Les enjeux principaux concernent la stabilité des alliances militaires et la gestion des ressources humaines dans les forces armées. Les causes profondes incluent les conséquences des interventions prolongées et la complexité des dynamiques régionales. À court terme, cela pourrait affaiblir la crédibilité des États-Unis dans la région. À moyen terme, cela pourrait influencer les budgets militaires et les stratégies de recrutement. À long terme, cela pourrait redéfinir les priorités de la politique étrangère américaine. Les acteurs clés sont les législateurs américains, les alliés régionaux et les acteurs non étatiques comme les milices.",
-        "analyse_en": "This hearing occurs amid rising geopolitical tensions, particularly in the Persian Gulf. Key stakes involve military alliance stability and human resource management in armed forces. Root causes include the consequences of prolonged interventions and the complexity of regional dynamics. Short-term, this may weaken U.S. credibility in the region. Medium-term, it could influence military budgets and recruitment strategies. Long-term, it may redefine U.S. foreign policy priorities. Key actors include U.S. legislators, regional allies, and non-state actors like militias.",
-        "analyse_zh": "这一听证会发生在波斯湾等地区日益升级的地缘政治紧张局势下。主要影响涉及军事同盟的稳定性和军队人力资源管理。深层原因包括持久干预的后果和地区动态的复杂性。短期内，这可能削弱美国在该地区的信誉。中期内，它可能影响军事预算和招募策略。长期来看，这可能重新定义美国的外交政策优先事项。关键参与者包括美国立法者、地区盟友和非国家行为体如武装分子。",
-        "analyse_ru": "Возможная эскалация конфликта с Ираном вызывает серьёзные опасения в американском военном сообществе, особенно в части морских сил. Низкая моральный дух среди экипажей может негативно сказаться на боеспособности флота и его способности выполнять задачи в условиях повышенной напряжённости. Конгресс, как правило, выступает в роли контроля за исполнительной властью, и его вопросы могут быть сигналом к необходимости пересмотра стратегии или увеличения ресурсов. Также обсуждение прозрачности руководства может указывать на внутренние разногласия или недоверие к текущей политике. В долгосрочной перспективе, если ситуация не стабилизируется, это может привести к дальнейшему ослаблению позиций США в регионе. Важно, чтобы администрация проработала планы по поддержанию стабильности и предотвращению эскалации.",
-        "analyse_fa": "احتمال تصاعد درگیری با ایران نگرانی‌های جدی در جامعه نظامی آمریکا، به ویژه در بخش نیروهای دریایی، ایجاد می‌کند. کاهش روحیه خدمه می‌تواند بر توانایی عملیاتی نیروی دریایی و توانایی آن در انجام وظایف در شرایط تنش‌زا تأثیر منفی بگذارد. کنگره، به‌طور معمول، به عنوان کنترل بر قدرت اجرایی عمل می‌کند، و سوالات آن ممکن است نشانه‌ای از نیاز به بازبینی استراتژی یا افزایش منابع باشد. همچنین بحث دربارهٔ شفافیت رهبری ممکن است نشان‌دهنده اختلافات داخلی یا عدم اعتماد به سیاست فعلی باشد. در بلندمدت، اگر وضعیت استقرار نیابد، این می‌تواند به تضعیف بیشتر جایگاه آمریکا در منطقه منجر شود. مهم است که دولت برنامه‌هایی برای حفظ استقرار و جلوگیری از تصاعد درگیری تدوین کند.",
-        "analyse_ar": "قد يؤدي احتمال تصاعد الصراع مع إيران إلى مخاوف كبيرة في المجتمع العسكري الأمريكي، خاصة في القوات البحرية. قد يؤدي انخفاض معنويات الطواقم إلى تأثير سلبي على قدرات البحرية وقابليتها على تنفيذ المهام في ظل التوتر المتزايد. يلعب الكونغرس دورًا في مراقبة السلطة التنفيذية، وقد تكون أسئلته إشارة إلى الحاجة إلى مراجعة الاستراتيجية أو زيادة الموارد. قد يشير أيضًا مناقشة الشفافية في القيادة إلى وجود اختلافات داخلية أو عدم الثقة في السياسة الحالية. على المدى الطويل، إذا لم تستقر الوضع، فقد يؤدي ذلك إلى ضعف أكبر لموقع الولايات المتحدة في المنطقة. من المهم أن تعمل الإدارة على وضع خطط لدعم الاستقرار وتجنب تصاعد الصراع.",
-        "categorie": "Géopolitique",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/11/17/us-navy-chief-says-iran-war-has-put-strain-on-maritime-forces",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6afcad6d90e07-1794944365.jpg?resize=1920%2C1440",
-        "date": "2026-11-17",
-        "pays": "iran",
-        "badges": [
-          {
-            "label": "▼ Marché de la défense et sous-traitance militaire",
-            "hausse": false
-          },
-          {
-            "label": "▲ Marché des assurances risques humanitaires",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché de la défense et sous-traitance militaire",
-            "secteur_en": "Defense market and military outsourcing",
-            "secteur_zh": "国防市场和军事外包",
-            "effet_fr": "Les auditions pourraient ralentir les contrats de défense et augmenter les coûts liés à la gestion des crises, impactant les sous-traitants et les fabricants d’armes.",
-            "effet_en": "Hearings may slow defense contracts and increase crisis management costs, affecting outsourcers and arms manufacturers.",
-            "effet_zh": "听证会可能减缓国防合同并增加危机管理成本，影响军事外包商和武器制造商。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Marché des assurances risques humanitaires",
-            "secteur_en": "Humanitarian risk insurance market",
-            "secteur_zh": "人道主义风险保险市场",
-            "effet_fr": "Les tensions accrues pourraient augmenter les primes pour couvrir les risques liés aux déplacements de personnel militaire et aux interventions humanitaires.",
-            "effet_en": "Increased tensions may raise premiums for covering risks related to military personnel movements and humanitarian interventions.",
-            "effet_zh": "升级的紧张局势可能提高保障军事人员移动和人道主义干预风险的保费。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-11-18T21:07:03.762532"
       }
     ]
   },
   "politique": [
-    {
-      "id": "pol_env_818905",
-      "titre": "Pesticides cachés : l’eau du robinet sous surveillance",
-      "titre_en": "Hidden pesticides: tap water under scrutiny",
-      "titre_zh": "隐藏农药：自来水面临监管",
-      "titre_ru": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_fa": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_ar": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_original": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "resume": "L’Anses, saisie par l’État, a validé la sécurité de dérivés de pesticides détectés dans l’eau potable, malgré des alertes de Générations futures. Ces substances, fournies par les industriels, échappent aux bilans officiels sans preuve de dépollution. Une pratique qui soulève des questions sur la transparence et la santé publique.",
-      "resume_en": "The French National Agency for Sanitary Security (Anses), mandated by the state, deemed several pesticide derivatives safe in drinking water despite warnings from Générations futures. These substances, provided by industry, are excluded from official reports without pollution proof. This raises concerns about transparency and public health.",
-      "resume_zh": "法国国家卫生安全局应国家要求，认定在饮用水中检出的多种农药衍生物安全，尽管环保组织警告其风险。这些由企业提供的数据未在官方报告中体现，且未证明污染物减少。这一做法引发了透明度和公共卫生的质疑。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Depuis les années 1990, la France a progressivement assoupli ses critères de contrôle des résidus pesticides dans l’eau, sous pression des lobbies agrochimiques. Les enjeux actuels portent sur la fiabilité des données industrielles, souvent minimisées par les autorités sanitaires, et le risque accru de maladies chroniques. Les causes profondes incluent un système de régulation sous-financé et des conflits d’intérêts entre experts et industriels. À court terme, cette pratique affaiblit la confiance des citoyens dans les institutions, tandis qu’à moyen terme, elle pourrait aggraver les coûts sanitaires. Long terme, une réforme des méthodes d’évaluation et une indépendance renforcée des agences sont nécessaires. Les industriels défendent leur rôle de « partenaires scientifiques », mais les ONG dénoncent une collusion avec l’État pour masquer les risques.",
-      "analyse_en": "Since the 1990s, France has gradually relaxed pesticide residue controls in water, under pressure from agrochemical lobbies. Current stakes revolve around the reliability of industry-provided data, often downplayed by health authorities, and the increased risk of chronic diseases. Root causes include underfunded regulatory systems and conflicts of interest between experts and corporations. Short-term, this erodes public trust in institutions, while medium-term it may worsen healthcare costs. Long-term, reforming evaluation methods and strengthening agency independence are critical. Industry argues for its role as a ‘scientific partner,’ but NGOs condemn collusion with the state to hide risks.",
-      "analyse_zh": "自上世纪90年代以来，法国逐步放宽饮用水中农药残留的监管标准，受到农药行业利益集团的压力。当前的关键问题在于工业提供的数据可信度低，卫生机构常常轻描淡写，并增加慢性疾病风险。深层原因包括监管体系资金短缺和专家与企业之间的利益冲突。短期内，这种做法削弱了公众对机构的信任，中期可能加重医疗成本。长期来看，改革评估方法并增强监管机构独立性至关重要。企业声称自己是‘科学合作伙伴’，但环保组织指责其与政府勾结掩盖风险。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement",
-      "source": "Mediapart",
-      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
-      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
-      "date": "2026-12-16",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance santé publique",
-          "hausse": true
-        },
-        {
-          "label": "▲ Marché des eaux embouteillées",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance santé publique",
-          "secteur_en": "Public health insurance",
-          "secteur_zh": "公共卫生保险",
-          "effet_fr": "Les coûts liés aux maladies liées à l’eau contaminée pourraient exploser, pesant sur les budgets des mutuelles et de la Sécu.",
-          "effet_en": "Costs from water-related illnesses may surge, straining budgets for health insurers and the national health system.",
-          "effet_zh": "与污染水相关的疾病成本可能激增，加重互助保险和社会保障基金的负担。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des eaux embouteillées",
-          "secteur_en": "Bottled water market",
-          "secteur_zh": "瓶装水市场",
-          "effet_fr": "La défiance envers l’eau du robinet pourrait relancer la demande en eaux minérales, bénéficiant aux géants comme Nestlé ou Danone.",
-          "effet_en": "Distrust in tap water may revive demand for bottled water, benefiting giants like Nestlé or Danone.",
-          "effet_zh": "对自来水的不信任可能刺激矿泉水需求，惠及像雀巢或达能等巨头。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-18T01:14:38.004420",
-      "sous_categorie": "environnement"
-    },
     {
       "id": "pol_femmes_214589",
       "titre": "Féminicide à Paris : un homme se suicide après tentative",
@@ -6912,6 +6852,66 @@
       ],
       "created_at": "2026-11-20T09:45:00.573062",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_818905",
+      "titre": "Pesticides cachés : l’eau du robinet sous surveillance",
+      "titre_en": "Hidden pesticides: tap water under scrutiny",
+      "titre_zh": "隐藏农药：自来水面临监管",
+      "titre_ru": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_fa": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_ar": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_original": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "resume": "L’Anses, saisie par l’État, a validé la sécurité de dérivés de pesticides détectés dans l’eau potable, malgré des alertes de Générations futures. Ces substances, fournies par les industriels, échappent aux bilans officiels sans preuve de dépollution. Une pratique qui soulève des questions sur la transparence et la santé publique.",
+      "resume_en": "The French National Agency for Sanitary Security (Anses), mandated by the state, deemed several pesticide derivatives safe in drinking water despite warnings from Générations futures. These substances, provided by industry, are excluded from official reports without pollution proof. This raises concerns about transparency and public health.",
+      "resume_zh": "法国国家卫生安全局应国家要求，认定在饮用水中检出的多种农药衍生物安全，尽管环保组织警告其风险。这些由企业提供的数据未在官方报告中体现，且未证明污染物减少。这一做法引发了透明度和公共卫生的质疑。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Depuis les années 1990, la France a progressivement assoupli ses critères de contrôle des résidus pesticides dans l’eau, sous pression des lobbies agrochimiques. Les enjeux actuels portent sur la fiabilité des données industrielles, souvent minimisées par les autorités sanitaires, et le risque accru de maladies chroniques. Les causes profondes incluent un système de régulation sous-financé et des conflits d’intérêts entre experts et industriels. À court terme, cette pratique affaiblit la confiance des citoyens dans les institutions, tandis qu’à moyen terme, elle pourrait aggraver les coûts sanitaires. Long terme, une réforme des méthodes d’évaluation et une indépendance renforcée des agences sont nécessaires. Les industriels défendent leur rôle de « partenaires scientifiques », mais les ONG dénoncent une collusion avec l’État pour masquer les risques.",
+      "analyse_en": "Since the 1990s, France has gradually relaxed pesticide residue controls in water, under pressure from agrochemical lobbies. Current stakes revolve around the reliability of industry-provided data, often downplayed by health authorities, and the increased risk of chronic diseases. Root causes include underfunded regulatory systems and conflicts of interest between experts and corporations. Short-term, this erodes public trust in institutions, while medium-term it may worsen healthcare costs. Long-term, reforming evaluation methods and strengthening agency independence are critical. Industry argues for its role as a ‘scientific partner,’ but NGOs condemn collusion with the state to hide risks.",
+      "analyse_zh": "自上世纪90年代以来，法国逐步放宽饮用水中农药残留的监管标准，受到农药行业利益集团的压力。当前的关键问题在于工业提供的数据可信度低，卫生机构常常轻描淡写，并增加慢性疾病风险。深层原因包括监管体系资金短缺和专家与企业之间的利益冲突。短期内，这种做法削弱了公众对机构的信任，中期可能加重医疗成本。长期来看，改革评估方法并增强监管机构独立性至关重要。企业声称自己是‘科学合作伙伴’，但环保组织指责其与政府勾结掩盖风险。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "Mediapart",
+      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
+      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
+      "date": "2026-12-16",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance santé publique",
+          "hausse": true
+        },
+        {
+          "label": "▲ Marché des eaux embouteillées",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance santé publique",
+          "secteur_en": "Public health insurance",
+          "secteur_zh": "公共卫生保险",
+          "effet_fr": "Les coûts liés aux maladies liées à l’eau contaminée pourraient exploser, pesant sur les budgets des mutuelles et de la Sécu.",
+          "effet_en": "Costs from water-related illnesses may surge, straining budgets for health insurers and the national health system.",
+          "effet_zh": "与污染水相关的疾病成本可能激增，加重互助保险和社会保障基金的负担。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Marché des eaux embouteillées",
+          "secteur_en": "Bottled water market",
+          "secteur_zh": "瓶装水市场",
+          "effet_fr": "La défiance envers l’eau du robinet pourrait relancer la demande en eaux minérales, bénéficiant aux géants comme Nestlé ou Danone.",
+          "effet_en": "Distrust in tap water may revive demand for bottled water, benefiting giants like Nestlé or Danone.",
+          "effet_zh": "对自来水的不信任可能刺激矿泉水需求，惠及像雀巢或达能等巨头。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-18T01:14:38.004420",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_479489",
