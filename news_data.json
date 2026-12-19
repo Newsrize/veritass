@@ -1,5 +1,5 @@
 {
-  "last_updated": "19/12/2026 à 09h54",
+  "last_updated": "19/12/2026 à 15h24",
   "articles": {
     "monde": [
       {
@@ -6134,66 +6134,6 @@
   },
   "politique": [
     {
-      "id": "pol_env_557551",
-      "titre": "Pesticides dans l’eau : l’Anses minimise les risques",
-      "titre_en": "Pesticides in tap water: ANSES downplays risks",
-      "titre_zh": "农药在自来水中：安赛乐低估风险",
-      "titre_ru": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_fa": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_ar": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_original": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "resume": "L’Agence nationale de sécurité sanitaire (Anses) a été saisie par l’État pour évaluer des résidus de pesticides dans l’eau potable, jugés sans danger malgré leur présence massive. Selon Générations futures, ces évaluations reposent sur des études fournies par les industriels, soulevant des questions sur leur indépendance. Cette pratique pourrait masquer des risques réels pour la santé publique.",
-      "resume_en": "The French National Agency for Food, Environmental and Occupational Health Safety (Anses) was tasked by the state to assess pesticide residues in drinking water, deeming them harmless despite widespread detection. Générations futures claims these evaluations rely on industry-provided studies, raising concerns about bias. This practice may obscure real health risks to the public.",
-      "resume_zh": "法国国家卫生安全局（安赛乐）应国家要求评估饮用水中农药残留，认为这些残留无害，尽管大量检出。生态世代组织指出，这些评估依赖于农药企业提供的研究，引发独立性质疑。这种做法可能掩盖公众健康的真实风险。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Depuis les années 1990, la France a renforcé ses normes sur les pesticides, mais leur présence persistante dans les eaux souterraines et de surface révèle des failles dans les politiques de contrôle. Les enjeux actuels incluent la confiance des citoyens dans les agences sanitaires et la légitimité des critères d’évaluation, souvent critiqués pour leur laxisme. Les causes profondes résident dans les conflits d’intérêts entre industriels et régulateurs, ainsi que dans l’absence de seuils de sécurité stricts pour les mélanges de substances. À court terme, cette situation pourrait exacerber les tensions sociales et juridiques, comme les plaintes en cours contre les fabricants. À moyen terme, elle menace la réputation agricole française et pourrait entraîner des restrictions commerciales. Long terme, une réforme des évaluations indépendantes et des seuils de tolérance plus stricts s’impose, sous pression des ONG et des citoyens. Les industriels défendent leurs méthodes, tandis que les associations réclament une transparence totale et des audits externes.",
-      "analyse_en": "Since the 1990s, France has tightened pesticide regulations, yet their persistent presence in groundwater and surface water exposes gaps in control policies. Current stakes involve public trust in health agencies and the legitimacy of evaluation criteria, often criticized for being too lenient. Root causes lie in conflicts of interest between industry and regulators, as well as the lack of strict safety thresholds for substance mixtures. Short-term, this could intensify social and legal tensions, with ongoing lawsuits against manufacturers. Medium-term, it risks damaging France’s agricultural reputation and triggering trade restrictions. Long-term, an overhaul of independent evaluations and stricter tolerance thresholds is needed, driven by pressure from NGOs and citizens. Industry defends its methods, while advocacy groups demand full transparency and external audits.",
-      "analyse_zh": "自上世纪90年代以来，法国加强了农药管理法规，但农药在地下水和地表水中持续存在，暴露出监管政策的漏洞。当前的主要影响包括公众对卫生机构的信任危机，以及评估标准的合法性受到质疑，因为这些标准常被指过于宽松。深层原因在于企业与监管机构之间的利益冲突，以及缺乏混合物质的严格安全阈值。短期内，这种情况可能加剧社会和法律纠纷，如正在进行的针对制造商的诉讼。中期内，它可能损害法国农业的声誉，并导致贸易限制。长期前景需要改革独立评估机制和更严格的容忍标准，在非政府组织和公众压力下实现。企业辩称其方法合理，而环保组织则要求全面透明度和第三方审计。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement",
-      "source": "Mediapart",
-      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-derives-de-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
-      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
-      "date": "2026-12-16",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile (secteur agricole)",
-          "hausse": true
-        },
-        {
-          "label": "▲ Marché des eaux embouteillées (boissons)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile (secteur agricole)",
-          "secteur_en": "Civil liability insurance (agricultural sector)",
-          "secteur_zh": "农业责任保险",
-          "effet_fr": "Les litiges liés à la contamination de l’eau par des pesticides pourraient entraîner une hausse des primes et des exclusions de couverture pour les agriculteurs.",
-          "effet_en": "Litigations over pesticide-contaminated water may lead to higher premiums and coverage exclusions for farmers.",
-          "effet_zh": "农药污染水源引发的诉讼可能导致农民保费上涨和保险责任排除。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des eaux embouteillées (boissons)",
-          "secteur_en": "Bottled water market (beverages)",
-          "secteur_zh": "瓶装水市场（饮料行业）",
-          "effet_fr": "La méfiance accrue envers l’eau du robinet pourrait stimuler la demande en eaux minérales, bénéficiant aux producteurs locaux et internationaux.",
-          "effet_en": "Increased distrust in tap water may boost demand for bottled water, benefiting local and international producers.",
-          "effet_zh": "对自来水的不信任可能刺激瓶装水需求，惠及国内外生产商。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-19T09:54:42.871524",
-      "sous_categorie": "environnement"
-    },
-    {
       "id": "pol_femmes_214589",
       "titre": "Féminicide à Paris : un homme se suicide après tentative",
       "titre_en": "Man commits suicide after attempted femicide in Paris",
@@ -6912,6 +6852,66 @@
       ],
       "created_at": "2026-11-23T19:53:35.678249",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_557551",
+      "titre": "Pesticides dans l’eau : l’Anses minimise les risques",
+      "titre_en": "Pesticides in tap water: ANSES downplays risks",
+      "titre_zh": "农药在自来水中：安赛乐低估风险",
+      "titre_ru": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_fa": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_ar": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_original": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "resume": "L’Agence nationale de sécurité sanitaire (Anses) a été saisie par l’État pour évaluer des résidus de pesticides dans l’eau potable, jugés sans danger malgré leur présence massive. Selon Générations futures, ces évaluations reposent sur des études fournies par les industriels, soulevant des questions sur leur indépendance. Cette pratique pourrait masquer des risques réels pour la santé publique.",
+      "resume_en": "The French National Agency for Food, Environmental and Occupational Health Safety (Anses) was tasked by the state to assess pesticide residues in drinking water, deeming them harmless despite widespread detection. Générations futures claims these evaluations rely on industry-provided studies, raising concerns about bias. This practice may obscure real health risks to the public.",
+      "resume_zh": "法国国家卫生安全局（安赛乐）应国家要求评估饮用水中农药残留，认为这些残留无害，尽管大量检出。生态世代组织指出，这些评估依赖于农药企业提供的研究，引发独立性质疑。这种做法可能掩盖公众健康的真实风险。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Depuis les années 1990, la France a renforcé ses normes sur les pesticides, mais leur présence persistante dans les eaux souterraines et de surface révèle des failles dans les politiques de contrôle. Les enjeux actuels incluent la confiance des citoyens dans les agences sanitaires et la légitimité des critères d’évaluation, souvent critiqués pour leur laxisme. Les causes profondes résident dans les conflits d’intérêts entre industriels et régulateurs, ainsi que dans l’absence de seuils de sécurité stricts pour les mélanges de substances. À court terme, cette situation pourrait exacerber les tensions sociales et juridiques, comme les plaintes en cours contre les fabricants. À moyen terme, elle menace la réputation agricole française et pourrait entraîner des restrictions commerciales. Long terme, une réforme des évaluations indépendantes et des seuils de tolérance plus stricts s’impose, sous pression des ONG et des citoyens. Les industriels défendent leurs méthodes, tandis que les associations réclament une transparence totale et des audits externes.",
+      "analyse_en": "Since the 1990s, France has tightened pesticide regulations, yet their persistent presence in groundwater and surface water exposes gaps in control policies. Current stakes involve public trust in health agencies and the legitimacy of evaluation criteria, often criticized for being too lenient. Root causes lie in conflicts of interest between industry and regulators, as well as the lack of strict safety thresholds for substance mixtures. Short-term, this could intensify social and legal tensions, with ongoing lawsuits against manufacturers. Medium-term, it risks damaging France’s agricultural reputation and triggering trade restrictions. Long-term, an overhaul of independent evaluations and stricter tolerance thresholds is needed, driven by pressure from NGOs and citizens. Industry defends its methods, while advocacy groups demand full transparency and external audits.",
+      "analyse_zh": "自上世纪90年代以来，法国加强了农药管理法规，但农药在地下水和地表水中持续存在，暴露出监管政策的漏洞。当前的主要影响包括公众对卫生机构的信任危机，以及评估标准的合法性受到质疑，因为这些标准常被指过于宽松。深层原因在于企业与监管机构之间的利益冲突，以及缺乏混合物质的严格安全阈值。短期内，这种情况可能加剧社会和法律纠纷，如正在进行的针对制造商的诉讼。中期内，它可能损害法国农业的声誉，并导致贸易限制。长期前景需要改革独立评估机制和更严格的容忍标准，在非政府组织和公众压力下实现。企业辩称其方法合理，而环保组织则要求全面透明度和第三方审计。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "Mediapart",
+      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-derives-de-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
+      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
+      "date": "2026-12-16",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance responsabilité civile (secteur agricole)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Marché des eaux embouteillées (boissons)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance responsabilité civile (secteur agricole)",
+          "secteur_en": "Civil liability insurance (agricultural sector)",
+          "secteur_zh": "农业责任保险",
+          "effet_fr": "Les litiges liés à la contamination de l’eau par des pesticides pourraient entraîner une hausse des primes et des exclusions de couverture pour les agriculteurs.",
+          "effet_en": "Litigations over pesticide-contaminated water may lead to higher premiums and coverage exclusions for farmers.",
+          "effet_zh": "农药污染水源引发的诉讼可能导致农民保费上涨和保险责任排除。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Marché des eaux embouteillées (boissons)",
+          "secteur_en": "Bottled water market (beverages)",
+          "secteur_zh": "瓶装水市场（饮料行业）",
+          "effet_fr": "La méfiance accrue envers l’eau du robinet pourrait stimuler la demande en eaux minérales, bénéficiant aux producteurs locaux et internationaux.",
+          "effet_en": "Increased distrust in tap water may boost demand for bottled water, benefiting local and international producers.",
+          "effet_zh": "对自来水的不信任可能刺激瓶装水需求，惠及国内外生产商。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-19T09:54:42.871524",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_185239",
