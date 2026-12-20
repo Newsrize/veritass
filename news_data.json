@@ -1,5 +1,5 @@
 {
-  "last_updated": "19/12/2026 à 22h48",
+  "last_updated": "20/12/2026 à 01h43",
   "articles": {
     "monde": [
       {
@@ -6134,6 +6134,66 @@
   },
   "politique": [
     {
+      "id": "pol_env_369743",
+      "titre": "Pesticides cachés : l’eau du robinet sous surveillance",
+      "titre_en": "Hidden pesticides: tap water under scrutiny",
+      "titre_zh": "农药隐藏：自来水监管严格",
+      "titre_ru": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_fa": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_ar": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "titre_original": "Eau potable: comment des pesticides disparaissent des bilans sans que l’eau soit plus propre",
+      "resume": "L’Anses, saisie par l’État, a validé plusieurs métabolites de pesticides détectés dans l’eau potable, malgré leur présence massive, en s’appuyant sur des études fournies par les industriels. L’association Générations futures dénonce une « manipulation des données » et un risque sanitaire sous-estimé. Cette décision soulève des questions sur la transparence des évaluations toxicologiques et la confiance dans les régulateurs.",
+      "resume_en": "The French health agency (Anses), mandated by the state, deemed several pesticide metabolites found in drinking water harmless, relying on industry-provided studies. Environmental group Générations futures accuses data manipulation and downplays health risks. This decision raises concerns about transparency in toxicological assessments and trust in regulators.",
+      "resume_zh": "法国卫生机构应国家要求，认定多种农药代谢物在饮用水中存在但无害，依赖产业提供的研究数据。环保组织“未来世代”指控数据操纵且低估健康风险。此决定引发对毒理评估透明度和监管机构信任的质疑。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Depuis les années 1990, la France a renforcé ses normes sur la qualité de l’eau, mais les pesticides persistent comme un enjeu majeur, notamment avec l’usage intensif en agriculture. Les métabolites (résidus de pesticides) sont souvent moins étudiés que les molécules parentales, ce qui permet aux industriels de contourner les seuils de danger. Les conséquences immédiates incluent une méfiance accrue des consommateurs envers les institutions, tandis que les risques chroniques (cancers, troubles hormonaux) restent sous-évalués. À moyen terme, cette affaire pourrait accélérer les demandes de tests indépendants et de seuils de sécurité plus stricts. À long terme, le débat sur la souveraineté scientifique française face aux lobbies agrochimiques s’intensifiera. L’État, sous pression, devra arbitrer entre conformité réglementaire et protection réelle des citoyens. Les industriels, défendus par des arguments économiques (coûts de retrait), minimisent les risques, tandis que les ONG exigent une réévaluation totale des critères.",
+      "analyse_en": "Since the 1990s, France has strengthened water quality standards, but pesticides remain a key issue, especially with intensive agricultural use. Metabolites (pesticide residues) are often less studied than parent molecules, allowing industry to bypass danger thresholds. Immediate consequences include growing consumer distrust in institutions, while chronic risks (cancers, hormonal disorders) remain underestimated. In the medium term, this case could speed up demands for independent testing and stricter safety limits. Long-term, the debate over French scientific sovereignty against agrochemical lobbies will intensify. The state, under pressure, must balance regulatory compliance with real citizen protection. Industry, backed by economic arguments (retirement costs), downplays risks, while NGOs demand a full reassessment of criteria.",
+      "analyse_zh": "自上世纪90年代以来，法国加强了饮用水质量标准，但农药仍然是主要问题，特别是农业密集使用导致。农药代谢物（残留物）通常比母体分子研究得少，使得产业能绕过危险阈值。短期内，消费者对机构的信任度下降，而慢性风险（癌症、内分泌紊乱）被低估。中期内，此事可能加速独立检测和更严格安全限值的要求。长期来看，法国科学主权与农化行业利益集团的争论将加剧。国家在压力下必须在法规遵从与实际民众保护之间权衡。产业以退出成本为由减轻风险，而环保组织则要求全面重新评估标准。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "Mediapart",
+      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
+      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
+      "date": "2026-12-16",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance responsabilité civile (secteur santé/environnement)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Marché des tests indépendants de laboratoire (biotech/agrochimie)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance responsabilité civile (secteur santé/environnement)",
+          "secteur_en": "Civil liability insurance (health/environment sector)",
+          "secteur_zh": "健康/环境领域的公众责任保险",
+          "effet_fr": "Les litiges liés à la contamination de l’eau pourraient exploser, augmentant les primes et les refus de couverture pour les industriels du secteur.",
+          "effet_en": "Litigation over water contamination may surge, driving up premiums and coverage rejections for industry players in the sector.",
+          "effet_zh": "水污染引发的诉讼可能激增，导致保费上涨和对该行业企业的保险拒保风险增加。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Marché des tests indépendants de laboratoire (biotech/agrochimie)",
+          "secteur_en": "Independent lab testing market (biotech/agrochemicals)",
+          "secteur_zh": "生物科技/农化领域独立实验室检测市场",
+          "effet_fr": "La demande en analyses tierces devrait croître, profitant aux laboratoires spécialisés et aux startups innovantes dans la détection de résidus.",
+          "effet_en": "Demand for third-party testing is expected to rise, benefiting specialized labs and innovative startups in residue detection.",
+          "effet_zh": "第三方分析需求将增加，利好专业实验室和农药残留检测领域的创新初创企业。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-20T01:43:24.643816",
+      "sous_categorie": "environnement"
+    },
+    {
       "id": "pol_femmes_214589",
       "titre": "Féminicide à Paris : un homme se suicide après tentative",
       "titre_en": "Man commits suicide after attempted femicide in Paris",
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-12-18T19:31:39.968250",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_70060",
-      "titre": "Savoie : 2M€ pour traiter polluants éternels",
-      "titre_en": "Savoie invests €2M to treat ‘forever pollutants’",
-      "titre_zh": "萨瓦省投资200万欧元治理‘永久污染物’",
-      "titre_ru": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_fa": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_ar": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "titre_original": "Savoie. Comment le Grand Chambéry va investir 2 millions d’euros pour traiter les  “polluants éternels” dans l’eau potable",
-      "resume": "La métropole du Grand Chambéry alloue 2 millions d’euros pour traiter les PFAS, des substances chimiques persistantes détectées à deux reprises en 2024 dans un puits alimentant 140 000 habitants. Ces ‘polluants éternels’ posent un risque sanitaire majeur, notamment pour les populations vulnérables. L’investissement vise à moderniser les infrastructures de traitement de l’eau potable.",
-      "resume_en": "The Grand Chambéry metropolitan area allocates €2 million to treat PFAS, persistent chemicals detected twice in 2024 in a well supplying 140,000 people. These ‘forever pollutants’ pose a major health risk, particularly for vulnerable populations. The investment aims to modernize drinking water treatment infrastructure.",
-      "resume_zh": "萨瓦省大尚贝里都会区投资200万欧元治理PFAS（永久性污染物），这些化学物质在2024年两次被检测出，污染一口为14万人供水的井。这些‘永久污染物’对健康构成严重威胁，特别是脆弱人群。投资旨在升级饮用水处理设施。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Les PFAS, surnommés ‘polluants éternels’ en raison de leur persistance dans l’environnement, sont liés à des risques cancérigènes et endocriniens, comme le montrent des études récentes. Leur présence dans l’eau potable soulève des questions sur la régulation insuffisante des industries polluantes, notamment les sites industriels historiques. Les conséquences à court terme incluent des coûts immédiats pour les collectivités et une perte de confiance des citoyens dans la qualité de l’eau. À moyen terme, cette crise pourrait accélérer les normes européennes sur les limites de ces substances. Long-termement, une transition vers des technologies de dépollution innovantes (comme l’oxydation avancée) sera nécessaire. Les acteurs locaux, comme la métropole, sont sous pression pour agir, tandis que les industriels pourraient être tenus responsables en cas de non-respect des normes.",
-      "analyse_en": "PFAS, nicknamed ‘forever pollutants’ due to their persistence in the environment, are linked to carcinogenic and endocrine risks, as recent studies show. Their presence in drinking water raises questions about insufficient regulation of polluting industries, particularly historical industrial sites. Short-term consequences include immediate costs for local authorities and a loss of public trust in water quality. Medium-term, this crisis could accelerate European standards on PFAS limits. Long-term, a shift toward innovative pollution treatment technologies (such as advanced oxidation) will be necessary. Local actors, like the metropolitan area, are under pressure to act, while industries may be held liable for non-compliance.",
-      "analyse_zh": "PFAS因其在环境中长期存在而被称为‘永久污染物’，与多项癌症和内分泌系统风险相关，近期研究进一步确认。其在饮用水中的检出引发对工业污染监管不足的质疑，特别是历史工业遗址。短期内，当地政府将面临直接成本压力，公众对水质的信任度下降。中期内，此次危机可能加速欧洲对PFAS限值标准的修订。长期来看，需要转向先进的污染处理技术（如高级氧化法）。当地政府面临行动压力，而工业企业可能因违规而承担法律责任。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement et santé publique",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/economie/2026/12/17/on-recherche-les-secteurs-contamines-pour-les-cartographier-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable",
-      "image": "https://cdn-s-www.ledauphine.com/images/6C730FC9-5BD5-4180-BA0B-9E585075D28F/MF_contenu/comment-le-grand-chambery-va-investir-2-millions-d-euros-pour-traiter-les-polluants-eternels-dans-l-eau-potable-1797438470.jpg",
-      "date": "2026-12-17",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurances responsabilité environnementale",
-          "hausse": true
-        },
-        {
-          "label": "▲ Technologies de dépollution (startups et PME)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurances responsabilité environnementale",
-          "secteur_en": "Environmental liability insurance",
-          "secteur_zh": "",
-          "effet_fr": "Les assureurs pourraient voir leurs primes augmenter en raison de l’extension des risques couverts par les normes environnementales renforcées, notamment pour les industries historiques.",
-          "effet_en": "Insurers may face higher premiums due to expanded coverage under stricter environmental regulations, particularly for historical industries.",
-          "effet_zh": "保险公司可能因扩大环保责任覆盖范围而提高保费，特别是针对历史工业企业。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Technologies de dépollution (startups et PME)",
-          "secteur_en": "Pollution treatment technologies (startups and SMEs)",
-          "secteur_zh": "",
-          "effet_fr": "Les acteurs innovants dans la dépollution pourraient bénéficier d’un marché en croissance, mais devront faire face à des défis techniques et financiers pour déployer des solutions à grande échelle.",
-          "effet_en": "Innovative players in pollution treatment could benefit from a growing market, but will face technical and financial challenges to deploy large-scale solutions.",
-          "effet_zh": "创新型污染治理企业可能迎来市场增长机遇，但需要克服技术和资金障碍，实现大规模部署。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-18T14:44:20.712203",
       "sous_categorie": "environnement"
     }
   ]
