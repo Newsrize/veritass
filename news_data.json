@@ -1,7 +1,66 @@
 {
-  "last_updated": "22/12/2026 à 09h53",
+  "last_updated": "22/12/2026 à 17h25",
   "articles": {
     "monde": [
+      {
+        "id": "monde_613075",
+        "titre": "Origine historique des chaussettes de Noël",
+        "titre_en": "Historical roots of Christmas stockings",
+        "titre_zh": "圣诞袜的历史渊源",
+        "titre_ru": "Why Do We Hang Up Christmas Stockings?",
+        "titre_fa": "Why Do We Hang Up Christmas Stockings?",
+        "titre_ar": "Why Do We Hang Up Christmas Stockings?",
+        "titre_original": "Why Do We Hang Up Christmas Stockings?",
+        "resume": "L’article retrace l’origine médiévale des chaussettes de Noël, démentant le mythe du linge séché, et explique leur popularisation via des gravures américaines de 1809. Il lie cette tradition à des légendes européennes et à une évolution culturelle. Une plongée dans les symboles et les adaptations régionales est proposée.",
+        "resume_en": "The article traces the medieval origins of Christmas stockings, debunking the laundry myth, and explains their spread through 1809 American prints. It connects the tradition to European legends and cultural evolution, highlighting regional adaptations and symbolic meanings.",
+        "resume_zh": "文章追溯圣诞袜的中世纪起源，驳斥衣物晾晒的迷思，并解释其通过1809年美国版画传播的过程。它将这一传统与欧洲神话和文化演变联系起来，并强调了不同地区的适应和象征意义。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette tradition remonte au folklore européen, où des chaussettes remplies de cadeaux symbolisaient la générosité ou la protection divine. Les imprimés américains du XIXe siècle ont standardisé le symbole, le liant à Saint-Nicolas ou au Père Noël. Les enjeux actuels relèvent davantage de la préservation culturelle que de conflits géopolitiques. Les conséquences à court terme incluent une valorisation touristique des légendes locales, tandis que les perspectives long terme dépendent de l’adaptation aux mutations sociétales. Les acteurs culturels (éditeurs, musées) et les médias jouent un rôle clé dans la diffusion de ces récits.",
+        "analyse_en": "The tradition stems from European folklore, where stockings symbolized generosity or divine protection, often linked to St. Nicholas or Christmas figures. 19th-century American prints standardized the symbol, embedding it in holiday iconography. Current stakes lie in cultural preservation rather than geopolitical conflict. Short-term impacts include tourism tied to local legends, while long-term prospects hinge on societal shifts. Cultural institutions and media drive the dissemination of these narratives, shaping modern interpretations.",
+        "analyse_zh": "这一传统源于欧洲民间故事，袜子象征着慷慨或神圣保护，通常与圣尼各拉斯或圣诞老人相关。19世纪美国版画将这一符号标准化，融入节日文化。当前的影响重点在于文化保护而非地缘政治冲突。短期影响包括与当地传说相关的旅游业发展，而长期前景则取决于社会变迁。文化机构和媒体在传播这些叙事方面发挥关键作用，塑造现代解释。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Culture & Traditions",
+        "source": "Mental Floss",
+        "url": "https://www.mentalfloss.com/holidays/christmas/why-we-hang-christmas-stockings",
+        "image": "https://images2.minutemediacdn.com/image/upload/c_fill,w_1200,ar_1:1,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01ma3xfdvf34az6nz6f3.jpg",
+        "date": "2026-12-21",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Tourisme culturel et patrimoine immatériel",
+            "hausse": true
+          },
+          {
+            "label": "▲ Édition et médias spécialisés",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Tourisme culturel et patrimoine immatériel",
+            "secteur_en": "Cultural tourism and intangible heritage",
+            "secteur_zh": "文化旅游和非物质文化遗产",
+            "effet_fr": "Les sites liés aux légendes de Noël attirent des visiteurs internationaux, boostant les économies locales via des dépenses en hébergement et artisanat.",
+            "effet_en": "Legends tied to Christmas traditions attract international tourists, boosting local economies through lodging and craft spending.",
+            "effet_zh": "与圣诞传说相关的景点吸引国际游客，通过住宿和手工艺品消费提振当地经济。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Édition et médias spécialisés",
+            "secteur_en": "Specialized publishing and media",
+            "secteur_zh": "专业出版和媒体",
+            "effet_fr": "Les éditeurs rééditent des gravures anciennes et les médias exploitent ces récits pour des contenus saisonniers, créant une demande récurrente.",
+            "effet_en": "Publishers reissue old prints, and media leverage these stories for seasonal content, generating recurring demand.",
+            "effet_zh": "出版商重印古老版画，媒体利用这些故事制作季节性内容，产生持续需求。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2026-12-22T17:25:11.505478"
+      },
       {
         "id": "monde_430292",
         "titre": "Réalité virtuelle pour sensibiliser aux urgences climatiques",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-12-13T05:03:21.863229"
-      },
-      {
-        "id": "monde_16265",
-        "titre": "DOJ cible Bluesky via espionnage numérique",
-        "titre_en": "DOJ targets Bluesky via digital surveillance",
-        "titre_zh": "司法部利用数字监控针对蓝天",
-        "titre_ru": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
-        "titre_fa": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
-        "titre_ar": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
-        "titre_original": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
-        "resume": "L’administration Trump cherche à identifier les utilisateurs de Bluesky critiquant sa politique de déportations massives. Une enquête de plusieurs mois révèle une tentative d’espionnage numérique pour traquer les opposants. Cette démarche soulève des questions sur les limites de la surveillance gouvernementale et les risques pour la liberté d’expression.",
-        "resume_en": "The Trump administration aims to uncover Bluesky users criticizing its mass deportation campaign. A months-long investigation exposes a digital surveillance effort to track down opponents. This raises concerns about government surveillance limits and threats to free speech.",
-        "resume_zh": "特朗普政府试图揭露批评其大规模遣返政策的蓝天用户身份。为期数月的调查揭露了政府数字监控行动，旨在追踪反对者。这引发了对政府监控边界和言论自由威胁的担忧。",
-        "resume_ru": "",
-        "resume_fa": "",
-        "resume_ar": "",
-        "analyse_detaillee": "Les États-Unis ont une longue histoire de surveillance numérique, notamment après les attentats du 11 septembre 2001. Cette affaire illustre une escalade des méthodes intrusives pour cibler les critiques politiques, surtout sous des administrations conservatrices. Les causes profondes incluent la polarisation politique et la volonté de contrôler l’information en ligne. À court terme, cela pourrait renforcer la censure et la paranoïa parmi les utilisateurs de réseaux sociaux. À moyen terme, cela pourrait accélérer la fragmentation des plateformes alternatives comme Bluesky. Long terme, cela pourrait normaliser une surveillance de masse, au détriment des libertés individuelles. Les acteurs clés sont le DOJ, les plateformes technologiques et les militants pour les droits numériques, divisés entre défense de la sécurité nationale et protection de la vie privée.",
-        "analyse_en": "The U.S. has a long history of digital surveillance, particularly post-9/11. This case highlights an escalation in intrusive methods to target political critics, especially under conservative administrations. Root causes include political polarization and the desire to control online information. Short-term, this could intensify censorship and paranoia among social media users. Medium-term, it may accelerate the fragmentation of alternative platforms like Bluesky. Long-term, it could normalize mass surveillance at the expense of individual freedoms. Key actors include the DOJ, tech platforms, and digital rights advocates, divided between national security and privacy protection.",
-        "analyse_zh": "美国在911事件后建立了数字监控的长期历史。此事展示了政府为了打击政治批评者而升级侵入性手段，特别是在保守派执政期间。深层原因包括政治极化和控制网络信息的需求。短期内，这可能加剧网络平台上的审查和恐慌。中期内，可能加速像蓝天这样的替代平台的分裂。长期来看，这可能正常化大规模监控，损害个人自由。关键利益相关者包括司法部、科技平台和数字权利倡导者，他们在国家安全和隐私保护上存在分歧。",
-        "analyse_ru": "",
-        "analyse_fa": "",
-        "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/us/marco-rubio-accepts-patriot-awards-honor-more-top-headlines",
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/rubio-and-hannity-trophy.png",
-        "date": "2026-12-11",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▲ Technologies de surveillance et cryptomonnaies (anonymat)",
-            "hausse": true
-          },
-          {
-            "label": "▼ Médias sociaux et régulation gouvernementale",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Technologies de surveillance et cryptomonnaies (anonymat)",
-            "secteur_en": "Surveillance technologies and cryptocurrencies (anonymity)",
-            "secteur_zh": "监控技术与加密货币（匿名性）",
-            "effet_fr": "Cette affaire pourrait accélérer le développement de technologies de contournement pour protéger l’anonymat en ligne, notamment via les cryptomonnaies décentralisées.",
-            "effet_en": "This case may accelerate the development of circumvention technologies to protect online anonymity, particularly through decentralized cryptocurrencies.",
-            "effet_zh": "此事可能加速开发绕过监控的技术，特别是通过去中心化加密货币保护在线匿名性。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Médias sociaux et régulation gouvernementale",
-            "secteur_en": "Social media and government regulation",
-            "secteur_zh": "社交媒体与政府监管",
-            "effet_fr": "Les plateformes comme Bluesky pourraient renforcer leurs politiques de modération pour éviter des pressions similaires de régulateurs futurs.",
-            "effet_en": "Platforms like Bluesky may strengthen their moderation policies to avoid similar pressures from future regulators.",
-            "effet_zh": "蓝天等平台可能加强内容审核政策，以避免未来监管机构施加类似压力。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-12-12T12:10:07.730811"
       }
     ],
     "france": [
@@ -1404,6 +1404,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_242515",
+        "titre": "Trump accuse les républicains de trahison",
+        "titre_en": "Trump labels GOP critics as ‘graveyard’",
+        "titre_zh": "特朗普指责共和党批评者为‘墓地’",
+        "titre_ru": "Massie Hits Back After Trump Touts \"Graveyard\" Of GOP Critics",
+        "titre_fa": "Massie Hits Back After Trump Touts \"Graveyard\" Of GOP Critics",
+        "titre_ar": "Massie Hits Back After Trump Touts \"Graveyard\" Of GOP Critics",
+        "titre_original": "Massie Hits Back After Trump Touts \"Graveyard\" Of GOP Critics",
+        "resume": "Donald Trump a qualifié les républicains ayant voté pour son destitution comme des ‘tombes politiques’, excluant implicitement Lisa Murkowski. Cette déclaration relance les tensions internes au GOP avant les élections de mi-mandat. Elle révèle une stratégie de polarisation pour mobiliser sa base électorale.",
+        "resume_en": "Donald Trump labeled GOP senators who voted to impeach or convict him as a ‘political graveyard’, excluding Sen. Lisa Murkowski. The remark reignites internal GOP tensions ahead of midterm elections, signaling a polarization strategy to rally his base.",
+        "resume_zh": "特朗普将投票支持他弹劾或定罪的共和党参议员称为‘政治墓地’，排除了莉萨·默科斯基。这一言论在中期选举前加剧了共和党内部的紧张局势，表明他采用极化策略动员支持者。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette déclaration s’inscrit dans une dynamique de division au sein du GOP, où Trump instrumentalise les dissensions pour affaiblir ses opposants internes. Les causes profondes incluent la peur de perdre des sièges et la radicalisation de la base électorale. À court terme, cela pourrait mobiliser les électeurs conservateurs, mais à moyen terme, cela risque de marginaliser les modérés. Long terme, cela pourrait fragmenter davantage le parti et affaiblir sa capacité à gouverner.",
+        "analyse_en": "The remark reflects a GOP internal division, with Trump weaponizing dissent to weaken internal opponents. Root causes include fears of losing seats and base radicalization. Short-term, it may mobilize conservative voters, but medium-term risks marginalizing moderates. Long-term, it could further fragment the party and weaken its governance capacity.",
+        "analyse_zh": "这一言论反映了共和党内部的分裂，特朗普利用内部矛盾削弱反对派。深层原因包括担心失去席位和基层的激进化。短期内，这可能动员保守派选民，但中期可能会边缘化温和派。长期来看，这可能进一步分裂党派，削弱其治理能力。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Politique intérieure",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/political/massie-hits-back-after-trump-gloats-over-graveyard-gop-critics",
+        "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Trump%E2%80%99s%20graveyard%20meme%20meets%20Massie%E2%80%99s%20reply(1).png",
+        "date": "2026-12-21",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▲ Financement des campagnes électorales",
+            "hausse": true
+          },
+          {
+            "label": "▼ Médias et désinformation",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Financement des campagnes électorales",
+            "secteur_en": "Electoral campaign financing",
+            "secteur_zh": "选举竞选资金",
+            "effet_fr": "Les dons aux candidats pro-Trump pourraient augmenter, tandis que les modérés verraient leurs financements se tarir, déséquilibrant la compétition électorale.",
+            "effet_en": "Donations to pro-Trump candidates may surge, while moderates face drying funding, skewing the electoral competition.",
+            "effet_zh": "支持特朗普的候选人可能获得更多捐款，而温和派的资金可能枯竭，扭曲选举竞争格局。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Médias et désinformation",
+            "secteur_en": "Media and disinformation",
+            "secteur_zh": "媒体和虚假信息",
+            "effet_fr": "Les réseaux sociaux amplifient les déclarations polémiques, créant un cycle de désinformation qui polarise davantage l’opinion publique.",
+            "effet_en": "Social media amplifies controversial remarks, fueling a disinformation cycle that further polarizes public opinion.",
+            "effet_zh": "社交媒体放大争议言论，形成虚假信息循环，进一步极化公众舆论。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2026-12-22T17:25:11.505510"
+      },
       {
         "id": "usa_651248",
         "titre": "États-Unis interdisent nouveaux contrats avec firmes blacklistées",
@@ -2524,68 +2583,68 @@
           }
         ],
         "created_at": "2026-12-13T05:03:21.863254"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_277229",
-        "titre": "Bombardement à Kiev : quatre morts dans attaque russe",
-        "titre_en": "Kyiv bombing kills four in Russian strike",
-        "titre_zh": "基辅爆炸案四人死亡遭俄袭击",
-        "titre_ru": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
-        "titre_fa": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
-        "titre_ar": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
-        "titre_original": "How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky",
-        "resume": "Un attentat à la voiture piégée dans Kiev a fait quatre morts et une blessée, selon le maire Vitali Klitschko. Les autorités ukrainiennes confirment que les frappes russes ciblent plusieurs villes du pays. Les identités des victimes restent inconnues pour l’instant.",
-        "resume_en": "A car bombing in Kyiv killed four people and wounded a woman, according to Mayor Vitali Klitschko. Ukrainian authorities confirm Russian strikes target multiple cities across the country. Victims' identities remain unknown for now.",
-        "resume_zh": "基辅市长克利奇科确认，基辅一起汽车炸弹袭击造成四人死亡，一人受伤。乌克兰当局确认俄罗斯袭击多个城市。受害者身份暂时未知。",
+        "id": "chine_621372",
+        "titre": "Défauts de zone ellipsoïde dans dégénérescence maculaire",
+        "titre_en": "Ellipsoid zone defects in AMD study",
+        "titre_zh": "黄斑变性中椭圆带缺陷研究",
+        "titre_ru": "Ellipsoid zone defects in age-related macular degeneration: the Beijing Eye Study",
+        "titre_fa": "Ellipsoid zone defects in age-related macular degeneration: the Beijing Eye Study",
+        "titre_ar": "Ellipsoid zone defects in age-related macular degeneration: the Beijing Eye Study",
+        "titre_original": "Ellipsoid zone defects in age-related macular degeneration: the Beijing Eye Study",
+        "resume": "L’étude de Pékin évalue la prévalence et les liens des défauts de la zone ellipsoïde (EZ) dans l’imagerie OCT chez des patients atteints de dégénérescence maculaire liée à l’âge (DMLA). Les résultats pourraient influencer les protocoles de diagnostic et de traitement. Une approche populationnelle est adoptée pour généraliser les conclusions.",
+        "resume_en": "The Beijing Eye Study assesses the prevalence and associations of ellipsoid zone (EZ) defects in OCT images among patients with age-related macular degeneration (AMD). Findings may impact diagnostic and treatment protocols. A population-based approach generalizes the results.",
+        "resume_zh": "北京眼科研究评估了老年黄斑变性（AMD）患者在光学相干断层成像（OCT）中的椭圆带（EZ）缺陷的普遍性及相关性。研究结果可能影响诊断和治疗方案。采用基于人口的方法，使结论具有普遍性。",
         "resume_ru": "",
         "resume_fa": "",
         "resume_ar": "",
-        "analyse_detaillee": "La guerre en Ukraine, déclenchée en 2022 par l’invasion russe, montre une escalade des tactiques terroristes hybrides, mêlant frappes militaires et attentats civils. Les causes profondes incluent la volonté russe de démoraliser la population ukrainienne et de justifier une occupation prolongée. À court terme, cela pourrait intensifier les représailles ukrainiennes et une radicalisation des groupes pro-russes. À moyen terme, cela pourrait prolonger le conflit et augmenter les risques de frappes sur des infrastructures civiles. Long terme, cela pourrait normaliser l’usage du terrorisme comme arme de guerre, avec des conséquences géopolitiques majeures en Europe de l’Est. Les acteurs principaux sont la Russie, l’Ukraine et les puissances occidentales, dont les positions divergent entre soutien militaire et diplomatie.",
-        "analyse_en": "The war in Ukraine, triggered in 2022 by Russia’s invasion, shows an escalation in hybrid terrorist tactics, blending military strikes and civilian bombings. Root causes include Russia’s desire to demoralize Ukraine’s population and justify prolonged occupation. Short-term, this could intensify Ukrainian retaliation and radicalization of pro-Russian groups. Medium-term, it may prolong the conflict and increase risks of strikes on civilian infrastructure. Long-term, it could normalize terrorism as a weapon of war, with major geopolitical consequences in Eastern Europe. Key actors include Russia, Ukraine, and Western powers, whose positions diverge between military support and diplomacy.",
-        "analyse_zh": "2022年俄乌战争展示了混合恐怖战术的升级，结合军事打击和平民袭击。深层原因包括俄罗斯试图打击乌克兰民众士气，并为长期占领辩护。短期内，这可能加剧乌克兰的报复行动和亲俄团体的激进化。中期内，可能延长战争并增加对平民基础设施的袭击风险。长期来看，恐怖主义可能被正常化为战争武器，对东欧产生重大地缘政治影响。主要利益相关者包括俄罗斯、乌克兰和西方国家，后者在军事支持和外交上立场分歧。",
+        "analyse_detaillee": "Cette recherche s’inscrit dans une tendance mondiale à mieux comprendre les mécanismes de la DMLA, une maladie en forte croissance avec le vieillissement démographique. Les causes profondes incluent des facteurs génétiques et environnementaux mal élucidés. À court terme, les résultats pourraient accélérer le développement de thérapies ciblées. À moyen terme, une meilleure prévention est envisageable via des dépistages plus précis. Long terme, cela pourrait réduire la charge économique liée aux soins oculaires.",
+        "analyse_en": "The study aligns with global efforts to understand age-related macular degeneration (AMD), a disease rising with aging populations. Root causes include poorly understood genetic and environmental factors. Short-term, findings may accelerate targeted therapy development. Medium-term, better prevention via precise screenings is possible. Long-term, it could reduce the economic burden of eye care.",
+        "analyse_zh": "该研究与全球努力一致，以理解老年黄斑变性（AMD）的机制，这是一个随着人口老龄化而上升的疾病。深层原因包括尚未完全明确的遗传和环境因素。短期内，研究结果可能加速针对性治疗的开发。中期内，更精确的筛查可能实现更好的预防。长期来看，这可能减轻眼科护理的经济负担。",
         "analyse_ru": "",
         "analyse_fa": "",
         "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "TPM",
-        "url": "https://talkingpointsmemo.com/news/how-a-doj-effort-to-unmask-social-media-critics-turned-into-a-threat-to-prosecute-bluesky",
-        "image": "https://talkingpointsmemo.com/wp-content/uploads/2026/08/GettyImages-2284371606.jpg",
-        "date": "2026-12-11",
-        "pays": "usa",
+        "categorie": "Santé publique",
+        "source": "The BMJ",
+        "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2025-327829",
+        "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+        "date": "2026-12-21",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Assurances et réassurances (guerre/terrorisme)",
+            "label": "▲ Industrie pharmaceutique et biotech",
             "hausse": true
           },
           {
-            "label": "▲ Marché des armes et exportations",
-            "hausse": true
+            "label": "▼ Assurance santé et remboursements",
+            "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Assurances et réassurances (guerre/terrorisme)",
-            "secteur_en": "Insurance and reinsurance (war/terrorism)",
-            "secteur_zh": "保险与再保险（战争/恐怖主义）",
-            "effet_fr": "Les primes d’assurance pour les zones de conflit pourraient exploser, rendant les investissements dans ces régions encore plus risqués.",
-            "effet_en": "Insurance premiums for conflict zones may skyrocket, making investments in these regions even riskier.",
-            "effet_zh": "冲突区域的保险费用可能飙升，使该地区的投资风险进一步加大。",
+            "secteur_fr": "Industrie pharmaceutique et biotech",
+            "secteur_en": "Pharmaceutical and biotech industry",
+            "secteur_zh": "制药和生物科技行业",
+            "effet_fr": "Les découvertes pourraient stimuler les investissements en R&D pour des traitements innovants contre la DMLA, boostant les valorisations des startups spécialisées.",
+            "effet_en": "Findings may spur R&D investments in innovative AMD treatments, boosting valuations of specialized startups.",
+            "effet_zh": "研究发现可能刺激对老年黄斑变性创新治疗的研发投资，提升专业初创公司的估值。",
             "hausse": true
           },
           {
-            "secteur_fr": "Marché des armes et exportations",
-            "secteur_en": "Arms market and exports",
-            "secteur_zh": "军火市场与出口",
-            "effet_fr": "Les ventes d’armes à l’Ukraine pourraient connaître une hausse spectaculaire, mais avec des risques de sanctions accrues pour les pays fournisseurs.",
-            "effet_en": "Arms sales to Ukraine may see a dramatic increase, but with heightened risks of sanctions for supplying countries.",
-            "effet_zh": "向乌克兰的军火销售可能大幅增加，但供应国面临更高的制裁风险。",
-            "hausse": true
+            "secteur_fr": "Assurance santé et remboursements",
+            "secteur_en": "Health insurance and reimbursements",
+            "secteur_zh": "医疗保险和报销",
+            "effet_fr": "Les assureurs pourraient exiger des protocoles plus stricts pour les traitements liés à l’EZ, réduisant l’accès pour les patients à faible revenu.",
+            "effet_en": "Insurers may demand stricter protocols for EZ-related treatments, limiting access for low-income patients.",
+            "effet_zh": "保险公司可能要求更严格的治疗流程，限制低收入患者的获得性。",
+            "hausse": false
           }
         ],
-        "created_at": "2026-12-12T12:10:07.730832"
-      }
-    ],
-    "chine": [
+        "created_at": "2026-12-22T17:25:11.505518"
+      },
       {
         "id": "chine_13459",
         "titre": "Scandale de contrebande de puces : réactions chinoises",
@@ -3706,68 +3765,68 @@
           }
         ],
         "created_at": "2026-12-06T01:30:32.143424"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_726327",
-        "titre": "Huang de Nvidia interrogé sur liens avec espionnage",
-        "titre_en": "Nvidia CEO questioned on spy ties",
-        "titre_zh": "Nvidia CEO被质询涉嫌间谍关系",
-        "titre_ru": "Защита Дженсена Хуанга в Сенате вызвала сомнения в его компетентности",
-        "titre_fa": "دفاع جنسن هوانگ در کمیته بانکداری سنا سؤالاتی در مورد صلاحیت او ایجاد کرد",
-        "titre_ar": "دفاع جنسن هوانغ أمام لجنة المصرف في مجلس الشيوخ أثار شكوك حول قدرته",
-        "titre_original": "Jensen Huang's defense of Nvidia left senators questioning his judgment in tense hearing",
-        "resume": "Jensen Huang, PDG de Nvidia, a été interrogé par le Sénat américain sur ses liens avec Alice Huang, ancienne cadre de Megaspeed suspectée d’espionnage pour la Chine. Les sénateurs ont remis en cause sa capacité à gérer les risques géopolitiques liés aux puces chinoises. Ce témoignage intervient dans un contexte de tensions croissantes entre Washington et Pékin sur la souveraineté technologique.",
-        "resume_en": "Nvidia CEO Jensen Huang faced Senate questioning over ties to Alice Huang, a former Megaspeed executive suspected of spying for China. Senators challenged his ability to manage geopolitical risks tied to Chinese chips. The hearing comes amid escalating U.S.-China tensions over tech sovereignty.",
-        "resume_zh": "Nvidia CEO黄仁勋在美国参议院被质询，涉及其与被指控为中国间谍的前Megaspeed高管黄某的关系。参议员质疑其管理与中国芯片相关的地缘政治风险的能力。此次听证会发生在华盛顿和北京在科技主权问题上紧张关系加剧的背景下。",
-        "resume_ru": "CEO Nvidia Дженсен Хуанг выступил перед сенаторами, чтобы объяснить свои связи с бывшим сотрудником Megaspeed, подозреваемой в шпионаже для Китая. Вопросы о прозрачности и этике его отношений вызвали напряжённость на слушаниях. Сенаторы потребовали разъяснений по потенциальным рискам для национальной безопасности.",
-        "resume_fa": "جنسن هوانگ، مدیرعامل نویدیا، در مقابل سناورهای آمریکایی حاضر شد تا روابط خود با آلیس هوانگ، سابقاً کارمند مگاسپید، که متهم به جاسوسی برای چین است، توضیح دهد. سوالاتی در مورد شفافیت و اخلاق روابط او در جلسه تنش ایجاد کرد. سناورها توضیحاتی در مورد خطرات بالقوه برای امنیت ملی خواستار شدند.",
-        "resume_ar": "ظهر رئيس تنفيذي شركة إنفيديا جنسن هوانغ أمام لجنة المصرف في مجلس الشيوخ لتوضيح علاقاته السابقة مع آليس هوانغ، السابقة في شركة ميجاسبيد، المتهمة بالجاسوسية لصالح الصين. أثار أسئلة حول الشفافية والأخلاق في علاقاته توترًا خلال الاستماع. طالب السناورون بتوضيح المخاطر المحتملة على الأمن الوطني.",
-        "analyse_detaillee": "Les États-Unis et la Chine s’affrontent depuis des années pour le contrôle des technologies critiques, avec les puces semiconducteurs au cœur des enjeux. Nvidia, leader mondial, est devenue une cible stratégique en raison de sa dépendance aux chaînes d’approvisionnement asiatiques et de ses partenariats avec des acteurs chinois. Les questions sur Huang révèlent une méfiance croissante envers les géants technologiques américains perçus comme complaisants envers Pékin. À court terme, cela pourrait accélérer les restrictions douanières ou les audits des entreprises américaines en Chine, comme déjà observé avec Qualcomm. À moyen terme, cela pourrait pousser Nvidia à délocaliser une partie de sa production hors de Chine, mais au prix de coûts élevés et de retards technologiques. Long terme, une guerre commerciale prolongée pourrait fragmenter la chaîne de valeur des semiconducteurs, bénéficiant à des acteurs comme Taiwan ou la Corée du Sud. Les gouvernements occidentaux, sous pression pour protéger leurs industries, pourraient imposer des lois plus strictes sur les investissements étrangers dans les tech, comme le fait déjà l’UE avec le *Foreign Subsidies Regulation*.",
-        "analyse_en": "The U.S. and China have long competed for control of critical technologies, with semiconductors at the heart of the stakes. Nvidia, the global leader, has become a strategic target due to its reliance on Asian supply chains and partnerships with Chinese actors. Questions about Huang reflect growing distrust of U.S. tech giants perceived as complacent toward Beijing. Short-term, this could accelerate customs restrictions or audits of American firms in China, as seen with Qualcomm. Medium-term, Nvidia might relocate production outside China, but at high costs and with technological delays. Long-term, prolonged trade war could fragment the semiconductor supply chain, benefiting actors like Taiwan or South Korea. Western governments, pressured to protect their industries, may impose stricter laws on foreign investments in tech, as the EU does with its *Foreign Subsidies Regulation*.",
-        "analyse_zh": "美国和中国多年来在控制关键技术方面展开竞争，其中半导体成为核心争夺点。Nvidia作为全球领导者，因其对亚洲供应链的依赖和与中国企业的合作关系，成为战略目标。对黄仁勋的质询反映了美国对科技巨头的不信任，这些巨头被认为对北京过于宽容。短期内，这可能加速美国对在中国的企业实施关税限制或审计，类似于对高通的做法。中期内，Nvidia可能将部分生产外迁至中国以外，但这将带来高昂成本和技术延误。长期来看，持续的贸易战可能分裂半导体供应链，使台湾或韩国等地区受益。西方政府在保护本国产业压力下，可能会像欧盟那样通过《外国补贴法规》等严格法规限制外资在科技领域的投资。",
-        "analyse_ru": "Слушания в Сенате стали очередным этапом давления на технологические компании, связанные с Китаем. Контекст связан с геополитическими противоречиями и попытками США ограничить влияние Пекина на инновации. Последствия могут включать ужесточение контроля над экспортом технологий и санкции против компаний. Перспективы зависят от реакции администрации Байдена и международного сообщества. Позиция Хуанга остаётся противоречивой: с одной стороны, он защищает интересы бизнеса, с другой — сталкивается с обвинениями в некомпетентности.",
-        "analyse_fa": "این جلسه در سنا مرحله‌ای دیگر از فشار بر شرکت‌های فناوری مرتبط با چین بود. زمینه با تناقضات جغرافیایی سیاسی و تلاش آمریکا برای محدود کردن تأثیر پکن بر نوآوری‌ها مرتبط است. پیامدهای احتمالی شامل سخت‌گیری در کنترل صادرات فناوری و تحریم شرکت‌ها خواهد بود. چشم‌انداز به واکنش دولت بیدرن و جامعه بین‌المللی بستگی دارد. موضع هوانگ همچنان مناقشه‌برانگیز است: از یک سو، او منافع کسب و کار را دفاع می‌کند و از سوی دیگر با اتهامات بی‌تجربگی روبرو است.",
-        "analyse_ar": "كان الاستماع في مجلس الشيوخ مرحلة أخرى من الضغط على شركات التكنولوجيا المرتبطة بالصين. السياق مرتبط بالتناقضات الجيوسياسية والاتجاه الأمريكي نحو الحد من تأثير بكين على الابتكار. قد تشمل العواقب تشديد الرقابة على تصدير التكنولوجيا والعقوبات ضد الشركات. الآفاق تعتمد على رد فعل إدارة بايدن والمجتمع الدولي. موقف هوانغ ما زال متنازعًا: من ناحية، يدافع عن مصالح الأعمال، ومن ناحية أخرى، يواجه اتهامات بعدم الكفاءة.",
+        "id": "russie_413864",
+        "titre": "Trésor de guerre russe alimenté par pétrole illégal",
+        "titre_en": "Russia’s war chest fueled by illegal oil",
+        "titre_zh": "俄罗斯战争基金靠非法石油资助",
+        "titre_ru": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
+        "titre_fa": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
+        "titre_ar": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
+        "titre_original": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
+        "resume": "La Russie aurait accumulé 52 milliards de livres sterling via un réseau de pétroliers fantômes contournant les sanctions occidentales. Ces fonds, issus du transit illégal de pétrole vers l’Europe, renforcent la capacité militaire de Moscou. L’article révèle une stratégie de contournement des embargos via des routes maritimes alternatives.",
+        "resume_en": "Russia allegedly amassed £52 billion through shadow fleet tankers evading Western sanctions, funding its war efforts via illegal oil shipments to Europe. The report exposes a strategy to bypass embargoes using alternative maritime routes.",
+        "resume_zh": "俄罗斯可能通过非法油轮网络绕过西方制裁，积累了520亿英镑的资金，这些资金来自向欧洲非法运输石油，增强了莫斯科的军事能力。文章揭露了绕过禁运的策略，通过替代海上航线实现。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cette pratique s’inscrit dans une dynamique de résistance aux sanctions imposées depuis 2014, exacerbée par la guerre en Ukraine. Les causes profondes incluent la dépendance énergétique européenne et les failles dans les contrôles maritimes. À court terme, cela renforce la résilience économique russe, tandis que les sanctions européennes pourraient s’intensifier. Long terme, cela pourrait accélérer la diversification énergétique de l’UE ou renforcer les alliances anti-russes.",
+        "analyse_en": "This tactic reflects Russia’s long-standing resistance to post-2014 sanctions, amplified by the Ukraine war. Root causes include Europe’s energy dependence and maritime enforcement gaps. Short-term, it boosts Russia’s economic resilience, while EU sanctions may escalate. Long-term, it could accelerate EU energy diversification or strengthen anti-Russian alliances.",
+        "analyse_zh": "这一做法源于2014年以来对俄罗斯的制裁抵制，在乌克兰战争中被放大。深层原因包括欧洲对能源的依赖和海上执法漏洞。短期内，这增强了俄罗斯的经济韧性，而欧盟制裁可能会加剧。长期来看，这可能加速欧盟能源多元化或加强反俄联盟。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
         "categorie": "Géopolitique",
-        "source": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/4af45eec30d6a4155ed0857624158c1048e2b9f4d770649aa246e1d9d8606943/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F60d8f084-f157-4e8d-8d33-eaeac320fcbc",
-        "date": "2026-12-04",
-        "pays": "chine",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16385701/putin-war-boost-ukraine-sanctioned-tankers-oil-shadow-fleet.html",
+        "image": "https://i.dailymail.com/1s/2026/12/21/17/113215101-0-image-a-8_1797873386957.jpg",
+        "date": "2026-12-21",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▼ Bourse des semiconducteurs (TSM, ASML)",
+            "label": "▼ Marché pétrolier et sanctions financières",
             "hausse": false
           },
           {
-            "label": "▼ Fonds spécialisés en tech chinoise (VC)",
+            "label": "▼ Assurance maritime et transport fluvial",
             "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Bourse des semiconducteurs (TSM, ASML)",
-            "secteur_en": "Semiconductor stock market (TSM, ASML)",
-            "secteur_zh": "半导体股票市场（台积电、ASML）",
-            "effet_fr": "Les tensions géopolitiques pourraient faire chuter les cours des actions des fabricants de puces dépendants de la Chine, comme TSMC ou Samsung, en raison des risques de perturbations dans les chaînes d’approvisionnement.",
-            "effet_en": "Geopolitical tensions may drive down stock prices for chipmakers reliant on China, like TSMC or Samsung, due to supply chain disruption risks.",
-            "effet_zh": "地缘政治紧张局势可能导致依赖中国供应链的芯片制造商（如台积电或三星）股价下跌，因供应链中断风险增加。",
+            "secteur_fr": "Marché pétrolier et sanctions financières",
+            "secteur_en": "Oil market and financial sanctions",
+            "secteur_zh": "石油市场和金融制裁",
+            "effet_fr": "Les prix du pétrole restent sous pression malgré les sanctions, car les marchés noirs et les réseaux parallèles maintiennent un approvisionnement artificiel.",
+            "effet_en": "Oil prices remain under pressure despite sanctions, as black markets and parallel networks sustain artificial supply.",
+            "effet_zh": "尽管有制裁，但黑市和并行网络维持了人为供应，导致石油价格持续承压。",
             "hausse": false
           },
           {
-            "secteur_fr": "Fonds spécialisés en tech chinoise (VC)",
-            "secteur_en": "China tech-focused venture capital funds",
-            "secteur_zh": "专注于中国科技的风险投资基金",
-            "effet_fr": "Les investisseurs pourraient se retirer des startups chinoises liées à la défense ou aux technologies sensibles, réduisant les financements pour l’innovation locale et accélérant les délocalisations.",
-            "effet_en": "Investors may pull back from Chinese startups tied to defense or sensitive tech, reducing funding for local innovation and speeding up delocalization efforts.",
-            "effet_zh": "投资者可能从与国防或敏感技术相关的中国初创公司撤资，减少对本地创新的资金支持，并加速产业外迁。",
+            "secteur_fr": "Assurance maritime et transport fluvial",
+            "secteur_en": "Maritime insurance and river transport",
+            "secteur_zh": "海运保险和内河运输",
+            "effet_fr": "Les assureurs maritimes évitent désormais les contrats liés aux pétroliers russes, augmentant les coûts pour les transporteurs alternatifs et réduisant la sécurité des cargaisons.",
+            "effet_en": "Maritime insurers now avoid Russian tanker contracts, increasing costs for alternative carriers and reducing cargo security.",
+            "effet_zh": "海运保险公司避免与俄罗斯油轮签约，增加了替代运输商的成本，并降低了货物的安全性。",
             "hausse": false
           }
         ],
-        "created_at": "2026-12-05T10:14:12.586546"
-      }
-    ],
-    "russie": [
+        "created_at": "2026-12-22T17:25:11.505500"
+      },
       {
         "id": "russie_124252",
         "titre": "Pont de Crimée rouvert après attaque ukrainienne",
@@ -4888,68 +4947,68 @@
           }
         ],
         "created_at": "2026-12-07T09:41:02.410809"
-      },
+      }
+    ],
+    "iran": [
       {
-        "id": "russie_790227",
-        "titre": "MI6 alerte sur une ère d’‘unpeace’ post-russe",
-        "titre_en": "MI6 warns of a new era of 'unpeace'",
-        "titre_zh": "MI6警告进入“非和平”新时代",
-        "titre_ru": "Шеф британской разведки предупреждает о новой эпохе «немира»",
-        "titre_fa": "سرپرست اطلاعات بریتانیا از آغاز دوره‌ای جدید «نمیری» هشدار داد",
-        "titre_ar": "رئيس المخابرات البريطانية يحذر من بداية عصر «العداء» الجديد",
-        "titre_original": "UK spy chief warns of a new era of \"unpeace\" in rare speech - Euronews.com",
-        "resume": "Le chef du MI6, Blaise Metreweli, a dénoncé dans un discours rare les actions russes de sabotage, assassinats et cyberattaques. Cette déclaration intervient dans un contexte de tensions accrues en Europe, notamment après les attaques en sol britannique. Les experts évoquent une stratégie russe de destabilisation systémique.",
-        "resume_en": "MI6 chief Blaise Metreweli warned in a rare speech about Russian sabotage, assassinations, and cyberattacks. The statement comes amid heightened tensions in Europe, following attacks on British soil. Experts describe a Russian strategy of systemic destabilization.",
-        "resume_zh": "MI6首脑布莱斯·梅特雷韦利在罕见的演讲中谴责俄罗斯的破坏、暗杀和网络攻击行为。这一声明出现在欧洲紧张局势加剧之际，特别是在英国本土发生多起袭击事件后。专家称，这是俄罗斯系统性破坏的战略。",
-        "resume_ru": "Глава MI6 Блейз Метревели предупредил о новой реальности, которую он назвал «немиром» — состоянием постоянной напряжённости и конфликтов. Он обвинил Россию в саботаже, убийствах и кибератаках. В своём редком выступлении Метревели подчеркнул, что ложь стала инструментом российской политики.",
-        "resume_fa": "سرپرست MI6، بلیز متروولی، از آغاز یک واقعیت جدید به نام «نمیری» — یعنی وضعیت دائمی تنش و درگیری — هشدار داد. او روسیه را در پیگیری اقدامات مثل صدمه‌زنی، قتل‌ها و حملات سایبری متهم کرد. در سخنرانی نادر خود، متروولی تأکید کرد که دروغ‌گویی به یک ابزار سیاست روسیه تبدیل شده است.",
-        "resume_ar": "رئيس مخابرات MI6، بليز متروولي، حذّر من بداية واقعية جديدة أطلق عليها «العصر غير السلمي» — أي حالة من التوتر الدائم والصراعات. اتهم روسيا في أعمال التدمير، القتل، والهجمات الإلكترونية. في خطاب نادر له، شدّد متروولي على أن الكذب أصبح أداة من أدوات سياسة روسيا.",
-        "analyse_detaillee": "Cette déclaration s’inscrit dans une escalade des tensions post-Ukraine, où Moscou utilise des outils hybrides pour affaiblir l’OTAN et ses alliés. Le terme *‘unpeace’* (non-guerre, non-paix) décrit une guerre asymétrique sans front clair, typique des méthodes russes depuis 2014. À court terme, cela pourrait renforcer les mesures de sécurité britanniques (comme le *Foreign Threat Assessment Centre*). À moyen terme, l’UE et les États-Unis pourraient durcir leurs sanctions ciblées contre les acteurs russes impliqués. Long terme, cela pourrait accélérer la fragmentation de l’ordre international, avec une multiplication des alliances régionales.",
-        "analyse_en": "This statement fits into a post-Ukraine escalation where Moscow uses hybrid tools to weaken NATO and its allies. The term *‘unpeace’* (neither war nor peace) describes an asymmetric war without clear fronts, typical of Russian methods since 2014. Short-term, this could strengthen UK security measures (like the *Foreign Threat Assessment Centre*). Medium-term, the EU and US may tighten targeted sanctions against Russian actors involved. Long-term, this could accelerate the fragmentation of the international order, with more regional alliances emerging.",
-        "analyse_zh": "这一声明是在乌克兰战争后俄乌关系紧张背景下的升级，莫斯科使用混合手段削弱北约及其盟友。“‘非和平’”这一术语描述了一场没有明确战线的非对称战争，类似于俄罗斯自2014年以来的做法。短期内，这可能加强英国的安全措施（如外部威胁评估中心）。中期内，欧盟和美国可能加强针对俄罗斯相关实体的制裁。长期来看，这可能加速国际秩序的分裂，并促使更多地区性同盟形成。",
-        "analyse_ru": "Выступление Метревели отражает растущую обеспокоенность Великобритании по поводу российской агрессии за рубежом. Термин «немир» подчёркивает, что мир уже не является стабильным, а конфликты становятся нормой. Обвинения в кибератаках и убийствах указывают на расширение российских методов влияния. В долгосрочной перспективе это может повлиять на европейскую безопасность и отношения с Москвой. Однако, реакция Запада на такие заявления часто бывает неоднозначной из-за страха перед эскалацией.",
-        "analyse_fa": "سخنرانی متروولی نشان‌دهنده نگرانی روزافزون بریتانیا در مورد تهاجم روسیه به خارج از کشور است. واژه «نمیری» نشان می‌دهد که صلح دیگر ثابتی نیست و درگیری‌ها به یک حالت طبیعی تبدیل شده‌اند. اتهامات به حملات سایبری و قتل‌ها نشان‌دهنده گسترش روش‌های تأثیرگذاری روسیه است. در بلندمدت، این ممکن است بر امنیت اروپا و روابط با مسکو تأثیر بگذارد. با این حال، واکنش غرب به چنین اظهاراتی اغلب دوگانه است، زیرا از ترس از تشدید تنش‌ها اجتناب می‌شود.",
-        "analyse_ar": "خطاب متروولي يعكس قلق بريطانيا المتزايد بشأن العدوانية الروسية خارج البلاد. مصطلح «العصر غير السلمي» يشير إلى أن السلام ليس مستقرًا anymore، وأن الصراعات أصبحت القاعدة. الاتهامات بالهجمات الإلكترونية والقتلات تشير إلى توسيع أساليب روسيا في التأثير. من منظور طويل الأمد، قد يؤثر هذا على أمن أوروبا والعلاقات مع موسكو. ومع ذلك، فإن ردود الفعل الغربية على مثل هذه التصريحات غالبًا ما تكون متناقضة، بسبب خوف من تصعيد التوتر.",
+        "id": "iran_121968",
+        "titre": "Explosion tue expert nucléaire iranien près Téhéran",
+        "titre_en": "Iran nuclear expert killed in explosion",
+        "titre_zh": "伊朗核专家在爆炸中身亡",
+        "titre_ru": "Report: Top Iranian Nuclear Weapons Expert Killed in ‘Mysterious’ Explosion Near Tehran",
+        "titre_fa": "Report: Top Iranian Nuclear Weapons Expert Killed in ‘Mysterious’ Explosion Near Tehran",
+        "titre_ar": "Report: Top Iranian Nuclear Weapons Expert Killed in ‘Mysterious’ Explosion Near Tehran",
+        "titre_original": "Report: Top Iranian Nuclear Weapons Expert Killed in ‘Mysterious’ Explosion Near Tehran",
+        "resume": "Un expert iranien en technologie nucléaire aurait été tué dans une explosion près de Téhéran, selon des sources saoudiennes. Les circonstances restent floues, avec des soupçons de sabotage ou d’attaque ciblée. Cette mort pourrait aggraver les tensions régionales et relancer les débats sur le programme nucléaire iranien.",
+        "resume_en": "An Iranian nuclear technology expert was allegedly killed in an explosion near Tehran, per Saudi sources. Circumstances remain unclear, with suspicions of sabotage or targeted attack. The death may escalate regional tensions and reignite debates on Iran’s nuclear program.",
+        "resume_zh": "据沙特消息，一名伊朗核技术专家在德黑兰附近爆炸中身亡。爆炸原因不明，疑似暗杀或针对性袭击。此事可能加剧地区紧张局势，并重新点燃关于伊朗核计划的争论。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Cet événement survient dans un contexte de tensions accrues entre l’Iran et ses voisins (Israël, Arabie saoudite), exacerbées par les sanctions américaines et les tensions géopolitiques au Moyen-Orient. Les causes profondes incluent la quête iranienne de sécurité stratégique et les craintes israéliennes d’un programme nucléaire militaire. À court terme, cela pourrait déclencher des représailles ou une escalade verbale. À moyen terme, les alliances régionales (comme l’Axe de la Résistance) pourraient se renforcer. Long terme, cela pourrait accélérer les négociations sur le nucléaire ou, à l’inverse, mener à une confrontation directe.",
+        "analyse_en": "The incident occurs amid heightened tensions between Iran and neighbors (Israel, Saudi Arabia), fueled by U.S. sanctions and broader Middle East geopolitics. Root causes include Iran’s quest for strategic security and Israeli fears of a military nuclear program. Short-term, this may trigger retaliation or verbal escalation. Medium-term, regional alliances (like the Resistance Axis) could strengthen. Long-term, it may accelerate nuclear negotiations or, conversely, lead to direct confrontation.",
+        "analyse_zh": "此事发生在伊朗与邻国（以色列、沙特）关系紧张的背景下，美国制裁和中东地缘政治加剧了这种紧张局势。深层原因包括伊朗追求战略安全和以色列对军事核计划的恐惧。短期内，这可能引发报复或言语升级。中期内，地区联盟（如抵抗轴心）可能会加强。长期来看，这可能加速核谈判，或者相反，导致直接对抗。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
         "categorie": "Géopolitique",
-        "source": "Slashdot.org",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186977855",
-        "image": "https://images.unsplash.com/photo-1513326738677-b964603b136d?w=800&q=80",
-        "date": "2026-12-06",
-        "pays": "russie",
+        "source": "Legalinsurrection.com",
+        "url": "https://legalinsurrection.com/2026/12/report-top-iranian-nuclear-weapons-expert-killed-in-mysterious-explosion-near-tehran/",
+        "image": "https://legalinsurrection.com/wp-content/uploads/2021/12/Iran-ramps-up-uranium-enrichment-as-it-starts-nuclear-talks-with-Biden-admin.png",
+        "date": "2026-12-21",
+        "pays": "iran",
         "badges": [
           {
-            "label": "▲ Assurances cyber (Cybersecurity Insurance)",
-            "hausse": true
+            "label": "▼ Marché des matières premières énergétiques",
+            "hausse": false
           },
           {
-            "label": "▲ Marché des renseignement privé (Intelligence Contracting)",
-            "hausse": true
+            "label": "▼ Secteur financier et sanctions internationales",
+            "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Assurances cyber (Cybersecurity Insurance)",
-            "secteur_en": "Cybersecurity insurance",
-            "secteur_zh": "网络安全保险",
-            "effet_fr": "Les primes d’assurance cyber en Europe pourraient augmenter de 20 à 40% en réponse aux cyberattaques russes ciblées, poussant les entreprises à investir dans la protection.",
-            "effet_en": "Cyber insurance premiums in Europe could rise by 20-40% in response to targeted Russian cyberattacks, forcing companies to invest in protection.",
-            "effet_zh": "由于俄罗斯针对性的网络攻击，欧洲的网络安全保险费可能上涨20%到40%，迫使企业投资于保护措施。",
-            "hausse": true
+            "secteur_fr": "Marché des matières premières énergétiques",
+            "secteur_en": "Energy commodities market",
+            "secteur_zh": "能源大宗商品市场",
+            "effet_fr": "Les spéculations sur une escalade des tensions pourraient faire fluctuer les prix du pétrole, affectant les investisseurs et les pays dépendants des importations iraniennes.",
+            "effet_en": "Speculation on escalating tensions may cause oil price volatility, impacting investors and countries reliant on Iranian imports.",
+            "effet_zh": "对紧张局势升级的猜测可能导致石油价格波动，影响投资者和依赖伊朗进口的国家。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Marché des renseignement privé (Intelligence Contracting)",
-            "secteur_en": "Private intelligence contracting market",
-            "secteur_zh": "私人情报合同市场",
-            "effet_fr": "Les sociétés comme Black Cube ou Pinkerton pourraient voir leurs contrats exploser, avec une demande accrue pour des enquêtes sur les menaces hybrides russes.",
-            "effet_en": "Companies like Black Cube or Pinkerton could see a surge in contracts, with increased demand for investigations into Russian hybrid threats.",
-            "effet_zh": "像Black Cube或Pinkerton这样的公司可能会获得更多合同，需求增加用于调查俄罗斯混合威胁。",
-            "hausse": true
+            "secteur_fr": "Secteur financier et sanctions internationales",
+            "secteur_en": "Financial sector and international sanctions",
+            "secteur_zh": "金融行业和国际制裁",
+            "effet_fr": "Les banques internationales pourraient renforcer les contrôles sur les transactions liées à l’Iran, compliquant les échanges économiques et augmentant les coûts pour les entreprises.",
+            "effet_en": "International banks may tighten controls on Iranian transactions, complicating economic exchanges and increasing costs for businesses.",
+            "effet_zh": "国际银行可能加强对伊朗交易的监管，使经济交易复杂化，并增加企业成本。",
+            "hausse": false
           }
         ],
-        "created_at": "2026-12-07T00:59:35.913244"
-      }
-    ],
-    "iran": [
+        "created_at": "2026-12-22T17:25:11.505526"
+      },
       {
         "id": "iran_7740",
         "titre": "Farage promet interdire visas pour pays à criminalité élevée",
@@ -6070,127 +6129,68 @@
           }
         ],
         "created_at": "2026-12-02T15:28:06.350122"
-      },
-      {
-        "id": "iran_436032",
-        "titre": "Espagne en crise politique post-élections",
-        "titre_en": "Spain faces political turmoil post-election",
-        "titre_zh": "西班牙选举后政治动荡加剧",
-        "titre_ru": "CNA Now: Испания перед политическим переломом после выборов, новости Израиля и Ирана",
-        "titre_fa": "CNA Now: اسپانیا پس از انتخابات در حال تغییر سیاسی، اخبار اسرائیل و ایران",
-        "titre_ar": "CNA Now: إسبانيا أمام تحول سياسي بعد الانتخابات، أخبار إسرائيل وإيران",
-        "titre_original": "CNA Now: Spain faces political shift after election, latest on Israel and Iran, plus other news as it happens",
-        "resume": "L’Espagne traverse une période de bouleversements politiques après les dernières élections, avec des conséquences majeures sur la gouvernance nationale. Les tensions entre partis et la fragmentation du Parlement compliquent la formation d’une coalition stable. Ce contexte s’inscrit dans une dynamique géopolitique plus large, incluant les relations avec Israël et l’Iran.",
-        "resume_en": "Spain is experiencing political upheaval following recent elections, with major implications for national governance. Tensions between parties and parliamentary fragmentation hinder the formation of a stable coalition. This situation fits into a broader geopolitical context, including relations with Israel and Iran.",
-        "resume_zh": "西班牙近期选举后政治动荡加剧，影响国家治理稳定性。各党派之间的紧张关系和议会分裂阻碍了稳定联盟的形成。这一局势与西班牙与以色列和伊朗的外交关系密切相关。",
-        "resume_ru": "CNA Now предоставляет актуальные новости с Сингапура и мира, включая последние события на выборах в Испании и их потенциальное влияние на политическую ситуацию. Также освещаются последние новости о конфликтах между Израилем и Ираном. В материале представлены ключевые моменты, которые происходят в реальном времени.",
-        "resume_fa": "CNA Now اخبار روزانه از سنگاپور و جهان را ارائه می‌دهد، شامل آخرین رویدادهای انتخابات اسپانیا و تأثیر احتمالی آن بر وضعیت سیاسی است. همچنین اخبار جدید در مورد درگیری‌های اسرائیل و ایران پوشش داده می‌شود. در این گزارش، نکات کلیدی رویدادهای زنده ارائه شده است.",
-        "resume_ar": "يقدم CNA Now أخبار الوقت الحقيقي من سنغافورة والعالم، بما في ذلك آخر الأخبار حول الانتخابات الإسبانية وتأثيرها المحتمل على الوضع السياسي. كما يغطي آخر أخبار التوترات بين إسرائيل وإيران. يتضمن التقرير نقاط رئيسية تحدث في الوقت الفعلي.",
-        "analyse_detaillee": "L’Espagne connaît une instabilité politique récurrente depuis des décennies, aggravée par des divisions idéologiques et des clivages régionaux. Les enjeux principaux incluent la formation d’un gouvernement viable et la gestion des crises migratoires ou économiques. Les causes profondes remontent aux tensions entre nationalistes et centralistes, ainsi qu’à l’influence croissante de l’extrême droite. À court terme, cela pourrait mener à des élections anticipées ou à un gouvernement minoritaire. À moyen terme, cela affectera les politiques européennes de l’Espagne, notamment sur la défense et l’énergie. Long terme, cela pourrait renforcer les mouvements souverainistes ou au contraire unifier les partis modérés.",
-        "analyse_en": "Spain has faced recurrent political instability for decades, exacerbated by ideological divisions and regional cleavages. Key stakes include forming a viable government and managing migration or economic crises. Root causes include tensions between nationalists and centralists, as well as the rising influence of the far-right. Short-term, this could lead to snap elections or a minority government. Medium-term, it will impact Spain’s EU policies, particularly on defense and energy. Long-term, it may strengthen nationalist movements or, conversely, unite moderate parties.",
-        "analyse_zh": "西班牙多年来政治不稳定加剧，根源在于意识形态分歧和区域分裂。主要影响包括组建可行政府和应对移民或经济危机。深层原因包括民族主义者与中央集权派的紧张关系，以及极右势力的上升。短期内，可能导致提前选举或少数派政府。中期内，影响西班牙在欧盟的防务和能源政策。长期来看，可能加强民族主义运动或促进温和派的团结。",
-        "analyse_ru": "Выборы в Испании могут привести к смене политического курса, особенно если правые или левые силы получат большинство. Это повлияет на отношения с ЕС и международную позицию страны. Конфликт Израиля и Ирана остается актуальным, с риском эскалации из-за региональных игр. Новостные сервисы вроде CNA Now помогают следить за динамикой событий, но требуют контекста для правильной интерпретации. Такие материалы важны для понимания глобальных трендов, но не всегда дают полную картину.",
-        "analyse_fa": "انتخابات اسپانیا ممکن است منجر به تغییر مسیر سیاسی شود، به ویژه اگر نیروهای راست یا چپ اکثریت را کسب کنند. این تأثیر مستقیمی بر روابط با اتحادیه اروپا و موقعیت بین‌المللی کشور خواهد داشت. درگیری اسرائیل و ایران همچنان مهم است و خطر افزایش تنش‌ها به دلیل بازی‌های منطقه‌ای وجود دارد. خدمات خبری مانند CNA Now به دنبال رویدادهای زنده هستند، اما برای تفسیر صحیح نیاز به زمینه دارند. این مواد برای درک روندهای جهانی مهم هستند، اما همیشه تصویری کامل ارائه نمی‌دهند.",
-        "analyse_ar": "قد يؤدي الانتخابات الإسبانية إلى تغيير في السياسة الداخلية، خاصة إذا فازت القوى اليمينية أو اليسارية بأغلبية المقاعد. هذا سيؤثر على العلاقات مع الاتحاد الأوروبي وموقف البلاد الدولي. الصراع بين إسرائيل وإيران لا يزال حاضرا، مع خطر تصعيد بسبب الألعاب الإقليمية. تقدم خدمات أخبار مثل CNA Now أخبار الوقت الحقيقي، لكن فهمها يتطلب سياقًا دقيقًا. هذه المواد مهمة لفهم الاتجاهات العالمية، لكنها لا تقدم دائمًا صورة كاملة.",
-        "categorie": "Géopolitique",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/singapore/cna-now-nov-30-live-blog-6587106",
-        "image": "https://dam.mediacorp.sg/image/upload/s--1KSiBuPt--/c_crop,h_449,w_799,x_1,y_59/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-29T224125Z_1_LYNXMPEMAS0OJ_RTROPTP_3_SPAIN-ELECTION.JPG?itok=aSIWTAKM",
-        "date": "2026-11-30",
-        "pays": "iran",
-        "badges": [
-          {
-            "label": "▲ Marchés des obligations souveraines espagnoles",
-            "hausse": true
-          },
-          {
-            "label": "▼ Tourisme et secteur hôtelier",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marchés des obligations souveraines espagnoles",
-            "secteur_en": "Spanish sovereign bond markets",
-            "secteur_zh": "西班牙主权债券市场",
-            "effet_fr": "L’incertitude politique pourrait entraîner une hausse des rendements sur les obligations espagnoles, reflétant une prime de risque accrue.",
-            "effet_en": "Political uncertainty may drive up yields on Spanish sovereign bonds, reflecting increased risk premiums.",
-            "effet_zh": "政治不确定性可能导致西班牙主权债券收益率上升，反映风险溢价增加。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Tourisme et secteur hôtelier",
-            "secteur_en": "Tourism and hospitality sector",
-            "secteur_zh": "旅游和酒店行业",
-            "effet_fr": "Les tensions politiques pourraient décourager les investisseurs étrangers et réduire la confiance des touristes, affectant les revenus du secteur.",
-            "effet_en": "Political tensions may deter foreign investors and reduce tourist confidence, impacting sector revenues.",
-            "effet_zh": "政治紧张局势可能使外国投资者望而却步，降低游客信心，影响行业收入。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-12-01T01:06:30.998789"
       }
     ]
   },
   "politique": [
     {
-      "id": "pol_env_301448",
-      "titre": "UE : vote urgent sur l’omnibus pesticides",
-      "titre_en": "EU: Urgent vote on pesticide omnibus bill",
-      "titre_zh": "欧盟：紧急表决农药综合法案",
-      "titre_ru": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_fa": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_ar": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_original": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "resume": "Le Parlement européen doit voter un paquet législatif controversé sur la sécurité alimentaire, incluant des mesures strictes contre les pesticides. Les écologistes et agriculteurs dénoncent un texte trop laxiste, tandis que les industriels craignent des coûts accrus. Ce vote intervient dans un contexte de pression croissante pour une transition écologique et sanitaire des pratiques agricoles.",
-      "resume_en": "The European Parliament is set to vote on a controversial food safety legislative package, including strict measures against pesticides. Environmentalists and farmers criticize a too lenient text, while industry warns of increased costs. The vote occurs amid growing pressure for an ecological and health-focused shift in agricultural practices.",
-      "resume_zh": "欧洲议会将表决一项争议性食品安全立法包，其中包含严格的农药管制措施。生态主义者和农民批评法案过于宽松，而工业界担忧成本上升。此次表决在农业实践向生态和健康转型的压力下进行。",
+      "id": "pol_env_738379",
+      "titre": "Arkema et ses rejets persistants de PFAS",
+      "titre_en": "Arkema’s Ongoing PFAS Pollution Concerns",
+      "titre_zh": "阿尔克玛持续排放PFAS污染问题",
+      "titre_ru": "PFAS: Arkema rejette encore des polluants dans l’air et dans le Rhône",
+      "titre_fa": "PFAS: Arkema rejette encore des polluants dans l’air et dans le Rhône",
+      "titre_ar": "PFAS: Arkema rejette encore des polluants dans l’air et dans le Rhône",
+      "titre_original": "PFAS: Arkema rejette encore des polluants dans l’air et dans le Rhône",
+      "resume": "Arkema affirme avoir réduit de plus de 99 % ses rejets de PFAS dans le Rhône, mais des documents révélés par *Mediapart* montrent que l’entreprise continue d’alimenter son usine de Pierre-Bénite avec des procédés controversés. Ces polluants, surnommés « substances éternelles », posent un risque majeur pour la santé humaine et les écosystèmes. Les autorités et les associations dénoncent un manque de transparence et des engagements insuffisants.",
+      "resume_en": "Arkema claims to have reduced PFAS discharges in the Rhône by over 99%, but *Mediapart* documents expose ongoing controversial practices at its Pierre-Bénite plant. These ‘forever chemicals’ threaten human health and ecosystems, with authorities and NGOs criticizing a lack of transparency and weak commitments.",
+      "resume_zh": "阿尔克玛声称在罗讷河中PFAS排放量减少了99%以上，但《梅迪亚帕尔》公开的文件显示，该公司仍在利用争议性工艺向皮埃尔-贝尼特工厂供应原料。这些‘永久性化学物质’对人类健康和生态系统构成重大威胁，当局和环保组织指责其缺乏透明度和承诺不足。",
       "resume_ru": "",
       "resume_fa": "",
       "resume_ar": "",
-      "analyse_detaillee": "Ce paquet législatif s’inscrit dans une dynamique européenne post-2020, marquée par des scandales sanitaires (comme le glyphosate) et des engagements climatiques (Accord de Paris). Les enjeux portent sur la santé publique, la biodiversité et la compétitivité agricole, avec des tensions entre innovation et protection. Les causes profondes incluent les lobbies agrochimiques et les divergences entre États membres sur les normes. À court terme, les agriculteurs pourraient subir des pertes de productivité, tandis que les consommateurs verront des prix alimentaires fluctuants. À moyen terme, les filières bio pourraient se développer, mais les PME agricoles risquent des difficultés financières. Long terme, une refonte des pratiques agricoles est inévitable, avec des investissements massifs dans les alternatives. Les Verts et la Commission européenne poussent pour des mesures strictes, tandis que les conservateurs et l’industrie agricole résistent, craignant un frein à la croissance.",
-      "analyse_en": "This legislative package follows a post-2020 European trend, shaped by health scandals (e.g., glyphosate) and climate commitments (Paris Agreement). Key stakes involve public health, biodiversity, and agricultural competitiveness, with tensions between innovation and protection. Root causes include agrochemical lobbying and divergent national norms. Short-term, farmers may face productivity losses, while consumers will see volatile food prices. Medium-term, organic sectors could expand, but agricultural SMEs risk financial strain. Long-term, agricultural practices will inevitably shift, requiring massive investments in alternatives. Greens and the European Commission advocate strict measures, while conservatives and the agricultural industry resist, fearing economic slowdown.",
-      "analyse_zh": "此立法包属于2020年后欧洲动态的一部分，受到健康丑闻（如草甘膦）和气候承诺（巴黎协定）的影响。主要影响涉及公共卫生、生物多样性和农业竞争力，创新与保护之间存在紧张关系。深层原因包括农药行业游说和各国间标准的分歧。短期内，农民可能面临产量下降，而消费者将面临食品价格波动。中期内，有机农业领域可能扩张，但农业中小企业面临财务压力。长期内，农业实践必然发生变革，需要大规模投资于替代技术。绿党和欧盟委员会倡导严格措施，而保守派和农业界则抵制，担忧经济增长放缓。",
+      "analyse_detaillee": "Les PFAS, surnommés ‘substances éternelles’, sont des polluants industriels persistants depuis les années 1950, utilisés dans les revêtements antiadhésifs et les mousses anti-incendie. Leur accumulation dans l’environnement et les organismes vivants soulève des alertes sanitaires depuis les années 2000, avec des liens établis avec des cancers et des troubles hormonaux. Arkema, leader mondial des polymères, est pointée du doigt pour son manque de rigueur dans la gestion de ces déchets, malgré des régulations européennes renforcées depuis 2020. À court terme, la pollution du Rhône et de la nappe phréatique menace les activités agricoles et touristiques locales, tandis que les coûts de dépollution pourraient peser sur la compétitivité de l’entreprise. À moyen terme, les sanctions administratives et les poursuites judiciaires (comme celles engagées par Greenpeace) pourraient aggraver sa réputation, affectant ses partenariats industriels. Long terme, une réglementation plus stricte en UE et une pression accrue des ONG pourraient forcer Arkema à investir massivement dans des technologies de dépollution, avec un risque de délocalisation partielle de sa production. Les associations environnementales exigent une fermeture des sites polluants, tandis que l’État français, sous pression, doit arbitrer entre protection de l’environnement et maintien de l’emploi industriel.",
+      "analyse_en": "PFAS, dubbed ‘forever chemicals’, are persistent industrial pollutants since the 1950s, used in non-stick coatings and firefighting foams. Their accumulation in ecosystems and living organisms has raised health alarms since the 2000s, linked to cancers and hormonal disorders. Arkema, a global polymer leader, faces criticism for lax waste management despite stricter EU regulations post-2020. Short-term, Rhône River and groundwater pollution threaten local agriculture and tourism, while cleanup costs may hurt the company’s competitiveness. Medium-term, administrative fines and lawsuits (like those by Greenpeace) could damage its reputation, impacting industrial partnerships. Long-term, stricter EU regulations and NGO pressure may force Arkema to invest heavily in cleanup tech, risking partial production relocations. Environmental groups demand site closures, while the French government must balance environmental protection and industrial job retention.",
+      "analyse_zh": "PFAS（永久性化学物质）自20世纪50年代以来作为工业污染物持续存在，广泛应用于防粘涂层和消防泡沫中。其在环境和生物体中的积累自2000年代以来引发健康警报，与癌症和内分泌紊乱相关联。阿尔克玛作为全球聚合物领导者，因在废物管理上缺乏严格措施而受到批评，尽管欧盟自2020年以来加强了相关法规。短期内，罗讷河和地下水污染威胁当地农业和旅游业，清理成本可能影响公司的竞争力。中期内，行政罚款和法律诉讼（如绿色和平组织提起的案件）可能损害其声誉，影响工业合作伙伴关系。长期来看，欧盟更严格的法规和NGO的压力可能迫使阿尔克玛大规模投资清理技术，并面临部分生产外迁的风险。环保组织要求关闭污染工厂，而法国政府则需要在环境保护和工业就业之间进行权衡。",
       "analyse_ru": "",
       "analyse_fa": "",
       "analyse_ar": "",
-      "categorie": "Environnement & Régulation",
-      "source": "Cqfd-journal.org",
-      "url": "https://cqfd-journal.org/Freiner-l-omnibus-pesticides",
-      "image": "https://cqfd-journal.org/local/cache-vignettes/L1200xH806/1_1_-be4af.jpg?1797640278",
+      "categorie": "Environnement/Industrie",
+      "source": "Mediapart",
+      "url": "https://www.mediapart.fr/journal/ecologie/211226/pfas-arkema-rejette-encore-des-polluants-dans-l-air-et-dans-le-rhone",
+      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/10/261210-img-arkema.jpg",
       "date": "2026-12-21",
       "pays": "pol_env",
       "badges": [
         {
-          "label": "▲ Assurance agricole et réassurance",
-          "hausse": true
+          "label": "▼ Chimie fine et polymères",
+          "hausse": false
         },
         {
-          "label": "▲ Marché des intrants agricoles (engrais, semences)",
+          "label": "▲ Assurances industrielles (responsabilité environnementale)",
           "hausse": true
         }
       ],
       "impact_marches": [
         {
-          "secteur_fr": "Assurance agricole et réassurance",
-          "secteur_en": "Agricultural insurance and reinsurance",
-          "secteur_zh": "农业保险及再保险",
-          "effet_fr": "Les restrictions sur les pesticides pourraient augmenter les primes d’assurance pour les cultures sensibles, en raison de risques accrus de pertes liées aux maladies fongiques ou parasitaires.",
-          "effet_en": "Pesticide restrictions may raise insurance premiums for vulnerable crops due to higher risks of fungal or parasitic losses.",
-          "effet_zh": "农药限制可能导致敏感作物保险费用上升，因真菌或寄生虫病害风险增加。",
-          "hausse": true
+          "secteur_fr": "Chimie fine et polymères",
+          "secteur_en": "Specialty chemicals and polymers",
+          "secteur_zh": "精细化工与聚合物行业",
+          "effet_fr": "Les sanctions environnementales et les coûts de dépollution pourraient réduire les marges bénéficiaires d’Arkema, déjà sous pression face à la concurrence asiatique.",
+          "effet_en": "Environmental penalties and cleanup costs may shrink Arkema’s profit margins, already squeezed by Asian competition.",
+          "effet_zh": "环境罚款和清理成本可能压缩阿尔克玛的利润空间，其已面临来自亚洲竞争对手的压力。",
+          "hausse": false
         },
         {
-          "secteur_fr": "Marché des intrants agricoles (engrais, semences)",
-          "secteur_en": "Agricultural input market (fertilizers, seeds)",
-          "secteur_zh": "农业投入品市场（化肥、种子）",
-          "effet_fr": "La réduction des pesticides pourrait stimuler la demande en alternatives biologiques (comme les engrais verts ou les semences résistantes), mais aussi entraîner une hausse des coûts pour les petits exploitants.",
-          "effet_en": "Pesticide cuts may boost demand for biological alternatives (e.g., green fertilizers, disease-resistant seeds), but also increase costs for small farmers.",
-          "effet_zh": "减少农药可能刺激生物替代品需求（如绿肥或抗病种子），但也会增加小农户的成本。",
+          "secteur_fr": "Assurances industrielles (responsabilité environnementale)",
+          "secteur_en": "Industrial insurance (environmental liability)",
+          "secteur_zh": "工业保险（环境责任保险）",
+          "effet_fr": "Les primes d’assurance pourraient exploser pour Arkema en raison des risques accrus de litiges et de dépollution, poussant les assureurs à réévaluer leurs couvertures.",
+          "effet_en": "Insurance premiums for Arkema may skyrocket due to heightened litigation and cleanup risks, forcing insurers to reassess their coverage.",
+          "effet_zh": "阿尔克玛因面临更高的诉讼和清理风险，保险费用可能大幅上涨，迫使保险公司重新评估其理赔范围。",
           "hausse": true
         }
       ],
-      "created_at": "2026-12-22T09:53:22.624513",
+      "created_at": "2026-12-22T17:25:55.162239",
       "sous_categorie": "environnement"
     },
     {
@@ -6914,6 +6914,66 @@
       "sous_categorie": "enfants"
     },
     {
+      "id": "pol_env_301448",
+      "titre": "UE : vote urgent sur l’omnibus pesticides",
+      "titre_en": "EU: Urgent vote on pesticide omnibus bill",
+      "titre_zh": "欧盟：紧急表决农药综合法案",
+      "titre_ru": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
+      "titre_fa": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
+      "titre_ar": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
+      "titre_original": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
+      "resume": "Le Parlement européen doit voter un paquet législatif controversé sur la sécurité alimentaire, incluant des mesures strictes contre les pesticides. Les écologistes et agriculteurs dénoncent un texte trop laxiste, tandis que les industriels craignent des coûts accrus. Ce vote intervient dans un contexte de pression croissante pour une transition écologique et sanitaire des pratiques agricoles.",
+      "resume_en": "The European Parliament is set to vote on a controversial food safety legislative package, including strict measures against pesticides. Environmentalists and farmers criticize a too lenient text, while industry warns of increased costs. The vote occurs amid growing pressure for an ecological and health-focused shift in agricultural practices.",
+      "resume_zh": "欧洲议会将表决一项争议性食品安全立法包，其中包含严格的农药管制措施。生态主义者和农民批评法案过于宽松，而工业界担忧成本上升。此次表决在农业实践向生态和健康转型的压力下进行。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Ce paquet législatif s’inscrit dans une dynamique européenne post-2020, marquée par des scandales sanitaires (comme le glyphosate) et des engagements climatiques (Accord de Paris). Les enjeux portent sur la santé publique, la biodiversité et la compétitivité agricole, avec des tensions entre innovation et protection. Les causes profondes incluent les lobbies agrochimiques et les divergences entre États membres sur les normes. À court terme, les agriculteurs pourraient subir des pertes de productivité, tandis que les consommateurs verront des prix alimentaires fluctuants. À moyen terme, les filières bio pourraient se développer, mais les PME agricoles risquent des difficultés financières. Long terme, une refonte des pratiques agricoles est inévitable, avec des investissements massifs dans les alternatives. Les Verts et la Commission européenne poussent pour des mesures strictes, tandis que les conservateurs et l’industrie agricole résistent, craignant un frein à la croissance.",
+      "analyse_en": "This legislative package follows a post-2020 European trend, shaped by health scandals (e.g., glyphosate) and climate commitments (Paris Agreement). Key stakes involve public health, biodiversity, and agricultural competitiveness, with tensions between innovation and protection. Root causes include agrochemical lobbying and divergent national norms. Short-term, farmers may face productivity losses, while consumers will see volatile food prices. Medium-term, organic sectors could expand, but agricultural SMEs risk financial strain. Long-term, agricultural practices will inevitably shift, requiring massive investments in alternatives. Greens and the European Commission advocate strict measures, while conservatives and the agricultural industry resist, fearing economic slowdown.",
+      "analyse_zh": "此立法包属于2020年后欧洲动态的一部分，受到健康丑闻（如草甘膦）和气候承诺（巴黎协定）的影响。主要影响涉及公共卫生、生物多样性和农业竞争力，创新与保护之间存在紧张关系。深层原因包括农药行业游说和各国间标准的分歧。短期内，农民可能面临产量下降，而消费者将面临食品价格波动。中期内，有机农业领域可能扩张，但农业中小企业面临财务压力。长期内，农业实践必然发生变革，需要大规模投资于替代技术。绿党和欧盟委员会倡导严格措施，而保守派和农业界则抵制，担忧经济增长放缓。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement & Régulation",
+      "source": "Cqfd-journal.org",
+      "url": "https://cqfd-journal.org/Freiner-l-omnibus-pesticides",
+      "image": "https://cqfd-journal.org/local/cache-vignettes/L1200xH806/1_1_-be4af.jpg?1797640278",
+      "date": "2026-12-21",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Assurance agricole et réassurance",
+          "hausse": true
+        },
+        {
+          "label": "▲ Marché des intrants agricoles (engrais, semences)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance agricole et réassurance",
+          "secteur_en": "Agricultural insurance and reinsurance",
+          "secteur_zh": "农业保险及再保险",
+          "effet_fr": "Les restrictions sur les pesticides pourraient augmenter les primes d’assurance pour les cultures sensibles, en raison de risques accrus de pertes liées aux maladies fongiques ou parasitaires.",
+          "effet_en": "Pesticide restrictions may raise insurance premiums for vulnerable crops due to higher risks of fungal or parasitic losses.",
+          "effet_zh": "农药限制可能导致敏感作物保险费用上升，因真菌或寄生虫病害风险增加。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Marché des intrants agricoles (engrais, semences)",
+          "secteur_en": "Agricultural input market (fertilizers, seeds)",
+          "secteur_zh": "农业投入品市场（化肥、种子）",
+          "effet_fr": "La réduction des pesticides pourrait stimuler la demande en alternatives biologiques (comme les engrais verts ou les semences résistantes), mais aussi entraîner une hausse des coûts pour les petits exploitants.",
+          "effet_en": "Pesticide cuts may boost demand for biological alternatives (e.g., green fertilizers, disease-resistant seeds), but also increase costs for small farmers.",
+          "effet_zh": "减少农药可能刺激生物替代品需求（如绿肥或抗病种子），但也会增加小农户的成本。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2026-12-22T09:53:22.624513",
+      "sous_categorie": "environnement"
+    },
+    {
       "id": "pol_env_328188",
       "titre": "UE rejette recours contre glyphosate",
       "titre_en": "EU Court Rejects Glyphosate Appeal",
@@ -7151,66 +7211,6 @@
         }
       ],
       "created_at": "2026-12-19T19:32:32.218582",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_557551",
-      "titre": "Pesticides dans l’eau : l’Anses minimise les risques",
-      "titre_en": "Pesticides in tap water: ANSES downplays risks",
-      "titre_zh": "农药在自来水中：安赛乐低估风险",
-      "titre_ru": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_fa": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_ar": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "titre_original": "Eau potable: comment des résidus de pesticides disparaissent des bilans sans que l’eau soit plus propre",
-      "resume": "L’Agence nationale de sécurité sanitaire (Anses) a été saisie par l’État pour évaluer des résidus de pesticides dans l’eau potable, jugés sans danger malgré leur présence massive. Selon Générations futures, ces évaluations reposent sur des études fournies par les industriels, soulevant des questions sur leur indépendance. Cette pratique pourrait masquer des risques réels pour la santé publique.",
-      "resume_en": "The French National Agency for Food, Environmental and Occupational Health Safety (Anses) was tasked by the state to assess pesticide residues in drinking water, deeming them harmless despite widespread detection. Générations futures claims these evaluations rely on industry-provided studies, raising concerns about bias. This practice may obscure real health risks to the public.",
-      "resume_zh": "法国国家卫生安全局（安赛乐）应国家要求评估饮用水中农药残留，认为这些残留无害，尽管大量检出。生态世代组织指出，这些评估依赖于农药企业提供的研究，引发独立性质疑。这种做法可能掩盖公众健康的真实风险。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Depuis les années 1990, la France a renforcé ses normes sur les pesticides, mais leur présence persistante dans les eaux souterraines et de surface révèle des failles dans les politiques de contrôle. Les enjeux actuels incluent la confiance des citoyens dans les agences sanitaires et la légitimité des critères d’évaluation, souvent critiqués pour leur laxisme. Les causes profondes résident dans les conflits d’intérêts entre industriels et régulateurs, ainsi que dans l’absence de seuils de sécurité stricts pour les mélanges de substances. À court terme, cette situation pourrait exacerber les tensions sociales et juridiques, comme les plaintes en cours contre les fabricants. À moyen terme, elle menace la réputation agricole française et pourrait entraîner des restrictions commerciales. Long terme, une réforme des évaluations indépendantes et des seuils de tolérance plus stricts s’impose, sous pression des ONG et des citoyens. Les industriels défendent leurs méthodes, tandis que les associations réclament une transparence totale et des audits externes.",
-      "analyse_en": "Since the 1990s, France has tightened pesticide regulations, yet their persistent presence in groundwater and surface water exposes gaps in control policies. Current stakes involve public trust in health agencies and the legitimacy of evaluation criteria, often criticized for being too lenient. Root causes lie in conflicts of interest between industry and regulators, as well as the lack of strict safety thresholds for substance mixtures. Short-term, this could intensify social and legal tensions, with ongoing lawsuits against manufacturers. Medium-term, it risks damaging France’s agricultural reputation and triggering trade restrictions. Long-term, an overhaul of independent evaluations and stricter tolerance thresholds is needed, driven by pressure from NGOs and citizens. Industry defends its methods, while advocacy groups demand full transparency and external audits.",
-      "analyse_zh": "自上世纪90年代以来，法国加强了农药管理法规，但农药在地下水和地表水中持续存在，暴露出监管政策的漏洞。当前的主要影响包括公众对卫生机构的信任危机，以及评估标准的合法性受到质疑，因为这些标准常被指过于宽松。深层原因在于企业与监管机构之间的利益冲突，以及缺乏混合物质的严格安全阈值。短期内，这种情况可能加剧社会和法律纠纷，如正在进行的针对制造商的诉讼。中期内，它可能损害法国农业的声誉，并导致贸易限制。长期前景需要改革独立评估机制和更严格的容忍标准，在非政府组织和公众压力下实现。企业辩称其方法合理，而环保组织则要求全面透明度和第三方审计。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement",
-      "source": "Mediapart",
-      "url": "https://www.mediapart.fr/journal/ecologie/161226/eau-potable-comment-des-derives-de-pesticides-disparaissent-des-bilans-sans-que-l-eau-soit-plus-propre",
-      "image": "https://static.mediapart.fr/etmagine/og/journal/files/2026/12/15/261215-img-comment-la-contamination-de-l-eau-potable-aux-derives-de-pesticides-est-invisibilisee.jpg",
-      "date": "2026-12-16",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile (secteur agricole)",
-          "hausse": true
-        },
-        {
-          "label": "▲ Marché des eaux embouteillées (boissons)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile (secteur agricole)",
-          "secteur_en": "Civil liability insurance (agricultural sector)",
-          "secteur_zh": "农业责任保险",
-          "effet_fr": "Les litiges liés à la contamination de l’eau par des pesticides pourraient entraîner une hausse des primes et des exclusions de couverture pour les agriculteurs.",
-          "effet_en": "Litigations over pesticide-contaminated water may lead to higher premiums and coverage exclusions for farmers.",
-          "effet_zh": "农药污染水源引发的诉讼可能导致农民保费上涨和保险责任排除。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des eaux embouteillées (boissons)",
-          "secteur_en": "Bottled water market (beverages)",
-          "secteur_zh": "瓶装水市场（饮料行业）",
-          "effet_fr": "La méfiance accrue envers l’eau du robinet pourrait stimuler la demande en eaux minérales, bénéficiant aux producteurs locaux et internationaux.",
-          "effet_en": "Increased distrust in tap water may boost demand for bottled water, benefiting local and international producers.",
-          "effet_zh": "对自来水的不信任可能刺激瓶装水需求，惠及国内外生产商。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-19T09:54:42.871524",
       "sous_categorie": "environnement"
     }
   ]
