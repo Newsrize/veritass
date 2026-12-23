@@ -1,5 +1,5 @@
 {
-  "last_updated": "22/12/2026 à 22h46",
+  "last_updated": "23/12/2026 à 03h06",
   "articles": {
     "monde": [
       {
@@ -6134,66 +6134,6 @@
   },
   "politique": [
     {
-      "id": "pol_env_275875",
-      "titre": "Chartes pesticides : état par département",
-      "titre_en": "Pesticide charters: departmental status",
-      "titre_zh": "农药承诺书：各省份现状",
-      "titre_ru": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
-      "titre_fa": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
-      "titre_ar": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
-      "titre_original": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
-      "resume": "Le site [Mitoyens](https://mitoyens.fr/) publie une cartographie détaillée des chartes d’engagements pour limiter l’usage des pesticides en agriculture. Ces chartes, signées par les utilisateurs agricoles, visent à réduire les risques sanitaires et environnementaux. Leur adoption varie fortement selon les départements, reflétant des dynamiques locales contrastées.",
-      "resume_en": "The [Mitoyens](https://mitoyens.fr/) platform provides a detailed map of pesticide commitment charters signed by agricultural users. These charters aim to reduce health and environmental risks linked to phytopharmaceuticals. Their adoption varies significantly across departments, highlighting divergent local dynamics.",
-      "resume_zh": "网站[Mitoyens](https://mitoyens.fr/)发布了农业用农药承诺书的详细地图，这些承诺书由农业用户签署，旨在减少农药对健康和环境的风险。各省份的签署情况差异显著，反映了地方化的复杂局面。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Les chartes pesticides émergent dans les années 2010 sous la pression des scandales sanitaires (comme le glyphosate) et des directives européennes (REACH, SDN). Leur objectif principal est de concilier production agricole et protection des écosystèmes, face à une réglementation européenne de plus en plus stricte. Les causes profondes incluent la dépendance historique aux intrants chimiques et le manque de formation alternative pour les agriculteurs. À court terme, leur mise en œuvre génère des tensions entre collectivités locales et agriculteurs, avec des retards dans certains départements. À moyen terme, elles pourraient réduire les coûts sanitaires liés aux pesticides, mais leur efficacité dépendra de l’adhésion des acteurs. À long terme, elles pourraient servir de modèle pour d’autres secteurs industriels polluants. Les agriculteurs y voient une contrainte économique, tandis que les associations environnementales les saluent comme une avancée nécessaire.",
-      "analyse_en": "Pesticide charters emerged in the 2010s following health scandals (e.g., glyphosate) and EU directives (REACH, SDN). Their main goal is balancing agricultural production with ecosystem protection amid tightening EU regulations. Root causes include historical reliance on chemical inputs and insufficient alternative training for farmers. Short-term, implementation creates tensions between local authorities and farmers, with delays in some departments. Medium-term, they may reduce pesticide-related healthcare costs, but their success hinges on stakeholder buy-in. Long-term, they could set a precedent for other polluting industries. Farmers view them as an economic burden, while environmental groups praise them as a necessary step.",
-      "analyse_zh": "农药承诺书起源于2010年代，受到农药（如草甘膦）危机和欧盟指令（REACH、SDN）的推动。其主要目标是平衡农业生产与生态保护，应对日益严格的欧盟法规。深层原因包括对化学投入品的历史依赖以及农民缺乏替代性培训。短期内，实施过程中地方政府与农民之间存在矛盾，部分省份进展缓慢。中期内，它们可能降低与农药相关的医疗成本，但效果取决于各方的参与度。长期来看，它们可能为其他污染行业树立典范。农民认为这是经济负担，而环保组织则认为这是必要的进步。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement",
-      "source": "Gouv.fr",
-      "url": "https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens",
-      "image": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q2hhcnRlcyByaXZlcmFpbnMgOiBzaXR1YXRpb24gZGUgbGEgY2hhcnRlIHBlc3RpY2lkZXMgZGUgY2hhcXVlIGTDqXBhcnRlbWVudCAoTWl0b3llbnMp%2CorgName_Mitoyens%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2MyL2YyMGE1ZmE5MjU0OTNiYWFhNjlkZmQyYTA4ZGYwOC0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jaGFydGVzLXJpdmVyYWlucy1zaXR1YXRpb24tZGUtbGEtY2hhcnRlLXBlc3RpY2lkZXMtZGUtY2hhcXVlLWRlcGFydGVtZW50LW1pdG95ZW5zIg%2Cs_0q-Qz51LuTRE6MWd.png",
-      "date": "2026-12-20",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▼ Assurance agricole et réassurance",
-          "hausse": false
-        },
-        {
-          "label": "▼ Marché des intrants agricoles (engrais, semences)",
-          "hausse": false
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance agricole et réassurance",
-          "secteur_en": "Agricultural insurance and reinsurance",
-          "secteur_zh": "农业保险和再保险",
-          "effet_fr": "Les chartes pesticides pourraient réduire les sinistres liés aux pollutions agricoles, diminuant ainsi les primes et les coûts de réassurance pour les assureurs spécialisés.",
-          "effet_en": "Pesticide charters may reduce agricultural pollution-related claims, lowering premiums and reinsurance costs for specialized insurers.",
-          "effet_zh": "农药承诺书可能减少农业污染引发的理赔，从而降低专业保险公司的保费和再保险成本。",
-          "hausse": false
-        },
-        {
-          "secteur_fr": "Marché des intrants agricoles (engrais, semences)",
-          "secteur_en": "Agricultural input market (fertilizers, seeds)",
-          "secteur_zh": "农业投入品市场（肥料、种子）",
-          "effet_fr": "Une adoption massive des chartes pourrait inciter les agriculteurs à privilégier des alternatives moins chères mais plus durables, perturbant temporairement la demande en pesticides conventionnels.",
-          "effet_en": "Widespread adoption of charters may push farmers toward cheaper but sustainable alternatives, temporarily disrupting demand for conventional pesticides.",
-          "effet_zh": "大规模签署承诺书可能促使农民选择更便宜但更可持续的替代品，暂时扰乱常规农药的需求。",
-          "hausse": false
-        }
-      ],
-      "created_at": "2026-12-22T22:46:26.193342",
-      "sous_categorie": "environnement"
-    },
-    {
       "id": "pol_femmes_504145",
       "titre": "Féminicide : homme étrangle compagne près Perpignan",
       "titre_en": "Femicide: Man Strangles Partner Near Perpignan",
@@ -6912,6 +6852,66 @@
       ],
       "created_at": "2026-11-23T19:53:35.678249",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_275875",
+      "titre": "Chartes pesticides : état par département",
+      "titre_en": "Pesticide charters: departmental status",
+      "titre_zh": "农药承诺书：各省份现状",
+      "titre_ru": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
+      "titre_fa": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
+      "titre_ar": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
+      "titre_original": "Chartes riverains : situation de la charte pesticides de chaque département (Mitoyens)",
+      "resume": "Le site [Mitoyens](https://mitoyens.fr/) publie une cartographie détaillée des chartes d’engagements pour limiter l’usage des pesticides en agriculture. Ces chartes, signées par les utilisateurs agricoles, visent à réduire les risques sanitaires et environnementaux. Leur adoption varie fortement selon les départements, reflétant des dynamiques locales contrastées.",
+      "resume_en": "The [Mitoyens](https://mitoyens.fr/) platform provides a detailed map of pesticide commitment charters signed by agricultural users. These charters aim to reduce health and environmental risks linked to phytopharmaceuticals. Their adoption varies significantly across departments, highlighting divergent local dynamics.",
+      "resume_zh": "网站[Mitoyens](https://mitoyens.fr/)发布了农业用农药承诺书的详细地图，这些承诺书由农业用户签署，旨在减少农药对健康和环境的风险。各省份的签署情况差异显著，反映了地方化的复杂局面。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les chartes pesticides émergent dans les années 2010 sous la pression des scandales sanitaires (comme le glyphosate) et des directives européennes (REACH, SDN). Leur objectif principal est de concilier production agricole et protection des écosystèmes, face à une réglementation européenne de plus en plus stricte. Les causes profondes incluent la dépendance historique aux intrants chimiques et le manque de formation alternative pour les agriculteurs. À court terme, leur mise en œuvre génère des tensions entre collectivités locales et agriculteurs, avec des retards dans certains départements. À moyen terme, elles pourraient réduire les coûts sanitaires liés aux pesticides, mais leur efficacité dépendra de l’adhésion des acteurs. À long terme, elles pourraient servir de modèle pour d’autres secteurs industriels polluants. Les agriculteurs y voient une contrainte économique, tandis que les associations environnementales les saluent comme une avancée nécessaire.",
+      "analyse_en": "Pesticide charters emerged in the 2010s following health scandals (e.g., glyphosate) and EU directives (REACH, SDN). Their main goal is balancing agricultural production with ecosystem protection amid tightening EU regulations. Root causes include historical reliance on chemical inputs and insufficient alternative training for farmers. Short-term, implementation creates tensions between local authorities and farmers, with delays in some departments. Medium-term, they may reduce pesticide-related healthcare costs, but their success hinges on stakeholder buy-in. Long-term, they could set a precedent for other polluting industries. Farmers view them as an economic burden, while environmental groups praise them as a necessary step.",
+      "analyse_zh": "农药承诺书起源于2010年代，受到农药（如草甘膦）危机和欧盟指令（REACH、SDN）的推动。其主要目标是平衡农业生产与生态保护，应对日益严格的欧盟法规。深层原因包括对化学投入品的历史依赖以及农民缺乏替代性培训。短期内，实施过程中地方政府与农民之间存在矛盾，部分省份进展缓慢。中期内，它们可能降低与农药相关的医疗成本，但效果取决于各方的参与度。长期来看，它们可能为其他污染行业树立典范。农民认为这是经济负担，而环保组织则认为这是必要的进步。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "Gouv.fr",
+      "url": "https://www.data.gouv.fr/datasets/chartes-riverains-situation-de-la-charte-pesticides-de-chaque-departement-mitoyens",
+      "image": "https://www.data.gouv.fr/_og/d/c_ObjectPage.takumi%2CobjectTitle_~Q2hhcnRlcyByaXZlcmFpbnMgOiBzaXR1YXRpb24gZGUgbGEgY2hhcnRlIHBlc3RpY2lkZXMgZGUgY2hhcXVlIGTDqXBhcnRlbWVudCAoTWl0b3llbnMp%2CorgName_Mitoyens%2CorgLogo_~aHR0cHM6Ly91ZGF0YS1hdmF0YXJzLnMzLnJieC5pby5jbG91ZC5vdmgubmV0L2MyL2YyMGE1ZmE5MjU0OTNiYWFhNjlkZmQyYTA4ZGYwOC0xMDAucG5n%2Cviews_0%2Cdownloads_0%2Creuses_1%2Cfollowers_0%2Cp_Ii9kYXRhc2V0cy9jaGFydGVzLXJpdmVyYWlucy1zaXR1YXRpb24tZGUtbGEtY2hhcnRlLXBlc3RpY2lkZXMtZGUtY2hhcXVlLWRlcGFydGVtZW50LW1pdG95ZW5zIg%2Cs_0q-Qz51LuTRE6MWd.png",
+      "date": "2026-12-20",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▼ Assurance agricole et réassurance",
+          "hausse": false
+        },
+        {
+          "label": "▼ Marché des intrants agricoles (engrais, semences)",
+          "hausse": false
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance agricole et réassurance",
+          "secteur_en": "Agricultural insurance and reinsurance",
+          "secteur_zh": "农业保险和再保险",
+          "effet_fr": "Les chartes pesticides pourraient réduire les sinistres liés aux pollutions agricoles, diminuant ainsi les primes et les coûts de réassurance pour les assureurs spécialisés.",
+          "effet_en": "Pesticide charters may reduce agricultural pollution-related claims, lowering premiums and reinsurance costs for specialized insurers.",
+          "effet_zh": "农药承诺书可能减少农业污染引发的理赔，从而降低专业保险公司的保费和再保险成本。",
+          "hausse": false
+        },
+        {
+          "secteur_fr": "Marché des intrants agricoles (engrais, semences)",
+          "secteur_en": "Agricultural input market (fertilizers, seeds)",
+          "secteur_zh": "农业投入品市场（肥料、种子）",
+          "effet_fr": "Une adoption massive des chartes pourrait inciter les agriculteurs à privilégier des alternatives moins chères mais plus durables, perturbant temporairement la demande en pesticides conventionnels.",
+          "effet_en": "Widespread adoption of charters may push farmers toward cheaper but sustainable alternatives, temporarily disrupting demand for conventional pesticides.",
+          "effet_zh": "大规模签署承诺书可能促使农民选择更便宜但更可持续的替代品，暂时扰乱常规农药的需求。",
+          "hausse": false
+        }
+      ],
+      "created_at": "2026-12-22T22:46:26.193342",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_738379",
