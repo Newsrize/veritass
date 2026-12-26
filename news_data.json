@@ -1,5 +1,5 @@
 {
-  "last_updated": "25/12/2026 à 23h19",
+  "last_updated": "26/12/2026 à 04h40",
   "articles": {
     "monde": [
       {
@@ -1351,56 +1351,6 @@
           }
         ],
         "created_at": "2026-07-07T16:14:32.241472"
-      },
-      {
-        "id": "france_001",
-        "titre": "L'économie française résiste malgré les incertitudes politiques",
-        "titre_en": "French economy holds up despite political uncertainties",
-        "titre_zh": "尽管存在政治不确定性，法国经济仍保持韧性",
-        "titre_original": "L'économie française résiste malgré les incertitudes politiques",
-        "resume": "La croissance française affiche une résistance surprenante au deuxième trimestre 2026 malgré un contexte politique tendu. Le CAC 40 maintient ses positions grâce aux résultats solides des grandes entreprises françaises. L'inflation recule progressivement, offrant un répit aux ménages. Les exportations restent dynamiques, portées par le secteur du luxe et de l'aéronautique.",
-        "resume_en": "French growth shows surprising resilience in the second quarter of 2026 despite a tense political context. The CAC 40 maintains its positions thanks to strong results from major French companies. Inflation is gradually declining, providing relief to households. Exports remain dynamic, driven by the luxury and aerospace sectors.",
-        "resume_zh": "尽管政治形势紧张，法国经济在2026年第二季度表现出令人惊讶的韧性。得益于法国大企业的强劲业绩，CAC 40指数保持稳定。通货膨胀逐渐下降，为家庭提供了喘息之机。出口保持动态，由奢侈品和航空航天领域带动。",
-        "analyse_detaillee": "L'économie française démontre une résilience remarquable face aux vents contraires politiques et internationaux. Le secteur du luxe, dominé par LVMH et Hermès, continue d'afficher des performances exceptionnelles grâce à la demande asiatique. L'industrie aéronautique, portée par Airbus, bénéficie d'un carnet de commandes record. Cependant, les PME souffrent davantage de la hausse des coûts de financement. Le marché immobilier reste sous pression avec des volumes de transactions en baisse. La politique budgétaire contraint les marges de manœuvre du gouvernement. Les réformes structurelles attendues tardent à produire leurs effets sur la compétitivité globale.",
-        "analyse_en": "The French economy demonstrates remarkable resilience in the face of political and international headwinds. The luxury sector, dominated by LVMH and Hermès, continues to show exceptional performance thanks to Asian demand. The aerospace industry, driven by Airbus, benefits from a record order book. However, SMEs suffer more from rising financing costs. The real estate market remains under pressure with declining transaction volumes. Fiscal policy constrains the government's room for maneuver. Long-awaited structural reforms are slow to produce their effects on overall competitiveness.",
-        "analyse_zh": "法国经济在政治和国际逆风面前表现出显著的韧性。由路易威登和爱马仕主导的奢侈品行业，凭借亚洲需求继续表现出色。由空客带动的航空航天行业受益于创纪录的订单簿。然而，中小企业更多地受到融资成本上升的影响。房地产市场仍承压，交易量下降。财政政策限制了政府的回旋余地。期待已久的结构性改革在提升整体竞争力方面进展缓慢。",
-        "categorie": "Économie",
-        "source": "Le Monde",
-        "url": "https://lemonde.fr",
-        "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
-        "date": "2026-06-29",
-        "pays": "france",
-        "badges": [
-          {
-            "label": "▲ CAC 40",
-            "hausse": true
-          },
-          {
-            "label": "▼ Immobilier",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "CAC 40 (Bourse de Paris)",
-            "secteur_en": "CAC 40 (Paris Stock Exchange)",
-            "secteur_zh": "CAC 40（巴黎股市）",
-            "effet_fr": "Les résultats solides des grandes entreprises soutiennent l'indice.",
-            "effet_en": "Strong corporate results support the index.",
-            "effet_zh": "大企业的强劲业绩支撑指数。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Immobilier français",
-            "secteur_en": "French real estate",
-            "secteur_zh": "法国房地产",
-            "effet_fr": "Les taux élevés freinent les transactions immobilières.",
-            "effet_en": "High rates slow real estate transactions.",
-            "effet_zh": "高利率抑制了房地产交易。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-06-29T18:00:00"
       }
     ],
     "usa": [
