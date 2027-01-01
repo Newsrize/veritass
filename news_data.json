@@ -1,5 +1,5 @@
 {
-  "last_updated": "01/01/2027 à 00h02",
+  "last_updated": "01/01/2027 à 06h31",
   "articles": {
     "monde": [
       {
@@ -6084,66 +6084,6 @@
   },
   "politique": [
     {
-      "id": "pol_env_6503",
-      "titre": "Rappel thon : polluants éternels dépassent limites",
-      "titre_en": "Tuna recall due to PFOS pollution limits",
-      "titre_zh": "罐装金枪鱼召回：永久污染物超标",
-      "titre_ru": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
-      "titre_fa": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
-      "titre_ar": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
-      "titre_original": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
-      "resume": "La Compagnie bretonne rappelle cinq références de thon en conserve vendues depuis un an, en raison d’un taux excessif de PFOS, un polluant organique persistant (POP) interdit. Ce rappel concerne toute la France et soulève des questions sur la traçabilité et la sécurité alimentaire. Les PFOS, utilisés autrefois dans les mousses anti-incendie, persistent dans l’environnement et la chaîne alimentaire.",
-      "resume_en": "Breton Company recalls five tuna can brands sold for a year due to excessive PFOS levels, a persistent organic pollutant. The recall spans all of France and raises concerns about food safety and traceability. PFOS, previously used in fire-fighting foams, remains in the environment and food chain.",
-      "resume_zh": "法国一家公司召回近一年内销售的五种罐装金枪鱼，因其中PFOS（永久性有机污染物）含量超标。此次召回涉及全国范围，引发食品安全和可追溯性的质疑。PFOS曾用于消防泡沫，长期残留在环境和食物链中。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Les PFOS, classés comme cancérigènes par l’OMS, illustrent les risques persistants des polluants industriels, malgré leur interdiction progressive depuis les années 2000. Leur présence dans les conserves révèle des failles dans les contrôles sanitaires et la gestion des déchets industriels, notamment dans les zones côtières. Les conséquences immédiates incluent une perte de confiance des consommateurs et des coûts logistiques élevés pour les entreprises. À moyen terme, cela pourrait accélérer les réglementations européennes sur les POPs et inciter à des audits plus stricts des chaînes d’approvisionnement. Long terme, une transition vers des alternatives durables (comme les emballages recyclables) devient urgente pour éviter de nouveaux scandales. Les associations environnementales dénoncent l’insuffisance des sanctions contre les pollueurs historiques, tandis que les industriels invoquent des contraintes techniques pour justifier les retards de dépollution.",
-      "analyse_en": "PFOS, classified as carcinogenic by the WHO, highlight persistent industrial pollutant risks despite their phased-out status since the 2000s. Their presence in canned goods exposes flaws in food safety controls and industrial waste management, especially in coastal areas. Immediate consequences include consumer distrust and high logistical costs for companies. Mid-term, this could accelerate EU regulations on POPs and push for stricter supply chain audits. Long-term, a shift toward sustainable alternatives (like recyclable packaging) is critical to prevent future scandals. Environmental groups criticize weak penalties against historical polluters, while industries cite technical constraints for delayed remediation delays.",
-      "analyse_zh": "PFOS被世界卫生组织列为致癌物，反映出尽管20世纪以来逐步禁止工业污染物，但其残留风险依然严峻。罐装食品中的污染暴露出食品安全监管和工业废物处理的漏洞，特别是沿海地区。短期内，消费者信任度下降和企业召回成本增加是直接影响。中期内，欧盟可能加强POPs法规并强化供应链审计。长期来看，转向可持续包装（如可回收材料）成为避免新危机的关键。环保组织批评对历史污染者处罚不力，而工业界则以技术限制为由推迟治理进程。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement",
-      "source": "20 Minutes",
-      "url": "https://www.20minutes.fr/consommation/4272821-20261230-consommation-boites-thon-rappelees-raison-teneur-polluants-eternels-dessus-limite",
-      "image": "https://img.20mn.fr/QCwtJ4fYSx2QuvC4xWeYZSk/1444x920_pancarte-nous-avons-besoin-de-ces-produits-produits-recherches-par-les-restos-du-coeur-collecte-nationale-magasin-carrefour-market-nice-france-09-03-2025-syspeo-sys-a005-credit-syspeo-sipa-2503101931",
-      "date": "2026-12-30",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Industrie agroalimentaire (secteur de la pêche et transformation)",
-          "hausse": true
-        },
-        {
-          "label": "▲ Assurance responsabilité civile (pour les entreprises polluantes)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Industrie agroalimentaire (secteur de la pêche et transformation)",
-          "secteur_en": "Agrofood industry (fishing and processing sector)",
-          "secteur_zh": "农产品加工业（渔业及加工行业）",
-          "effet_fr": "Les rappels entraînent des pertes financières directes pour les producteurs et distributeurs, tout en renforçant les coûts de conformité réglementaire.",
-          "effet_en": "Recalls cause direct financial losses for producers and distributors while increasing regulatory compliance costs.",
-          "effet_zh": "召回导致生产商和分销商直接经济损失，同时提高合规成本。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Assurance responsabilité civile (pour les entreprises polluantes)",
-          "secteur_en": "Civil liability insurance (for polluting companies)",
-          "secteur_zh": "企业污染责任保险",
-          "effet_fr": "Les primes pourraient augmenter en raison de l’augmentation des risques juridiques liés aux POPs et aux rappels alimentaires.",
-          "effet_en": "Premiums may rise due to increased legal risks from POPs and food recalls.",
-          "effet_zh": "保费可能因POPs和食品召回带来的法律风险而上涨。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2027-01-01T00:02:21.682996",
-      "sous_categorie": "environnement"
-    },
-    {
       "id": "pol_femmes_491710",
       "titre": "Féminicides 2026 : baisse légère mais chiffres controversés",
       "titre_en": "2026 feminicides: slight drop amid disputed data",
@@ -6862,6 +6802,66 @@
       ],
       "created_at": "2026-12-11T05:21:32.765371",
       "sous_categorie": "enfants"
+    },
+    {
+      "id": "pol_env_6503",
+      "titre": "Rappel thon : polluants éternels dépassent limites",
+      "titre_en": "Tuna recall due to PFOS pollution limits",
+      "titre_zh": "罐装金枪鱼召回：永久污染物超标",
+      "titre_ru": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_fa": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_ar": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_original": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "resume": "La Compagnie bretonne rappelle cinq références de thon en conserve vendues depuis un an, en raison d’un taux excessif de PFOS, un polluant organique persistant (POP) interdit. Ce rappel concerne toute la France et soulève des questions sur la traçabilité et la sécurité alimentaire. Les PFOS, utilisés autrefois dans les mousses anti-incendie, persistent dans l’environnement et la chaîne alimentaire.",
+      "resume_en": "Breton Company recalls five tuna can brands sold for a year due to excessive PFOS levels, a persistent organic pollutant. The recall spans all of France and raises concerns about food safety and traceability. PFOS, previously used in fire-fighting foams, remains in the environment and food chain.",
+      "resume_zh": "法国一家公司召回近一年内销售的五种罐装金枪鱼，因其中PFOS（永久性有机污染物）含量超标。此次召回涉及全国范围，引发食品安全和可追溯性的质疑。PFOS曾用于消防泡沫，长期残留在环境和食物链中。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les PFOS, classés comme cancérigènes par l’OMS, illustrent les risques persistants des polluants industriels, malgré leur interdiction progressive depuis les années 2000. Leur présence dans les conserves révèle des failles dans les contrôles sanitaires et la gestion des déchets industriels, notamment dans les zones côtières. Les conséquences immédiates incluent une perte de confiance des consommateurs et des coûts logistiques élevés pour les entreprises. À moyen terme, cela pourrait accélérer les réglementations européennes sur les POPs et inciter à des audits plus stricts des chaînes d’approvisionnement. Long terme, une transition vers des alternatives durables (comme les emballages recyclables) devient urgente pour éviter de nouveaux scandales. Les associations environnementales dénoncent l’insuffisance des sanctions contre les pollueurs historiques, tandis que les industriels invoquent des contraintes techniques pour justifier les retards de dépollution.",
+      "analyse_en": "PFOS, classified as carcinogenic by the WHO, highlight persistent industrial pollutant risks despite their phased-out status since the 2000s. Their presence in canned goods exposes flaws in food safety controls and industrial waste management, especially in coastal areas. Immediate consequences include consumer distrust and high logistical costs for companies. Mid-term, this could accelerate EU regulations on POPs and push for stricter supply chain audits. Long-term, a shift toward sustainable alternatives (like recyclable packaging) is critical to prevent future scandals. Environmental groups criticize weak penalties against historical polluters, while industries cite technical constraints for delayed remediation delays.",
+      "analyse_zh": "PFOS被世界卫生组织列为致癌物，反映出尽管20世纪以来逐步禁止工业污染物，但其残留风险依然严峻。罐装食品中的污染暴露出食品安全监管和工业废物处理的漏洞，特别是沿海地区。短期内，消费者信任度下降和企业召回成本增加是直接影响。中期内，欧盟可能加强POPs法规并强化供应链审计。长期来看，转向可持续包装（如可回收材料）成为避免新危机的关键。环保组织批评对历史污染者处罚不力，而工业界则以技术限制为由推迟治理进程。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "20 Minutes",
+      "url": "https://www.20minutes.fr/consommation/4272821-20261230-consommation-boites-thon-rappelees-raison-teneur-polluants-eternels-dessus-limite",
+      "image": "https://img.20mn.fr/QCwtJ4fYSx2QuvC4xWeYZSk/1444x920_pancarte-nous-avons-besoin-de-ces-produits-produits-recherches-par-les-restos-du-coeur-collecte-nationale-magasin-carrefour-market-nice-france-09-03-2025-syspeo-sys-a005-credit-syspeo-sipa-2503101931",
+      "date": "2026-12-30",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Industrie agroalimentaire (secteur de la pêche et transformation)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Assurance responsabilité civile (pour les entreprises polluantes)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Industrie agroalimentaire (secteur de la pêche et transformation)",
+          "secteur_en": "Agrofood industry (fishing and processing sector)",
+          "secteur_zh": "农产品加工业（渔业及加工行业）",
+          "effet_fr": "Les rappels entraînent des pertes financières directes pour les producteurs et distributeurs, tout en renforçant les coûts de conformité réglementaire.",
+          "effet_en": "Recalls cause direct financial losses for producers and distributors while increasing regulatory compliance costs.",
+          "effet_zh": "召回导致生产商和分销商直接经济损失，同时提高合规成本。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Assurance responsabilité civile (pour les entreprises polluantes)",
+          "secteur_en": "Civil liability insurance (for polluting companies)",
+          "secteur_zh": "企业污染责任保险",
+          "effet_fr": "Les primes pourraient augmenter en raison de l’augmentation des risques juridiques liés aux POPs et aux rappels alimentaires.",
+          "effet_en": "Premiums may rise due to increased legal risks from POPs and food recalls.",
+          "effet_zh": "保费可能因POPs和食品召回带来的法律风险而上涨。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2027-01-01T00:02:21.682996",
+      "sous_categorie": "environnement"
     },
     {
       "id": "pol_env_904889",
