@@ -1,7 +1,66 @@
 {
-  "last_updated": "01/01/2027 à 06h31",
+  "last_updated": "01/01/2027 à 15h37",
   "articles": {
     "monde": [
+      {
+        "id": "monde_231316",
+        "titre": "Blair White House envisage loi anticommuniste",
+        "titre_en": "White House considers Cold War-era law",
+        "titre_zh": "白宫考虑动用反共法案",
+        "titre_ru": "North Carolina beats the population spread",
+        "titre_fa": "North Carolina beats the population spread",
+        "titre_ar": "North Carolina beats the population spread",
+        "titre_original": "North Carolina beats the population spread",
+        "resume": "Des responsables américains étudient l’activation de la *Communist Control Act* de 1954 après que le *DSA* (Democratic Socialists of America) ait célébré le régime cubain comme alternative au capitalisme américain. Cette loi, héritée de la Guerre froide, vise à désigner des organisations comme « subversives ». Les critiques y voient une instrumentalisation politique, tandis que les partisans y voient une réponse à la rhétorique radicale du DSA. Le débat s’inscrit dans un contexte de polarisation croissante aux États-Unis, où les tensions idéologiques s’intensifient.",
+        "resume_en": "US officials are reportedly considering invoking the *1954 Communist Control Act* after the *Democratic Socialists of America (DSA)* praised Cuba’s regime as an alternative to US capitalism. This Cold War-era law targets « subversive » organizations. Critics call it political overreach, while supporters argue it’s a response to DSA’s radical rhetoric. The move reflects deepening ideological divisions in the US, amid rising tensions over governance and economic models.",
+        "resume_zh": "美国官员可能会考虑动用1954年《共产党控制法》，因为民主党社会主义者（DSA）称赞古巴政权是美国资本主义的替代方案。这部冷战遗留法案旨在打击「颠覆性」组织。批评者认为这是政治操弄，支持者则认为这是对DSA激进言论的回应。此举反映了美国日益加剧的意识形态分裂，特别是在治理和经济模式上的争议加深。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La *Communist Control Act* de 1954, héritée de la paranoïa anticommuniste des années 1950, était initialement conçue pour cibler les mouvements pro-soviétiques aux États-Unis. Aujourd’hui, son invocation contre le DSA révèle une instrumentalisation des outils juridiques de la Guerre froide pour combattre des discours perçus comme « subversifs » dans un contexte de radicalisation politique. Les causes profondes incluent la montée des inégalités économiques et la frustration des classes moyennes face à l’austérité néolibérale, alimentant des mouvements comme le DSA. À court terme, cette mesure pourrait renforcer la répression des organisations progressistes et accélérer la polarisation électorale. À moyen terme, elle pourrait légitimer une surveillance accrue des mouvements sociaux, tandis qu’à long terme, elle risque de normaliser l’usage de lois d’exception contre des oppositions idéologiques. Les acteurs clés sont le *White House*, qui cherche à affaiblir l’influence de gauche, et le DSA, qui pourrait radicaliser davantage sa base en réponse. Les médias et les think tanks conservateurs joueront un rôle dans la légitimation de cette mesure.",
+        "analyse_en": "The *1954 Communist Control Act*, rooted in Cold War-era anti-communist hysteria, was originally designed to target pro-Soviet movements in the US. Its potential invocation against the *DSA* reflects a modern repurposing of Cold War legal tools to combat perceived « subversive » discourse amid rising political radicalization. Underlying causes include economic inequality and middle-class discontent with neoliberal austerity, fueling movements like the DSA. Short-term, this could escalate repression of progressive organizations and deepen electoral polarization. Medium-term, it may normalize heightened surveillance of social movements, while long-term risks normalizing the use of emergency laws against ideological opposition. Key actors include the *White House*, aiming to weaken leftist influence, and the DSA, which could radicalize further in response. Conservative media and think tanks will play a role in legitimizing this move.",
+        "analyse_zh": "1954年《共产党控制法》源于冷战期间的反共恐慌，最初旨在打击美国的亲苏运动。现在将其用于针对民主党社会主义者（DSA）的讨论，反映了冷战遗留法律工具在现代政治中的再利用，用于打击被视为「颠覆性」的言论，背景是政治极化加剧。深层原因包括经济不平等和中产阶级对新自由主义紧缩政策的不满，推动了像DSA这样的运动兴起。短期内，这一措施可能加剧对进步组织的镇压，并加深选举极化。中期内，它可能正常化对社会运动的监控，长期内则可能使针对意识形态对立的紧急法案合法化。关键利益相关者包括试图削弱左翼影响力的白宫，以及可能因应对而进一步激进化的DSA。保守媒体和智库将在合法化这一举措中发挥作用。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Ncspin.com",
+        "url": "https://www.ncspin.com/north-carolina-beats-the-population-spread",
+        "image": "https://www.ncspin.com/content/images/1200x628/5cb8b177c1595.jpg",
+        "date": "2026-12-31",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Marché des assurances politiques (risque terrorisme/extremisme)",
+            "hausse": true
+          },
+          {
+            "label": "▼ Fonds d’investissement à impact social (ESG)",
+            "hausse": false
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Marché des assurances politiques (risque terrorisme/extremisme)",
+            "secteur_en": "Political risk insurance market",
+            "secteur_zh": "政治风险保险市场",
+            "effet_fr": "L’éventuelle application de cette loi pourrait inciter les assureurs à rehausser les primes pour les organisations classées comme « subversives », réduisant leur accès au financement.",
+            "effet_en": "Potential invocation may push insurers to raise premiums for « subversive » organizations, limiting their access to funding.",
+            "effet_zh": "此法案可能实施将促使保险公司提高针对「颠覆性」组织的保费，限制其获得资金的途径。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Fonds d’investissement à impact social (ESG)",
+            "secteur_en": "Social impact investment funds (ESG)",
+            "secteur_zh": "社会影响力投资基金（ESG）",
+            "effet_fr": "Les fonds ESG pourraient réduire leurs investissements dans les secteurs perçus comme politiquement risqués, affectant les financements des ONG et partis progressistes.",
+            "effet_en": "ESG funds may cut investments in politically risky sectors, impacting funding for NGOs and progressive parties.",
+            "effet_zh": "ESG基金可能减少对被视为政治风险较高领域的投资，影响非政府组织和进步政党的资金来源。",
+            "hausse": false
+          }
+        ],
+        "created_at": "2027-01-01T15:36:39.988025"
+      },
       {
         "id": "monde_26991",
         "titre": "Ordre d’urgence pour renforcer le réseau électrique des Îles Vierges",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-12-24T12:09:53.142047"
-      },
-      {
-        "id": "monde_946515",
-        "titre": "Dernier grizzly abattu en Californie en 1922",
-        "titre_en": "Last California Grizzly Shot in 1922",
-        "titre_zh": "加州最后一只棕熊被射杀于1922年",
-        "titre_ru": "Последний разстрелянный медведь гризли в Калифорнии: когда и почему?",
-        "titre_fa": "آخرین بار که یک گربه بزرگ در کالیفرنیا شکار شد: چه زمانی و چرا؟",
-        "titre_ar": "آخر مرة قتل دببة البراون الكبيرة في كاليفورنيا: متى ولماذا؟",
-        "titre_original": "When was the last grizzly bear shot in California?",
-        "resume": "En novembre 1922, un grizzly était abattu en Californie, marquant la fin de l’espèce sur le territoire. Cette extinction locale s’inscrit dans une histoire de chasse excessive et de destruction d’habitats. Les efforts de réintroduction restent aujourd’hui un sujet controversé.",
-        "resume_en": "In November 1922, a grizzly bear was shot in California, marking the local extinction of the species. This event reflects decades of overhunting and habitat destruction. Reintroduction efforts remain highly debated today.",
-        "resume_zh": "1922年11月，加州最后一只棕熊被射杀，标志着该物种在当地的灭绝。这一事件反映了长期的过度猎杀和栖息地破坏。重新引入计划至今仍存在争议。",
-        "resume_ru": "Последний известный случай убийства медведя гризли в Калифорнии датируется ноябрем 1922 года, что ознаменовало конец местней популяции. Это событие стало итогом интенсивной охоты и уничтожения среды обитания в начале XX века. С тех пор гризли в штате считаются вымершими, хотя отдельные наблюдения вызывают надежду на их возвращение.",
-        "resume_fa": "آخرین شکار ثبت‌شده یک گربه بزرگ در کالیفرنیا به نوامبر ۱۹۲۲ بازمی‌گردد که پایان جمعیت این جانوران در این ایالت را نشان می‌دهد. این رویداد نتیجه شکار شدید و نابودی زیستگاه در اوایل قرن بیستم بود. از آن زمان، گربه بزرگ‌ها در این ایالت از بین رفته‌اند، اگرچه مشاهده‌های نادر امید به بازگشت آن‌ها را ایجاد می‌کند.",
-        "resume_ar": "آخر مرة قتل دببة البراون الكبيرة المسجلة في كاليفورنيا كانت في نوفمبر 1922، مما يشير إلى انقراض هذه الأنواع في الولاية. حدث هذا نتيجة للصيد المكثف وتدمير الموائل في أوائل القرن العشرين. منذ ذلك الحين، تعتبر دببة البراون الكبيرة في الولاية منقرضة، رغم أن الملاحظات النادرة تثير أملًا في عودتها.",
-        "analyse_detaillee": "Contexte historique : les grizzlys d’Amérique du Nord ont décliné massivement au XIXe siècle en raison de la colonisation et de la chasse. Les causes profondes incluent l’expansion agricole, les incendies de forêt et l’absence de politiques de conservation. Court terme : la disparition locale a accéléré la fragmentation des écosystèmes, affectant les espèces dépendantes. Moyen terme : des projets de réintroduction (comme au Yellowstone) montrent des résultats mitigés, avec des conflits humains-animaux persistants. Long terme : la restauration des habitats et la sensibilisation pourraient permettre une cohabitation, mais les pressions anthropiques restent fortes. Acteurs clés : gouvernements (Californie, États-Unis), ONG (comme Defenders of Wildlife), et communautés locales.",
-        "analyse_en": "Historical context: North American grizzlies declined sharply in the 19th century due to colonization and hunting. Root causes include agricultural expansion, wildfires, and lack of conservation policies. Short-term: local extinction accelerated ecosystem fragmentation, harming dependent species. Medium-term: reintroduction projects (e.g., Yellowstone) show mixed results, with persistent human-wildlife conflicts. Long-term: habitat restoration and awareness campaigns could enable coexistence, but anthropogenic pressures remain high. Key actors: California/US governments, NGOs (e.g., Defenders of Wildlife), and local communities.",
-        "analyse_zh": "历史背景：北美棕熊在19世纪因殖民和猎杀而大幅减少。深层原因包括农业扩张、森林火灾和缺乏保护政策。短期内，局部灭绝加剧了生态系统碎片化，影响依赖物种。中期，重新引入项目（如黄石公园）成效参半，人兽冲突依然存在。长期，栖息地恢复和公众教育可能实现共存，但人类活动压力依旧巨大。关键参与方：加州/美国政府、NGO（如野生动物保护者）和当地社区。",
-        "analyse_ru": "Исчезновение гризли в Калифорнии связано с активной политикой освоения территории в начале XX века, когда охотники и поселенцы уничтожали животных ради мяса и шкур. Отсутствие строгих законов о охране природы ускорило процесс вымирания. Сегодня восстановление популяции возможно благодаря международным соглашениям и программам реинтродукции, но процесс долгий и требует значительных ресурсов. Экологи подчеркивают важность сохранения экосистем для поддержания биоразнообразия. Вопрос возвращения гризли вызывает дискуссии между защитниками природы и местными жителями, чьи интересы часто противоречат друг другу.",
-        "analyse_fa": "انقراض گربه بزرگ‌ها در کالیفرنیا به سیاست‌های توسعه سرزمین در اوایل قرن بیستم بازمی‌گردد، زمانی که شکارگران و مهاجران جانوران را برای گوشت و پوست کشتند. عدم وجود قوانین سختگیرانه در حفاظت از محیط زیست سرعت این فرآیند را افزایش داد. امروز، بازسازی جمعیت با توافق‌نامه‌های بین‌المللی و برنامه‌های بازگردانی ممکن است، اما این فرآیند طولانی و نیاز به منابع زیادی دارد. اکولوگ‌ها اهمیت حفظ اکوسیستم‌ها برای حفظ تنوع زیستی را تاکید می‌کنند. سوال بازگشت گربه بزرگ‌ها بحثی بین محافظان محیط زیست و ساکنان محلی ایجاد می‌کند که منافع آن‌ها اغلب با یکدیگر در تضاد است.",
-        "analyse_ar": "انقراض دببة البراون الكبيرة في كاليفورنيا مرتبط بسياسات استغلال الأراضي في أوائل القرن العشرين، عندما قتل الصيادون والمهاجرون هذه الحيوانات من أجل اللحم والجلد. عدم وجود قوانين صارمة لحماية البيئة تسریع من هذا processus. اليوم، يمكن استعادة السكان بفضل اتفاقيات دولية وبرامج إعادة إدخال، ولكن هذا العملية طويلة الأمد وتطلب موارد كبيرة. يبرز العلماء أهمية الحفاظ على الأنظمة البيئية لدعم التنوع البيولوجي. يثير سؤال عودة دببة البراون الكبيرة نقاشًا بين محبي البيئة والسكان المحليين، حيث تتعارض مصالحهم غالبًا.",
-        "categorie": "Environnement",
-        "source": "Lifesciencesworld.com",
-        "url": "https://www.lifesciencesworld.com/when-was-the-last-grizzly-bear-shot-in-california/",
-        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
-        "date": "2026-12-23",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▲ Tourisme écologique et conservation",
-            "hausse": true
-          },
-          {
-            "label": "▲ Marché des assurances risques naturels",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Tourisme écologique et conservation",
-            "secteur_en": "Ecotourism and conservation",
-            "secteur_zh": "生态旅游与保护",
-            "effet_fr": "La réintroduction des grizzlys pourrait relancer le tourisme sauvage en Californie, mais nécessite des investissements massifs en éducation et en infrastructure.",
-            "effet_en": "Grizzly reintroduction could boost California’s wildlife tourism but requires heavy investments in education and infrastructure.",
-            "effet_zh": "棕熊重新引入可能刺激加州野生动物旅游，但需大量投资教育和基础设施。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Marché des assurances risques naturels",
-            "secteur_en": "Natural disaster insurance market",
-            "secteur_zh": "自然灾害保险市场",
-            "effet_fr": "La disparition des prédateurs comme les grizzlys pourrait augmenter les coûts d’assurance pour les zones rurales, en raison de l’augmentation des conflits animaux-agriculteurs.",
-            "effet_en": "The loss of predators like grizzlies may raise rural insurance costs due to increased animal-agriculture conflicts.",
-            "effet_zh": "棕熊等掠食者的消失可能提高农村地区保险成本，因人畜冲突增加。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-12-24T04:56:58.310338"
       }
     ],
     "france": [
@@ -1354,6 +1354,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_525351",
+        "titre": "Caroline du Nord dépasse la croissance démographique",
+        "titre_en": "North Carolina outpaces population growth",
+        "titre_zh": "北卡罗来纳人口增长领先",
+        "titre_ru": "White House mulls using ‘Red Scare’-era law against DSA after it denounces Cuba attack",
+        "titre_fa": "White House mulls using ‘Red Scare’-era law against DSA after it denounces Cuba attack",
+        "titre_ar": "White House mulls using ‘Red Scare’-era law against DSA after it denounces Cuba attack",
+        "titre_original": "White House mulls using ‘Red Scare’-era law against DSA after it denounces Cuba attack",
+        "resume": "Selon des projections démographiques, la Caroline du Nord pourrait devenir le 6ᵉ État le plus peuplé d’ici 2040, devançant la Géorgie, l’Ohio et l’Illinois, puis le 5ᵉ en 2050 en dépassant la Pennsylvanie. Cette dynamique reflète une attractivité économique accrue, notamment grâce à des politiques fiscales avantageuses et une main-d’œuvre jeune. Les conséquences incluent une pression accrue sur les infrastructures et les services publics, tandis que les États concurrents pourraient durcir leurs propres stratégies d’attraction. Ce phénomène illustre aussi les déséquilibres régionaux persistants aux États-Unis.",
+        "resume_en": "Demographic projections show North Carolina could rank as the 6th most populous US state by 2040, surpassing Georgia, Ohio, and Illinois, and 5th by 2050 ahead of Pennsylvania. This growth stems from economic incentives and a young workforce. It pressures infrastructure and public services, while rival states may intensify their own attraction strategies. The trend highlights persistent US regional disparities.",
+        "resume_zh": "人口预测显示，北卡罗来纳州可能在2040年成为美国第六大人口大州，超过乔治亚、俄亥俄和伊利诺伊州，并在2050年超过宾夕法尼亚州成为第五大人口大州。这种增长源于经济激励和年轻劳动力。它对基础设施和公共服务施加压力，而竞争州可能加强自身吸引力策略。这一趋势反映了美国地区间长期存在的不平衡。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La croissance démographique de la Caroline du Nord s’inscrit dans une tendance plus large de *sunbelt expansion*, où les États du Sud et du Sud-Ouest attirent les populations en fuyant les États industriels déclinants du Nord-Est. Les causes profondes incluent des coûts de vie plus bas, des impôts favorables aux entreprises et une économie diversifiée (tech, logistique, agriculture). À court terme, cette dynamique pourrait saturer les réseaux routiers et scolaires, tandis qu’à moyen terme, elle pourrait renforcer les inégalités régionales en creusant l’écart avec des États comme la Californie ou New York. Long terme, elle pourrait aussi accélérer la fragmentation politique, avec des États comme la Caroline du Nord devenant des bastions conservateurs face à des mégapoles libérales. Les acteurs clés sont les gouvernements locaux (politiques fiscales), les entreprises technologiques (ex : Research Triangle Park) et les migrants internes cherchant des opportunités économiques.",
+        "analyse_en": "North Carolina’s population growth fits a broader *Sunbelt expansion* trend, where Southern and Southwestern states attract residents fleeing declining Northeastern industrial hubs. Root causes include lower living costs, business-friendly taxes, and a diversified economy (tech, logistics, agriculture). Short-term, this could overwhelm road networks and schools, while medium-term it may deepen regional inequalities compared to states like California or New York. Long-term, it could accelerate political fragmentation, with North Carolina becoming a conservative bastion against liberal megacities. Key actors include local governments (tax policies), tech firms (e.g., Research Triangle Park), and internal migrants seeking economic opportunities.",
+        "analyse_zh": "北卡罗来纳州的人口增长属于更广泛的「阳光带扩张」趋势，南部和西南部州份吸引人口离开衰退的东北部工业区。深层原因包括生活成本较低、有利于企业的税收政策和多元化的经济（科技、物流、农业）。短期内，这可能导致道路和学校网络饱和，中期内则可能加剧与加利福尼亚或纽约等州的区域不平等。长期来看，它可能加速政治分裂，使北卡罗来纳成为保守主义堡垒，与自由主义大都市形成对比。关键利益相关者包括地方政府（税收政策）、科技企业（如研究三角园区）和寻求经济机会的内部移民。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Économie",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/31/us-news/white-house-mulls-using-red-scare-era-law-against-dsa-after-it-denounces-cuba-attack/",
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153378760.jpg?quality=75&strip=all&w=1200",
+        "date": "2026-12-31",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▲ Immobilier résidentiel (logement abordable)",
+            "hausse": true
+          },
+          {
+            "label": "▲ Marché du travail (salaires et pénuries de compétences)",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Immobilier résidentiel (logement abordable)",
+            "secteur_en": "Residential real estate (affordable housing)",
+            "secteur_zh": "住宅房地产（负担得起的住房）",
+            "effet_fr": "La hausse démographique pourrait faire exploser les prix de l’immobilier dans les zones urbaines clés, réduisant l’accès au logement pour les classes moyennes et inférieures.",
+            "effet_en": "Population growth may drive up housing prices in key urban areas, limiting affordable access for middle- and lower-income groups.",
+            "effet_zh": "人口增长可能推高关键城市的房价，使中低收入群体难以负担住房。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Marché du travail (salaires et pénuries de compétences)",
+            "secteur_en": "Labor market (wages and skills shortages)",
+            "secteur_zh": "劳动力市场（工资和技能短缺）",
+            "effet_fr": "La demande accrue en main-d’œuvre pourrait entraîner une hausse des salaires dans certains secteurs, mais aussi des tensions sur les compétences spécialisées (ex : ingénierie, santé).",
+            "effet_en": "Increased labor demand may raise wages in some sectors but also create tensions over specialized skills (e.g., engineering, healthcare).",
+            "effet_zh": "对劳动力的需求增加可能在某些行业提高工资，但也可能在专业技能（如工程、医疗）领域引发紧张局势。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2027-01-01T15:36:39.988045"
+      },
       {
         "id": "usa_873151",
         "titre": "Rapport CIA : drones cubains incapables d’atteindre les États-Unis",
@@ -2474,68 +2533,68 @@
           }
         ],
         "created_at": "2026-12-24T12:09:53.142010"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_430516",
-        "titre": "Trump nomme Agen directeur des communications de la Maison-Blanche",
-        "titre_en": "Trump Names Agen White House Communications Director",
-        "titre_zh": "特朗普任命阿根为白宫发言人",
-        "titre_ru": "Трамп назначил нового директора связи Белого дома: кто это?",
-        "titre_fa": "ترمپ مدیر جدید ارتباطات سفیدخانه را منصوب کرد: او کیست؟",
-        "titre_ar": "ترمب يعين مدير جديد للاتصالات في البيت الأبيض: من هو؟",
-        "titre_original": "Trump Reveals New White House Communications Director: What to Know",
-        "resume": "Donald Trump a désigné Jarrod Agen, ancien directeur du Conseil national de domination énergétique, comme nouveau directeur des communications de la Maison-Blanche. Ce choix reflète une volonté de recentrer la stratégie de communication sur les priorités énergétiques. Les analystes y voient une tentative de mobiliser les électeurs conservateurs.",
-        "resume_en": "Donald Trump appointed Jarrod Agen, former head of the National Energy Dominance Council, as White House communications director. The move signals a refocus on energy priorities in the administration’s messaging. Analysts see it as an effort to rally conservative voters.",
-        "resume_zh": "唐纳德·特朗普任命贾罗德·阿根为白宫发言人，他曾担任国家能源主导委员会主任。这一举措表明政府将重新聚焦能源优先事项的沟通策略。分析师认为这是为了动员保守派选民。",
-        "resume_ru": "Президент Дональд Трамп назначил на пост директора связи Белого дома Джаррода Эджена, ранее руководившего Национальным советом по энергетической доминированию. Это назначение стало неожиданностью для многих наблюдателей, так как Эджен ранее не имел опыта работы в сфере коммуникаций. Новый директор должен будет управлять имиджем администрации и взаимодействовать с СМИ.",
-        "resume_fa": "دونالد ترمپ جارود ادجن، مدیر سابق شورای انرژی برتر ملی، را به عنوان مدیر جدید ارتباطات سفیدخانه منصوب کرد. این منصوب شدن برای بسیاری از ناظران شگفت‌انگیز بود، زیرا ادجن پیشتر تجربه‌ای در زمینه ارتباطات نداشت. مدیر جدید باید مسئولیت مدیریت تصویر دولت و تعامل با رسانه‌ها را بر عهده بگیرد.",
-        "resume_ar": "عين الرئيس دونالد ترمب جارود أدجن، الذي كان سابقا رئيسًا لمجلس الطاقة السائدة الوطني، مديرا جديدا للاتصالات في البيت الأبيض. كان هذا التعيين مفاجأة للكثيرين، حيث لم يكن أدجن سابقا لديه خبرة في مجال الاتصالات. يجب على المدير الجديد إدارة صورة الإدارة وتفاعلها مع وسائل الإعلام.",
-        "analyse_detaillee": "Contexte historique : la communication de la Maison-Blanche sous Trump a toujours été polarisante, avec une rhétorique axée sur le nationalisme et les critiques des médias traditionnels. Les causes profondes incluent la fragmentation médiatique et la polarisation politique aux États-Unis. Court terme : Agen pourrait renforcer les discours anti-régulation et pro-industrie, affectant les politiques environnementales. Moyen terme : une communication plus agressive pourrait isoler l’administration auprès des démocrates et des médias indépendants. Long terme : cette stratégie pourrait consolider le vote conservateur mais affaiblir la crédibilité internationale des États-Unis. Acteurs clés : Trump (décision politique), républicains (base électorale), médias conservateurs (Fox News, etc.).",
-        "analyse_en": "Historical context: Trump’s White House communications have always been polarizing, with rhetoric centered on nationalism and criticism of mainstream media. Root causes include media fragmentation and US political polarization. Short-term: Agen may amplify anti-regulation and pro-industry messaging, impacting environmental policies. Medium-term: a more aggressive tone could isolate the administration from Democrats and independent media. Long-term: this strategy may solidify conservative voting but undermine US international credibility. Key actors: Trump (political decision), Republicans (electoral base), conservative media (Fox News, etc.).",
-        "analyse_zh": "历史背景：特朗普政府的白宫发言一直具有极化性，言论集中在民族主义和对传统媒体的批评上。深层原因包括媒体碎片化和美国政治极化。短期内，阿根可能加强反监管和亲企业言论，影响环境政策。中期，更具攻击性的语调可能孤立政府与民主党和独立媒体。长期，此策略可能巩固保守派选票但削弱美国的国际信誉。关键参与方：特朗普（政治决策）、共和党（选民基础）、保守派媒体（福克斯新闻等）。",
-        "analyse_ru": "Назначение Эджена вызвало вопросы о его компетентности в области коммуникаций, так как ранее он не работал в этой сфере. Это может свидетельствовать о стремлении администрации Трампа к внутренним назначениям, несмотря на отсутствие опыта. Критики отмечают, что такой выбор может ухудшить взаимодействие с прессой и обществом. В то же время, сторонники Трампа видят в этом шаге укрепление команды лояльных ему людей. В долгосрочной перспективе это может повлиять на репутацию администрации и её способность влиять на общественное мнение.",
-        "analyse_fa": "منصوب شدن ادجن سوال‌هایی دربارهٔ صلاحیت او در زمینه ارتباطات ایجاد کرد، زیرا پیشتر در این حوزه کار نکرده بود. این ممکن است نشان‌دهنده تلاش دولت ترمپ برای منصوب کردن افراد داخلی باشد، حتی بدون تجربه. منتقدان این انتخاب را می‌دانند که می‌تواند تعامل با مطبوعات و جامعه را بدتر کند. از سوی دیگر، طرفداران ترمپ در این حرکت تقویت تیمی از افراد وفادار به او را می‌بینند. در بلندمدت، این ممکن است بر شهرت دولت و توانایی آن در تأثیرگذاری بر نظر عمومی تأثیر بگذارد.",
-        "analyse_ar": "أثار تعيين أدجن أسئلة حول كفاءته في مجال الاتصالات، حيث لم يكن لديه سابقة في هذا المجال. قد يشير هذا إلى رغبة إدارة ترمب في التعيينات الداخلية، رغم عدم الخبرة. يراها النقاد اختيارًا قد يضر بالتواصل مع الصحافة والمجتمع. من ناحية أخرى، يرى مؤيدو ترمب في هذا الخطوة تقوية فريق من الأشخاص المخلصين له. في المدى الطويل، قد يؤثر هذا على سمعة الإدارة وقدرتها على التأثير على الرأي العام.",
-        "categorie": "Politique",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/2cac293d97c59b73",
-        "image": "https://cdn.biztoc.com/2cac293d97c59b73_s.webp",
-        "date": "2026-12-23",
-        "pays": "usa",
+        "id": "chine_436543",
+        "titre": "Xi Jinping célèbre « progrès solides » en 2024",
+        "titre_en": "Xi Jinping praises ‘steady advances’ in 2024",
+        "titre_zh": "习近平称2024年取得「稳固进展」",
+        "titre_ru": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
+        "titre_fa": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
+        "titre_ar": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
+        "titre_original": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
+        "resume": "Lors de son discours de Nouvel An, Xi Jinping a mis en avant les « progrès solides » de la Chine, soulignant la résilience économique malgré les défis globaux. Son discours, teinté de rhétorique nationaliste, vise à renforcer la cohésion interne et à légitimer son leadership autoritaire. Les analystes y voient une stratégie pour contrer les critiques internes sur la croissance ralentie et les réformes économiques. Ce message intervient dans un contexte de tensions géopolitiques accrues avec les États-Unis et la région Asie-Pacifique.",
+        "resume_en": "In his New Year address, Xi Jinping highlighted China’s « steady advances », emphasizing economic resilience amid global challenges. His nationalist rhetoric aims to bolster internal unity and legitimize his authoritarian rule. Analysts see this as a strategy to counter domestic criticism over slowing growth and economic reforms. The message comes amid heightened geopolitical tensions with the US and the Asia-Pacific region.",
+        "resume_zh": "在新年致辞中，习近平强调中国取得「稳固进展」，在全球挑战背景下突出经济韧性。他带有民族主义色彩的言论旨在巩固国内凝聚力，并合法化其独裁领导。分析师认为这是应对国内对经济增长放缓和改革的批评的策略。这份讲话出现在中美及亚太地区地缘政治紧张局势加剧之际。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Le discours de Xi Jinping s’inscrit dans une tradition de légitimation du pouvoir par le récit du « miracle chinois », mais avec une tonalité plus agressive depuis 2020, marquée par la répression des dissidences (Hong Kong, Xinjiang) et la rhétorique anti-occidentale. Les « progrès solides » évoqués masquent des défis structurels comme le vieillissement démographique, la dette locale et la dépendance aux exportations. À court terme, ce discours pourrait apaiser temporairement les tensions sociales, mais à moyen terme, il risque d’exacerber les frustrations économiques, notamment chez les jeunes. Long terme, la Chine pourrait renforcer son isolationnisme économique, accélérant la fragmentation des chaînes d’approvisionnement globales. Les acteurs clés sont le *CCP* (Parti communiste chinois), qui cherche à consolider son contrôle, et les élites économiques locales, dont les intérêts divergent parfois avec Pékin. Les États-Unis et l’UE joueront un rôle dans la réponse géopolitique.",
+        "analyse_en": "Xi Jinping’s speech follows a tradition of legitimizing power through the « Chinese miracle » narrative, but with a more aggressive tone since 2020, marked by crackdowns on dissent (Hong Kong, Xinjiang) and anti-Western rhetoric. The « steady advances » downplay structural challenges like aging demographics, local debt, and export dependence. Short-term, the speech may temporarily ease social tensions, but medium-term it could worsen economic frustrations, especially among youth. Long-term, China may accelerate economic isolation, speeding up global supply chain fragmentation. Key actors include the *CPC*, seeking to consolidate control, and local elites whose interests sometimes clash with Beijing. The US and EU will shape the geopolitical response.",
+        "analyse_zh": "习近平的讲话延续了通过「中国奇迹」叙事合法化权力的传统，但自2020年以来语调更加强硬，包括镇压香港和新疆的异见分子，以及反西方言论。所谓「稳固进展」掩盖了结构性挑战，如人口老龄化、地方债务和对出口的依赖。短期内，这份讲话可能暂时缓解社会紧张局势，但中期内可能加剧经济不满，特别是年轻人。长期来看，中国可能加速经济孤立，加快全球供应链分裂。关键利益相关者包括试图巩固控制的中国共产党，以及与北京利益有时冲突的地方精英。美国和欧盟将在地缘政治回应中发挥作用。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/asia/2026/12/31/xi-jinping-gives-feel-good-new-years-speech-celebrating-steady-and-solid-advances/",
+        "image": "https://media.breitbart.com/media/2026/12/Xi-Jinping-2-640x335.jpg",
+        "date": "2026-12-31",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▲ Marché des médias conservateurs",
-            "hausse": true
+            "label": "▼ Marché des changes (yuan chinois)",
+            "hausse": false
           },
           {
-            "label": "▲ Financement des campagnes électorales républicaines",
-            "hausse": true
+            "label": "▼ Technologies vertes (solaire, éolien)",
+            "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Marché des médias conservateurs",
-            "secteur_en": "Conservative media market",
-            "secteur_zh": "保守派媒体市场",
-            "effet_fr": "Cette nomination pourrait booster les audiences des chaînes comme Fox News, mais aussi renforcer la désinformation ciblée envers les démocrates.",
-            "effet_en": "This appointment may boost audiences for networks like Fox News but also amplify targeted disinformation against Democrats.",
-            "effet_zh": "这一任命可能提升福克斯新闻等频道的收视率，但也可能加剧针对民主党的有针对性的虚假信息传播。",
-            "hausse": true
+            "secteur_fr": "Marché des changes (yuan chinois)",
+            "secteur_en": "Foreign exchange market (Chinese yuan)",
+            "secteur_zh": "外汇市场（人民币）",
+            "effet_fr": "La rhétorique nationaliste pourrait renforcer les pressions sur le yuan, incitant la Banque populaire de Chine à maintenir des contrôles de capitaux stricts pour éviter une dépréciation accélérée.",
+            "effet_en": "Nationalist rhetoric may increase pressure on the yuan, prompting the People’s Bank of China to tighten capital controls to prevent rapid depreciation.",
+            "effet_zh": "民族主义言论可能加大对人民币的压力，迫使中国人民银行加强资本管制，以避免快速贬值。",
+            "hausse": false
           },
           {
-            "secteur_fr": "Financement des campagnes électorales républicaines",
-            "secteur_en": "Republican electoral campaign funding",
-            "secteur_zh": "共和党选举营销资金",
-            "effet_fr": "Une communication plus agressive pourrait attirer davantage de dons des donateurs pro-Trump, mais aussi augmenter les coûts de contre-campagnes démocrates.",
-            "effet_en": "Aggressive messaging may attract more donations from pro-Trump donors but also increase Democratic counter-campaign costs.",
-            "effet_zh": "更具攻击性的宣传可能吸引更多亲特朗普捐款，但也会增加民主党反击活动的成本。",
-            "hausse": true
+            "secteur_fr": "Technologies vertes (solaire, éolien)",
+            "secteur_en": "Green technologies (solar, wind)",
+            "secteur_zh": "绿色技术（太阳能、风能）",
+            "effet_fr": "Les investissements dans les énergies renouvelables pourraient ralentir en raison des priorités géopolitiques, réduisant les financements pour les startups innovantes dans ce secteur.",
+            "effet_en": "Investments in renewable energy may slow due to geopolitical priorities, reducing funding for innovative startups in this sector.",
+            "effet_zh": "由于地缘政治优先事项，对可再生能源的投资可能放缓，减少对该领域创新初创公司的资金支持。",
+            "hausse": false
           }
         ],
-        "created_at": "2026-12-24T04:56:58.310357"
-      }
-    ],
-    "chine": [
+        "created_at": "2027-01-01T15:36:39.988053"
+      },
       {
         "id": "chine_596744",
         "titre": "Taiwan profite de la fracture des marges dans la chaîne auto",
@@ -3656,68 +3715,68 @@
           }
         ],
         "created_at": "2026-12-18T19:30:52.680797"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_951608",
-        "titre": "Fuite massive de puces Nvidia vers la Chine",
-        "titre_en": "Massive Nvidia chip diversion to China",
-        "titre_zh": "Nvidia芯片大规模走私流向中国",
-        "titre_ru": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-        "titre_fa": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-        "titre_ar": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-        "titre_original": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-        "resume": "Des câbles diplomatiques révèlent que des responsables du département d’État aux États-Unis ont alerté six mois plus tôt sur une « diversion systémique et industrielle » de puces Nvidia sensibles vers la Chine. Les autorités commerciales américaines seraient accusées de ne pas avoir suffisamment surveillé ces exportations illégales. Ce scandale met en lumière les failles dans le contrôle des technologies critiques.",
-        "resume_en": "Diplomatic cables reveal U.S. State Department officials warned six months ago about 'systemic, industrial-scale' diversion of sensitive Nvidia chips to China. U.S. Commerce Department officials are accused of failing to police illegal exports. The scandal exposes gaps in critical technology controls.",
-        "resume_zh": "外交电报揭示，美国国务院官员六个月前警告过Nvidia敏感芯片「系统性、工业规模」流向中国的问题。美国贸易部被指未能有效监管非法出口。此事件暴露了对关键技术控制的漏洞。",
+        "id": "russie_798967",
+        "titre": "Kyiv détruit après frappe aérienne russe avant trêve",
+        "titre_en": "Kyiv devastated by Russian airstrike before ceasefire",
+        "titre_zh": "基辅遭俄空袭毁坏前暂停交战",
+        "titre_ru": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
+        "titre_fa": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
+        "titre_ar": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
+        "titre_original": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
+        "resume": "Un raid aérien russe sur Kyiv, la veille d’une trêve de Noël de 48 heures, a causé des dégâts matériels et des perturbations dans la capitale ukrainienne. Cette attaque, survenue à quelques heures de l’accord de cessez-le-feu, révèle une stratégie russe de pression constante pour affaiblir la résilience ukrainienne. Les conséquences incluent une escalade des tensions humanitaires et une érosion de la confiance dans les négociations de paix. Ce pattern s’inscrit dans une dynamique de guerre hybride, où Moscou combine frappes militaires et propagande pour semer le chaos.",
+        "resume_en": "A Russian airstrike on Kyiv, hours before a 48-hour Christmas ceasefire, caused material damage and disruptions in Ukraine’s capital. The attack, near the ceasefire agreement, shows Russia’s strategy of constant pressure to weaken Ukrainian resilience. It escalates humanitarian tensions and erodes trust in peace talks. This follows a hybrid war pattern, where Moscow blends military strikes with propaganda to sow chaos.",
+        "resume_zh": "俄罗斯空袭基辅，在圣诞节48小时停火协议前几小时发生，造成基辅市物质损害和混乱。这场袭击接近停火协议，展示了俄罗斯持续施压以削弱乌克兰抵抗力的战略。这加剧了人道主义紧张局势，并动摇了和平谈判的信任。这一模式符合混合战争的动态，俄罗斯结合军事打击和宣传制造混乱。",
         "resume_ru": "",
         "resume_fa": "",
         "resume_ar": "",
-        "analyse_detaillee": "Ce scandale s’inscrit dans un contexte de guerre technologique entre les États-Unis et la Chine, où les puces avancées sont un enjeu stratégique majeur. Les failles dans les contrôles d’exportation reflètent une sous-estimation des capacités chinoises à contourner les sanctions, malgré les embargos en place. À court terme, cela pourrait affaiblir la confiance des investisseurs dans les secteurs dépendants des semi-conducteurs, comme l’automobile ou la défense. À moyen terme, Pékin pourrait accélérer son autonomie technologique, réduisant sa dépendance aux puces américaines. Les États-Unis devront renforcer leurs mécanismes de contrôle, au risque de freiner l’innovation dans leur propre industrie. Les entreprises taïwanaises, fournisseurs clés de Nvidia, pourraient aussi subir des pressions accrues pour sécuriser leurs chaînes d’approvisionnement.",
-        "analyse_en": "This scandal reflects the U.S.-China tech war, where advanced chips are a critical strategic asset. Weak export controls highlight an underestimation of China’s ability to bypass sanctions despite existing embargoes. Short-term, this could erode investor confidence in semiconductor-dependent sectors like automotive or defense. Longer-term, Beijing may accelerate technological autonomy, reducing reliance on U.S. chips. The U.S. will need to tighten controls, risking stifling innovation in its own industry. Taiwanese suppliers, key to Nvidia’s supply chain, could also face increased pressure to secure their logistics.",
-        "analyse_zh": "此事件反映了美中科技战中，先进芯片是关键战略资产。出口控制漏洞显示美国低估了中国绕过制裁的能力，尽管现有禁令。短期内，这可能动摇投资者对半导体依赖行业（如汽车或国防）的信心。中长期，北京可能加速技术自主，减少对美国芯片的依赖。美国将不得不加强出口控制，但可能抑制本国产业的创新。台湾供应商，Nvidia供应链的关键环节，也可能面临更大压力以确保供应链安全。",
+        "analyse_detaillee": "Cette frappe s’inscrit dans une escalade militaire russe depuis l’été 2023, où Moscou cherche à reprendre l’initiative après les revers territoriaux de Kharkiv et Kherson. Les causes profondes incluent la pression interne sur Poutine pour des « victoires tangibles », ainsi que la dépendance aux livraisons d’armes occidentales pour l’Ukraine. À court terme, l’attaque pourrait pousser Kyiv à accélérer ses demandes de soutien militaire, tandis qu’à moyen terme, elle pourrait prolonger la guerre en épuisant les ressources ukrainiennes. Long terme, cette stratégie de « guerre d’usure » pourrait isoler davantage l’Ukraine diplomatiquement, surtout si l’OTAN et l’UE montrent des signes de fatigue. Les acteurs clés sont la Russie (objectif : affaiblir l’Ukraine), l’Ukraine (résistance et alliances), et l’Occident (soutien conditionnel et divisions internes).",
+        "analyse_en": "This strike follows a Russian military escalation since summer 2023, as Moscow seeks to regain initiative after territorial setbacks in Kharkiv and Kherson. Root causes include domestic pressure on Putin for « tangible victories » and Ukraine’s reliance on Western arms deliveries. Short-term, the attack may push Kyiv to accelerate military aid demands, while medium-term it could prolong the war by draining Ukrainian resources. Long-term, this « war of attrition » strategy may further isolate Ukraine diplomatically, especially if NATO and the EU show signs of fatigue. Key actors include Russia (goal: weaken Ukraine), Ukraine (resistance and alliances), and the West (conditional support and internal divisions).",
+        "analyse_zh": "这场袭击发生在2023年夏季以来俄罗斯军事升级背景下，莫斯科试图在哈尔科夫和赫尔松地区遭遇领土失败后重新掌控主动权。深层原因包括普京在国内面临「切实胜利」的压力，以及乌克兰对西方武器供应的依赖。短期内，这场袭击可能推动基辅加速要求军事援助，中期内则可能通过耗尽乌克兰资源延长战争。长期来看，这种「消耗战」策略可能进一步孤立乌克兰在外交上，特别是如果北约和欧盟显现出疲劳迹象。关键利益相关者包括试图削弱乌克兰的俄罗斯、乌克兰的抵抗和盟友，以及西方的有条件支持和内部分歧。",
         "analyse_ru": "",
         "analyse_fa": "",
         "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/b2468e59b837f9a6",
-        "image": "https://cdn.biztoc.com/b2468e59b837f9a6_s.webp",
-        "date": "2026-12-17",
-        "pays": "chine",
+        "categorie": "Guerre/Conflit",
+        "source": "Radiosvoboda.org",
+        "url": "https://www.radiosvoboda.org/a/kyiv-obstril-rf-novorichne-peremyrya-radio-svoboda-foto/33930812.html",
+        "image": "https://gdb.rferl.org/60cdd8c1-123d-4bab-f7da-08df5c40fe43_w1200_r1.jpg",
+        "date": "2026-12-31",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▼ Industrie des semi-conducteurs",
-            "hausse": false
+            "label": "▲ Assurance-crédit (risque géopolitique Russie)",
+            "hausse": true
           },
           {
-            "label": "▲ Marché des matières premières stratégiques",
+            "label": "▲ Marché des matières premières énergétiques (gaz, pétrole)",
             "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Industrie des semi-conducteurs",
-            "secteur_en": "Semiconductor industry",
-            "secteur_zh": "半导体产业",
-            "effet_fr": "Les fuites pourraient entraîner une chute des cours des actions des fabricants de puces et une hausse des coûts pour les clients finaux, tout en accélérant les investissements dans les alternatives locales.",
-            "effet_en": "Leakages may cause a drop in semiconductor manufacturers' stock prices and higher costs for end-users while accelerating investments in local alternatives.",
-            "effet_zh": "泄露可能导致芯片制造商股价下跌，最终用户成本上升，同时加速对本土替代品的投资。",
-            "hausse": false
+            "secteur_fr": "Assurance-crédit (risque géopolitique Russie)",
+            "secteur_en": "Political risk insurance (Russia)",
+            "secteur_zh": "政治风险保险（俄罗斯）",
+            "effet_fr": "Les assurances-crédit pourraient exclure les contrats avec la Russie ou exiger des primes majorées, rendant les échanges commerciaux plus coûteux pour les entreprises européennes.",
+            "effet_en": "Credit insurers may exclude Russian contracts or demand higher premiums, making European business trade more expensive.",
+            "effet_zh": "信用保险公司可能排除与俄罗斯的合同，或要求加收保费，使欧洲企业的贸易成本增加。",
+            "hausse": true
           },
           {
-            "secteur_fr": "Marché des matières premières stratégiques",
-            "secteur_en": "Strategic raw materials market",
-            "secteur_zh": "战略性原材料市场",
-            "effet_fr": "La crise pourrait relancer la spéculation sur les métaux rares (gallium, germanium) utilisés dans les semi-conducteurs, avec des répercussions sur les prix à l’export.",
-            "effet_en": "The crisis may reignite speculation on rare metals (gallium, germanium) used in semiconductors, affecting export prices.",
-            "effet_zh": "危机可能重新引发对半导体用稀有金属（镓、锗）的投机，影响出口价格。",
+            "secteur_fr": "Marché des matières premières énergétiques (gaz, pétrole)",
+            "secteur_en": "Energy commodities market (gas, oil)",
+            "secteur_zh": "能源商品市场（天然气、石油）",
+            "effet_fr": "Les tensions accrues pourraient perturber les livraisons de gaz russe vers l’Europe, forçant les États membres à diversifier leurs approvisionnements et à subir des coûts énergétiques plus élevés.",
+            "effet_en": "Increased tensions may disrupt Russian gas deliveries to Europe, forcing member states to diversify supplies and face higher energy costs.",
+            "effet_zh": "加剧的紧张局势可能扰乱俄罗斯向欧洲的天然气供应，迫使成员国多元化供应来源并承担更高的能源成本。",
             "hausse": true
           }
         ],
-        "created_at": "2026-12-18T01:13:52.362305"
-      }
-    ],
-    "russie": [
+        "created_at": "2027-01-01T15:36:39.988061"
+      },
       {
         "id": "russie_382926",
         "titre": "Russie frappe à nouveau civils ukrainiens avant trêve",
@@ -4838,68 +4897,68 @@
           }
         ],
         "created_at": "2026-12-24T04:56:58.310347"
-      },
+      }
+    ],
+    "iran": [
       {
-        "id": "russie_271590",
-        "titre": "Huang de Nvidia avoue déception aux employés",
-        "titre_en": "Nvidia’s Huang admits staff disappointment",
-        "titre_zh": "Nvidia黄仁勋向员工道歉失望",
-        "titre_ru": "Гуанг Чжэньшу говорит сотрудникам: «Я вас подвёл» — в то время как сенатор просит ФБР забрать его телефон",
-        "titre_fa": "جنسن هوانگ به کارکنان می‌گوید: «من شما را خیانت کردم» در حالی که یک سناتور از FBI می‌خواهد تلفن او را بگیرد",
-        "titre_ar": "يقول جينسن هوانغ للعاملين: «خذلتكم» بينما يطلب سيناتور من FBI أخذ هاتفه",
-        "titre_original": "Jensen Huang Tells Staff \"I Let You Down\" While A Senator Asks The FBI To Take His Phone",
-        "resume": "Jensen Huang, PDG de Nvidia, a adressé une lettre de vœux à ses employés où il reconnaît avoir « déçu » l’entreprise et ses collaborateurs. Parallèlement, un sénateur américain a demandé au FBI de saisir son téléphone, dans le contexte d’une enquête sur les fuites de données sensibles. Cette double actualité révèle des tensions internes et des pressions externes sur le géant technologique.",
-        "resume_en": "Nvidia’s CEO Jensen Huang admitted in a holiday letter to having ‘let down’ the company and its employees. Meanwhile, a U.S. senator requested the FBI seize his phone amid data breach investigations. This dual news highlights internal tensions and external pressures on the tech giant.",
-        "resume_zh": "Nvidia首席执行官黄仁勋在节日信中向员工承认自己“让公司和同事失望”。同时，一位美国参议员要求FBI查找其手机，在敏感数据泄露调查背景下。这一双重新闻揭示了科技巨头内部的紧张局势和外部压力。",
-        "resume_ru": "Глава Nvidia Дженсен Хуанг в новогоднем письме к сотрудникам признался в ошибках и сказал, что не оправдал их ожиданий. Параллельно с этим сенатор Марко Рубио обратился к ФБР с просьбой изъять телефон Хуанга в рамках расследования по делу о китайских инвестициях в американские компании. Хуанг ранее был подозреваемым в связи с инвестициями китайских фондов в Nvidia.",
-        "resume_fa": "جنسن هوانگ، رئیس Nvidia، در نامه سال نو به کارکنان خود اعتراف به اشتباهات کرد و گفت که انتظاراتشان را برآورده نکرد. در همین حال، سناتور مارکو روبیو به FBI درخواست کرد تا تلفن هوانگ را در چارچوب تحقیق در مورد سرمایه‌گذاری‌های چینی در شرکت‌های آمریکایی ضبط کند. هوانگ پیشتر در ارتباط با سرمایه‌گذاری‌های صندوق‌های چینی در Nvidia به عنوان مشکوک شناخته شده بود.",
-        "resume_ar": "قال جينسن هوانغ، رئيس شركة إنفيديا، في رسالة عيد الميلاد للعاملين به أنه اعترف بخطئاته وقال إنه لم يبرأ من توقعاتهم. في الوقت نفسه، طلب سيناتور ماركو روبيو من مكتب التحقيقات الفيدرالي ضبط هاتف هوانغ ضمن تحقيق حول الاستثمارات الصينية في الشركات الأمريكية. كان هوانغ سابقا مشتبه به في ارتباط بالاستثمارات الصينية في إنفيديا.",
-        "analyse_detaillee": "Cette crise chez Nvidia s’inscrit dans un contexte plus large de défiance envers les géants technologiques, notamment après des scandales comme ceux de Meta ou Google. Les enjeux incluent la gestion des données sensibles et la transparence des dirigeants face aux employés. Les causes profondes remontent à une culture de l’innovation parfois au détriment de l’éthique et de la sécurité. À court terme, cela pourrait affecter la confiance des investisseurs et des talents clés. À moyen terme, cela pourrait accélérer les régulations sur la cybersécurité et la gouvernance des données. À long terme, cela pourrait redéfinir les attentes en matière de responsabilité sociale des entreprises technologiques.",
-        "analyse_en": "This crisis at Nvidia fits into a broader context of distrust toward tech giants, following scandals like those at Meta or Google. The stakes involve the handling of sensitive data and executive transparency toward employees. Root causes stem from a culture of innovation sometimes prioritizing ethics and security. Short-term, this could impact investor and key talent confidence. Medium-term, it may accelerate cybersecurity and data governance regulations. Long-term, it could redefine expectations for tech companies’ social responsibility.",
-        "analyse_zh": "Nvidia的危机反映了对科技巨头的普遍不信任，特别是在Meta或Google等公司的丑闻之后。主要影响包括对敏感数据的管理以及高管对员工的透明度。深层原因在于以牺牲伦理和安全为代价的创新文化。短期内，这可能影响投资者和核心人才的信心。中期内，这可能加速网络安全和数据治理的法规。长期来看，这可能重新定义科技公司的社会责任期望。",
-        "analyse_ru": "Письмо Хуанга можно интерпретировать как попытку восстановить доверие сотрудников после скандала с китайскими инвестициями. Однако это также может быть стратегией для смягчения критики в адрес компании и самого CEO. Обращение сенатора Рубио к ФБР указывает на продолжение политического давления на технологические компании, особенно тех, которые связаны с Китаем. Это может привести к ужесточению регуляторных требований и увеличению расследований в секторе. В долгосрочной перспективе такие события могут повлиять на инвестиционные решения и стратегии роста компаний, особенно если они зависят от иностранных партнеров. С другой стороны, это может укрепить позицию Хуанга как защитника интересов компании перед регуляторами.",
-        "analyse_fa": "نامه هوانگ می‌تواند به عنوان تلاش برای بازسازی اعتماد کارکنان پس از اسکاندال سرمایه‌گذاری‌های چینی تفسیر شود. با این حال، این ممکن است یک استراتژی برای کاهش انتقادها نسبت به شرکت و خود مدیر عامل باشد. درخواست سناتور روبیو از FBI نشان‌دهنده ادامه فشار سیاسی بر شرکت‌های فناوری، به ویژه آنهایی که با چین مرتبط هستند، است. این ممکن است منجر به تشدید مقررات و افزایش تحقیقات در این بخش شود. در بلندمدت، چنین رویدادهایی می‌توانند بر تصمیمات سرمایه‌گذاری و استراتژی رشد شرکت‌ها تأثیر بگذارند، به ویژه اگر به شرکا خارجی وابسته باشند. از سوی دیگر، این ممکن است موقعیت هوانگ را به عنوان محافظ منافع شرکت در برابر تنظیم‌کنندگان تقویت کند.",
-        "analyse_ar": "يمكن تفسير رسالة هوانغ على أنها محاولة لاستعادة ثقة الموظفين بعد منازلة الاستثمارات الصينية. ومع ذلك، قد يكون هذا أيضًا استراتيجية لتخفيف النقد ضد الشركة ورئيسها. طلب سيناتور روبيو من مكتب التحقيقات الفيدرالي يشير إلى استمرار الضغط السياسي على شركات التكنولوجيا، خاصة تلك المرتبطة بالصين. قد يؤدي هذا إلى تشديد متطلبات التنظيم وزيادة التحقيقات في هذا القطاع. على المدى الطويل، قد تؤثر مثل هذه الأحداث على قرارات الاستثمار واستراتيجيات نمو الشركات، خاصة إذا كانت تعتمد على شركاء أجانب. من ناحية أخرى، قد يعزز هذا موقف هوانغ كدافع عن مصالح الشركة أمام التنظيمات.",
-        "categorie": "Technologie/Enquêtes",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/ai/jensen-huang-tells-staff-i-let-you-down-while-senator-asks-fbi-take-his-phone",
-        "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11313-2%282%29.jpg",
-        "date": "2026-12-22",
-        "pays": "russie",
+        "id": "iran_241945",
+        "titre": "Cuba, Iran, Afghanistan : quand la pattern devient leçon",
+        "titre_en": "Cuba, Iran, Afghanistan: when pattern turns lesson",
+        "titre_zh": "古巴、伊朗、阿富汗：模式何时成教训",
+        "titre_ru": "Cuba, Iran, Afghanistan: At what point does a pattern become a lesson? [Interesting]",
+        "titre_fa": "Cuba, Iran, Afghanistan: At what point does a pattern become a lesson? [Interesting]",
+        "titre_ar": "Cuba, Iran, Afghanistan: At what point does a pattern become a lesson? [Interesting]",
+        "titre_original": "Cuba, Iran, Afghanistan: At what point does a pattern become a lesson? [Interesting]",
+        "resume": "Ces trois pays, bien que géographiquement et idéologiquement distincts, partagent des dynamiques similaires : régimes autoritaires en crise, dépendance à des soutiens extérieurs (Russie, Chine), et populations confrontées à des pénuries économiques et répression politique. Leur trajectoire interroge sur les limites des modèles révolutionnaires et les stratégies de survie des régimes face aux pressions internes et externes. Les leçons potentielles incluent l’échec des sanctions comme outil de changement systémique et la résilience des élites au pouvoir malgré les crises. Ce parallèle invite à repenser les approches géopolitiques et humanitaires.",
+        "resume_en": "Despite geographic and ideological differences, Cuba, Iran, and Afghanistan share similar dynamics: authoritarian regimes in crisis, reliance on external backers (Russia, China), and populations facing economic shortages and political repression. Their trajectories question the limits of revolutionary models and regimes’ survival strategies under internal and external pressures. Lessons include the failure of sanctions as a systemic change tool and the resilience of ruling elites despite crises. This parallel prompts a rethink of geopolitical and humanitarian approaches.",
+        "resume_zh": "尽管古巴、伊朗和阿富汗在地理和意识形态上各不相同，但这三个国家共享类似动态：处于危机中的权威主义政权、依赖外部支持者（俄罗斯、中国），以及面临经济短缺和政治镇压的民众。他们的轨迹质疑革命模式的局限性，以及政权在内外压力下生存的策略。潜在的教训包括制裁作为系统性变革工具的失败，以及统治精英在危机中依然顽强。这种平行关系促使重新思考地缘政治和人道主义策略。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Ces trois cas illustrent une tendance géopolitique où les régimes autoritaires, malgré leur diversité, adoptent des stratégies de survie similaires : cooptation des élites locales, instrumentalisation des crises (ex : guerre en Ukraine pour l’Iran) et dépendance à des partenariats asymétriques (Russie pour Cuba et l’Afghanistan, Chine pour les trois). Les causes profondes résident dans l’effondrement des modèles économiques traditionnels (planification centrale, rentes pétrolières) et la globalisation des réseaux de résistance (réseaux sociaux, diasporas). À court terme, ces régimes pourraient durcir leur répression pour étouffer les mouvements pro-démocratie, tandis qu’à moyen terme, les pressions économiques pourraient accélérer leur fragmentation interne. Long terme, leur survie dépendra de leur capacité à réformer sans perdre le contrôle, ou à externaliser leurs crises (ex : migration forcée). Les acteurs clés sont les puissances soutiens (Russie, Chine), les populations locales (révoltes silencieuses), et les organisations internationales (ONU, ONG) qui peinent à coordonner des réponses cohérentes.",
+        "analyse_en": "These cases highlight a geopolitical trend where authoritarian regimes, despite their diversity, adopt similar survival strategies: co-opting local elites, weaponizing crises (e.g., Iran’s use of the Ukraine war), and relying on asymmetric partnerships (Russia for Cuba and Afghanistan, China for all three). Root causes lie in the collapse of traditional economic models (central planning, oil rents) and the globalization of resistance networks (social media, diasporas). Short-term, regimes may tighten repression to crush pro-democracy movements, while medium-term economic pressures could accelerate internal fragmentation. Long-term survival hinges on their ability to reform without losing control or externalize crises (e.g., forced migration). Key actors include backer powers (Russia, China), local populations (silent revolts), and international organizations (UN, NGOs) struggling to coordinate responses.",
+        "analyse_zh": "这三个案例展示了一个地缘政治趋势，即尽管意识形态和模式不同，权威主义政权采用类似的生存策略：收买本地精英、利用危机（如伊朗利用乌克兰战争）、依赖不对称伙伴关系（俄罗斯对古巴和阿富汗，中国对三者）。深层原因在于传统经济模式（中央计划、石油租金）崩溃和抵抗网络全球化（社交媒体、侨民）。短期内，这些政权可能加强镇压以镇压民主运动，中期内经济压力可能加速内部分裂。长期生存取决于它们改革而不失控的能力，或将危机外部化（如强制移民）。关键利益相关者包括支持国（俄罗斯、中国）、本地民众（沉默反抗）和国际组织（联合国、NGO）在协调回应方面的困难。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Fark.com",
+        "url": "https://www.fark.com/comments/14308584/Cuba-Iran-Afghanistan-At-what-point-does-a-pattern-become-a-lesson",
+        "image": "https://usrimg-full.fark.net/G/Gu/fark_Gu3MfgTEc6mAisA0qnRGi10dRQ0.jpg?AWSAccessKeyId=JO3ELGV4BGLFW7Y3EZXN&Expires=1799038800&Signature=8O0EQb%2FPvFm5znVgLSlRD9CB7PQ%3D",
+        "date": "2026-12-31",
+        "pays": "iran",
         "badges": [
           {
-            "label": "▼ Cybersécurité et protection des données",
+            "label": "▼ Marché des devises (cubano, rial iranien, afghani)",
             "hausse": false
           },
           {
-            "label": "▼ Marché boursier des tech",
+            "label": "▼ Investissements humanitaires (aide internationale)",
             "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Cybersécurité et protection des données",
-            "secteur_en": "Cybersecurity and data protection",
-            "secteur_zh": "网络安全和数据保护",
-            "effet_fr": "Les fuites de données pourraient entraîner des amendes réglementaires massives et une perte de confiance des clients et partenaires.",
-            "effet_en": "Data breaches may lead to massive regulatory fines and loss of customer and partner trust.",
-            "effet_zh": "数据泄露可能导致巨额监管罚款和客户、合作伙伴信任的丧失。",
+            "secteur_fr": "Marché des devises (cubano, rial iranien, afghani)",
+            "secteur_en": "Foreign exchange markets (cuban peso, Iranian rial, afghani)",
+            "secteur_zh": "外汇市场（古巴比索、伊朗里亚尔、阿富汗阿富汗尼）",
+            "effet_fr": "Les crises politiques et économiques ont provoqué une dévaluation massive de ces monnaies, rendant les importations (aliments, médicaments) inaccessibles pour les populations locales et aggravant les pénuries.",
+            "effet_en": "Political and economic crises have caused massive devaluation of these currencies, making imports (food, medicine) unaffordable for locals and worsening shortages.",
+            "effet_zh": "政治和经济危机导致这些货币大幅贬值，使进口（食品、药品）对本地居民变得难以负担，加剧了短缺问题。",
             "hausse": false
           },
           {
-            "secteur_fr": "Marché boursier des tech",
-            "secteur_en": "Tech stock market",
-            "secteur_zh": "科技股市场",
-            "effet_fr": "Les actions de Nvidia pourraient chuter en raison des risques juridiques et opérationnels, affectant l’ensemble du secteur.",
-            "effet_en": "Nvidia’s stock may drop due to legal and operational risks, impacting the entire tech sector.",
-            "effet_zh": "Nvidia的股价可能下跌，由于法律和运营风险，影响整个科技行业。",
+            "secteur_fr": "Investissements humanitaires (aide internationale)",
+            "secteur_en": "Humanitarian investments (international aid)",
+            "secteur_zh": "人道主义投资（国际援助）",
+            "effet_fr": "Les dons humanitaires pourraient être détournés par les élites locales ou utilisés pour des projets géopolitiques (ex : Iran achetant des armes via l’aide), réduisant leur impact réel sur les populations.",
+            "effet_en": "Humanitarian aid may be diverted by local elites or used for geopolitical projects (e.g., Iran buying arms via aid), reducing its real impact on populations.",
+            "effet_zh": "人道主义援助可能被本地精英挪用或用于地缘政治项目（如伊朗通过援助购买武器），减少对民众的实际影响。",
             "hausse": false
           }
         ],
-        "created_at": "2026-12-23T18:41:08.499800"
-      }
-    ],
-    "iran": [
+        "created_at": "2027-01-01T15:36:39.988067"
+      },
       {
         "id": "iran_440711",
         "titre": "NYPD alerte sur tensions iraniennes avant feu d’artifice de Times Square",
@@ -6020,69 +6079,70 @@
           }
         ],
         "created_at": "2026-12-22T02:34:40.654679"
-      },
-      {
-        "id": "iran_199523",
-        "titre": "Vance éclate contre les heckleurs MAGA exigeant fin de la guerre contre l’Iran",
-        "titre_en": "Vance snaps at MAGA hecklers demanding end to Iran war",
-        "titre_zh": "万斯斥责MAGA喧哗者要求结束对伊朗战争",
-        "titre_ru": "Вэнс раздражен сторонниками MAGA, требующими прекратить войну с Ираном на митинге",
-        "titre_fa": "وانس به مخالفان MAGA که از پایان جنگ با ایران می‌طلبند، پاسخ تند داد",
-        "titre_ar": "ردّ فانز على معارضي «ماجا» الذين يدعون إلى إنهاء الحرب مع إيران",
-        "titre_original": "JD Vance Snaps at MAGA Hecklers Demanding End to Iran War as Security Escorts Protesters Out of Turning Point Convention: 'Why Don't You Get Your A-- on Up Here and Speak for Yourself?'",
-        "resume": "Lors d’un discours à la convention *Turning Point*, le vice-président américain JD Vance a réagi avec agressivité aux protestations de partisans de Trump exigeant la fin de la guerre contre l’Iran, qu’il n’a pas mentionnée dans son intervention. Cette réaction reflète les tensions internes au Parti républicain, divisé entre une frange isolationniste et des soutiens inconditionnels à la politique étrangère traditionnelle. Les midterms ont déjà révélé ces fractures, avec des conséquences potentielles pour la stratégie américaine au Moyen-Orient.",
-        "resume_en": "During a speech at the *Turning Point* convention, US Vice President JD Vance aggressively reacted to Trump supporters demanding an end to the Iran war, which he did not address in his remarks. This outburst highlights internal Republican divisions between an isolationist faction and unconditional supporters of traditional foreign policy. The midterms already exposed these fractures, with potential repercussions for US strategy in the Middle East.",
-        "resume_zh": "在*Turning Point*大会上演讲时，美国副总统万斯对要求结束对伊朗战争的特朗普支持者的抗议做出了激烈回应，但他并未在演讲中提及这场战争。这一反应反映了共和党内部的分裂，即孤立主义派别与传统外交政策的无条件支持者之间的矛盾。中期选举已经暴露了这些裂痕，可能对美国在中东的战略产生影响。",
-        "resume_ru": "Джо Ванс на митинге «Точка перелома» резко отреагировал на протестующих, требовавших прекратить войну с Ираном. Он не упоминал войну в своей речи, хотя ранее обвинял её в поражении республиканцев на последних выборах. Эскорты безопасности вывели протестующих с мероприятия, что вызвало напряжение среди участников.",
-        "resume_fa": "جو وانس در کنوانسیون «نقطه عطف» به مخالفان MAGA که از پایان جنگ با ایران می‌طلبند، پاسخ تند داد. او در سخنرانی خود به جنگ اشاره نکرد، اگرچه پیشتر آن را دلیل شکست جمهوری‌خواهان در انتخابات ماه گذشته دانسته بود. محافظان امنیتی اعتراض‌کنندگان را از رویداد خارج کردند که باعث تنش در بین شرکت‌کنندگان شد.",
-        "resume_ar": "ردّ جو فانز على معارضي «ماجا» الذين يدعون إلى إنهاء الحرب مع إيران في مؤتمر «نقطة التحول». لم يذكر الحرب في خطابه، رغم أنّه قدّمها سابقًا كسبب لهزيمة الجمهوريين في الانتخابات الشهر الماضي. أخرجت حرس الأمن المتظاهرين من الحدث، ما أدى إلى توتر بين المشاركين.",
-        "analyse_detaillee": "Depuis les années 1990, les États-Unis maintiennent une présence militaire et diplomatique au Moyen-Orient, souvent justifiée par la lutte contre le terrorisme et la stabilité régionale. Les divisions au sein du Parti républicain sur la guerre en Iran s’enracinent dans des débats idéologiques : d’un côté, les isolationnistes (comme Trump) prônent un retrait unilatéral pour réduire les coûts humains et financiers, tandis que les réalistes (comme Vance) défendent une approche pragmatique pour éviter un effondrement du régime iranien. À court terme, cette crise pourrait affaiblir la cohésion républicaine et donner plus de poids aux démocrates sur le dossier iranien. À moyen terme, cela pourrait accélérer une normalisation des relations avec l’Iran via des intermédiaires comme la Chine ou la Russie, réduisant l’influence américaine. À long terme, une fragmentation du consensus républicain pourrait fragiliser la politique étrangère américaine au Moyen-Orient, favorisant une multipolarité où Téhéran joue un rôle central.",
-        "analyse_en": "Since the 1990s, the US has maintained a military and diplomatic presence in the Middle East, often justified by counterterrorism and regional stability. Republican divisions over the Iran war stem from ideological debates: isolationists (like Trump) advocate unilateral withdrawal to reduce human and financial costs, while realists (like Vance) support a pragmatic approach to prevent Iranian regime collapse. Short-term, this crisis could weaken Republican cohesion and give Democrats more leverage on Iran. Medium-term, it may accelerate normalization of US-Iran relations via intermediaries like China or Russia, reducing American influence. Long-term, a fractured Republican consensus could undermine US foreign policy in the Middle East, favoring a multipolar order where Tehran plays a central role.",
-        "analyse_zh": "自上世纪90年代以来，美国在中东保持军事和外交存在，通常以打击恐怖主义和维护地区稳定为由。共和党内关于伊朗战争的分歧源于意识形态争论：孤立主义者（如特朗普）主张单边撤军以减少人力和财政成本，而现实主义者（如万斯）则支持一种务实的方法以避免伊朗政权崩溃。短期内，这一危机可能削弱共和党的凝聚力，并为民主党在伊朗问题上赢得更多筹码。中期内，这可能加速通过中国或俄罗斯等中介实现美伊关系正常化，从而减少美国的影响力。长期来看，共和党共识的分裂可能削弱美国在中东的外交政策，促进一个多极格局，其中德黑兰扮演核心角色。",
-        "analyse_ru": "Реакция Ванса на протестующих показывает растущее недовольство частью республиканцев политикой администрации Трампа в отношении Ирана. Отсутствие упоминания войны в речи может быть стратегическим шагом, чтобы не разжигать конфликт внутри партии. Однако, такие инциденты могут усилить раскол между сторонниками «Мага» и умеренными республиканцами. Внешняя политика по-прежнему остаётся ключевым фактором в выборах 2024 года. Позиция Ванса может повлиять на будущие решения партии по Ирану и ближневосточным вопросам.",
-        "analyse_fa": "رد وانس به مخالفان نشان‌دهنده نارضایتی بخشی از جمهوری‌خواهان از سیاست دولت ترامپ در مورد ایران است. عدم اشاره به جنگ در سخنرانی ممکن است یک گام استراتژیک باشد تا درگیری داخلی حزب را تشدید نکند. با این حال، این رویدادها ممکن است شکاف بین طرفداران MAGA و جمهوری‌خواهان معتدل را بیشتر کنند. سیاست خارجی همچنان یک عامل کلیدی در انتخابات سال ۲۰۲۴ است. موضع وانس می‌تواند بر تصمیمات آینده حزب در مورد ایران و مسائل خاورمیانه تأثیر بگذارد.",
-        "analyse_ar": "ردّ فانز على المعارضين يعكس عدم الرضا لدى جزء من الجمهوريين من سياسة إدارة ترامب تجاه إيران. عدم ذكر الحرب في خطابه قد يكون خطوة استراتيجية لتجنب تصعيد الصراع داخل الحزب. ومع ذلك، قد يزيد هذا الحدث من الانقسام بين مؤيدي «ماجا» والجمهوريين المعتدلين. سيظل السياسة الخارجية عاملًا حاسمًا في الانتخابات لعام 2024. قد يؤثر موقف فانز على قرارات الحزب المستقبلية بشأن إيران والأمور المتعلقة بالشرق الأوسط.",
-        "categorie": "Géopolitique",
-        "source": "Radaronline.com",
-        "url": "https://radaronline.com/p/jd-vance-maga-hecklers-iran-war-security-protesters-turning-point-convention/",
-        "image": "https://media.radaronline.com/brand-img/pmki7OOhp/0x0/jd-vance-maga-hecklers-iran-war-security-protesters-turning-point-convention-1797779530920.jpg",
-        "date": "2026-12-20",
-        "pays": "iran",
-        "badges": [
-          {
-            "label": "▼ Marché des obligations d’État américaines (Treasuries)",
-            "hausse": false
-          },
-          {
-            "label": "▼ Fonds spécialisés en énergie fossile (Moyen-Orient)",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché des obligations d’État américaines (Treasuries)",
-            "secteur_en": "US Treasury bond market",
-            "secteur_zh": "美国国债市场",
-            "effet_fr": "Les incertitudes géopolitiques autour de l’Iran pourraient inciter les investisseurs à rechercher des actifs refuges, comme les Treasuries, augmentant leur demande et potentiellement réduisant les rendements.",
-            "effet_en": "Geopolitical uncertainties over Iran could drive investors toward safe-haven assets like Treasuries, increasing demand and potentially lowering yields.",
-            "effet_zh": "伊朗问题的不确定性可能促使投资者寻求避险资产如美国国债，从而增加需求并可能降低收益率。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Fonds spécialisés en énergie fossile (Moyen-Orient)",
-            "secteur_en": "Fossil fuel funds (Middle East)",
-            "secteur_zh": "中东化石能源基金",
-            "effet_fr": "Les tensions avec l’Iran pourraient affecter les investissements dans les secteurs pétrolier et gazier de la région, avec des risques accrus de sanctions ou de perturbations logistiques.",
-            "effet_en": "Tensions with Iran could impact investments in the region’s oil and gas sectors, with increased risks of sanctions or logistical disruptions.",
-            "effet_zh": "与伊朗的紧张关系可能影响该地区石油和天然气行业的投资，并带来制裁或物流中断的风险。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-12-21T20:49:59.438566"
       }
     ]
   },
   "politique": [
+    {
+      "id": "pol_enfants_67733",
+      "titre": "Snapchat limite écrans enfants",
+      "titre_en": "Snapchat screens time cap",
+      "titre_zh": "快拍限制儿童屏幕时间",
+      "titre_ru": "Снапчат ограничил экранное время подростков после судебного соглашения",
+      "titre_fa": "سناپچات محدودیت زمان نمایش برای نوجوانان پس از توافق قضایی",
+      "titre_ar": "سناب شات يفرض حدًا يوميًا للوقت الشاشة للشباب بعد اتفاق قضائي كبير",
+      "titre_original": "Snapchat bride le temps d'écran des adolescents après un accord judiciaire majeur",
+      "resume": "Snapchat a signé un accord judiciaire historique avec 40 États américains, prévoyant jusqu’à 500 millions de dollars d’amende. L’appli imposera désormais une limite quotidienne de temps d’écran par défaut pour les mineurs. Cet accord marque une avancée majeure dans la régulation des réseaux sociaux envers les jeunes publics.",
+      "resume_en": "Snapchat reached a landmark deal with 40 US states, including up to $500 million in fines. The app will now enforce a default daily screen-time limit for minors. This agreement represents a major step in regulating social media’s impact on young users.",
+      "resume_zh": "快拍与美国40个州达成历史性和解协议，最高罚款5亿美元。该应用将为未成年人默认设置每日屏幕时间限制。此协议标志着社交媒体对青少年影响的监管重大进展。",
+      "resume_ru": "Снапчат заключил мировое соглашение с 40 штатами США, предусматривающее выплату до 500 миллионов долларов. По умолчанию на платформе теперь установлен лимит времени использования для подростков. Это решение направлено на защиту молодых пользователей от чрезмерного потребления контента. Соглашение стало результатом давних споров о влиянии социальных сетей на здоровье детей. Теперь родители смогут контролировать активность своих детей в приложении легче, чем прежде.",
+      "resume_fa": "سناپچات با ۴۰ ایالت آمریکا توافقنامه‌ای امضا کرد که پرداخت تا ۵۰۰ میلیون دلار را شامل می‌شود. به‌طور پیش‌فرض، محدودیت زمانی روزانه برای نوجوانان در این پلتفرم اعمال می‌شود. این تصمیم برای محافظت از کاربران جوان از مصرف بیش از حد محتوای دیجیتال است. توافقنامه نتیجه درگیری‌های طولانی‌مدت دربارهٔ تأثیر شبکه‌های اجتماعی بر سلامت کودکان است. اکنون والدین می‌توانند فعالیت فرزندان خود در این برنامه را به راحتی‌تری کنترل کنند.",
+      "resume_ar": "تفقدت سناب شات مع 40 ولاية أمريكية تضمنت دفعات تصل إلى 500 مليون دولار. تم فرض حد يومي للوقت الشاشة للأطفال والشباب بشكل افتراضي على المنصة. هذه الخطوة تهدف لحماية المستخدمين الصغار من استهلاك المحتوى الرقمي المفرط. كان الاتفاق نتيجة لجدل طويل الأمد حول تأثير شبكات التواصل الاجتماعي على صحة الأطفال. الآن يمكن لأولياء الأمور مراقبة نشاط أطفالهم في التطبيق بسهولة أكبر من السابق.",
+      "analyse_detaillee": "Cet accord s’inscrit dans une dynamique croissante de pression réglementaire sur les géants du numérique, notamment après des enquêtes révélant les effets néfastes des réseaux sociaux sur la santé mentale des adolescents. Les États américains, soutenus par des associations de parents et des pédiatres, dénonçaient depuis des années l’absence de mesures proactives de Snapchat. La limite de temps d’écran, bien que critiquée pour son caractère optionnel, pourrait réduire les risques d’addiction et de troubles du sommeil chez les jeunes. À court terme, cette décision pourrait inciter d’autres plateformes (Meta, TikTok) à adopter des garde-fous similaires, sous peine de sanctions. À moyen terme, elle pourrait transformer les pratiques marketing ciblant les mineurs, contraignant les algorithmes à privilégier des contenus moins addictifs. Long terme, cela pourrait redéfinir le modèle économique des réseaux sociaux, avec une possible baisse des revenus publicitaires si l’engagement des utilisateurs diminue. Les lobbies technologiques, traditionnellement opposés à toute régulation, devront désormais négocier avec les autorités, affaiblissant leur pouvoir de blocage. Les parents et éducateurs y voient une victoire, mais certains craignent que les limites techniques ne soient facilement contournables par les adolescents.",
+      "analyse_en": "This deal reflects growing regulatory pressure on tech giants, following investigations exposing the harmful effects of social media on adolescent mental health. US states, backed by parent groups and pediatricians, had long criticized Snapchat’s lack of proactive measures. While the screen-time limit is criticized for being optional, it may reduce addiction risks and sleep disorders among young users. Short-term, this could push other platforms (Meta, TikTok) to implement similar safeguards or face penalties. Mid-term, it may reshape marketing strategies targeting minors, forcing algorithms to prioritize less addictive content. Long-term, it could redefine social media’s business model, potentially reducing ad revenue if user engagement declines. Tech lobbies, traditionally opposed to regulation, will now have to negotiate with authorities, weakening their blocking power. Parents and educators see this as a victory, though some fear teens may easily bypass technical limits.",
+      "analyse_zh": "此协议反映了对数字巨头日益增长的监管压力，特别是在调查揭露社交媒体对青少年心理健康的负面影响后。美国各州、家长组织和儿科医生长期以来批评快拍缺乏主动措施。尽管屏幕时间限制被批评为可选性质，但可能减少青少年成瘾和睡眠障碍的风险。短期内，这可能迫使其他平台（Meta、抖音）采取类似措施，否则面临处罚。中期内，这将重塑针对未成年人的营销策略，迫使算法优先推送更不易成瘾的内容。长期来看，这可能重塑社交媒体的商业模式，如果用户参与度下降，广告收入可能减少。传统上反对监管的科技行业游说团体现在必须与监管机构谈判，削弱其阻挠力量。家长和教育者视此为胜利，但一些人担心青少年可能轻易绕过技术限制。",
+      "analyse_ru": "Соглашение с Снапчатом стало важным шагом в регулировании времени пребывания подростков в социальных сетях, что ранее оставалось слабо контролируемым. Причинами такого решения стали многочисленные исследования, показывающие негативное влияние экранного времени на психическое здоровье и успеваемость детей. Последствия могут включать снижение тревожности у подростков и повышение осведомленности родителей о цифровых привычках своих детей. В перспективе другие платформы могут последовать этому примеру, чтобы избежать судебных исков и улучшить репутацию. Позиция Снапчата показывает готовность компании к компромиссам ради общественного блага, хотя и под давлением судебных органов.",
+      "analyse_fa": "تفاهم سناپچات با ایالت‌ها گام مهمی در کنترل زمان استفاده نوجوانان از شبکه‌های اجتماعی است که پیش‌تر به‌طور قابل توجهی بدون نظارت باقی مانده بود. دلیل این تصمیم نتایج تحقیقات متعدد است که تأثیر منفی زمان نمایش بر سلامت روانی و عملکرد تحصیلی کودکان را نشان داده‌اند. پیامدهای این توافق ممکن است شامل کاهش اضطراب در نوجوانان و افزایش آگاهی والدین دربارهٔ عادت‌های دیجیتالی فرزندان خود باشد. در آینده، پلتفرم‌های دیگر نیز ممکن است به این نمونه بپیوندند تا از دعاوی قضایی جلوگیری کنند و اعتبار خود را بهبود بخشند. موضع سناپچات نشان می‌دهد که این شرکت به تعهدات برای منافع عمومی آماده است، اگرچه تحت فشار نهادهای قضایی.",
+      "analyse_ar": "اتفاق سناب شات مع الولايات الأمريكية يمثل خطوة هامة في تنظيم وقت الشاشة للشباب على شبكات التواصل الاجتماعي، والتي كانت سابقا غير منضبطة بشكل كبير. أسباب هذا القرار ترجع إلى نتائج الدراسات المتعددة التي أظهرت تأثير سلبي للوقت الشاشة على الصحة النفسية والأداء الدراسي للأطفال. قد تشمل العواقب انخفاض مستويات القلق لدى الشباب وزيادة وعي الوالدين بسلوكياتهم الرقمية. في المستقبل، قد تتبع المنصات الأخرى هذا المثال لتجنب دعاوى قضائية وتحسين سمعة نفسها. موقف سناب شات يظهر استعداد الشركة للتوصل إلى تعاون من أجل الصالح العام، رغم الضغط القضائي.",
+      "categorie": "Technologie & Régulation",
+      "source": "Génération NT",
+      "url": "https://www.generation-nt.com/actualites/snapchat-accord-temps-ecran-mineurs-2086790",
+      "image": "https://img.generation-nt.com/snapchat_04B002A301736350.webp",
+      "date": "2026-12-31",
+      "pays": "pol_enfants",
+      "badges": [
+        {
+          "label": "▼ Publicité en ligne (écosystème des réseaux sociaux)",
+          "hausse": false
+        },
+        {
+          "label": "▼ Marché des applications mobiles (monétisation des données utilisateurs)",
+          "hausse": false
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Publicité en ligne (écosystème des réseaux sociaux)",
+          "secteur_en": "Online advertising (social media ecosystem)",
+          "secteur_zh": "在线广告（社交媒体生态系统）",
+          "effet_fr": "La limite de temps d’écran pourrait réduire l’exposition des mineurs aux publicités ciblées, impactant négativement les revenus publicitaires de Snapchat et des plateformes similaires.",
+          "effet_en": "Screen-time limits may reduce minors' exposure to targeted ads, negatively affecting Snapchat’s and similar platforms’ ad revenue.",
+          "effet_zh": "屏幕时间限制可能减少未成年人接触定向广告的时间，从而负面影响快拍及类似平台的广告收入。",
+          "hausse": false
+        },
+        {
+          "secteur_fr": "Marché des applications mobiles (monétisation des données utilisateurs)",
+          "secteur_en": "Mobile app market (user data monetization)",
+          "secteur_zh": "移动应用市场（用户数据货币化）",
+          "effet_fr": "Les restrictions sur le temps d’écran pourraient limiter l’accès des développeurs à des données comportementales précises, réduisant leur capacité à personnaliser les expériences et à vendre des services premium.",
+          "effet_en": "Screen-time restrictions may limit developers' access to precise behavioral data, reducing their ability to personalize experiences and sell premium services.",
+          "effet_zh": "屏幕时间限制可能限制开发者获取精确行为数据的能力，从而减少他们定制用户体验和销售增值服务的能力。",
+          "hausse": false
+        }
+      ],
+      "created_at": "2027-01-01T15:37:25.767812",
+      "sous_categorie": "enfants"
+    },
     {
       "id": "pol_femmes_491710",
       "titre": "Féminicides 2026 : baisse légère mais chiffres controversés",
@@ -6741,66 +6801,6 @@
         }
       ],
       "created_at": "2026-12-11T22:56:48.720032",
-      "sous_categorie": "enfants"
-    },
-    {
-      "id": "pol_enfants_272135",
-      "titre": "Crimes sexuels sur mineurs : imprescriptibilité adoptée",
-      "titre_en": "Sexual crimes against minors: statute of limitations abolished",
-      "titre_zh": "儿童性犯罪：废除诉讼时效",
-      "titre_ru": "Исторический день: запрет на истечение срока давности по сексуальным преступлениям против детей",
-      "titre_fa": "روز تاریخی: جنبش «برو شجاع» پس از تصویب غیرقابل انقضا شدن جنایات جنسی علیه کودکان",
-      "titre_ar": "يوم تاريخي: تحية حركة «برو شجاع» بعد تصويت عدم انقضاء الجرائم الجنسية ضد الأطفال",
-      "titre_original": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
-      "resume": "L’Assemblée nationale a voté l’imprescriptibilité des crimes sexuels sur mineurs, une avancée majeure pour les victimes, après des années de mobilisation. Ce texte, qui doit encore être validé par le Sénat, vise à briser l’impunité des agresseurs et à offrir une justice aux survivants. Le mouvement Be Brave France salue cette décision comme un tournant historique.",
-      "resume_en": "The French National Assembly voted to abolish the statute of limitations for sexual crimes against minors, a major victory for victims after years of advocacy. The bill, pending Senate approval, aims to break the impunity of offenders and provide justice to survivors. Be Brave France calls this a historic turning point.",
-      "resume_zh": "法国国民议会通过了废除儿童性犯罪诉讼时效的法案，这是受害者多年斗争后的重大突破。该法案尚需参议院批准，旨在打破加害者的免责，为幸存者提供司法正义。运动组织“勇敢法国”称这是历史性转折。",
-      "resume_ru": "Национальная ассамблея Франции приняла законопроект о защите детей, который вводит безусловную неистекаемость сроков давности для сексуальных преступлений против несовершеннолетних. Документ пройдёт финальное рассмотрение в Сенате. Это важный шаг в борьбе с импиншибильностью преступлений против детей, которые часто остаются безнаказанными.",
-      "resume_fa": "مجلس ملی فرانسه طرحی برای حفاظت از کودکان را تصویب کرد که شامل عدم انقضا شدن جنایات جنسی علیه کودکان می‌شود. این قانون پس از تصویب نهایی در مجلس سنا خواهد بود. این گام مهمی در مبارزه با بی‌اعتبار شدن جنایات علیه کودکان است که اغلب بدون مجازات باقی می‌مانند.",
-      "resume_ar": "نظمت الجمعية الوطنية الفرنسية مشروع قانون لحماية الأطفال، والذي يضمن عدم انقضاء الجرائم الجنسية ضد الأطفال. سيخضع المشروع لتصويت نهائي في مجلس الشيوخ. هذا خطوة مهمة في مكافحة عدم قابلية المحاكمة لجرائم ضد الأطفال التي غالبًا ما تظل دون عقاب.",
-      "analyse_detaillee": "Cette mesure s’inscrit dans une dynamique internationale de protection renforcée des mineurs, après des scandales comme ceux de l’Église catholique ou des institutions sportives. Les crimes sexuels sur enfants, souvent minimisés ou étouffés, bénéficieront désormais d’un cadre juridique plus strict, réduisant les risques de prescription. Les associations féministes et de défense des droits de l’enfant y voient une réponse aux lacunes passées du système judiciaire. À court terme, les procureurs devront gérer une hausse des plaintes, potentiellement saturant les tribunaux. À moyen terme, cette loi pourrait inspirer d’autres pays européens à adopter des mesures similaires. Long terme, elle pourrait contribuer à une culture de la transparence, mais son efficacité dépendra de la formation des juges et de la crédibilité des enquêtes. Les victimes, longtemps découragées par les délais, pourraient enfin trouver un exutoire judiciaire, tandis que les agresseurs, habitués à l’impunité, devront composer avec un risque accru de poursuites.",
-      "analyse_en": "This measure aligns with an international trend of enhanced child protection following scandals like those in the Catholic Church or sports institutions. Sexual crimes against minors, often minimized or silenced, will now face stricter legal frameworks, reducing prescription risks. Feminist and children’s rights groups see this as a response to past judicial failures. Short-term, prosecutors will face an influx of complaints, potentially overwhelming courts. Medium-term, this law could inspire other European countries to adopt similar measures. Long-term, it may foster a culture of transparency, but its effectiveness will depend on judges’ training and the credibility of investigations. Victims, long discouraged by delays, may finally find judicial recourse, while offenders, accustomed to impunity, will face increased prosecution risks.",
-      "analyse_zh": "此举符合国际上加强儿童保护的趋势，在天主教会和体育机构性侵丑闻后推出。儿童性犯罪长期被轻视或压制，现在将面临更严格的法律框架，减少时效风险。女性主义和儿童权益组织认为这是对司法系统过去漏洞的回应。短期内，检察官将面临更多起诉案件，可能导致法庭饱和。中期内，该法案可能推动其他欧洲国家采取类似措施。长期来看，它可能促进透明文化的形成，但其有效性取决于法官培训和调查的可信度。长期被延误的受害者可能最终获得司法救济，而习惯于免责的加害者则面临更高的起诉风险。",
-      "analyse_ru": "Принятие закона о неистекаемости сроков давности по преступлениям против детей — шаг вперёд в борьбе с безнаказанностью насильников. Это важно для восстановления доверия потерпевших, особенно когда преступления раскрываются через десятилетия. Однако реализация закона потребует значительных ресурсов для расследований и поддержки жертв. Критики отмечают, что это может перегрузить судебную систему, но общество ожидает справедливости. В будущем это может стать прецедентом для других стран, стремящихся защитить права детей.",
-      "analyse_fa": "قبول قانون عدم انقضا شدن جنایات جنسی علیه کودکان یک قدم پیشرفت در مبارزه با بی‌اعتبار شدن مجرمین است. این برای بازسازی اعتماد قربانیان مهم است، به ویژه زمانی که جرایم پس از دهه‌ها کشف می‌شوند. اما اجرای این قانون نیاز به منابع قابل توجه برای تحقیق و حمایت از قربانیان دارد. منتقدان می‌گویند این می‌تواند سیستم قضایی را تحت فشار قرار دهد، اما جامعه عدالت را انتظار دارد. در آینده، این می‌تواند برای کشورهای دیگر که می‌خواهند حقوق کودکان را محافظت کنند، یک پیش‌درآمد باشد.",
-      "analyse_ar": "تعديل القانون بعدم انقضاء الجرائم الجنسية ضد الأطفال هو خطوة نحو الأمام في مكافحة عدم قابلية المحاكمة للمجرمين. هذا مهم لاستعادة ثقة الضحايا، خاصة عندما يتم الكشف عن الجريمة بعد عقود. لكن تنفيذ القانون سيحتاج إلى موارد كبيرة للتحقيقات ودعم الضحايا. ينتقدون أن هذا قد يفرط في نظام القضاء، لكن المجتمع يتوقع العدالة. في المستقبل، قد يصبح هذا مثالاً للبلدان الأخرى التي تسعى لحماية حقوق الأطفال.",
-      "categorie": "Droits de l’enfant et justice pénale",
-      "source": "Franceinfo.fr",
-      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html",
-      "image": "https://www.franceinfo.fr/pictures/FVMyNooC4m3CDZfkGACMmmlxgUA/1200x675/2026/12/09/6b199772165ab349962758.jpg",
-      "date": "2026-12-09",
-      "pays": "pol_enfants",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile des institutions publiques",
-          "hausse": true
-        },
-        {
-          "label": "▲ Fonds de soutien aux victimes de crimes sexuels",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile des institutions publiques",
-          "secteur_en": "Public institutions civil liability insurance",
-          "secteur_zh": "公共机构民事责任保险",
-          "effet_fr": "Les institutions accusées de négligence dans la protection des mineurs pourraient voir leurs primes d’assurance augmenter en raison de risques juridiques accrus.",
-          "effet_en": "Institutions accused of negligence in child protection may face higher insurance premiums due to increased legal risks.",
-          "effet_zh": "被指控在儿童保护中疏忽的公共机构可能面临保险费用上涨，由于法律风险增加。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds de soutien aux victimes de crimes sexuels",
-          "secteur_en": "Funds supporting victims of sexual crimes",
-          "secteur_zh": "性犯罪受害者援助基金",
-          "effet_fr": "La hausse des demandes de justice pourrait entraîner une augmentation des financements publics pour les associations d’aide aux victimes et les dispositifs d’indemnisation.",
-          "effet_en": "Increased demand for justice may lead to higher public funding for victim support associations and compensation schemes.",
-          "effet_zh": "司法需求上升可能导致政府对受害者援助组织和赔偿机制的资金投入增加。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-11T05:21:32.765371",
       "sous_categorie": "enfants"
     },
     {
