@@ -1,7 +1,66 @@
 {
-  "last_updated": "31/12/2026 à 18h26",
+  "last_updated": "01/01/2027 à 00h02",
   "articles": {
     "monde": [
+      {
+        "id": "monde_26991",
+        "titre": "Ordre d’urgence pour renforcer le réseau électrique des Îles Vierges",
+        "titre_en": "Emergency Order to Strengthen USVI Power Grid",
+        "titre_zh": "紧急令加强美属维尔京群岛电网",
+        "titre_ru": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+        "titre_fa": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+        "titre_ar": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+        "titre_original": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+        "resume": "Le secrétaire américain à l’Énergie a émis un ordre d’urgence pour améliorer la résilience du réseau électrique des Îles Vierges des États-Unis, vulnérables aux ouragans et aux pannes. Cette mesure vise à réduire les risques de coupures prolongées et à accélérer la reprise post-catastrophe. Les investissements pourraient inclure des infrastructures plus robustes et des systèmes de stockage d’énergie.",
+        "resume_en": "The US Energy Secretary issued an emergency order to strengthen the power grid resilience in the US Virgin Islands, vulnerable to hurricanes and outages. The measure aims to reduce risks of prolonged blackouts and speed up post-disaster recovery. Investments may include more robust infrastructure and energy storage systems.",
+        "resume_zh": "美国能源部长发布紧急令，加强美国维尔京群岛电网的韧性，以应对飓风和停电风险。该措施旨在减少长时间停电的风险，并加速灾后恢复。投资可能包括更坚固的基础设施和能源储存系统。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Les Îles Vierges, souvent frappées par des ouragans, illustrent les vulnérabilités des infrastructures énergétiques face aux changements climatiques. Les enjeux incluent la sécurité énergétique et la résilience face aux catastrophes naturelles. Les causes profondes sont liées à l’absence d’investissements préventifs et à la dépendance aux énergies fossiles. À court terme, cette mesure pourrait réduire les pertes économiques liées aux pannes. À moyen terme, elle pourrait inspirer d’autres territoires insulaires. À long terme, elle pourrait accélérer la transition énergétique dans les Caraïbes.",
+        "analyse_en": "The US Virgin Islands, frequently hit by hurricanes, highlight the vulnerabilities of energy infrastructure to climate change. Stakes include energy security and resilience against natural disasters. Root causes involve lack of preventive investments and reliance on fossil fuels. Short-term, this measure may reduce economic losses from outages. Medium-term, it could inspire other island territories. Long-term, it may accelerate energy transition in the Caribbean.",
+        "analyse_zh": "美国维尔京群岛经常遭受飓风袭击，展示了能源基础设施在气候变化下的脆弱性。主要影响包括能源安全和应对自然灾害的韧性。深层原因包括缺乏预防性投资和对化石能源的依赖。短期内，该措施可能减少停电造成的经济损失。中期内，它可能激励其他岛屿地区。长期来看，它可能加速加勒比地区的能源转型。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Environnement/Énergie",
+        "source": "Energy.gov",
+        "url": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
+        "image": "https://www.energy.gov/sites/default/files/2025-02/DOE%20Full%20Seal%20on%20white%20gray%20background%20-%201250x785_1.png",
+        "date": "2026-12-30",
+        "pays": "monde",
+        "badges": [
+          {
+            "label": "▲ Infrastructures énergétiques et réseaux électriques",
+            "hausse": true
+          },
+          {
+            "label": "▲ Assurance et réassurance (risques climatiques)",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Infrastructures énergétiques et réseaux électriques",
+            "secteur_en": "Energy infrastructure and electrical grids",
+            "secteur_zh": "能源基础设施和电网",
+            "effet_fr": "Les investissements pourraient augmenter la demande en technologies de stockage d’énergie et en énergies renouvelables pour les territoires insulaires.",
+            "effet_en": "Investments may boost demand for energy storage technologies and renewables in island territories.",
+            "effet_zh": "投资可能推动岛屿地区对能源储存技术和可再生能源的需求增长。",
+            "hausse": true
+          },
+          {
+            "secteur_fr": "Assurance et réassurance (risques climatiques)",
+            "secteur_en": "Insurance and reinsurance (climate risks)",
+            "secteur_zh": "保险和再保险（气候风险）",
+            "effet_fr": "Les assureurs pourraient revoir leurs tarifs et couvertures pour les zones à haut risque, augmentant les coûts pour les résidents locaux.",
+            "effet_en": "Insurers may adjust premiums and coverage for high-risk zones, increasing costs for local residents.",
+            "effet_zh": "保险公司可能调整高风险地区的保费和保障范围，增加当地居民的成本。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2027-01-01T00:01:01.869021"
+      },
       {
         "id": "monde_335624",
         "titre": "Bitcoin en chute libre : deux années consécutives de pertes",
@@ -1122,65 +1181,6 @@
           }
         ],
         "created_at": "2026-12-24T04:56:58.310338"
-      },
-      {
-        "id": "monde_181020",
-        "titre": "Mèmes viraux : Carney et l’héritage Clarkson",
-        "titre_en": "Mark Carney’s viral meme legacy",
-        "titre_zh": "卡尼的病毒式网络梗遗产",
-        "titre_ru": "Есть ли вариант меметика «Ох нет, всё равно» Джереми Кларксона с Марком Карни?",
-        "titre_fa": "آیا نسخه‌ای از ماموریت «نه، هرگز» جری کلارکسون با مارک کارنی وجود دارد؟",
-        "titre_ar": "هل يوجد نسخة من ميم «لا، على أي حال» لجيري كلاركسون مع مارك كارني؟",
-        "titre_original": "Is there a variant of the Jeremy Clarkson 'Oh no Anyway...' meme but with Mark Carney? [Unlikely]",
-        "resume": "Un article humoristique explore la possibilité d’adapter le célèbre meme « Oh no Anyway… » de Jeremy Clarkson à Mark Carney, ancien gouverneur de la Banque d’Angleterre. Ce meme, né d’une réplique culte de Clarkson, reflète souvent un détachement ironique face à l’échec. La question reste ouverte : Carney, connu pour son pragmatisme et son style sobre, pourrait-il incarner cette même attitude ?",
-        "resume_en": "A humorous article ponders whether the iconic ‘Oh no Anyway…’ meme from Jeremy Clarkson could be adapted to Mark Carney, former Bank of England governor. The meme, born from Clarkson’s cult quote, often embodies ironic detachment from failure. The question remains: could Carney, known for his pragmatism and reserved style, embody the same attitude?",
-        "resume_zh": "一篇幽默文章探讨是否可以将杰里米·克拉克森的经典网络梗「Oh no Anyway…」改编为马克·卡尼（前英格兰银行行长）的版本。这个梗源于克拉克森的经典台词，通常表达对失败的冷静幽默态度。问题是：以其务实和低调风格著称的卡尼，是否也能体现这种态度？",
-        "resume_ru": "Интернет обсуждает возможность создания нового мема на основе известного выражения Джереми Кларксона из шоу «Топ Gear». Вопрос в том, подойдет ли для этого Марк Карни, бывший глава Банка Англии. Многие считают, что его суровый и серьезный стиль не вписывается в юмористический контекст мема. Тем не менее, фанаты ироничных высказываний продолжают искать варианты.",
-        "resume_fa": "اینترنت در مورد امکان ایجاد یک ماموریت جدید مبتنی بر عبارت معروف جری کلارکسون از برنامه «تاپ جیر» بحث می‌کند. سوال این است که آیا مارک کارنی، رئیس سابق بانک انگلستان، برای این کار مناسب است؟ بسیاری معتقدند که سبک جدی و رسمی او با زمینه ماموریت‌های خنده‌دار سازگار نیست. با این حال، طرفداران سخنان سخرامندانه همچنان به دنبال نسخه‌های مختلف هستند.",
-        "resume_ar": "يبحث الإنترنت حول إمكانية إنشاء ميم جديد مبني على عبارة مشهورة لجيري كلاركسون من برنامج «توب جير». السؤال هو ما إذا كان مارك كارني، رئيس سابق بنك إنجلترا، مناسب لهذا الغرض. يعتقد الكثيرون أن أسلوبه الجدي والصارم لا يتوافق مع سياق الميم الهزلي. ومع ذلك، يظل مؤيدو العبارات الساخرة يبحثون عن نسخ مختلفة.",
-        "analyse_detaillee": "Les mèmes comme celui de Clarkson illustrent une forme de résistance culturelle face aux échecs publics, souvent associée à l’humour britannique. Mark Carney, figure emblématique de la finance mondiale, incarne une autre forme de résilience, celle d’un technocrate pragmatique. Les enjeux ici sont culturels et médiatiques : comment les réseaux sociaux transforment-ils des personnalités politiques en icônes pop. Les causes profondes résident dans la quête de sens et d’identité collective via l’humour. À court terme, cela pourrait renforcer l’engagement des jeunes générations avec les figures politiques. À moyen terme, cela pourrait influencer la communication des élites économiques. À long terme, cela pourrait redéfinir les attentes en matière de leadership et de transparence.",
-        "analyse_en": "Memes like Clarkson’s embody a cultural resistance to public failure, often tied to British humor. Mark Carney, a global finance icon, represents a different kind of resilience—pragmatic technocratic leadership. The stakes here are cultural and media-driven: how social networks turn political figures into pop icons. Root causes lie in the search for collective meaning and identity through humor. Short-term, this could boost engagement from younger generations with political figures. Medium-term, it may influence how economic elites communicate. Long-term, it could redefine expectations for leadership and transparency.",
-        "analyse_zh": "克拉克森的网络梗展现了文化层面对公共失败的抵抗，通常与英国式幽默相关。马克·卡尼作为全球金融领域的标志性人物，代表着另一种韧性——务实的技术官僚领导力。这里的影响力在于文化和媒体层面：社交网络如何将政治人物转化为流行文化偶像。深层原因在于通过幽默寻找集体意义和身份认同。短期内，这可能增强年轻一代与政治人物的互动。中期内，这可能影响经济精英的沟通方式。长期来看，这可能重新定义对领导力和透明度的期望。",
-        "analyse_ru": "Мемы с Джереми Кларксоном популярны благодаря его неформальному и иногда провокационному стилю общения. Марк Карни, напротив, известен как строгий и официальный банкир, что делает его менее подходящим для подобных шуток. Однако, если бы такой мем появился, он мог бы стать предметом обсуждения из-за контраста между их образами. Это также могло бы отразить изменения в общественном восприятии финансовых институтов и их руководителей. В целом, подобные мемы помогают снизить напряженность и добавить юмора в серьезные темы, но только если персонажи соответствуют духу шутки. Карни, скорее всего, не стал бы символом такого рода мемов из-за своей репутации.",
-        "analyse_fa": "ماموریت‌های جری کلارکسون به دلیل سبک غیررسمی و گاهی تحریک‌آمیز او محبوب هستند. مارک کارنی، از سوی دیگر، به عنوان یک بانکدار جدی و رسمی شناخته می‌شود که او را برای چنین شوخی‌ها مناسب‌تر نمی‌کند. با این حال، اگر چنین ماموریت‌هایی ایجاد می‌شدند، می‌توانستند موضوع بحثی شوند به دلیل تضاد بین تصاویرشان. این همچنین می‌توانست تغییرات در دیدگاه عمومی نسبت به مؤسسات مالی و رهبران آن‌ها را منعکس کند. در کل، چنین ماموریت‌هایی می‌توانند تنش را کاهش دهند و به موضوعات جدی طنز اضافه کنند، اما فقط اگر شخصیت‌ها با روح شوخی سازگار باشند. احتمالاً کارنی به عنوان نماد چنین ماموریت‌هایی شناخته نخواهد شد به دلیل شهرت جدی‌اش.",
-        "analyse_ar": "الميمات لجيري كلاركسون شائعة بسبب أسلوبه غير الرسمي وأحيانًا المثير للجدل في التحدث. من ناحية أخرى، يُعرف مارك كارني بأنه بنكير صارم ورسمي، مما يجعله أقل ملاءمة لهذه النوعية من الشطارات. ومع ذلك، لو ظهر مثل هذا الميم، لكان موضوع نقاش بسبب التناقض بين صورتهما. هذا قد يعكس أيضًا التغييرات في إدراك الجمهور لمؤسسات المالية ورؤسائها. بشكل عام، تساعد مثل هذه الميمات في تخفيف التوتر وإضافة طابع كوميدي لمواضيع جدية، ولكن فقط إذا كانت الشخصيات تتوافق مع روح الشطارة. من المحتمل أن لا يصبح كارني رمزا لهذا النوع من الميمات بسبب سمعة الصارمته.",
-        "categorie": "Culture/Médias",
-        "source": "Fark.com",
-        "url": "https://www.fark.com/comments/14300176/Is-there-a-variant-of-Jeremy-Clarkson-Oh-no-Anyway-meme-but-with-Mark-Carney",
-        "image": "https://usrimg-full.fark.net/s/su/fark_su9G-RoHZFC5Erj4Rr7o2f2EXIQ.jpg?AWSAccessKeyId=JO3ELGV4BGLFW7Y3EZXN&Expires=1798434000&Signature=5BW0%2FAILjUika20q4UX3Tax09BU%3D",
-        "date": "2026-12-22",
-        "pays": "monde",
-        "badges": [
-          {
-            "label": "▲ Marketing digital et influenceurs",
-            "hausse": true
-          },
-          {
-            "label": "▲ Communication institutionnelle",
-            "hausse": true
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marketing digital et influenceurs",
-            "secteur_en": "Digital marketing and influencers",
-            "secteur_zh": "数字营销和影响者",
-            "effet_fr": "Cette tendance pourrait renforcer l’engagement des marques avec des figures politiques pour des campagnes humoristiques et virales.",
-            "effet_en": "This trend may strengthen brand engagement with political figures for humorous and viral campaigns.",
-            "effet_zh": "这种趋势可能增强品牌与政治人物合作，推出幽默且病毒式的营销活动。",
-            "hausse": true
-          },
-          {
-            "secteur_fr": "Communication institutionnelle",
-            "secteur_en": "Institutional communication",
-            "secteur_zh": "机构传播",
-            "effet_fr": "Les institutions pourraient adopter un ton plus décalé pour humaniser leur image et capter l’attention des jeunes publics.",
-            "effet_en": "Institutions may adopt a more offbeat tone to humanize their image and engage younger audiences.",
-            "effet_zh": "机构可能采用更具幽默的语调，以人性化形象吸引年轻受众。",
-            "hausse": true
-          }
-        ],
-        "created_at": "2026-12-23T18:41:08.499790"
       }
     ],
     "france": [
@@ -1354,6 +1354,65 @@
       }
     ],
     "usa": [
+      {
+        "id": "usa_873151",
+        "titre": "Rapport CIA : drones cubains incapables d’atteindre les États-Unis",
+        "titre_en": "CIA Report: Cuban Drones Unable to Reach US",
+        "titre_zh": "美国情报局报告：古巴无人机无法抵达美国",
+        "titre_ru": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+        "titre_fa": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+        "titre_ar": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+        "titre_original": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S.",
+        "resume": "Selon CNN, une évaluation récente de la CIA, citant trois sources, révèle que les drones cubains ne disposent pas de la portée nécessaire pour frapper le territoire continental américain. Ce rapport contredit les allégations de Trump sur une menace imminente. Les tensions géopolitiques autour de Cuba et des États-Unis persistent malgré cette conclusion technique.",
+        "resume_en": "CNN reports, citing three sources, that a recent CIA assessment found Cuban drones lack the range to strike the continental US. This contradicts Trump’s claims of an imminent threat. Geopolitical tensions between Cuba and the US remain despite this technical conclusion.",
+        "resume_zh": "据CNN报道，美国情报局最近评估显示，古巴无人机无法攻击美国本土。这与特朗普关于即将到来的威胁声明相矛盾。尽管有这一技术结论，古巴和美国之间的地缘政治紧张局势仍然存在。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "Le contexte historique lie Cuba et les États-Unis à des décennies de tensions, notamment après la crise des missiles de 1962. Les enjeux actuels tournent autour de la désinformation et de la manipulation médiatique, avec Trump utilisant ces accusations pour mobiliser son électorat. Les causes profondes incluent la méfiance mutuelle et la rivalité idéologique persistante. À court terme, ce rapport pourrait réduire les tensions, mais à moyen terme, il risque d’alimenter les débats sur la crédibilité des institutions américaines. À long terme, cela pourrait influencer les politiques de sécurité nationale et les relations diplomatiques. Les acteurs clés sont la CIA, Trump et les médias, chacun cherchant à contrôler le récit.",
+        "analyse_en": "Historically, Cuba and the US have been locked in decades of tension, particularly after the 1962 missile crisis. Current stakes revolve around disinformation and media manipulation, with Trump using these claims to rally his base. Root causes include mutual distrust and persistent ideological rivalry. Short-term, this report may ease tensions, but medium-term, it could fuel debates on the credibility of US institutions. Long-term, it may shape national security policies and diplomatic relations. Key actors include the CIA, Trump, and media outlets, all vying for narrative control.",
+        "analyse_zh": "古巴和美国自1962年导弹危机以来，一直处于紧张关系中。当前的焦点在于虚假信息和媒体操控，特朗普利用这些声明动员支持者。深层原因包括相互不信任和持续的意识形态对抗。短期内，这份报告可能缓解紧张局势，但中期内可能加剧对美国机构可信度的争论。长期来看，它可能影响国家安全政策和外交关系。关键利益相关者包括情报局、特朗普和媒体，他们都在争夺叙事主导权。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Géopolitique",
+        "source": "Mediaite",
+        "url": "https://www.mediaite.com/media/news/trumps-own-cia-reportedly-concluded-cuban-drones-could-not-reach-u-s/",
+        "image": "https://www.mediaite.com/wp-content/uploads/2026/12/Donald-Trump-G20.jpg",
+        "date": "2026-12-30",
+        "pays": "usa",
+        "badges": [
+          {
+            "label": "▼ Secteur de la défense et de la cybersécurité",
+            "hausse": false
+          },
+          {
+            "label": "▲ Marché des médias et de la désinformation",
+            "hausse": true
+          }
+        ],
+        "impact_marches": [
+          {
+            "secteur_fr": "Secteur de la défense et de la cybersécurité",
+            "secteur_en": "Defense and cybersecurity sector",
+            "secteur_zh": "国防和网络安全行业",
+            "effet_fr": "Ce rapport pourrait réduire les investissements dans les systèmes de défense anti-drone aux États-Unis, mais renforcer les investissements en cybersécurité pour contrer les désinformations.",
+            "effet_en": "This report may reduce US investments in anti-drone defense systems but could boost cybersecurity spending to counter disinformation.",
+            "effet_zh": "这份报告可能减少美国在反无人机防御系统上的投资，但可能增加网络安全领域的投入以应对虚假信息。",
+            "hausse": false
+          },
+          {
+            "secteur_fr": "Marché des médias et de la désinformation",
+            "secteur_en": "Media and disinformation market",
+            "secteur_zh": "媒体和虚假信息市场",
+            "effet_fr": "Les acteurs médiatiques pourraient exploiter ce rapport pour renforcer leur narratif anti-gouvernemental ou pro-guerre froide, impactant la confiance publique.",
+            "effet_en": "Media actors may leverage this report to amplify anti-government or Cold War narratives, further eroding public trust.",
+            "effet_zh": "媒体可能利用这份报告放大反政府或冷战叙事，进一步侵蚀公众信任。",
+            "hausse": true
+          }
+        ],
+        "created_at": "2027-01-01T00:01:01.868999"
+      },
       {
         "id": "usa_884499",
         "titre": "Rapport GOP révèle négligences Secret Service avant 6 janvier",
@@ -2474,68 +2533,68 @@
           }
         ],
         "created_at": "2026-12-24T04:56:58.310357"
-      },
+      }
+    ],
+    "chine": [
       {
-        "id": "usa_713175",
-        "titre": "Administration Trump vend siège Croix-Rouge à prix réduit",
-        "titre_en": "Trump admin sells Red Cross HQ at discount",
-        "titre_zh": "特朗普政府以折扣出售红十字总部",
-        "titre_ru": "Администрация Трампа соглашается продать штаб-квартиру Красного Креста возле Белого дома за 100 млн долларов дешевле фонду библиотеки президента",
-        "titre_fa": "اداره ترامپ موافقت کرد ساختمان مرکزی صلیب سرخ نزد سفیدکوه را به بنیاد کتابخانه رئیس‌جمهور با تخفیف ۱۰۰ میلیون دلاری بفروشد",
-        "titre_ar": "توافق إدارة ترمب على بيع مقر الصليب الأحمر بالقرب من البيت الأبيض لمؤسسة مكتبة الرئيس بسعر تخفيضي بقيمة 100 مليون دولار",
-        "titre_original": "Trump admin agrees to sell Red Cross HQ near White House to prez’s library foundation at $100M discount",
-        "resume": "L’administration Trump a accepté de vendre le siège social de la Croix-Rouge près de la Maison-Blanche à la fondation dédiée à sa bibliothèque présidentielle pour 100 millions de dollars de moins que sa valeur marchande. Trump affirme que le bâtiment servira d’espace de bureau supplémentaire, une décision critiquée pour son manque de transparence. Cette transaction soulève des questions sur les conflits d’intérêts et l’utilisation des fonds publics.",
-        "resume_en": "The Trump administration agreed to sell the Red Cross headquarters near the White House to Trump’s presidential library foundation at a 100 million dollar discount. Trump claims the building will be used for additional office space, raising concerns about transparency and potential conflicts of interest. The deal has sparked debates over public funds misuse and political favoritism.",
-        "resume_zh": "特朗普政府同意以大幅折扣（1亿美元）将白宫附近的红十字总部出售给其总统图书馆基金会。特朗普声称该建筑将用作额外办公空间，但这一交易引发了对透明度和利益冲突的质疑。此举引发了公共资金滥用和政治偏袒的争议。",
-        "resume_ru": "Администрация Трампа согласилась продать здание штаб-квартиры Международного комитета Красного Креста возле Белого дома за 100 миллионов долларов дешевле его рыночной стоимости. По словам Трампа, вырученные средства пойдут на строительство библиотеки в его честь. Также президент заявил, что здание будет использоваться для дополнительных офисных помещений.",
-        "resume_fa": "اداره ترامپ موافقت کرد ساختمان مرکزی کمیته بین‌المللی صلیب سرخ نزد سفیدکوه را با تخفیف ۱۰۰ میلیون دلاری به بنیاد کتابخانه‌اش بفروشد. ترامپ ادعا کرد که این پول برای ساخت کتابخانه‌ای به نامش استفاده خواهد شد. همچنین او گفت که این ساختمان برای فضای اداری اضافی مورد استفاده قرار خواهد گرفت.",
-        "resume_ar": "اتفقت إدارة ترمب على بيع مبنى مقر اللجنة الدولية للصليب الأحمر بالقرب من البيت الأبيض بسعر تخفيضي بقيمة 100 مليون دولار. ادعى ترمب أن الأموال الناتجة ستستخدم في بناء مكتبة باسمه. كما ذكر الرئيس أن المبنى سيستخدم كمكاتب إضافية.",
-        "analyse_detaillee": "Cette vente s’inscrit dans une série de transactions immobilières controversées sous l’ère Trump, marqué par des accusations récurrentes de népotisme et d’enrichissement personnel. Les enjeux incluent la légitimité des fonds publics détournés vers des projets privés, ainsi que l’impact sur l’image internationale de l’administration américaine. Les causes profondes remontent à une culture politique où les liens entre pouvoir et patrimoine sont souvent flous. À court terme, cela pourrait renforcer les critiques sur l’éthique présidentielle et affaiblir la confiance dans les institutions. À moyen terme, cela pourrait influencer les futures politiques fonciières et les règles de transparence. À long terme, cela pourrait redéfinir les normes de gouvernance et les attentes citoyennes envers les élites politiques. Les acteurs clés, comme la Croix-Rouge et les médias d’investigation, jouent un rôle crucial dans la surveillance de ces pratiques.",
-        "analyse_en": "This sale follows a pattern of controversial real estate deals under Trump, marked by persistent accusations of nepotism and self-enrichment. The stakes involve the legitimacy of public funds diverted to private projects and the impact on the global image of the U.S. administration. Root causes stem from a political culture where ties between power and wealth are often blurred. Short-term, this could intensify criticism of presidential ethics and erode trust in institutions. Medium-term, it may influence future real estate policies and transparency regulations. Long-term, it could redefine governance norms and public expectations of political elites. Key actors, including the Red Cross and investigative media, play a critical role in monitoring these practices.",
-        "analyse_zh": "此次出售属于特朗普执政期间一系列争议性不动产交易的一部分，长期以来受到亲属任用和个人致富的指控。主要影响包括公共资金被挪用为私人项目的合法性问题，以及对美国政府国际形象的影响。深层原因源于政权与财富之间模糊的关系。短期内，这可能加剧对总统伦理的批评，削弱对机构的信任。中期内，这可能影响未来的不动产政策和透明度法规。长期来看，这可能重新定义治理标准和公众对政治精英的期望。关键利益相关者，如红十字会和调查媒体，在监督这些行为中扮演着关键角色。",
-        "analyse_ru": "Сделка вызывает вопросы о прозрачности и целесообразности использования государственных активов для частных проектов. Критики отмечают, что фонд библиотеки Трампа уже получил значительные пожертвования, а скидка в 100 миллионов долларов может быть воспринята как субсидия. Это может усилить критику в адрес администрации за использование государственных ресурсов для политических целей. С другой стороны, сторонники Трампа считают, что это шаг к созданию культурного наследия для будущих поколений. В долгосрочной перспективе подобные сделки могут подорвать доверие к институтам власти, если не будут сопровождаться строгим аудитом и прозрачностью.",
-        "analyse_fa": "این معامله سوال‌هایی دربارهٔ شفافیت و منطقی بودن استفاده از دارایی‌های دولتی برای پروژه‌های خصوصی ایجاد می‌کند. منتقدان اشاره می‌کنند که بنیاد کتابخانه ترامپ قبلا به مقدار قابل توجهی کمک مالی دریافت کرده و تخفیف ۱۰۰ میلیون دلاری ممکن است به عنوان یک کمک مالی دولتی تفسیر شود. این ممکن است انتقادها از اداره ترامپ در مورد استفاده از منابع دولتی برای اهداف سیاسی را تشدید کند. طرفداران ترامپ معتقدند این یک قدم برای ایجاد میراث فرهنگی برای نسل‌های آینده است. در بلندمدت، چنین معامله‌هایی ممکن است اعتماد به نهادهای دولتی را زیر سؤال ببرد، مگر اینکه با بررسی دقیق و شفافیت همراه باشند.",
-        "analyse_ar": "تثير هذه الصفقة أسئلة حول الشفافية وقانونية استخدام الأصول الحكومية لمشاريع خاصة. يلاحظ النقاد أن مؤسسة مكتبة ترمب قد تلقت بالفعل تبرعات كبيرة، وقد يُفسر تخفيض 100 مليون دولار على أنه دعم حكومي. قد يعزز هذا النقد ضد إدارة ترمب لاستخدام الموارد العامة لأغراض سياسية. من ناحية أخرى، يعتقد مؤيدو ترمب أن هذا خطوة نحو إنشاء ميراث ثقافي للأجيال القادمة. على المدى الطويل، قد تضعف مثل هذه الصفقات الثقة في المؤسسات الحكومية، ما لم يتم مصاحبتها بمراجعة صارمة وشفافية.",
-        "categorie": "Géopolitique",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/22/us-news/trump-admin-agrees-to-sell-red-cross-hq-near-white-house-to-prezs-library-foundation-at-100m-discount/",
-        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152895598.jpg?quality=75&strip=all&w=1200",
-        "date": "2026-12-22",
-        "pays": "usa",
+        "id": "chine_596744",
+        "titre": "Taiwan profite de la fracture des marges dans la chaîne auto",
+        "titre_en": "Taiwan Benefits from Auto Supply Chain Profit Split",
+        "titre_zh": "台湾分享汽车供应链利润分裂收益",
+        "titre_ru": "Taiwan sees openings as auto supply chain profits split in two",
+        "titre_fa": "Taiwan sees openings as auto supply chain profits split in two",
+        "titre_ar": "Taiwan sees openings as auto supply chain profits split in two",
+        "titre_original": "Taiwan sees openings as auto supply chain profits split in two",
+        "resume": "Les profits dans la chaîne d’approvisionnement automobile se divisent entre les fabricants traditionnels (4,5 % de marge en 2026) et les acteurs spécialisés dans les batteries et semi-conducteurs (37,2 %). Taiwan, avec ses usines de puces et ses partenariats stratégiques, en tire avantage. Cette dynamique reflète la transition vers l’électrique et la concurrence accrue entre les géants technologiques.",
+        "resume_en": "Auto supply chain profits are splitting between traditional manufacturers (4.5% margin in 2026) and battery/semiconductor players (37.2%). Taiwan benefits from its chip factories and strategic partnerships. This trend reflects the shift to electric vehicles and heightened competition among tech giants.",
+        "resume_zh": "汽车供应链利润在传统制造商（2026年利润率4.5%）和电池、半导体企业（37.2%）之间分裂。台湾凭借其芯片工厂和战略合作获得收益。这一趋势反映了向电动汽车转型和科技巨头之间的激烈竞争。",
+        "resume_ru": "",
+        "resume_fa": "",
+        "resume_ar": "",
+        "analyse_detaillee": "La chaîne automobile mondiale traverse une mutation majeure avec l’essor des véhicules électriques, accélérée par les politiques climatiques et les investissements massifs en Asie. Les enjeux incluent la maîtrise des technologies critiques (batteries, semi-conducteurs) et la sécurisation des approvisionnements. Les causes profondes sont la concentration des capacités de production en Asie et la dépendance des constructeurs occidentaux aux fournisseurs locaux. À court terme, Taiwan pourrait renforcer sa position en tant que fournisseur clé. À moyen terme, cette dynamique pourrait réduire la compétitivité des constructeurs traditionnels. À long terme, elle pourrait redéfinir les alliances industrielles mondiales.",
+        "analyse_en": "The global auto industry undergoes a major shift with the rise of electric vehicles, accelerated by climate policies and massive Asian investments. Stakes include control over critical technologies (batteries, semiconductors) and supply chain security. Root causes involve Asia’s production concentration and Western automakers’ reliance on local suppliers. Short-term, Taiwan may strengthen its role as a key supplier. Medium-term, this could reduce the competitiveness of traditional manufacturers. Long-term, it may redefine global industrial alliances.",
+        "analyse_zh": "全球汽车行业正经历重大转型，电动汽车的兴起由气候政策和亚洲的大规模投资推动。主要影响包括对关键技术（电池、半导体）的掌控和供应链安全。深层原因包括亚洲生产能力的集中和西方汽车制造商对本地供应商的依赖。短期内，台湾可能加强其关键供应商的地位。中期内，这可能降低传统制造商的竞争力。长期来看，它可能重新定义全球工业联盟。",
+        "analyse_ru": "",
+        "analyse_fa": "",
+        "analyse_ar": "",
+        "categorie": "Technologie/Industrie",
+        "source": "Digitimes",
+        "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html",
+        "image": "https://www.digitimes.com/newsshow/20261231PD207_files/2_b.jpg",
+        "date": "2026-12-30",
+        "pays": "chine",
         "badges": [
           {
-            "label": "▼ Immobilier commercial et foncier",
-            "hausse": false
+            "label": "▲ Semi-conducteurs et microélectronique",
+            "hausse": true
           },
           {
-            "label": "▼ Financement des institutions caritatives",
-            "hausse": false
+            "label": "▲ Énergie et batteries (lithium-ion)",
+            "hausse": true
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Immobilier commercial et foncier",
-            "secteur_en": "Commercial real estate and land",
-            "secteur_zh": "商业不动产和土地",
-            "effet_fr": "Cette vente pourrait dévaloriser le marché immobilier autour de la capitale et encourager des pratiques spéculatives par des acteurs politiques.",
-            "effet_en": "This sale may devalue the real estate market around the capital and encourage speculative practices by political actors.",
-            "effet_zh": "此次交易可能贬值首都周边的房地产市场，并鼓励政治人物从事投机行为。",
-            "hausse": false
+            "secteur_fr": "Semi-conducteurs et microélectronique",
+            "secteur_en": "Semiconductors and microelectronics",
+            "secteur_zh": "半导体和微电子",
+            "effet_fr": "Taiwan domine ce secteur avec TSMC, ce qui lui permet de négocier des prix plus élevés pour ses puces, au détriment des constructeurs automobiles traditionnels.",
+            "effet_en": "Taiwan dominates this sector with TSMC, enabling it to negotiate higher prices for chips, hurting traditional automakers.",
+            "effet_zh": "台湾凭借TSMC在半导体领域占主导地位，能够以更高价格谈判芯片价格，损害传统汽车制造商的利益。",
+            "hausse": true
           },
           {
-            "secteur_fr": "Financement des institutions caritatives",
-            "secteur_en": "Funding of charitable institutions",
-            "secteur_zh": "慈善机构的资金筹集",
-            "effet_fr": "La Croix-Rouge pourrait voir ses ressources financières réduites si des dons sont détournés vers des projets politiques ou privés.",
-            "effet_en": "The Red Cross may face reduced financial resources if donations are diverted to political or private projects.",
-            "effet_zh": "红十字会可能面临资金减少，如果捐款被转移到政治或私人项目中。",
-            "hausse": false
+            "secteur_fr": "Énergie et batteries (lithium-ion)",
+            "secteur_en": "Energy and batteries (lithium-ion)",
+            "secteur_zh": "能源和锂离子电池",
+            "effet_fr": "Les marges élevées dans ce segment profitent aux acteurs asiatiques, comme CATL ou BYD, qui captent une part croissante des investissements en R&D.",
+            "effet_en": "High margins in this segment benefit Asian players like CATL or BYD, capturing an increasing share of R&D investments.",
+            "effet_zh": "这一领域的高利润惠及亚洲企业如CATL或BYD，他们在研发投资中占据越来越大的份额。",
+            "hausse": true
           }
         ],
-        "created_at": "2026-12-23T18:41:08.499765"
-      }
-    ],
-    "chine": [
+        "created_at": "2027-01-01T00:01:01.869033"
+      },
       {
         "id": "chine_383120",
         "titre": "Prix du pétrole chutent malgré attaques Houthis",
@@ -3656,68 +3715,68 @@
           }
         ],
         "created_at": "2026-12-18T01:13:52.362305"
-      },
+      }
+    ],
+    "russie": [
       {
-        "id": "chine_405793",
-        "titre": "Les ‘Immortocrats’ doivent disparaître selon une fuite vidéo",
-        "titre_en": "'Immortocrats' must die in leaked video",
-        "titre_zh": "泄露视频称‘不死之徒’必须消亡",
-        "titre_ru": "Immortocrats must die",
-        "titre_fa": "Immortocrats must die",
-        "titre_ar": "Immortocrats must die",
-        "titre_original": "Immortocrats must die",
-        "resume": "Une vidéo secrète montre des dirigeants chinois, russes et nord-coréens discutant de l’immortalité artificielle. Ce sujet, lié à des thérapies avancées et à la biotechnologie, soulève des questions géopolitiques et éthiques. Les implications pourraient redéfinir les dynamiques de pouvoir en Asie.",
-        "resume_en": "A leaked video shows Chinese, Russian, and North Korean leaders discussing artificial immortality. This topic, tied to advanced therapies and biotechnology, raises geopolitical and ethical questions. Implications may redefine power dynamics in Asia.",
-        "resume_zh": "泄露的视频显示中国、俄罗斯和朝鲜领导人讨论人工不死。这一与先进疗法和生物技术相关的主题引发了地缘政治和伦理问题。影响可能重新定义亚洲的权力格局。",
+        "id": "russie_382926",
+        "titre": "Russie frappe à nouveau civils ukrainiens avant trêve",
+        "titre_en": "Russia Targets Ukrainian Civilians Again Before Ceasefire",
+        "titre_zh": "俄军在停火前再次袭击乌克兰平民",
+        "titre_ru": "Wednesday’s Mini-Report, 12.30.26",
+        "titre_fa": "Wednesday’s Mini-Report, 12.30.26",
+        "titre_ar": "Wednesday’s Mini-Report, 12.30.26",
+        "titre_original": "Wednesday’s Mini-Report, 12.30.26",
+        "resume": "La Russie a mené des frappes contre des civils ukrainiens la veille d’une trêve humanitaire, confirmant une stratégie de pression constante malgré les accords. Ces attaques soulignent l’échec des négociations et la brutalité persistante du conflit. La communauté internationale condamne ces violations du droit humanitaire, mais reste divisée sur les sanctions à appliquer.",
+        "resume_en": "Russia launched strikes against Ukrainian civilians ahead of a humanitarian ceasefire, confirming a strategy of constant pressure despite agreements. These attacks highlight the failure of negotiations and the ongoing brutality of the conflict. The international community condemns these humanitarian law violations but remains divided on sanctions.",
+        "resume_zh": "俄罗斯在人道主义停火前对乌克兰平民实施袭击，证实了在协议面前持续施压的战略。这些攻击凸显了谈判失败和冲突持续残酷性。国际社会谴责这些违反人道法的行为，但对制裁措施意见分歧。",
         "resume_ru": "",
         "resume_fa": "",
         "resume_ar": "",
-        "analyse_detaillee": "Cette fuite révèle les tensions entre innovation scientifique et contrôle géopolitique dans une région déjà instable. Les enjeux incluent la course aux biotechnologies avancées et la légitimité des régimes autoritaires. Les causes profondes remontent à la rivalité sino-américaine et à la quête de supériorité technologique. À court terme, cela pourrait intensifier les sanctions technologiques et les alliances stratégiques. À moyen terme, cela pourrait accélérer les investissements dans la recherche médicale et militaire. Long terme, cela pourrait créer une nouvelle ère de dépendance technologique et de conflits idéologiques. Les acteurs clés sont les gouvernements, les laboratoires et les entreprises privées spécialisées en biotech.",
-        "analyse_en": "This leak exposes tensions between scientific innovation and geopolitical control in an already unstable region. Key stakes involve the race for advanced biotechnologies and the legitimacy of authoritarian regimes. Root causes trace back to Sino-American rivalry and the quest for technological supremacy. Short-term, this may intensify tech sanctions and strategic alliances. Medium-term, it could accelerate investments in medical and military research. Long-term, it may create a new era of technological dependence and ideological conflicts. Key actors include governments, labs, and private biotech firms.",
-        "analyse_zh": "此次泄露揭示了在不稳定地区科学创新与地缘政治控制之间的紧张关系。主要影响包括对先进生物技术的竞争和独裁政权的合法性。深层原因可以追溯到中美竞争和对技术主导权的追求。短期内，这可能加剧技术制裁和战略同盟。中期内，可能加速对医疗和军事研究的投资。长期来看，这可能创造一个新的技术依赖和意识形态冲突时代。关键利益相关者包括政府、实验室和专业生物科技企业。",
+        "analyse_detaillee": "Ce conflit s’inscrit dans une dynamique géopolitique post-guerre froide, où la Russie cherche à restaurer son influence en Ukraine, un État stratégique pour son sécurité. Les enjeux incluent le contrôle territorial, la légitimité internationale de Poutine et la stabilité énergétique européenne. Les causes profondes sont la méfiance historique entre Moscou et Kiev, exacerbée par l’expansion de l’OTAN. À court terme, ces frappes pourraient isoler davantage la Russie diplomatiquement. À moyen terme, elles pourraient accélérer l’unification ukrainienne autour de la résistance. À long terme, cela pourrait redéfinir les équilibres en Europe de l’Est et renforcer l’alliance occidentale.",
+        "analyse_en": "This conflict fits into a post-Cold War geopolitical dynamic where Russia seeks to restore influence in Ukraine, a strategic state for its security. Stakes include territorial control, Putin’s international legitimacy, and European energy stability. Root causes involve historical distrust between Moscow and Kiev, worsened by NATO expansion. Short-term, these strikes may further isolate Russia diplomatically. Medium-term, they could accelerate Ukrainian unification around resistance. Long-term, this may redefine Eastern European balances and strengthen Western alliances.",
+        "analyse_zh": "这场冲突属于冷战后的地缘政治动态，俄罗斯试图在乌克兰恢复影响力，后者是其安全的战略国家。主要影响包括领土控制、普京的国际合法性和欧洲能源稳定性。深层原因包括莫斯科和基辅之间的历史不信任，被北约扩张进一步恶化。短期内，这些袭击可能进一步孤立俄罗斯在外交上。中期内，它们可能加速乌克兰围绕抵抗力量的统一。长期来看，这可能重新定义东欧的平衡并加强西方联盟。",
         "analyse_ru": "",
         "analyse_fa": "",
         "analyse_ar": "",
         "categorie": "Géopolitique",
-        "source": "Freethoughtblogs.com",
-        "url": "https://freethoughtblogs.com/pharyngula/2026/12/15/immortocrats-must-die/",
-        "image": "https://freethoughtblogs.com/pharyngula/wp-content/themes/ftb2-theme/images/logo.gif",
-        "date": "2026-12-15",
-        "pays": "chine",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/5e39fca44d922508",
+        "image": "https://cdn.biztoc.com/5e39fca44d922508_s.webp",
+        "date": "2026-12-30",
+        "pays": "russie",
         "badges": [
           {
-            "label": "▲ Biotechnologie et recherche médicale avancée",
+            "label": "▲ Marché des armes et sécurité internationale",
             "hausse": true
           },
           {
-            "label": "▲ Sécurité nationale et contrôle technologique",
-            "hausse": true
+            "label": "▼ Financement de la guerre via sanctions et corruption",
+            "hausse": false
           }
         ],
         "impact_marches": [
           {
-            "secteur_fr": "Biotechnologie et recherche médicale avancée",
-            "secteur_en": "Biotechnology and advanced medical research",
-            "secteur_zh": "生物技术与先进医学研究",
-            "effet_fr": "Cette révélation pourrait déclencher une course aux brevets et une augmentation des financements publics dans ce secteur en Asie.",
-            "effet_en": "This revelation may trigger a patent race and increased public funding in this sector across Asia.",
-            "effet_zh": "此次曝光可能引发专利竞赛并增加亚洲地区对该领域的公共资金投入。",
+            "secteur_fr": "Marché des armes et sécurité internationale",
+            "secteur_en": "Arms market and international security",
+            "secteur_zh": "军火市场和国际安全",
+            "effet_fr": "Ces attaques pourraient relancer la demande en équipements militaires en Ukraine et parmi ses alliés, boostant les ventes de pays comme la France ou les États-Unis.",
+            "effet_en": "These strikes may reignite demand for military equipment in Ukraine and among its allies, boosting sales from countries like France or the US.",
+            "effet_zh": "这些袭击可能重新激发乌克兰及其盟友对军事装备的需求，推动法国或美国等国家的军火销售增长。",
             "hausse": true
           },
           {
-            "secteur_fr": "Sécurité nationale et contrôle technologique",
-            "secteur_en": "National security and tech control",
-            "secteur_zh": "国家安全与技术控制",
-            "effet_fr": "Les gouvernements pourraient renforcer les restrictions sur les exportations de technologies sensibles et surveiller les collaborations internationales.",
-            "effet_en": "Governments may tighten restrictions on the export of sensitive technologies and monitor international collaborations.",
-            "effet_zh": "政府可能加强对敏感技术出口的限制并监控国际合作。",
-            "hausse": true
+            "secteur_fr": "Financement de la guerre via sanctions et corruption",
+            "secteur_en": "War financing through sanctions and corruption",
+            "secteur_zh": "战争资金来源：制裁与腐败",
+            "effet_fr": "La Russie pourrait contourner les sanctions via des canaux financiers illicites, tandis que l’Ukraine dépendra de l’aide occidentale, créant des tensions sur la transparence des fonds.",
+            "effet_en": "Russia may bypass sanctions through illicit financial channels, while Ukraine will rely on Western aid, creating tensions over fund transparency.",
+            "effet_zh": "俄罗斯可能通过非法金融渠道绕过制裁，而乌克兰则依赖西方援助，这在资金透明度上可能引发紧张局势。",
+            "hausse": false
           }
         ],
-        "created_at": "2026-12-16T15:05:57.655650"
-      }
-    ],
-    "russie": [
+        "created_at": "2027-01-01T00:01:01.869044"
+      },
       {
         "id": "russie_714746",
         "titre": "Zelensky : coupures électriques ukrainiennes montrent objectifs de Poutine",
@@ -4838,65 +4897,6 @@
           }
         ],
         "created_at": "2026-12-23T18:41:08.499800"
-      },
-      {
-        "id": "russie_413864",
-        "titre": "Trésor de guerre russe alimenté par pétrole illégal",
-        "titre_en": "Russia’s war chest fueled by illegal oil",
-        "titre_zh": "俄罗斯战争基金靠非法石油资助",
-        "titre_ru": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
-        "titre_fa": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
-        "titre_ar": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
-        "titre_original": "Putin's war chest boosted by nearly the UK's entire defence budget as Kremlin pockets £52bn from oil shipped through English Channel by 'shadow tanker' fleet",
-        "resume": "La Russie aurait accumulé 52 milliards de livres sterling via un réseau de pétroliers fantômes contournant les sanctions occidentales. Ces fonds, issus du transit illégal de pétrole vers l’Europe, renforcent la capacité militaire de Moscou. L’article révèle une stratégie de contournement des embargos via des routes maritimes alternatives.",
-        "resume_en": "Russia allegedly amassed £52 billion through shadow fleet tankers evading Western sanctions, funding its war efforts via illegal oil shipments to Europe. The report exposes a strategy to bypass embargoes using alternative maritime routes.",
-        "resume_zh": "俄罗斯可能通过非法油轮网络绕过西方制裁，积累了520亿英镑的资金，这些资金来自向欧洲非法运输石油，增强了莫斯科的军事能力。文章揭露了绕过禁运的策略，通过替代海上航线实现。",
-        "resume_ru": "",
-        "resume_fa": "",
-        "resume_ar": "",
-        "analyse_detaillee": "Cette pratique s’inscrit dans une dynamique de résistance aux sanctions imposées depuis 2014, exacerbée par la guerre en Ukraine. Les causes profondes incluent la dépendance énergétique européenne et les failles dans les contrôles maritimes. À court terme, cela renforce la résilience économique russe, tandis que les sanctions européennes pourraient s’intensifier. Long terme, cela pourrait accélérer la diversification énergétique de l’UE ou renforcer les alliances anti-russes.",
-        "analyse_en": "This tactic reflects Russia’s long-standing resistance to post-2014 sanctions, amplified by the Ukraine war. Root causes include Europe’s energy dependence and maritime enforcement gaps. Short-term, it boosts Russia’s economic resilience, while EU sanctions may escalate. Long-term, it could accelerate EU energy diversification or strengthen anti-Russian alliances.",
-        "analyse_zh": "这一做法源于2014年以来对俄罗斯的制裁抵制，在乌克兰战争中被放大。深层原因包括欧洲对能源的依赖和海上执法漏洞。短期内，这增强了俄罗斯的经济韧性，而欧盟制裁可能会加剧。长期来看，这可能加速欧盟能源多元化或加强反俄联盟。",
-        "analyse_ru": "",
-        "analyse_fa": "",
-        "analyse_ar": "",
-        "categorie": "Géopolitique",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/news/article-16385701/putin-war-boost-ukraine-sanctioned-tankers-oil-shadow-fleet.html",
-        "image": "https://i.dailymail.com/1s/2026/12/21/17/113215101-0-image-a-8_1797873386957.jpg",
-        "date": "2026-12-21",
-        "pays": "russie",
-        "badges": [
-          {
-            "label": "▼ Marché pétrolier et sanctions financières",
-            "hausse": false
-          },
-          {
-            "label": "▼ Assurance maritime et transport fluvial",
-            "hausse": false
-          }
-        ],
-        "impact_marches": [
-          {
-            "secteur_fr": "Marché pétrolier et sanctions financières",
-            "secteur_en": "Oil market and financial sanctions",
-            "secteur_zh": "石油市场和金融制裁",
-            "effet_fr": "Les prix du pétrole restent sous pression malgré les sanctions, car les marchés noirs et les réseaux parallèles maintiennent un approvisionnement artificiel.",
-            "effet_en": "Oil prices remain under pressure despite sanctions, as black markets and parallel networks sustain artificial supply.",
-            "effet_zh": "尽管有制裁，但黑市和并行网络维持了人为供应，导致石油价格持续承压。",
-            "hausse": false
-          },
-          {
-            "secteur_fr": "Assurance maritime et transport fluvial",
-            "secteur_en": "Maritime insurance and river transport",
-            "secteur_zh": "海运保险和内河运输",
-            "effet_fr": "Les assureurs maritimes évitent désormais les contrats liés aux pétroliers russes, augmentant les coûts pour les transporteurs alternatifs et réduisant la sécurité des cargaisons.",
-            "effet_en": "Maritime insurers now avoid Russian tanker contracts, increasing costs for alternative carriers and reducing cargo security.",
-            "effet_zh": "海运保险公司避免与俄罗斯油轮签约，增加了替代运输商的成本，并降低了货物的安全性。",
-            "hausse": false
-          }
-        ],
-        "created_at": "2026-12-22T17:25:11.505500"
       }
     ],
     "iran": [
@@ -6084,6 +6084,126 @@
   },
   "politique": [
     {
+      "id": "pol_env_6503",
+      "titre": "Rappel thon : polluants éternels dépassent limites",
+      "titre_en": "Tuna recall due to PFOS pollution limits",
+      "titre_zh": "罐装金枪鱼召回：永久污染物超标",
+      "titre_ru": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_fa": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_ar": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "titre_original": "Consommation : Des boîtes de thon rappelées en raison d’une teneur en « polluants éternels » au-dessus de la limite",
+      "resume": "La Compagnie bretonne rappelle cinq références de thon en conserve vendues depuis un an, en raison d’un taux excessif de PFOS, un polluant organique persistant (POP) interdit. Ce rappel concerne toute la France et soulève des questions sur la traçabilité et la sécurité alimentaire. Les PFOS, utilisés autrefois dans les mousses anti-incendie, persistent dans l’environnement et la chaîne alimentaire.",
+      "resume_en": "Breton Company recalls five tuna can brands sold for a year due to excessive PFOS levels, a persistent organic pollutant. The recall spans all of France and raises concerns about food safety and traceability. PFOS, previously used in fire-fighting foams, remains in the environment and food chain.",
+      "resume_zh": "法国一家公司召回近一年内销售的五种罐装金枪鱼，因其中PFOS（永久性有机污染物）含量超标。此次召回涉及全国范围，引发食品安全和可追溯性的质疑。PFOS曾用于消防泡沫，长期残留在环境和食物链中。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les PFOS, classés comme cancérigènes par l’OMS, illustrent les risques persistants des polluants industriels, malgré leur interdiction progressive depuis les années 2000. Leur présence dans les conserves révèle des failles dans les contrôles sanitaires et la gestion des déchets industriels, notamment dans les zones côtières. Les conséquences immédiates incluent une perte de confiance des consommateurs et des coûts logistiques élevés pour les entreprises. À moyen terme, cela pourrait accélérer les réglementations européennes sur les POPs et inciter à des audits plus stricts des chaînes d’approvisionnement. Long terme, une transition vers des alternatives durables (comme les emballages recyclables) devient urgente pour éviter de nouveaux scandales. Les associations environnementales dénoncent l’insuffisance des sanctions contre les pollueurs historiques, tandis que les industriels invoquent des contraintes techniques pour justifier les retards de dépollution.",
+      "analyse_en": "PFOS, classified as carcinogenic by the WHO, highlight persistent industrial pollutant risks despite their phased-out status since the 2000s. Their presence in canned goods exposes flaws in food safety controls and industrial waste management, especially in coastal areas. Immediate consequences include consumer distrust and high logistical costs for companies. Mid-term, this could accelerate EU regulations on POPs and push for stricter supply chain audits. Long-term, a shift toward sustainable alternatives (like recyclable packaging) is critical to prevent future scandals. Environmental groups criticize weak penalties against historical polluters, while industries cite technical constraints for delayed remediation delays.",
+      "analyse_zh": "PFOS被世界卫生组织列为致癌物，反映出尽管20世纪以来逐步禁止工业污染物，但其残留风险依然严峻。罐装食品中的污染暴露出食品安全监管和工业废物处理的漏洞，特别是沿海地区。短期内，消费者信任度下降和企业召回成本增加是直接影响。中期内，欧盟可能加强POPs法规并强化供应链审计。长期来看，转向可持续包装（如可回收材料）成为避免新危机的关键。环保组织批评对历史污染者处罚不力，而工业界则以技术限制为由推迟治理进程。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Environnement",
+      "source": "20 Minutes",
+      "url": "https://www.20minutes.fr/consommation/4272821-20261230-consommation-boites-thon-rappelees-raison-teneur-polluants-eternels-dessus-limite",
+      "image": "https://img.20mn.fr/QCwtJ4fYSx2QuvC4xWeYZSk/1444x920_pancarte-nous-avons-besoin-de-ces-produits-produits-recherches-par-les-restos-du-coeur-collecte-nationale-magasin-carrefour-market-nice-france-09-03-2025-syspeo-sys-a005-credit-syspeo-sipa-2503101931",
+      "date": "2026-12-30",
+      "pays": "pol_env",
+      "badges": [
+        {
+          "label": "▲ Industrie agroalimentaire (secteur de la pêche et transformation)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Assurance responsabilité civile (pour les entreprises polluantes)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Industrie agroalimentaire (secteur de la pêche et transformation)",
+          "secteur_en": "Agrofood industry (fishing and processing sector)",
+          "secteur_zh": "农产品加工业（渔业及加工行业）",
+          "effet_fr": "Les rappels entraînent des pertes financières directes pour les producteurs et distributeurs, tout en renforçant les coûts de conformité réglementaire.",
+          "effet_en": "Recalls cause direct financial losses for producers and distributors while increasing regulatory compliance costs.",
+          "effet_zh": "召回导致生产商和分销商直接经济损失，同时提高合规成本。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Assurance responsabilité civile (pour les entreprises polluantes)",
+          "secteur_en": "Civil liability insurance (for polluting companies)",
+          "secteur_zh": "企业污染责任保险",
+          "effet_fr": "Les primes pourraient augmenter en raison de l’augmentation des risques juridiques liés aux POPs et aux rappels alimentaires.",
+          "effet_en": "Premiums may rise due to increased legal risks from POPs and food recalls.",
+          "effet_zh": "保费可能因POPs和食品召回带来的法律风险而上涨。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2027-01-01T00:02:21.682996",
+      "sous_categorie": "environnement"
+    },
+    {
+      "id": "pol_femmes_491710",
+      "titre": "Féminicides 2026 : baisse légère mais chiffres controversés",
+      "titre_en": "2026 feminicides: slight drop amid disputed data",
+      "titre_zh": "2026年女性被害案件：略降但数据存争议",
+      "titre_ru": "Société. Au moins 90 femmes tuées cette année : ce que disent les chiffres sur les féminicides en 2026",
+      "titre_fa": "Société. Au moins 90 femmes tuées cette année : ce que disent les chiffres sur les féminicides en 2026",
+      "titre_ar": "Société. Au moins 90 femmes tuées cette année : ce que disent les chiffres sur les féminicides en 2026",
+      "titre_original": "Société. Au moins 90 femmes tuées cette année : ce que disent les chiffres sur les féminicides en 2026",
+      "resume": "Les collectifs féministes signalent une baisse de 90 féminicides en 2026 par rapport à 2025, mais les méthodologies divergent et les chiffres officiels restent incomplets. Cette tendance suscite des débats sur l’efficacité des politiques publiques et la sous-déclaration persistante. Les associations dénoncent un manque de transparence dans les statistiques gouvernementales.",
+      "resume_en": "Feminist collectives report a slight drop to 90 femicides in 2026 compared to 2025, but differing methodologies and incomplete official data fuel controversy. This trend sparks debates on public policy effectiveness and persistent underreporting. Associations criticize government statistics for lack of transparency.",
+      "resume_zh": "女性主义团体称2026年女性被害案件较2025年略有下降至90起，但统计方法存在分歧且官方数据不完整。这一趋势引发公共政策效果和长期未报告案件的争议。组织批评政府统计缺乏透明度。",
+      "resume_ru": "",
+      "resume_fa": "",
+      "resume_ar": "",
+      "analyse_detaillee": "Les féminicides en France illustrent une crise sociale structurelle, où les violences conjugales et sexistes persistent malgré les lois comme le *parquet national contre les violences faites aux femmes* (2019). Les causes profondes incluent la naturalisation de la domination masculine et l’insuffisance des ressources allouées aux associations d’aide aux victimes. À court terme, la baisse statistique pourrait refléter une sous-déclaration accrue ou des changements méthodologiques, plutôt qu’une amélioration réelle. À moyen terme, l’absence de consensus sur les définitions (ex. : *féminicide conjugal* vs *homicide*) fragilise les politiques publiques. Long terme, une approche intersectionnelle (race, classe, handicap) est nécessaire pour cibler les populations les plus vulnérables. Les féministes réclament des sanctions renforcées contre les auteurs et une meilleure formation des forces de l’ordre, tandis que l’État invoque le manque de moyens pour justifier les lacunes.",
+      "analyse_en": "Femicides in France highlight a structural social crisis, where domestic and sexist violence persist despite laws like the *National Prosecutor’s Office against violence against women* (2019). Root causes include the normalization of male dominance and insufficient resources for victim support associations. The statistical drop may reflect increased underreporting or methodological changes rather than real improvement. Mid-term, lack of consensus on definitions (e.g., *conjugal femicide* vs *homicide*) weakens public policies. Long-term, an intersectional approach (race, class, disability) is needed to target the most vulnerable populations. Feminists demand stricter sanctions for perpetrators and better police training, while the state cites budget constraints to justify gaps.",
+      "analyse_zh": "法国女性被害案件反映出深层次的社会结构性危机，尽管有《反对针对女性暴力全国检察院》（2019年）等法律，家庭暴力和性别歧视仍然普遍存在。根本原因包括男性主导地位的自然化以及对受害者援助组织资源不足。短期内，统计下降可能反映更多未报告案件或方法变化，而非实际改善。中期内，对定义的分歧（如*夫妻间女性被害*与*谋杀*）削弱了公共政策的有效性。长期来看，需要采用交叉分析方法（涵盖种族、阶级、残疾）以保护最脆弱群体。女性主义者要求对加害者加大处罚力度并加强警方培训，而政府则以预算限制为由解释政策漏洞。",
+      "analyse_ru": "",
+      "analyse_fa": "",
+      "analyse_ar": "",
+      "categorie": "Société",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/30/au-moins-90-femmes-tuees-cette-annee-ce-que-disent-les-chiffres-sur-les-feminicides-en-2026",
+      "image": "https://cdn-s-www.ledauphine.com/images/DAB4DDF1-E71F-4FBA-ACC0-1EFF86543499/MF_contenu/au-moins-90-femmes-tuees-cette-annee-ce-que-disent-les-chiffres-sur-les-feminicides-en-2026-1798641142.jpg",
+      "date": "2026-12-30",
+      "pays": "pol_femmes",
+      "badges": [
+        {
+          "label": "▲ Assurance habitation (couverture des violences domestiques)",
+          "hausse": true
+        },
+        {
+          "label": "▲ Fonds de solidarité pour les victimes (aides publiques)",
+          "hausse": true
+        }
+      ],
+      "impact_marches": [
+        {
+          "secteur_fr": "Assurance habitation (couverture des violences domestiques)",
+          "secteur_en": "Home insurance (coverage for domestic violence)",
+          "secteur_zh": "家庭财产保险（涵盖家庭暴力）",
+          "effet_fr": "Les assureurs pourraient augmenter les primes pour les contrats incluant des clauses anti-violences, en raison de l’augmentation des risques juridiques et des coûts de gestion des sinistres liés aux féminicides.",
+          "effet_en": "Insurers may raise premiums for policies with anti-violence clauses due to increased legal risks and claims management costs from femicides.",
+          "effet_zh": "保险公司可能提高包含反暴力条款的保单费率，因女性被害案件带来的法律风险和理赔成本上升。",
+          "hausse": true
+        },
+        {
+          "secteur_fr": "Fonds de solidarité pour les victimes (aides publiques)",
+          "secteur_en": "Solidarity funds for victims (public aid)",
+          "secteur_zh": "受害者互助基金（公共援助）",
+          "effet_fr": "Les budgets alloués pourraient être réévalués à la hausse pour compenser l’augmentation des demandes d’aide, mais les retards administratifs pourraient limiter leur efficacité immédiate.",
+          "effet_en": "Allocated budgets may be increased to cover rising aid demands, but administrative delays could hinder immediate effectiveness.",
+          "effet_zh": "预算可能上调以应对援助需求增加，但行政延误可能影响即时效果。",
+          "hausse": true
+        }
+      ],
+      "created_at": "2027-01-01T00:02:21.683017",
+      "sous_categorie": "femmes"
+    },
+    {
       "id": "pol_femmes_441617",
       "titre": "Écrivain mexicain menotté pour un livre",
       "titre_en": "Mexican writer handcuffed over book",
@@ -6381,66 +6501,6 @@
         }
       ],
       "created_at": "2026-12-16T22:56:22.936597",
-      "sous_categorie": "femmes"
-    },
-    {
-      "id": "pol_femmes_377390",
-      "titre": "Féminicide à Fleury-Mérogis, compagnon arrêté",
-      "titre_en": "Femicide in Fleury-Mérogis, Partner Arrested",
-      "titre_zh": "弗勒里梅罗吉女性遇害案",
-      "titre_ru": "Женщина убита мужчиной в тюрьме Эссона",
-      "titre_fa": "قتل یک مراقب زن در زندان فلوری-مروگیس با چاقو",
-      "titre_ar": "قتل مراقبة سجينة في سجن فلوري-مروجي بالسكين",
-      "titre_original": "Essonne. Une surveillante de Fleury-Mérogis tuée à coups de couteau, son compagnon arrêté",
-      "resume": "Une surveillante pénitentiaire de 25 ans a été assassinée par son compagnon dans la nuit du lundi, marquant un nouveau féminicide en France. L’homme, également surveillant, a été interpellé et placé en garde à vue. Ce drame souligne la persistance des violences conjugales malgré les dispositifs de protection existants. Les associations dénoncent un système judiciaire trop lent et insuffisant pour protéger les victimes.",
-      "resume_en": "A prison guard aged 25 was murdered by her partner last night, marking another femicide in France. The man, also a prison guard, was arrested and placed in custody. This tragedy highlights the persistence of domestic violence despite existing protection measures. NGOs criticize a judicial system that is too slow and inadequate to protect victims.",
-      "resume_zh": "一名25岁的监狱看守在周一夜间被男友杀害，这是法国又一起女性遇害案。该男子也是监狱看守，已被逮捕并取保候审。此案暴露出尽管存在保护措施，家庭暴力依然严重。非政府组织批评司法系统反应迟缓且保护不足。",
-      "resume_ru": "В понедельник вечером 25-летняя женщина была убита своим партнёром в тюрьме Флери-Мерожи. Оба работают надзирателями в исправительном учреждении. Обвиняемый был задержан по факту убийства. Это новый случай женоненавистнического преступления во Франции.",
-      "resume_fa": "یک زن ۲۵ ساله در شب یکشنبه توسط شریک زندگی‌اش در زندان فلوری-مروگیس با چاقو کشته شد. هر دو مراقب زندان هستند. متهم به قتل دستگیر شد. این یک مورد جدید از جنایات ضد زنان در فرانسه است.",
-      "resume_ar": "قُتلت امرأة تبلغ من العمر 25 عامًا في ليلة الاثنين على يد شريكها في سجن فلوري-مروجي بالسكين. كلا منهما يعملان مراقبين في السجن. تم اعتقال المتهم بتهمة القتل. هذا هو حالة جديدة من جرائم العنف ضد النساء في فرنسا.",
-      "analyse_detaillee": "Les féminicides en France ont connu une hausse constante depuis 2012, avec près de 100 victimes par an en moyenne. Les causes profondes incluent une culture patriarcale persistante et un manque de prise de conscience collective. Les conséquences immédiates sont traumatiques pour les familles et la société, avec un climat de peur généralisé. À moyen terme, les coûts sociaux et économiques (santé, justice, éducation) s’alourdissent. Long terme, une transformation des mentalités et des politiques publiques est nécessaire pour briser ce cycle. Les associations militent pour des peines plus lourdes et des dispositifs de prévention renforcés, tandis que l’État peine à coordonner les actions entre police, justice et services sociaux.",
-      "analyse_en": "Femicides in France have steadily increased since 2012, with an average of nearly 100 victims per year. Root causes include persistent patriarchal culture and a lack of collective awareness. Immediate consequences are traumatic for families and society, creating a climate of generalized fear. Medium-term, social and economic costs (health, justice, education) increase. Long-term, a shift in mentalities and public policies is needed to break this cycle. NGOs advocate for harsher penalties and strengthened prevention measures, while the government struggles to coordinate actions between police, courts, and social services.",
-      "analyse_zh": "法国女性遇害案自2012年以来持续上升，平均每年近100起。深层原因包括根深蒂固的男权文化和社会普遍缺乏认知。短期内，家庭和社会承受巨大创伤，恐惧气氛蔓延。中期内，社会和经济成本（医疗、司法、教育）加重。长期来看，需要改变思想和推动公共政策才能打破恶性循环。非政府组织呼吁加重刑罚和加强预防措施，而政府则在警方、司法和社会服务之间协调作战存在困难。",
-      "analyse_ru": "Трагическое убийство в тюрьме снова вызвало волну протестов против насилия над женщинами во Франции. Такие случаи происходят регулярно, но власти редко принимают радикальные меры для их предотвращения. Женщины, работающие в исправительных учреждениях, находятся в зоне повышенного риска из-за контакта с заключёнными. Общество требует ужесточения наказаний для преступников и улучшения охраны для сотрудников тюрем. Однако, по мнению экспертов, корень проблемы лежит в культурных стереотипах и недостаточной поддержке жертв.",
-      "analyse_fa": "قتل تراژیک در زندان بار دیگر موجی از اعتراضات علیه خشونت علیه زنان در فرانسه ایجاد کرد. این موارد به‌طور منظم اتفاق می‌افتد، اما دولت‌ها معمولاً اقدامات رادیکال برای جلوگیری از آن‌ها انجام نمی‌دهند. زنان کارکن زندان‌ها در معرض خطر بالاتر قرار دارند به دلیل تماس با زندانیان. جامعه تقاضای تشدید مجازات برای مجرمین و بهبود امنیت برای کارکنان زندان دارد. اما بر اساس نظر متخصصان، ریشه مشکل در استریوتایپ‌های فرهنگی و عدم حمایت کافی از قربانیان است.",
-      "analyse_ar": "قتل مأساوي في السجن أثار موجًا جديدًا من الاحتجاجات ضد العنف ضد النساء في فرنسا. هذه الحالات تحدث بانتظام، لكن السلطات نادرًا ما تتخذ إجراءات راديكالية لمنعها. النساء العاملات في السجون معرضين لخطر أعلى بسبب الاتصال بالسجناء. تطلب المجتمع تشديد العقوبات على المجرمين وتحسين الأمن للموظفين في السجون. لكن وفقًا للمتخصصين، جذور المشكلة تكمن في السtereotypes الثقافية وعدم الدعم الكافي للقضايا.",
-      "categorie": "Société",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/15/une-surveillante-de-fleury-merogis-tuee-a-coups-de-couteau-son-compagnon-arrete",
-      "image": "https://cdn-s-www.ledauphine.com/images/5CBFD887-66DE-484F-B97C-59E4811FD97A/MF_contenu/une-surveillante-de-fleury-merogis-tuee-a-coups-de-couteau-son-compagnon-arrete-1797324362.jpg",
-      "date": "2026-12-15",
-      "pays": "pol_femmes",
-      "badges": [
-        {
-          "label": "▲ Assurance responsabilité civile",
-          "hausse": true
-        },
-        {
-          "label": "▲ Fonds de prévention des violences conjugales",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance responsabilité civile",
-          "secteur_en": "Civil liability insurance",
-          "secteur_zh": "民事责任保险",
-          "effet_fr": "Les primes pourraient augmenter en raison de la hausse des risques liés aux violences conjugales et des condamnations plus lourdes.",
-          "effet_en": "Premiums may rise due to increased risks of domestic violence and heavier penalties.",
-          "effet_zh": "由于家庭暴力风险和更重的刑罚，保费可能上涨。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Fonds de prévention des violences conjugales",
-          "secteur_en": "Domestic violence prevention funds",
-          "secteur_zh": "家庭暴力预防基金",
-          "effet_fr": "Les budgets alloués pourraient être revus à la hausse pour renforcer les dispositifs d’accompagnement des victimes et la sensibilisation.",
-          "effet_en": "Budgets may be increased to strengthen victim support systems and awareness campaigns.",
-          "effet_zh": "预算可能增加以加强对受害者的支持和宣传工作。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-16T15:06:47.354017",
       "sous_categorie": "femmes"
     },
     {
@@ -7101,66 +7161,6 @@
         }
       ],
       "created_at": "2026-12-22T17:25:55.162239",
-      "sous_categorie": "environnement"
-    },
-    {
-      "id": "pol_env_301448",
-      "titre": "UE : vote urgent sur l’omnibus pesticides",
-      "titre_en": "EU: Urgent vote on pesticide omnibus bill",
-      "titre_zh": "欧盟：紧急表决农药综合法案",
-      "titre_ru": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_fa": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_ar": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "titre_original": "Feu rouge et verte colère : freiner l'omnibus pesticides avant son vote au Parlement européen",
-      "resume": "Le Parlement européen doit voter un paquet législatif controversé sur la sécurité alimentaire, incluant des mesures strictes contre les pesticides. Les écologistes et agriculteurs dénoncent un texte trop laxiste, tandis que les industriels craignent des coûts accrus. Ce vote intervient dans un contexte de pression croissante pour une transition écologique et sanitaire des pratiques agricoles.",
-      "resume_en": "The European Parliament is set to vote on a controversial food safety legislative package, including strict measures against pesticides. Environmentalists and farmers criticize a too lenient text, while industry warns of increased costs. The vote occurs amid growing pressure for an ecological and health-focused shift in agricultural practices.",
-      "resume_zh": "欧洲议会将表决一项争议性食品安全立法包，其中包含严格的农药管制措施。生态主义者和农民批评法案过于宽松，而工业界担忧成本上升。此次表决在农业实践向生态和健康转型的压力下进行。",
-      "resume_ru": "",
-      "resume_fa": "",
-      "resume_ar": "",
-      "analyse_detaillee": "Ce paquet législatif s’inscrit dans une dynamique européenne post-2020, marquée par des scandales sanitaires (comme le glyphosate) et des engagements climatiques (Accord de Paris). Les enjeux portent sur la santé publique, la biodiversité et la compétitivité agricole, avec des tensions entre innovation et protection. Les causes profondes incluent les lobbies agrochimiques et les divergences entre États membres sur les normes. À court terme, les agriculteurs pourraient subir des pertes de productivité, tandis que les consommateurs verront des prix alimentaires fluctuants. À moyen terme, les filières bio pourraient se développer, mais les PME agricoles risquent des difficultés financières. Long terme, une refonte des pratiques agricoles est inévitable, avec des investissements massifs dans les alternatives. Les Verts et la Commission européenne poussent pour des mesures strictes, tandis que les conservateurs et l’industrie agricole résistent, craignant un frein à la croissance.",
-      "analyse_en": "This legislative package follows a post-2020 European trend, shaped by health scandals (e.g., glyphosate) and climate commitments (Paris Agreement). Key stakes involve public health, biodiversity, and agricultural competitiveness, with tensions between innovation and protection. Root causes include agrochemical lobbying and divergent national norms. Short-term, farmers may face productivity losses, while consumers will see volatile food prices. Medium-term, organic sectors could expand, but agricultural SMEs risk financial strain. Long-term, agricultural practices will inevitably shift, requiring massive investments in alternatives. Greens and the European Commission advocate strict measures, while conservatives and the agricultural industry resist, fearing economic slowdown.",
-      "analyse_zh": "此立法包属于2020年后欧洲动态的一部分，受到健康丑闻（如草甘膦）和气候承诺（巴黎协定）的影响。主要影响涉及公共卫生、生物多样性和农业竞争力，创新与保护之间存在紧张关系。深层原因包括农药行业游说和各国间标准的分歧。短期内，农民可能面临产量下降，而消费者将面临食品价格波动。中期内，有机农业领域可能扩张，但农业中小企业面临财务压力。长期内，农业实践必然发生变革，需要大规模投资于替代技术。绿党和欧盟委员会倡导严格措施，而保守派和农业界则抵制，担忧经济增长放缓。",
-      "analyse_ru": "",
-      "analyse_fa": "",
-      "analyse_ar": "",
-      "categorie": "Environnement & Régulation",
-      "source": "Cqfd-journal.org",
-      "url": "https://cqfd-journal.org/Freiner-l-omnibus-pesticides",
-      "image": "https://cqfd-journal.org/local/cache-vignettes/L1200xH806/1_1_-be4af.jpg?1797640278",
-      "date": "2026-12-21",
-      "pays": "pol_env",
-      "badges": [
-        {
-          "label": "▲ Assurance agricole et réassurance",
-          "hausse": true
-        },
-        {
-          "label": "▲ Marché des intrants agricoles (engrais, semences)",
-          "hausse": true
-        }
-      ],
-      "impact_marches": [
-        {
-          "secteur_fr": "Assurance agricole et réassurance",
-          "secteur_en": "Agricultural insurance and reinsurance",
-          "secteur_zh": "农业保险及再保险",
-          "effet_fr": "Les restrictions sur les pesticides pourraient augmenter les primes d’assurance pour les cultures sensibles, en raison de risques accrus de pertes liées aux maladies fongiques ou parasitaires.",
-          "effet_en": "Pesticide restrictions may raise insurance premiums for vulnerable crops due to higher risks of fungal or parasitic losses.",
-          "effet_zh": "农药限制可能导致敏感作物保险费用上升，因真菌或寄生虫病害风险增加。",
-          "hausse": true
-        },
-        {
-          "secteur_fr": "Marché des intrants agricoles (engrais, semences)",
-          "secteur_en": "Agricultural input market (fertilizers, seeds)",
-          "secteur_zh": "农业投入品市场（化肥、种子）",
-          "effet_fr": "La réduction des pesticides pourrait stimuler la demande en alternatives biologiques (comme les engrais verts ou les semences résistantes), mais aussi entraîner une hausse des coûts pour les petits exploitants.",
-          "effet_en": "Pesticide cuts may boost demand for biological alternatives (e.g., green fertilizers, disease-resistant seeds), but also increase costs for small farmers.",
-          "effet_zh": "减少农药可能刺激生物替代品需求（如绿肥或抗病种子），但也会增加小农户的成本。",
-          "hausse": true
-        }
-      ],
-      "created_at": "2026-12-22T09:53:22.624513",
       "sous_categorie": "environnement"
     }
   ]
